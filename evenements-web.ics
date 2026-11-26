@@ -2693,4 +2693,64 @@ DESCRIPTION:Jeu de piste familial en centre-ville du 4 décembre 2026 au 3 janvi
 URL:https://www.dromeetcompagnie.com/enfants-noel-drome-2026/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:privas-saute-10-20270112@evenements-alboussiere
+DTSTAMP:20261126T104500Z
+DTSTART:20270112T100000
+DTEND:20270112T111000
+SUMMARY:Jeune public – Et puis on a sauté ! (séance 10h)
+LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Théâtre dès 8 ans, durée 1h10. Séance à 10h. Tarif annoncé : 10 à 20 €.
+URL:https://theatredeprivas.com/saison/26-27/et-puis-on-a-saute
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:privas-saute-14-20270112@evenements-alboussiere
+DTSTAMP:20261126T104500Z
+DTSTART:20270112T140000
+DTEND:20270112T151000
+SUMMARY:Jeune public – Et puis on a sauté ! (séance 14h)
+LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Théâtre dès 8 ans, durée 1h10. Séance à 14h. Tarif annoncé : 10 à 20 €.
+URL:https://theatredeprivas.com/saison/26-27/et-puis-on-a-saute
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:privas-parle-20270114@evenements-alboussiere
+DTSTAMP:20261126T104500Z
+DTSTART:20270114T200000
+DTEND:20270114T212000
+SUMMARY:Théâtre – Parle, envole-toi ! ou comment le théâtre m’a sauvé la vie
+LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Seul en scène de Bruno Abraham-Kremer, dès 12 ans, durée 1h20. Tarif annoncé : 10 à 22 €.
+URL:https://theatredeprivas.com/saison/26-27/parle-envole-toi-ou-comment-theatre-ma-sauve-vie
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:vernoux-parle-20270115@evenements-alboussiere
+DTSTAMP:20261126T104500Z
+DTSTART:20270115T200000
+DTEND:20270115T212000
+SUMMARY:Théâtre – Parle, envole-toi ! (Vernoux-en-Vivarais)
+LOCATION:Espace Louis Nodon, Vernoux-en-Vivarais, Ardèche, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Représentation vendredi 15 janvier à 20h. Seul en scène de Bruno Abraham-Kremer, dès 12 ans, durée 1h20. Tarif annoncé : 10 à 22 €.
+URL:https://theatredeprivas.com/saison/26-27/parle-envole-toi-ou-comment-theatre-ma-sauve-vie
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:privas-zephyr-20270120@evenements-alboussiere
+DTSTAMP:20261126T104500Z
+DTSTART:20270120T200000
+DTEND:20270120T211000
+SUMMARY:Danse hip-hop – Zéphyr, Mourad Merzouki / Compagnie Käfig
+LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Spectacle dès 7 ans, durée 1h10. Tarif annoncé : 28 à 35 €.
+URL:https://theatredeprivas.com/saison/26-27/zephyr
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
