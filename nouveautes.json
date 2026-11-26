@@ -1,79 +1,39 @@
 {
-  "generatedAt": "2026-11-18T05:56:00+01:00",
-  "publishedAt": "2026-11-18T05:56:00+01:00",
-  "expiresAt": "2026-11-19T05:56:00+01:00",
+  "generatedAt": "2026-11-26T10:30:00+01:00",
+  "publishedAt": "2026-11-26T10:30:00+01:00",
+  "expiresAt": "2026-11-27T10:30:00+01:00",
   "items": [
     {
-      "title": "Week-end chantant Les Baladins",
-      "date": "21–22 novembre 2026, samedi 14h–19h et dimanche 9h–17h",
-      "location": "Salle des Glaces, place du Bosquet, 07210 Chomérac, Ardèche, France",
+      "title": "Nouveaux rendez-vous au Théâtre de Privas",
+      "date": "8, 13, 17 et 18 décembre 2026 ; 5 et 8 janvier 2027",
+      "location": "Théâtre de Privas, Privas (07)",
       "category": "Culture et loisir",
-      "description": "Samedi 21 novembre : accueil 13h30, chants 14h–19h. Dimanche 22 novembre : reprise 9h, restitution 17h. Travail de quatre chants polyphoniques avec deux chefs de chœur et piano. Tarifs : 30 € adulte, 20 € étudiant ou personne en situation de handicap, 15 € enfant. Source : HelloAsso / Dance Chomérac.",
-      "url": "https://www.helloasso.com/associations/dance-chomerac/evenements/week-end-chantant-les-baladins",
-      "price": "15–30 € selon tarif"
+      "description": "Concerts, cirque, théâtre et humour ajoutés à l’agenda à partir de la programmation officielle 2026–2027.",
+      "url": "https://www.theatredeprivas.com/saison"
     },
     {
-      "title": "Entraînement orientation – Chambonas",
-      "date": "21 novembre 2026, rendez-vous 13h45, séance 14h–17h",
-      "location": "Parking face au cimetière, Chambonas, Ardèche, France",
-      "category": "Sport",
-      "description": "Rendez-vous 13h45, séance 14h–17h, tous niveaux dès 8 ans ; mineurs accompagnés. Gratuit adhérents et parents accompagnateurs ; 5 € non-adhérents. Inscription jusqu’au 19 novembre à 20h. Source : HelloAsso / Chassezac Sports Nature.",
-      "url": "https://www.helloasso.com/associations/chassezac-sports-nature/evenements/entrainement-orientation-21-novembre-chambonas",
-      "price": "Gratuit adhérents ; 5 € non-adhérents"
-    },
-    {
-      "title": "Concert Gospel – Ard’Gospel",
-      "date": "21 novembre 2026, 20h–22h",
-      "location": "Église La Plaine, 07400 Alba-la-Romaine, Ardèche, France",
-      "category": "Culture et loisir",
-      "description": "Concert solidaire d’Ardèche Afrique Solidaires pour financer un projet de collège en Guinée. Environ trente choristes accompagnés au piano. Participation libre et consciente, minimum conseillé 10 €. Source : HelloAsso.",
-      "url": "https://www.helloasso.com/associations/ardeche-afrique-solidaires/evenements/concert-gospel",
-      "price": "Participation libre, minimum conseillé 10 €"
-    },
-    {
-      "title": "Bourse du 2 roues – motos et pièces détachées",
-      "date": "5 décembre 2026, 7h–18h",
-      "location": "Terrain de motocross, ruelle du Rhône, 07800 La Voulte-sur-Rhône, Ardèche, France",
-      "category": "Vie locale",
-      "description": "Deuxième marché de la moto et de la pièce détachée, particuliers et professionnels, buvette et restauration. Entrée visiteurs gratuite ; stand exposant 10 € pour 4 × 4 m. Source : Moto Club La Voulte / HelloAsso ; horaires visiteurs recoupés avec AgendaAutoMoto.",
-      "url": "https://www.helloasso.com/associations/motoclub-la-voulte/evenements/bourse-du-2-roues",
-      "price": "Entrée gratuite ; stand 10 €"
-    },
-    {
-      "title": "Randonnée moto / quad / buggy du Téléthon – Saint-Félicien",
-      "date": "5 décembre 2026, 8h–18h",
-      "location": "Saint-Félicien, Ardèche, France (lieu de départ à confirmer)",
-      "category": "Sport",
-      "description": "Randonnée conviviale pour motos enduro, quads et buggys homologués, avec repas et produits locaux ; une partie des recettes est reversée au Téléthon. Inscription 50 €. La page HelloAsso indiquait 104 places disponibles lors du contrôle. Source : HelloAsso / La Moto Fa Fait Mal.",
-      "url": "https://www.helloasso.com/associations/la-moto-fa-fait-mal/evenements/rando-moto-telethon-saint-felicien-07",
-      "price": "50 €"
-    },
-    {
-      "title": "Les Soirées de Chauvet – parcours lumineux et sonore",
-      "date": "19 décembre 2026–3 janvier 2027, à la tombée de la nuit",
-      "location": "Grotte Chauvet 2 – Ardèche, 4941 route de Bourg-Saint-Andéol, 07150 Vallon-Pont-d’Arc, Ardèche, France",
+      "title": "Hivernales de Tain – Descente aux flambeaux",
+      "date": "8 décembre 2026, dès 18h",
+      "location": "Tain-l’Hermitage (26)",
       "category": "Famille et nature",
-      "description": "Du 19 décembre 2026 au 3 janvier 2027. Parcours lumineux et sonore à la tombée de la nuit, durée environ 1h30. Horaires variables selon les jours ; gratuit pour les moins de 10 ans, autres tarifs selon billetterie. Source : Office de tourisme Cévennes d’Ardèche.",
-      "url": "https://www.cevennes-ardeche.com/evenement/les-soirees-de-chauvet-pendant-les-vacances-de-noel-6935090/",
-      "price": "Gratuit moins de 10 ans ; autres tarifs selon billetterie"
+      "description": "Navettes gratuites dès 18h, descente à 18h40 et arrivée place du Taurobole vers 19h15.",
+      "url": "https://www.ville-tain.fr/fr/actus/2026/11/09/les-hivernales-2026/"
     },
     {
-      "title": "Concert de l’Avent – De Bach à Prévert",
-      "date": "11 décembre 2026, 20h–21h30",
-      "location": "La Fontaine d’Ananda, 2055 route des Sylvains, 26120 Chabeuil, Drôme, France",
-      "category": "Culture et loisir",
-      "description": "Marine Beelen (soprano) et Martin Bauer (viole de gambe et flûte à bec) proposent un programme de Bach à Prévert dans le cadre du marché de Noël. Tarifs : 15 € adulte, 20 € tarif de soutien, gratuit moins de 16 ans. Source : Valence Romans Tourisme / HelloAsso.",
-      "url": "https://www.helloasso.com/associations/la-fontaine-d-ananda/evenements/concert-de-l-avent-de-bach-a-prevert",
-      "price": "15–20 € adulte ; gratuit moins de 16 ans"
+      "title": "Halles Romanaises – Noël à Romans",
+      "date": "11 au 27 décembre 2026",
+      "location": "La Canopée, Romans-sur-Isère (26)",
+      "category": "Vie locale",
+      "description": "Chalets de restauration, animations, concerts et patinoire enfants à partir du 14 décembre.",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/halles-romanaises-noel-a-romans-8062725/"
     },
     {
-      "title": "Le Grand Concert de Noël – Joël Valence",
-      "date": "19 décembre 2026, 20h (portes 19h15)",
-      "location": "Église Notre-Dame-de-Lourdes, 22 place Jean Jaurès, 26100 Romans-sur-Isère, Drôme, France",
-      "category": "Culture et loisir",
-      "description": "Concert de chants de Noël par Joël Valence, accompagné sur plusieurs titres par une chorale. Ouverture des portes à 19h15, placement libre. Tarif unique : 18 €. Source : Valence Romans Tourisme.",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/le-grand-concert-de-noel-joel-valence-8055226/",
-      "price": "18 €"
+      "title": "Matchs des Lynxs de Valence",
+      "date": "28 novembre, 5 et 19 décembre 2026",
+      "location": "Patinoire Jo Boyadjian, Valence (26)",
+      "category": "Sport",
+      "description": "Trois matchs à domicile confirmés contre Lyon, Dunkerque et Épinal.",
+      "url": "https://www.valence-romans-tourisme.com/fr/sorganiser/sorties/tous-les-evenements/"
     }
   ]
 }
