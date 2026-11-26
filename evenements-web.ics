@@ -5,12 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Agenda événements autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
-X-WR-CALDESC:Événements publics autour d’Alboussière ; horizon 60 jour
- s ; rayon principal 75 km, intéressant jusqu’à 100 km, exceptionnel ju
- squ’à 150 km.
+X-WR-CALDESC:Événements publics autour d’Alboussière ; horizon 60 jours ; calendrier actualisé le 26 novembre 2026.
 BEGIN:VEVENT
 UID:un-debut-a-tout-privas-20260318@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20270101
 SUMMARY:Exposition « Un début à tout – Les premières fois qui ont fai
@@ -29,7 +27,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:plus-belle-mort-orgnac-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20281116
 SUMMARY:Exposition – Plus belle la mort : rites funéraires de la Préhis
@@ -44,27 +42,8 @@ URL:https://www.ardeche-guide.com/agenda/page/377/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:au-plaisir-photographe-20260902@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;VALUE=DATE:20260902
-DTEND;VALUE=DATE:20261123
-SUMMARY:Exposition « Au plaisir du photographe » – carte blanche au Mus
- ée Nicéphore Niépce
-LOCATION:Lux Scène Nationale\, 36 boulevard Général-de-Gaulle\, 26000 Va
- lence\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition sur l’histoire du photographe et ses représentati
- ons\, du 2 septembre au 22 novembre. Horaires : lundi 14h–17h \; mardi\,
-  jeudi\, vendredi 14h–19h30 \; mercredi 10h–12h et 14h–19h \; samedi
-  et dimanche 16h–19h30. Gratuit. Source : Valence Romans Tourisme.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-297
- 1053/exposition-au-plaisir-du-photographe-carte-blanche-au-musee-nicephore
- -niepce-7906054/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:sabine-fischer-cheylard-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20270105
 SUMMARY:Exposition photos de Sabine Fischer
@@ -80,7 +59,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:la-ou-elle-pose-privas-20261003@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270213
 SUMMARY:Exposition « Là où elle pose\, quand l’intime s’habille avec
@@ -98,7 +77,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:resilience-cpa-20261015@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20270301
 SUMMARY:Exposition « Résilience – Histoires de femmes inspirant le chan
@@ -120,41 +99,8 @@ URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/exposition-
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:mathieu-vassy-calligrammes-20261020@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261123
-SUMMARY:Mathieu Vassy expose ses Calligrammes
-LOCATION:La Maison Nugues\, 18 rue de l’Armillerie\, 26100 Romans-sur-Is
- ère\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition de calligrammes mêlant écriture et arts graphiques
- . Du 20 octobre au 22 novembre \; ouverture de 18h30 à 20h les jours de s
- pectacle. Gratuit. Source : Valence Romans Tourisme.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-
- isere-2983011/mathieu-vassy-expose-ses-calligrammes-8016123/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:defi-bloc-vitesse-20261028@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261119
-SUMMARY:Défi Bloc Vitesse
-LOCATION:The Roof\, 155 allée des Deux Sœurs\, 26300 Bourg-de-Péage\, Fr
- ance
-CATEGORIES:Sport
-DESCRIPTION:Qualifications gratuites du 28 octobre au 18 novembre\, chaque 
- jour à partir de 19h. Les 16 meilleurs chronos se qualifient pour la fina
- le du 25 novembre à 19h \; lots pour les trois plus rapides. Source : Val
- ence Romans Tourisme / The Roof.
-URL:https://www.valence-romans-tourisme.com/en/catalog/detail/bourg-de-peag
- e-3031020/defi-bloc-vitesse-8030868/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:initiation-moulinette-20261101@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261201
 SUMMARY:Initiation moulinette gratuite en novembre
@@ -171,7 +117,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:grande-guerre-plan-20261103@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261128
 SUMMARY:Exposition « La Grande Guerre en Drôme » – Médiathèque du Pl
@@ -190,7 +136,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:grande-guerre-fontbarlettes-20261103@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261128
 SUMMARY:Exposition « La Grande Guerre en Drôme » – Médiathèque Fontb
@@ -210,7 +156,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:grande-guerre-valence-sud-20261103@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261128
 SUMMARY:Exposition « La Grande Guerre en Drôme » – Médiathèque Valen
@@ -229,7 +175,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:pigments-lumieres-vernoux-20261103@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261129
 SUMMARY:Exposition « Pigments et lumières »
@@ -246,7 +192,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:paroles-coeur-perdues-annonay-20261107@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261129
 SUMMARY:Exposition « Paroles de cœur perdues »
@@ -262,24 +208,8 @@ URL:https://www.ardeche-guide.com/fete-manifestation/exposition-paroles-de-
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:didier-michel-20261109@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261123
-SUMMARY:Exposition Didier-Michel – Couleurs et parfum de lumière
-LOCATION:Maison du Gardien\, avenue de la Comète\, parc Jouvet\, 26000 Val
- ence\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition de peinture du 9 au 22 novembre. Ouverture du lundi 
- au vendredi 11h–18h\, jours fériés et week-ends 10h30–18h. Entrée l
- ibre. Source : Valence Romans Tourisme.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-297
- 1053/exposition-didier-michel-couleurs-et-parfum-de-lumiere-8043409/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:lumières-sauvages-peaugres-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270328
 SUMMARY:6e Festival Lumières Sauvages – Safari de Peaugres
@@ -294,7 +224,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:au-fil-rhone-montelimar-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261213
 SUMMARY:Exposition – Au fil du Rhône
@@ -309,7 +239,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:nature-assiette-annonay-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270227
 SUMMARY:Exposition – De la nature à l’assiette
@@ -324,7 +254,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:irene-dondey-vals-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261130
 SUMMARY:Exposition – Irène Dondey et Julie Gilgenmann
@@ -339,7 +269,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:biodiversite-montpezat-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261129
 SUMMARY:Exposition – La biodiversité s’expose
@@ -353,7 +283,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:johannot-davezieux-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261221
 SUMMARY:Exposition – Les Johannot\, des papetiers de talent
@@ -367,7 +297,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:expo-pouet-pouet@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261114
 DTEND:20270130
 SUMMARY:Exposition « POUET POUET\, Images de cirque »
@@ -383,7 +313,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:carrefour-arts-lalouvesc-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270101
 SUMMARY:Exposition Carrefour des Arts – Olivier Muhlhoff
@@ -397,7 +327,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:astronomie-davezieux-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261129
 SUMMARY:Exposition et animations autour de l’astronomie
@@ -413,7 +343,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:revelation-eau-anneyron-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261216
 SUMMARY:Exposition photo graphique – Révélation\, l’âme de l’eau
@@ -428,22 +358,8 @@ URL:https://www.ardeche-guide.com/fete-manifestation/exposition-photo-graph
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:expo-ardeche-belle-privas-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261123
-SUMMARY:Expositions « Ardèche\, la belle » et « De la plume au vol »
-LOCATION:Maison de Privas\, 1 rue du Couvent\, 07000 Privas\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Photographies des paysages ardéchois et des oiseaux. Horaires 
- publiés selon calendrier de la mairie. Entrée libre. Distance estimée :
-  ≈23 km.
-URL:https://www.ardeche-guide.com/Agenda/page/68/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:boite-noel@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261114
 DTEND:20261216
 SUMMARY:Fééries d’Hiver – Boîte aux lettres du Père Noël
@@ -457,7 +373,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:grande-roue@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261114
 DTEND:20270111
 SUMMARY:Fééries d’Hiver – Grande roue
@@ -469,37 +385,8 @@ CATEGORIES:Famille et nature
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:rencontres-cinema-europe@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261114
-DTEND:20261123
-SUMMARY:Rencontres des Cinémas d’Europe – 28e édition
-LOCATION:Aubenas\, Ardèche
-DESCRIPTION:Festival du 14 au 22 novembre 2026. Tarifs annoncés à partir 
- de 8 € par adulte. Programme et séances à consulter auprès de l’org
- anisateur. Source : Ardèche Guide.
-URL:https://www.ardeche-guide.com/agenda/agenda-top-evenement/
-STATUS:CONFIRMED
-CATEGORIES:Culture et loisir
-END:VEVENT
-BEGIN:VEVENT
-UID:salon-picturales@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261114
-DTEND:20261123
-SUMMARY:Salon Les Picturales
-LOCATION:Romans-sur-Isère\, Drôme
-DESCRIPTION:Salon annoncé du 14 au 22 novembre 2026 dans la sélection men
- suelle de Valence Romans Tourisme. Horaires et tarif à vérifier auprès 
- de l’organisateur.
-URL:https://www.valence-romans-tourisme.com/fr/loffice/actualites/notre-age
- nda-du-mois/
-STATUS:CONFIRMED
-CATEGORIES:Culture et loisir
-END:VEVENT
-BEGIN:VEVENT
 UID:abbatiale-cruas-20261114@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261224
 SUMMARY:Visite libre de l’Abbatiale de Cruas
@@ -514,7 +401,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:expo-cycles-vivant-cliousclat-20261116@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261221
 SUMMARY:Exposition « Les cycles du vivant »
@@ -528,7 +415,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:expo-ocean-crest-20261118@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270301
 SUMMARY:Exposition « Océan – Une plongée insolite »
@@ -540,789 +427,8 @@ URL:https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagen
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:festiv-jazz@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261118
-DTEND:20261122
-SUMMARY:Festiv’Jazz – 20e anniversaire
-LOCATION:Romans-sur-Isère\, Drôme
-DESCRIPTION:Festival annoncé du 18 au 21 novembre 2026. Programme et tarif
- s à vérifier auprès de l’organisateur. Source : Valence Romans Touris
- me.
-URL:https://www.valence-romans-tourisme.com/fr/loffice/actualites/notre-age
- nda-du-mois/
-STATUS:CONFIRMED
-CATEGORIES:Culture et loisir
-END:VEVENT
-BEGIN:VEVENT
-UID:parents-nov@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261118T090000
-SUMMARY:Atelier parents-enfants
-LOCATION:Centre socioculturel\, Saint-Agrève
-DESCRIPTION:Atelier mercredi 18 novembre à 9h. Public familial \; tarif et
-  âge conseillé à confirmer.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /3/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:habiter-vivant-annonay-20261118@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261118T150000
-DTEND:20261118T170000
-SUMMARY:Atelier – Habiter le vivant
-LOCATION:MJC Château de Déomas\, 10 rue Mathieu Duret\, 07100 Annonay\, F
- rance
-CATEGORIES:Famille et nature
-DESCRIPTION:Atelier autour du vivant et de l’habitat. Distance estimée :
-  ≈34 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:hop-hop-je-tencadre-20261118@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261118T150000
-DTEND:20261118T160000
-SUMMARY:Visite ludique – Je t’encadre\, tu m’encadres
-LOCATION:Musée de Valence\, 4 place des Ormeaux\, 26000 Valence\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Jeu collaboratif de création de portraits\, à partir de 6 ans
- . Réservation obligatoire. Distance estimée : ≈14 km.
-URL:https://www.drome-cestmanature.com/fiches/visite-ludique-je-tencadre-tu
- -mencadres-hop-hop-hop/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261118-bonne-soupe-les-vans@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261118T180000
-SUMMARY:La Bonne Soupe — rendez-vous de Résocommun
-LOCATION:Place Ollier\, 07140 Les Vans\, France (repli annoncé : terrasse 
- du Serre de Bar\, adresse à confirmer)
-CATEGORIES:Vie locale
-DESCRIPTION:Mercredi 18 novembre à 18h. Rendez-vous collectif de Résocomm
- un\, annoncé comme hebdomadaire \; seule la prochaine date est intégrée
- \, les suivantes ne sont pas publiées avec une fin de programmation véri
- fiable. Fin et tarif non précisés. Source : Le Dauphiné Libéré.
-URL:https://www.ledauphine.com/culture-loisirs/2026/11/14/la-bonne-soupe-le
- -rendez-vous-de-resocommun-de-retour
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:elles-n-en-font@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261118T183000
-SUMMARY:Elles n’en font qu’à leur tête !
-LOCATION:Centre culturel Les Quinconces\, 3 avenue Claude Expilly\, 07600Va
- ls-les-Bains
-DESCRIPTION:Rendez-vous musical mercredi 18 novembre à 18h30. Tarif et con
- ditions d’accès à vérifier.
-URL:https://lesquinconces.com/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:desaignes-film-ardeche-20261118@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261118T203000
-DTEND:20261118T223000
-SUMMARY:Diffusion du film documentaire « Ardèche » en présence de l'éq
- uipe
-LOCATION:Salle des fêtes, 07570 Désaignes
-DESCRIPTION:Projection-rencontre avec l'équipe du film. Tarif plein : 6 
- €. Source : Office de tourisme du Pays de Lamastre / Écran Village.
-URL:https://www.pays-lamastre-tourisme.com/fr/catalogue/activite/diffusion-
- du-film-documentaire-ardeche-8027688/
-STATUS:CONFIRMED
-CATEGORIES:Culture et loisir
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-saint-prix@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261119T093000
-SUMMARY:Randonneurs des Boutières – Saint-Prix
-LOCATION:Saint-Prix\, Ardèche
-DESCRIPTION:Randonnée jeudi 19 novembre à 9h30. Départ et caractéristiq
- ues à confirmer auprès du club.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /3/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marches-jeudi-montmiandon-20261119@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261119T133000
-DTEND:20261119T163000
-SUMMARY:Les Marches du Jeudi – Le Montmiandon
-LOCATION:Parking du Moulin du Roy\, 07100 Saint-Marcel-lès-Annonay\, Franc
- e
-CATEGORIES:Sport
-DESCRIPTION:Randonnée pédestre annoncée : environ 8 km et 305 m de déni
- velé positif. Distance estimée : ≈30 km.
-URL:https://www.ardechegrandair.com/agenda/sport-rando-loisirs/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-dents@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261119T133000
-SUMMARY:Rando Saint-Agrèvoise – Les Dents du Diable
-LOCATION:Saint-Agrève\, Ardèche
-DESCRIPTION:Sortie jeudi 19 novembre à 13h30\, environ 10 km. Participatio
- n occasionnelle annoncée à 2 € \; départ exact à confirmer.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /3/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:projection-batiment-b-20261119@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261119T183000
-DTEND:20261119T210000
-SUMMARY:Projection documentaire – Bâtiment B
-LOCATION:18 rue Joséphine Baker\, 07100 Annonay\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Projection-débat annoncée dans l’agenda culturel local. Hor
- aire de fin estimé \; vérifier auprès de l’organisateur. Distance est
- imée : ≈34 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:festival-frigo-annonay-20261120@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261123
-SUMMARY:Festival F.R.I.G.O
-LOCATION:Annonay – lieux de programmation à confirmer\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Festival annoncé du 20 au 22 novembre dans l’agenda Ardèche
-  Grand Air \; horaires et salles détaillés à vérifier auprès de l’o
- rganisateur. Distance estimée : ≈34 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:theatre-forum-annonay-20261120@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261120T190000
-DTEND:20261120T203000
-SUMMARY:Théâtre forum – Tu fais quoi sur ton tel ?
-LOCATION:Lycée Boissy d’Anglas\, 50 avenue Jean Jaurès\, 07100 Annonay\
- , France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Théâtre forum autour des usages du téléphone. Distance esti
- mée : ≈34 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:jam-session-vanosc-20261120@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261120T200000
-DTEND:20261120T230000
-SUMMARY:Soirée Jam Session
-LOCATION:Monteillet Café\, Le Monteillet\, 07690 Vanosc\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Scène ouverte musicale annoncée par l’agenda Ardèche Grand
-  Air. Distance estimée : ≈32 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:dafne-kritharas-20261120@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261120T203000
-DTEND:20261120T223000
-SUMMARY:Musique – Dafné Kritharas
-LOCATION:Espace Montgolfier\, 327 rue des Pâtureaux\, 07430 Davézieux\, F
- rance
-CATEGORIES:Culture et loisir
-DESCRIPTION:Concert de chants méditerranéens\, exil et voyage. Distance e
- stimée : ≈35 km.
-URL:https://www.ardechegrandair.com/agenda/7978696_musique-dafne-kritharas/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:cherie-peaugres-20261120@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261120T203000
-DTEND:20261120T223000
-SUMMARY:Théâtre – Chérie\, je peux tout t’expliquer
-LOCATION:Salle Saint-Jacques\, rue du Couvent\, 07340 Peaugres\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Comédie de la troupe Antibiotic\, représentation au profit du
-  CCAS de Peaugres. Distance estimée : ≈36 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:journee-archeologie-drome@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121
-DTEND:20261122
-SUMMARY:Journée archéologique de la Drôme 2026
-LOCATION:Saint-Paul-Trois-Châteaux\, Drôme
-DESCRIPTION:Journée annoncée le 21 novembre 2026. Programme et horairesà
-  confirmer auprès de l’organisateur. Source : carte Patrimoine de la Dr
- ôme.
-URL:https://cartepatrimoine.ladrome.fr/evenement
-STATUS:CONFIRMED
-CATEGORIES:Autre
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-cheminas-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Marché de Noël de Cheminas
-LOCATION:10 Le Village\, 07300 Cheminas\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Premier marché de Noël organisé par le restaurant l’Ardely
- s\, avec tombola. Entrée libre. Distance estimée : ≈18 km.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-de-cheminas/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foire-boudin@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T070000
-DTEND:20261121T190000
-SUMMARY:Foire au boudin
-LOCATION:Centre du village\, 07270 Saint-Barthélemy-Grozon
-DESCRIPTION:Foire locale samedi 21 novembre\, 7h–19h. Programme compléme
- ntaire à vérifier auprès de la mairie.
-URL:https://www.saintbarthelemygrozon.fr/agenda/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121-marche-noel-lachapelle-aubenas@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261121T080000
-DTEND;TZID=Europe/Paris:20261121T170000
-SUMMARY:Marché de Noël de Lachapelle-sous-Aubenas
-LOCATION:Place Antoine du Roure\, 07200 Lachapelle-sous-Aubenas\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Samedi 21 novembre\, 8h–17h. Marché de Noël annoncé avec c
- réateurs\, chants\, conteurs\, arbre participatif et présence du Père N
- oël. Accès gratuit annoncé. Source : office de tourisme du Pays d’Aub
- enas-Vals.
-URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-7600522
- /
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-chapelle-vercors@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T090000
-DTEND:20261121T170000
-SUMMARY:Marché de Noël de La Chapelle-en-Vercors
-LOCATION:Places Albert-Pietri\, du Marché et du Champ-de-Mars\, 26420 La C
- hapelle-en-Vercors
-DESCRIPTION:Plus de 50 exposants\, balade à âne\, chanteuse locale et arr
- ivée du Père Noël vers 15h30. Gratuit. Environ 55 km à vol d’oiseau.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-9/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-blaches-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T090000
-DTEND:20261122T190000
-SUMMARY:Marché de Noël des Blâches
-LOCATION:Salle et parking des Blâches\, 26700 Pierrelatte\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Une cinquantaine d’exposants\, créations artisanales et prod
- uits gourmands. Entrée libre. Distance estimée : ≈70 km.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-des-blaches/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:stage-danse@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T090000
-DTEND:20261121T120000
-SUMMARY:Stage de danse avec Clémence
-LOCATION:Saint-Agrève\, salle indiquée par l’organisateur
-DESCRIPTION:Stage samedi 21 novembre\, 9h–12h. Tarif annoncé : 15 € ad
- ulte / 10 € enfant.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /3/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:ping-pong@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T090000
-SUMMARY:Tournoi amical de tennis de table
-LOCATION:Saint-Agrève\, salle communale indiquée par l’organisateur
-DESCRIPTION:Tournoi samedi 21 novembre à partir de 9h. Tarif et inscriptio
- n à vérifier.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /3/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121-japan-geek-show-saint-hilaire@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261121T100000
-DTEND;TZID=Europe/Paris:20261122T170000
-SUMMARY:Japan and Geek Show — 3e édition
-LOCATION:Gymnase\, 38260 Saint-Hilaire-de-la-Côte\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Samedi 21 novembre\, 10h–19h30 \; dimanche 22 novembre\, 10h
- –17h. Cosplay\, jeux vidéo\, artisans\, expositions et démonstrations 
- d’arts martiaux. Tarifs : 5 € la journée\, 8 € le week-end\, gratui
- t moins de 12 ans. Billetterie HelloAsso.
-URL:https://www.helloasso.com/associations/team-saint-hilaire-esports/evene
- ments/japan-and-geek-show-3-jeux-video-cosplay-artisans-associations-expos
- -food-truck
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:grande-recup-noel-vallon-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261121T100000
-DTEND;TZID=Europe/Paris:20261121T180000
-SUMMARY:La Grande Récup' de Noël
-LOCATION:166 chemin du Pigeonnier\, 07150 Vallon-Pont-d’Arc\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Journée familiale autour du réemploi : gratiferia\, marché d
- e Noël alternatif\, spectacles gratuits\, repair café\, ateliers parents
- -enfants et animations. De 10h à 18h. Accès libre. Source : Berg & Coiro
- n Tourisme / Communauté de communes des Gorges de l’Ardèche.
-URL:https://www.berg-coiron-tourisme.com/gastronomie/marches-hebdomadaires/
- la-grande-recup-de-noel-91-8055602/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121-marche-noel-saint-jeures@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261121T100000
-DTEND;TZID=Europe/Paris:20261122T180000
-SUMMARY:Marché de Noël de Saint-Jeures
-LOCATION:Salle du Bru\, 38 chemin du Bru\, 43200 Saint-Jeures\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Samedi 21 novembre\, 10h–18h \; dimanche 22 novembre\, 9h–1
- 8h. Artisans et producteurs locaux\, buvette et petite restauration. Entr
- ée gratuite. Source : Haute-Loire Attractivité / My Haute-Loire.
-URL:https://villagedenoel.fr/evenement/saint-jeures-marche-noel-2026
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:salon-artisanat-valence-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261121T100000
-DTEND;TZID=Europe/Paris:20261122T180000
-SUMMARY:Salon de l’Artisanat
-LOCATION:Stade Pompidou\, avenue de Romans\, 26000 Valence\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Près de 100 artisans drômois\, métiers d’art\, habitat\, d
- écoration\, gastronomie et bien-être. Démonstrations\, animations famil
- iales et food-trucks. Samedi 21 et dimanche 22 novembre\, 10h–18h. Entr
- ée gratuite. Source : Chambre de Métiers et de l’Artisanat de la Drôm
- e / Département de la Drôme.
-URL:https://www.ladrome.fr/evenements/salon-de-lartisanat/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:reveil-mares-die-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T140000
-DTEND:20261121T200000
-SUMMARY:Le réveil des mares ! – rencontre scientifique et culturelle
-LOCATION:Salle polyvalente\, 35 boulevard du Ballon\, 26150 Die\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Conférences\, balades commentées\, exposition et spectacle au
- tour des zones humides et du sonneur à ventre jaune. Inscription obligato
- ire\, places limitées. Distance estimée : ≈85 km.
-URL:https://www.drome-cestmanature.com/sit/le-reveil-des-mares-les-zones-hu
- mides-et-le-sonneur-a-ventre-jaune-rencontre-scientifique-et-culturelle-du
- -parc/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-julianesse-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T140000
-DTEND:20261122T180000
-SUMMARY:Marché de Noël à la ferme Juli’Anesse
-LOCATION:Juli’Anesse\, 1235 chemin des Ravets\, 26300 Rochefort-Samson\, 
- France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché de Noël avec artisans\, producteurs\, Père Noël et m
- aquillage. Samedi 14h–18h\, dimanche 10h–18h. Distance estimée : ≈4
- 0 km.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-a-la-ferme-julian
- esse/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121-marche-noel-berrias-casteljau@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261121T140000
-DTEND;TZID=Europe/Paris:20261122T180000
-SUMMARY:Marché de Noël de Berrias-et-Casteljau
-LOCATION:Place de la mairie\, 07460 Berrias-et-Casteljau\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Samedi 21 novembre\, 14h–21h \; dimanche 22 novembre\, 10h–
- 18h. Marché de Noël\, produits locaux et petite restauration. Accès gra
- tuit annoncé. Source : agenda local relayant Ardèche Guide \; horaires 
- à reconfirmer auprès de l’association organisatrice.
-URL:https://brocantes-et-marches.fr/villes/berrias-et-casteljau/marche-de-n
- oel-de-berrias-et-casteljau
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:saint-clement-en-fete-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261121T140000
-DTEND;TZID=Europe/Paris:20261121T180000
-SUMMARY:Saint-Clément en fête !
-LOCATION:L’École du Vent\, 4 chemin de Largailler\, 07310 Saint-Clément
- \, France
-CATEGORIES:Vie locale
-DESCRIPTION:Après-midi festif au Pays du Vent\, portes ouvertes de l’Éc
- ole du Vent de 14h à 18h. Programme détaillé annoncé ultérieurement. 
- Prix du repas à La Table d’Éole communiqué plus tard \; accompagnateu
- r adulte obligatoire pour les mineurs. Source : École du Vent / Office de
-  tourisme Ardèche Hautes Vallées.
-URL:https://www.ecole-du-vent.com/notre-agenda/6091681_saint-clement-en-fet
- e/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:requiem@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T150000
-DTEND:20261121T233000
-SUMMARY:Requiem Rebelle – festival de musique
-LOCATION:Temple protestant\, église et salle du Lac\, 07240 Vernoux-en-Viv
- arais
-DESCRIPTION:Festival musical samedi 21 novembre à partir de 15h. Participa
- tion libre annoncée \; plusieurs lieux à Vernoux.
-URL:https://www.coeur-ardeche.fr/agenda/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:muguets-quintenas-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T183000
-DTEND:20261121T203000
-SUMMARY:Concert – Les Muguets de Quintenas
-LOCATION:Église\, 07290 Quintenas\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Concert vocal annoncé dans l’agenda Ardèche Grand Air. Dist
- ance estimée : ≈25 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:soiree-magie@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T183000
-DTEND:20261121T220000
-SUMMARY:Soirée « Magie de l’optimisme »
-LOCATION:Salle des fêtes\, 07570 Désaignes
-DESCRIPTION:Accueil 18h30\, spectacle annoncé à 20h\, repas ensuite. Repa
- s annoncé à 14 € \; réservation demandée avant le 16 novembre.
-URL:https://www.pays-lamastre-tourisme.com/agenda/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:chants-corses-choeur-sartene-loriol-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261121T200000
-DTEND;TZID=Europe/Paris:20261121T211500
-SUMMARY:Chants corses avec le Chœur de Sartène
-LOCATION:Place de l’Église\, 26270 Loriol-sur-Drôme\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Concert annoncé samedi 21 novembre 2026 de 20h à 21h15.
-URL:https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagen
- da/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:concert-colombie-grozon-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T200000
-DTEND:20261121T213000
-SUMMARY:Concert « Colombie » – tango colombien
-LOCATION:Château de Grozon, 70 rue du Château, Saint-Barthélemy-Grozon
-DESCRIPTION:Carmen Hernandez et Rudi Flores. Entrée libre. Source : Office
-  de tourisme du Pays de Lamastre.
-URL:https://www.pays-lamastre-tourisme.com/fr/catalogue/activite/concert-co
- lombie-8056351/
-STATUS:CONFIRMED
-CATEGORIES:Culture et loisir
-END:VEVENT
-BEGIN:VEVENT
-UID:cherie-peaugres-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261121T203000
-DTEND:20261121T223000
-SUMMARY:Théâtre – Chérie\, je peux tout t’expliquer
-LOCATION:Salle Saint-Jacques\, rue du Couvent\, 07340 Peaugres\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Deuxième représentation de la comédie de la troupe Antibioti
- c\, au profit du CCAS de Peaugres. Distance estimée : ≈36 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122-bourse-jouets-veyras@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261122T090000
-DTEND;TZID=Europe/Paris:20261122T160000
-SUMMARY:Bourse aux jouets de Veyras
-LOCATION:Salle de la mairie\, 1101 place de la République\, 07000 Veyras\,
-  France
-CATEGORIES:Vie locale
-DESCRIPTION:Dimanche 22 novembre\, 9h–16h. Entrée visiteurs annoncée gr
- atuite \; emplacement exposant 5 €. Source : Ardèche Guide. Vérifier l
- es modalités exposants auprès de l’organisateur.
-URL:https://www.ardeche-guide.com/fete-manifestation/bourse-aux-jouets-8046
- 433/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-clerieux-20261122@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261122T090000
-DTEND:20261122T170000
-SUMMARY:Marché de Noël de Clérieux
-LOCATION:Centre du village, 26260 Clérieux, France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché de Noël annoncé le dimanche 22 novembre 2026 de 9h à
-  17h. Lieu exact à confirmer auprès de la mairie. Entrée libre. Distanc
- e estimée : ≈25 km à vol d’oiseau depuis Alboussière.
-URL:https://www.drome-cestmanature.com/tous-les-evenements-de-noel-dans-la-
- drome/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122-marche-noel-mars@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261122T090000
-DTEND;TZID=Europe/Paris:20261122T180000
-SUMMARY:Marché de Noël de Mars
-LOCATION:Salle de Saint-Romain-le-Désert\, 07320 Mars\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Dimanche 22 novembre\, 9h–18h. Marché de Noël annoncé par 
- l’association Bien vivre à Mars. Accès et programme détaillé à conf
- irmer auprès de l’organisateur. Source : agenda local relayant Ardèche
-  Guide.
-URL:https://brocantes-et-marches.fr/villes/mars
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122-marche-noel-saint-julien-molhesabate@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261122T090000
-SUMMARY:Marché de Noël de Saint-Julien-Molhesabate
-LOCATION:Maison du Suc\, 43220 Saint-Julien-Molhesabate\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Dimanche 22 novembre à partir de 9h. Artisans\, producteurs lo
- caux\, créations et produits gourmands. Entrée gratuite \; heure de fin 
- non publiée. Source : Haut Pays du Velay Tourisme / DATAtourisme.
-URL:https://brocantes-et-marches.fr/villes/saint-julien-molhesabate/marche-
- de-noel-de-saint-julien-molhesabate
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122-marche-noel-deyras-saint-victor@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261122T090000
-DTEND;TZID=Europe/Paris:20261122T170000
-SUMMARY:Marché de Noël des Amis de Deyras à Saint-Victor
-LOCATION:Salle Pouyol\, Saint-Victor\, 07410 Saint-Victor\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Dimanche 22 novembre à partir de 9h. Créations\, gourmandises
- \, buvette et petite restauration. Fin annoncée à 17h par l’agenda \; 
- un autre relais indique 18h\, horaire de fermeture à confirmer. Source : 
- agenda local relayant Ardèche Guide.
-URL:https://brocantes-et-marches.fr/villes/saint-victor-07/marche-de-noel-d
- es-amis-de-deyras-a-saint-victor
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-mercurol@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261122T093000
-DTEND:20261122T173000
-SUMMARY:Marché de Noël de Mercurol-Veaunes
-LOCATION:Espace Eden\, 940 route des Alpes\, 26600 Mercurol-Veaunes
-DESCRIPTION:Plus de 50 exposants\, photo avec le Père Noël\, petit train\
- , manège et restauration. Accès libre. Environ 17 km à vol d’oiseau.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-de-mercurol-veaun
- es/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122-marche-noel-peaugres@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261122T093000
-DTEND;TZID=Europe/Paris:20261122T180000
-SUMMARY:Marché de Noël de Peaugres
-LOCATION:Salle L’Entre 2\, ZA La Boissonnette\, 07340 Peaugres\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Dimanche 22 novembre\, 9h30–18h. Marché de Noël local à la
-  salle L’Entre 2. Accès gratuit annoncé \; programme détaillé à con
- firmer auprès de l’organisateur. Source : office de tourisme Ardèche G
- rand Air.
-URL:https://brocantes-et-marches.fr/villes/peaugres/marche-de-noel-de-peaug
- res
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-chatuzange@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261122T100000
-DTEND:20261122T170000
-SUMMARY:Marché de Noël de Chatuzange-le-Goubet
-LOCATION:Papelissier\, 26300 Chatuzange-le-Goubet
-DESCRIPTION:Artisans\, gourmandises\, animations\, buvette et restauration.
-  Accès libre. Environ 30 km à vol d’oiseau.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-22/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122-marche-noel-saint-just@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261122T100000
-DTEND;TZID=Europe/Paris:20261122T200000
-SUMMARY:Marché de Noël de Saint-Just-d’Ardèche
-LOCATION:Centre du village\, 07700 Saint-Just-d’Ardèche\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Dimanche 22 novembre\, 10h–20h. Plus de 40 exposants\, Père 
- Noël\, balade à poney\, mascotte\, santons\, château gonflable\, monté
- e au clocher\, restauration et buvette. Accès libre. Source : agenda rela
- yant Ardèche Guide \; lieu précis dans le centre du village.
-URL:https://brocantes-et-marches.fr/villes/saint-just-dardeche/marche-de-no
- el-de-saint-just-dardeche
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-st-barthelemy@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261122T123000
-SUMMARY:Randonnée pédestre Saint-Barthélemy-le-Meil – Les terrasses
-LOCATION:Vernoux-en-Vivarais\, départ communiqué par l’association
-DESCRIPTION:Dimanche 22 novembre\, départ 12h30. Parcours d’environ 6 km
-  / 240 m D+. Première participation annoncée gratuite.
-URL:https://www.coeur-ardeche.fr/agenda/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:a-travers-chant@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261122T150000
-SUMMARY:Concert « À travers chant »
-LOCATION:Centre culturel\, place Victor-Hugo\, 07270 Lamastre
-DESCRIPTION:Concert dimanche 22 novembre à 15h. Tarif annoncé : 15 €.R
- éservation à vérifier.
-URL:https://www.pays-lamastre-tourisme.com/agenda/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:padgels@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261122T150000
-DTEND:20261122T170000
-SUMMARY:Projection « Padgels 3 – Exode »
-LOCATION:Salle de Matras\, 07270 Saint-Barthélemy-Grozon
-DESCRIPTION:Projection dimanche 22 novembre de 15h à 17h. Tarif annoncé: 
- 6 €.
-URL:https://www.saintbarthelemygrozon.fr/agenda/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:peu-importe-annonay-20261124@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261124T203000
-DTEND:20261124T223000
-SUMMARY:Théâtre – Peu importe
-LOCATION:Théâtre des Cordeliers\, place des Cordeliers\, 07100 Annonay\, 
- France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Comédie dramatique de Marius von Mayenburg\, à partir de 14 a
- ns. Distance estimée : ≈34 km.
-URL:https://www.ardechegrandair.com/agenda/7978726_theatre-peu-importe/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:hop-hop-nature-peinture-20261125@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART:20261125T103000
-DTEND:20261125T113000
-SUMMARY:Bébé au musée – Nature peinture
-LOCATION:Musée de Valence\, 4 place des Ormeaux\, 26000 Valence\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Atelier sensoriel autour de la nature pour les tout-petits\, 10
- h30. Réservation obligatoire. Distance estimée : ≈14 km.
-URL:https://www.drome-cestmanature.com/fiches/animation-bebe-au-musee-natur
- e-peinture-hop-hop-hop/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261125-atelier-loisirs-creatifs-grozon@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261125T140000
-DTEND;TZID=Europe/Paris:20261125T163000
-SUMMARY:Atelier loisirs créatifs à Grozon
-LOCATION:Salle des associations\, ancienne école\, Grozon\, 07270 Saint-Ba
- rthélemy-Grozon\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Mercredi 25 novembre\, 14h–16h30. Atelier de loisirs créatif
- s animé par Claire Bogard\, organisé par l’association Amusaté é Bou
- jaté. Fournitures prévues \; tarif et inscription à confirmer auprès d
- e l’association. Source : mairie de Saint-Barthélemy-Grozon.
-URL:https://www.saintbarthelemygrozon.fr/agenda/do/organizers/comite-des-fe
- tes/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:finale-defi-bloc-vitesse-20261125@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261125T190000
-SUMMARY:Finale du Défi Bloc Vitesse
-LOCATION:The Roof\, 155 allée des Deux Sœurs\, 26300 Bourg-de-Péage\, Fr
- ance
-CATEGORIES:Sport
-DESCRIPTION:Finale à 19h entre les 16 meilleurs chronos des qualifications
- . Gratuit. Fin de l’épreuve non précisée. Source : Valence Romans Tou
- risme / The Roof.
-URL:https://www.valence-romans-tourisme.com/en/catalog/detail/bourg-de-peag
- e-3031020/defi-bloc-vitesse-8030868/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:rando-boussoulet@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261126T133000
 SUMMARY:Rando Saint-Agrèvoise – Boussoulet
 LOCATION:Boussoulet\, Ardèche
@@ -1335,7 +441,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:joga-bonito@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261126T200000
 SUMMARY:Joga Bonito – spectacle hip-hop et freestyle
 LOCATION:Théâtre de Privas\, place André-Malraux\, 07000 Privas
@@ -1347,7 +453,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:illuminations@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261127
 DTEND:20270111
 SUMMARY:Fééries d’Hiver – Illuminations de Noël
@@ -1360,7 +466,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:village-noel-livron-20261127@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
 SUMMARY:Village de Noël de Livron-sur-Drôme
@@ -1374,7 +480,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:vannerie-grozon@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261127T080000
 DTEND:20261128T180000
 SUMMARY:Stage de vannerie
@@ -1388,7 +494,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261127-marche-noel-art-des-choix-annonay@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261127T153000
 DTEND;TZID=Europe/Paris:20261127T200000
 SUMMARY:Marché de Noël de l’Art des Choix
@@ -1404,7 +510,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:village-noel@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261127T180000
 DTEND:20261228T000000
 SUMMARY:Fééries d’Hiver – Village de Noël
@@ -1417,7 +523,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:soft-rock@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261127T183000
 DTEND:20261220T203000
 SUMMARY:Fééries d’Hiver – Concerts Soft Rock
@@ -1431,7 +537,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:expo-traditions-herbasse@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261128
 DTEND:20270201
 SUMMARY:Exposition « Traditions des fêtes de fin d’année »
@@ -1447,7 +553,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ateliers-creatifs@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261128
 DTEND:20261224
 SUMMARY:Fééries d’Hiver – Ateliers créatifs
@@ -1462,7 +568,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-saint-donat@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261128
 DTEND:20261130
 SUMMARY:Marché de Noël de Saint-Donat-sur-l’Herbasse
@@ -1478,7 +584,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-taulignan@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261128
 DTEND:20261130
 SUMMARY:Marché de Noël médiéval de Taulignan
@@ -1492,7 +598,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:trophee-rene-vicat-mours-bmx-20261128@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261128T080000
 DTEND:20261128T170000
 SUMMARY:BMX – 6e Trophée René Vicat\, Mours / Romans
@@ -1509,7 +615,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-telethon-cheylard@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261128T080000
 SUMMARY:Randonnée au profit du Téléthon – Le Cheylard
 LOCATION:Le Cheylard\, départ communiqué par le club
@@ -1523,7 +629,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261128-marche-noel-issarles@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261128T090000
 DTEND;TZID=Europe/Paris:20261128T170000
 SUMMARY:Marché de Noël et vin nouveau d’Issarlès
@@ -1539,7 +645,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:foire-skis-valence-20261128@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261128T093000
 DTEND;TZID=Europe/Paris:20261128T163000
 SUMMARY:Foire aux skis du Schuss Valentinois
@@ -1556,7 +662,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bazart-clevos-20261128@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261128T100000
 DTEND;TZID=Europe/Paris:20261128T190000
 SUMMARY:2e édition : Baz’art imaginaire et récréatif – Les p’tits 
@@ -1575,7 +681,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:magie-noel-saint-michel-20261128@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261128T100000
 DTEND;TZID=Europe/Paris:20261128T170000
 SUMMARY:La magie de Noël pour tous les enfants
@@ -1592,7 +698,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-domaine-pradelle-20261128@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261128T100000
 DTEND:20261128T183000
 SUMMARY:Marché de Noël au Domaine Pradelle – Chanos-Curson
@@ -1607,7 +713,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261128-marche-noel-viviers@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261128T103000
 DTEND;TZID=Europe/Paris:20261129T180000
 SUMMARY:Marché de Noël de Viviers
@@ -1623,7 +729,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-loriol-20261128@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261128T110000
 DTEND;TZID=Europe/Paris:20261128T170000
 SUMMARY:Marché de Noël de Loriol-sur-Drôme
@@ -1637,7 +743,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-loriol@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261128T110000
 DTEND:20261128T170000
 SUMMARY:Marché de Noël gourmand des Oliviers
@@ -1651,7 +757,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-saint-laurent-royans@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261128T140000
 DTEND:20261128T210000
 SUMMARY:Marché de Noël de Saint-Laurent-en-Royans
@@ -1665,7 +771,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:clown-patto@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261128T143000
 DTEND:20261128T163000
 SUMMARY:Fééries d’Hiver – Spectacle du clown Patto
@@ -1679,7 +785,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20261128-marche-noel-amis-hopital-bourg-saint-andeol@evenements-albouss
  iere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261128T143000
 DTEND;TZID=Europe/Paris:20261128T170000
 SUMMARY:Marché de Noël des Amis de l’Hôpital
@@ -1695,7 +801,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261128-marche-noel-guilherand-granges@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261128T150000
 DTEND;TZID=Europe/Paris:20261129T180000
 SUMMARY:Marché de Noël de Guilherand-Granges
@@ -1711,7 +817,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261128-marche-noel-grospierres@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261128T160000
 DTEND;TZID=Europe/Paris:20261128T220000
 SUMMARY:Marché de Noël de Grospierres
@@ -1727,7 +833,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:dj-releve@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261128T183000
 DTEND:20261128T203000
 SUMMARY:Fééries d’Hiver – Concert DJ La Relève
@@ -1740,7 +846,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-saint-felicien@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261129
 DTEND:20261130
 SUMMARY:Marché de Noël
@@ -1754,7 +860,7 @@ CATEGORIES:Autre
 END:VEVENT
 BEGIN:VEVENT
 UID:20261129-marche-noel-lentilleres@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261129T090000
 DTEND;TZID=Europe/Paris:20261129T180000
 SUMMARY:22e marché de Noël de Lentillères
@@ -1770,7 +876,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bourse-jouets-vinsobres-20261129@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261129T090000
 DTEND;TZID=Europe/Paris:20261129T170000
 SUMMARY:Bourse aux jouets et vêtements de Vinsobres
@@ -1787,7 +893,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bourse-jouets-peaugres-20261129@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261129T090000
 DTEND;TZID=Europe/Paris:20261129T160000
 SUMMARY:Bourse aux jouets\, vêtements et puériculture de Peaugres
@@ -1805,7 +911,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-saint-jean-muzols-20261129@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261129T100000
 SUMMARY:Marché de Noël artisanal – Saint-Jean-de-Muzols
 LOCATION:Espace Noël Passas\, place des Droits de l’Homme\, 07300 Saint-
@@ -1820,7 +926,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261129-marche-noel-ozon@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261129T100000
 DTEND;TZID=Europe/Paris:20261129T180000
 SUMMARY:Marché de Noël d’Ozon
@@ -1835,7 +941,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261129-marche-noel-lachamp-raphael@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261129T100000
 DTEND;TZID=Europe/Paris:20261129T180000
 SUMMARY:Marché de Noël de Lachamp-Raphaël
@@ -1851,7 +957,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261129-marche-noel-vagnas@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261129T100000
 DTEND;TZID=Europe/Paris:20261129T180000
 SUMMARY:Marché de Noël de Vagnas
@@ -1865,7 +971,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20261129-marche-noel-le-beage@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261129T100000
 DTEND;TZID=Europe/Paris:20261129T180000
 SUMMARY:Marché de Noël du Béage
@@ -1880,7 +986,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:oshala@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261129T143000
 DTEND:20261129T163000
 SUMMARY:Fééries d’Hiver – Concert Oshalâ
@@ -1892,7 +998,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ferme-pedago@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261202T140000
 DTEND:20261202T173000
 SUMMARY:Fééries d’Hiver – Ferme pédagogique
@@ -1905,7 +1011,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:enfant-siecle@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261202T203000
 SUMMARY:Enfant du siècle – spectacle
 LOCATION:Centre culturel Les Quinconces\, 3 avenue Claude Expilly\, 07600Va
@@ -1918,7 +1024,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-egyas@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261203T093000
 SUMMARY:Randonneurs des Boutières – Vallée des Eygas
 LOCATION:Vallée des Eygas\, Ardèche
@@ -1931,7 +1037,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marches-jeudi-limony-20261203@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261203T133000
 DTEND:20261203T163000
 SUMMARY:Les Marches du Jeudi – Limony et Charnas
@@ -1945,7 +1051,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-saint-agreve@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261203T133000
 SUMMARY:Rando Saint-Agrèvoise – circuit de Saint-Agrève
 LOCATION:Saint-Agrève\, Ardèche
@@ -1958,7 +1064,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-st-cierge@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261203T133000
 SUMMARY:Rando Saint-Agrèvoise – Saint-Cierge-sous-le-Cheylard
 LOCATION:Saint-Cierge-sous-le-Cheylard\, Ardèche
@@ -1971,7 +1077,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:museal-pere-noel@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204
 DTEND:20261207
 SUMMARY:Le Père Noël est à MuséAl
@@ -1987,7 +1093,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-vins-cornas@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204
 DTEND:20261207
 SUMMARY:Marché aux vins de Cornas
@@ -2001,7 +1107,7 @@ CATEGORIES:Autre
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-pierrelatte-20261204@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
 SUMMARY:Noël à Pierrelatte
@@ -2014,7 +1120,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-saint-peray@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204
 DTEND:20261207
 SUMMARY:Saint-Péray\, un week-end scintillant
@@ -2029,7 +1135,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bourse-vaisselle-valence-20261204@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261204T080000
 DTEND;TZID=Europe/Paris:20261205T180000
 SUMMARY:Bourse à la vaisselle et au linge de maison
@@ -2046,7 +1152,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:visite-musee-yvon-pierrelatte-20261204@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204T100000
 DTEND:20261206T183000
 SUMMARY:Visite du musée Yvon Guéret
@@ -2060,7 +1166,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:visite-village-provencal-pierrelatte-20261204@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204T100000
 DTEND:20261206T183000
 SUMMARY:Visite du village provençal Aimé et Simone Brun
@@ -2076,7 +1182,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-beaumont-monteux-20261204@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204T163000
 DTEND:20261204T230000
 SUMMARY:Marché de Noël – Beaumont-Monteux
@@ -2089,7 +1195,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:creche-vivante-pierrelatte-20261204@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204T173000
 DTEND:20261206T180000
 SUMMARY:Crèche vivante à l’église Saint-Jean-Baptiste
@@ -2103,7 +1209,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:facteurs-noel-pierrelatte-20261204@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204T173000
 DTEND:20261204T193000
 SUMMARY:Les facteurs de Noël
@@ -2116,7 +1222,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-saint-barthelemy-20261204@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204T180000
 DTEND:20261204T210000
 SUMMARY:Marché de Noël de Saint-Barthélemy-le-Plain
@@ -2130,7 +1236,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-nocturne-vinzieux-20261204@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204T180000
 DTEND:20261204T200000
 SUMMARY:Randonnée nocturne de Vinzieux
@@ -2144,7 +1250,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:pierrelatte-crepuscule-20261204@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204T180000
 DTEND:20261204T193000
 SUMMARY:Visite commentée – Pierrelatte au crépuscule
@@ -2158,7 +1264,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:laurane@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204T183000
 DTEND:20261204T203000
 SUMMARY:Fééries d’Hiver – Concert Laurane Jolly
@@ -2171,7 +1277,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:yongoyely-annonay-20261204@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261204T203000
 DTEND:20261204T223000
 SUMMARY:Cirque – Yongoyély
@@ -2185,7 +1291,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:magie-creches-colombier-jeune@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205
 DTEND:20270111
 SUMMARY:La magie des crèches au Mas Girodier – Colombier-le-Jeune
@@ -2201,7 +1307,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:maison-pere-noel-boulieu@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205
 DTEND:20261223
 SUMMARY:Maison du Père Noël de Boulieu-lès-Annonay
@@ -2217,7 +1323,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-rousset-vignes@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205
 DTEND:20261207
 SUMMARY:Marché de Noël de Rousset-les-Vignes
@@ -2232,7 +1338,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-maoche@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T080000
 SUMMARY:Téléthon – randonnée maoche à Usclades-et-Rieutord
 LOCATION:Usclades-et-Rieutord\, 07510
@@ -2246,7 +1352,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:vide-grenier-noel-bourg-les-valence-20261205@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261205T080000
 DTEND;TZID=Europe/Paris:20261205T140000
 SUMMARY:Vide-grenier de Noël
@@ -2261,7 +1367,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:grande-braderie-jouets-montelimar-20261205@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261205T083000
 DTEND;TZID=Europe/Paris:20261205T160000
 SUMMARY:Grande Braderie de Jouets – Croix-Rouge
@@ -2275,7 +1381,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:vtt-frontonas@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T083000
 DTEND:20261205T133000
 SUMMARY:Rando VTT du Téléthon de Frontonas
@@ -2292,7 +1398,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:telethon-bastide-moto@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T090000
 SUMMARY:Téléthon – randonnées quad et moto
 LOCATION:Salle polyvalente\, 48250 La Bastide-Puylaurent
@@ -2305,7 +1411,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-mirmande@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T100000
 DTEND:20261205T210000
 SUMMARY:Marché de Noël de Mirmande
@@ -2318,7 +1424,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a-vos-jouets-pierrelatte-20261205@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T113000
 DTEND:20261205T180000
 SUMMARY:Spectacle déambulatoire – À vos jouets
@@ -2331,7 +1437,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-telethon-st-agreve@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T133000
 SUMMARY:Téléthon – randonnée pédestre à Saint-Agrève
 LOCATION:Saint-Agrève\, lieu communiqué par l’organisateur
@@ -2344,7 +1450,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:telethon-bastide-marche@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T133000
 SUMMARY:Téléthon – randonnées pédestres 5 et 10 km
 LOCATION:Salle polyvalente\, 48250 La Bastide-Puylaurent
@@ -2357,7 +1463,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:telethon-labatie@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T133000
 DTEND:20261205T170000
 SUMMARY:Téléthon de la Ritournelle – randonnée
@@ -2371,7 +1477,7 @@ CATEGORIES:Sport
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-vernoux@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T140000
 DTEND:20261205T200000
 SUMMARY:Marché de Noël artisanal de Vernoux-en-Vivarais
@@ -2386,7 +1492,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-sainte-eulalie@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T140000
 SUMMARY:Téléthon – randonnée pédestre à Sainte-Eulalie
 LOCATION:Sainte-Eulalie\, 07510
@@ -2399,7 +1505,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:telethon-bastide-vtt@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T140000
 SUMMARY:Téléthon – randonnée VTT électrique
 LOCATION:Salle polyvalente\, 48250 La Bastide-Puylaurent
@@ -2412,7 +1518,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-felines@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T143000
 DTEND:20261205T183000
 SUMMARY:Marché de Noël de Félines
@@ -2427,7 +1533,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-etables-20261205@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T150000
 DTEND:20261205T220000
 SUMMARY:Marché de Noël – Étables
@@ -2440,7 +1546,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aurore-rennes-pierrelatte-20261205@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T153000
 DTEND:20261205T193000
 SUMMARY:Aurore des rennes
@@ -2453,7 +1559,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-montchenu-20261205@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T173000
 DTEND:20261205T220000
 SUMMARY:Marché de Noël de Montchenu
@@ -2467,7 +1573,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:parade-noel@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261205T183000
 SUMMARY:Fééries d’Hiver – Grande parade de Noël et feux d’artifice
 LOCATION:Centre-ville et Champ de Mars\, 26000 Valence
@@ -2480,7 +1586,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-laviolle@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261206
 DTEND:20261207
 SUMMARY:Marché de Noël de Laviolle
@@ -2494,7 +1600,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-chantemerle-20261206@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261206T090000
 DTEND:20261206T170000
 SUMMARY:Marché de Noël de Chantemerle-les-Blés
@@ -2509,7 +1615,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-balcons@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261206T093000
 SUMMARY:Randonneurs des Boutières – Les Balcons de l’Eyrieux
 LOCATION:Vallée de l’Eyrieux\, Ardèche
@@ -2522,7 +1628,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:atelier-pere-noel-pierrelatte-20261206@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261206T100000
 DTEND:20261206T160000
 SUMMARY:L’atelier du Père Noël
@@ -2536,7 +1642,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-serves-20261206@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261206T100000
 DTEND:20261206T180000
 SUMMARY:Marché de Noël de Serves-sur-Rhône
@@ -2551,7 +1657,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rosa-lune-davezieux-20261206@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261206T110000
 DTEND:20261206T160000
 SUMMARY:Conte – Rosa Lune
@@ -2565,7 +1671,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:chants-noel@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261206T143000
 DTEND:20261206T153000
 SUMMARY:Fééries d’Hiver – Chants de Noël
@@ -2577,7 +1683,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:country-danse@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261206T163000
 DTEND:20261206T173000
 SUMMARY:Fééries d’Hiver – Country danse
@@ -2589,7 +1695,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:debroussaillage@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261208T090000
 SUMMARY:Chantier de débroussaillage des sentiers
 LOCATION:Sentiers des Boutières\, départ communiqué par le club
@@ -2602,7 +1708,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-chanos-curson-20261208@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261208T160000
 DTEND:20261208T213000
 SUMMARY:Marché de Noël – Chanos-Curson
@@ -2616,7 +1722,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ateliers-jeux@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261209
 DTEND:20261221
 SUMMARY:Fééries d’Hiver – Ateliers de jeux
@@ -2629,7 +1735,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-villebrion@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261210T093000
 SUMMARY:Randonneurs des Boutières – Autour de Villebrion
 LOCATION:Villebrion\, Ardèche
@@ -2642,7 +1748,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marches-jeudi-atticieux-20261210@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261210T133000
 DTEND:20261210T163000
 SUMMARY:Les Marches du Jeudi – Saint-Jacques-d’Atticieux
@@ -2656,7 +1762,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-montgros@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261210T133000
 SUMMARY:Rando Saint-Agrèvoise – Bois de Montgros
 LOCATION:Bois de Montgros\, Ardèche
@@ -2669,7 +1775,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-pailhares@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261210T133000
 SUMMARY:Rando Saint-Agrèvoise – Pailharès
 LOCATION:Pailharès\, Ardèche
@@ -2682,7 +1788,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:noel-animaux@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261211
 DTEND:20261214
 SUMMARY:Fééries d’Hiver – Noël des animaux avec le refuge Saint-Roch
@@ -2696,7 +1802,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-plats-20261211@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Marché de Noël – Plats
@@ -2709,7 +1815,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:dj-sub@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261211T183000
 DTEND:20261211T203000
 SUMMARY:Fééries d’Hiver – Concert DJ Sub
@@ -2721,7 +1827,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-etoile@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212
 DTEND:20261214
 SUMMARY:Marché de Noël d’Étoile-sur-Rhône
@@ -2736,7 +1842,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-soyons@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212
 DTEND:20261214
 SUMMARY:Marché de Noël de Soyons
@@ -2750,7 +1856,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:noel-aubenas-2026@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212
 DTEND:20261228
 SUMMARY:Noël à Aubenas 2026 – animations en centre-ville
@@ -2765,7 +1871,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-la-source@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212T100000
 DTEND:20261212T190000
 SUMMARY:Marché de Noël – La Source
@@ -2780,7 +1886,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-etoile-20261212@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212T100000
 DTEND:20261213T180000
 SUMMARY:Marché de Noël d’Étoile-sur-Rhône
@@ -2796,7 +1902,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-bourdeaux-20261212@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212T100000
 DTEND:20261212T180000
 SUMMARY:Marché de Noël de Bourdeaux
@@ -2809,7 +1915,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-saint-michel-savasse@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212T100000
 DTEND:20261212T210000
 SUMMARY:Marché de Noël de Saint-Michel-sur-Savasse
@@ -2823,7 +1929,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-graines-buisson-plats-20261212@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212T140000
 DTEND:20261213T190000
 SUMMARY:Marché de Noël à la ferme – Graines de Buisson
@@ -2837,7 +1943,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-tain-20261212@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212T163000
 DTEND:20261212T220000
 SUMMARY:Marché de Noël – Les Hivernales de Tain
@@ -2851,7 +1957,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-marges-20261212@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212T170000
 DTEND:20261213T170000
 SUMMARY:Marché artisanal de Noël – Margès
@@ -2865,7 +1971,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aja-caez@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212T183000
 DTEND:20261212T203000
 SUMMARY:Fééries d’Hiver – Concert Aja Caez
@@ -2877,7 +1983,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:chant-lions@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261212T203000
 SUMMARY:Le Chant des Lions – spectacle
 LOCATION:Centre culturel Les Quinconces\, 3 avenue Claude Expilly\, 07600Va
@@ -2890,7 +1996,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-lemps-20261213@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261213T100000
 DTEND:20261213T170000
 SUMMARY:Marché de Noël de Lemps
@@ -2903,7 +2009,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-tournon-20261213@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261213T100000
 DTEND:20261213T190000
 SUMMARY:Marché de Noël de Tournon-sur-Rhône
@@ -2917,7 +2023,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:guinguette@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261213T110000
 DTEND:20261213T140000
 SUMMARY:Fééries d’Hiver – Guinguette de Noël
@@ -2930,7 +2036,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:dj-velo-tournon-20261213@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261213T140000
 DTEND:20261213T190000
 SUMMARY:Concert – DJ Vélo de Bryan Funky au marché de Noël
@@ -2944,7 +2050,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:echassieres@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261213T163000
 DTEND:20261213T183000
 SUMMARY:Fééries d’Hiver – Échassières lumineuses
@@ -2957,7 +2063,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-larnage-20261215@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261215T160000
 DTEND:20261215T190000
 SUMMARY:Marché de Noël de Larnage
@@ -2970,7 +2076,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:caleche@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261216
 DTEND:20261225
 SUMMARY:Fééries d’Hiver – Balades en calèche
@@ -2984,7 +2090,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:pere-noel@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261216
 DTEND:20261223
 SUMMARY:Fééries d’Hiver – Rencontre avec le Père Noël
@@ -2998,7 +2104,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:parents-dec@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261216T090000
 SUMMARY:Atelier parents-enfants
 LOCATION:Centre socioculturel\, Saint-Agrève
@@ -3011,7 +2117,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:sculpture-glace@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261216T140000
 DTEND:20261216T163000
 SUMMARY:Fééries d’Hiver – Atelier sculpture sur glace
@@ -3024,7 +2130,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:buzz-eclair@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261216T143000
 DTEND:20261216T163000
 SUMMARY:Fééries d’Hiver – Rencontre avec Buzz l’Éclair
@@ -3036,7 +2142,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-cheylard@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261217T130000
 SUMMARY:Rando Saint-Agrèvoise – Le Cheylard
 LOCATION:Le Cheylard\, Ardèche
@@ -3049,7 +2155,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marches-jeudi-saint-marcel-20261217@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261217T133000
 DTEND:20261217T163000
 SUMMARY:Les Marches du Jeudi – Saint-Marcel-lès-Annonay
@@ -3063,7 +2169,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-ribes@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261217T133000
 SUMMARY:Rando Saint-Agrèvoise – Les Ribes
 LOCATION:Les Ribes\, Ardèche
@@ -3076,7 +2182,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-desaignes@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261218T170000
 DTEND:20261218T230000
 SUMMARY:Marché de Noël nocturne de Désaignes
@@ -3091,7 +2197,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:deambulations@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261219
 DTEND:20261224
 SUMMARY:Fééries d’Hiver – Déambulations musicales
@@ -3105,7 +2211,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-annonay@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261219
 DTEND:20261221
 SUMMARY:Marché de Noël d’Annonay
@@ -3118,7 +2224,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-cornas@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261219
 DTEND:20261221
 SUMMARY:Marché de Noël de Cornas
@@ -3133,7 +2239,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-saint-agreve@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261219T090000
 DTEND:20261219T180000
 SUMMARY:Marché de Noël de Saint-Agrève
@@ -3149,7 +2255,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-la-roche-20261219@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261219T110000
 DTEND:20261219T180000
 SUMMARY:Marché de Noël de La Roche-de-Glun
@@ -3162,7 +2268,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:noel-chat@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261220
 SUMMARY:Fééries d’Hiver – Noël des animaux avec l’École du Chat
 LOCATION:Valence
@@ -3175,7 +2281,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:marche-noel-tournon-20261220@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261220T100000
 DTEND:20261220T190000
 SUMMARY:Marché de Noël de Tournon-sur-Rhône
@@ -3190,7 +2296,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:pas-a-pas-20@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261220T140000
 SUMMARY:Balade « Pas à pas l’hiver » aux Estables
 LOCATION:Les Estables\, 43150
@@ -3202,7 +2308,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:dj-velo-tournon-20261220@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261220T140000
 DTEND:20261220T190000
 SUMMARY:Concert – DJ Vélo de Bryan Funky au marché de Noël
@@ -3216,7 +2322,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:glissades-21@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261221T143000
 SUMMARY:Glissades givrées – activité neige aux Estables
 LOCATION:Les Estables\, 43150
@@ -3228,7 +2334,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:mascottes@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261222
 DTEND:20261227
 SUMMARY:Fééries d’Hiver – Mascottes surprises de Noël
@@ -3242,7 +2348,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:balade-noel-dieulefit-20261223@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261223T173000
 DTEND:20261223T190000
 SUMMARY:Balade de Noël à Dieulefit
@@ -3257,7 +2363,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:pas-a-pas-27@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261227T140000
 SUMMARY:Balade « Pas à pas l’hiver » aux Estables
 LOCATION:Les Estables\, 43150
@@ -3269,7 +2375,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:glissades-28@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261228T143000
 SUMMARY:Glissades givrées – activité neige aux Estables
 LOCATION:Les Estables\, 43150
@@ -3281,7 +2387,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:etoiles-30@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261230T190000
 SUMMARY:Balade « La tête dans les étoiles »
 LOCATION:Les Estables\, 43150
@@ -3293,7 +2399,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aperitif-31@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20261231T170000
 SUMMARY:Balade apéro du pré-réveillon
 LOCATION:Les Estables\, 43150
@@ -3305,7 +2411,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:concert-nouvel-an-valence@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20270109
 DTEND:20270111
 SUMMARY:Concert du Nouvel An – Valence
@@ -3320,7 +2426,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:heure-exquise-annonay-20270109@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20270109T203000
 DTEND:20270109T223000
 SUMMARY:Cabaret – L’Heure exquise
@@ -3334,7 +2440,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:chambre-claire-davezieux-20270110@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART:20270110T160000
 DTEND:20270110T173000
 SUMMARY:Théâtre – La Chambre claire
@@ -3348,58 +2454,8 @@ URL:https://www.ardechegrandair.com/agenda/7978795_theatre-la-chambre-clair
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:week-end-chantant-baladins-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261121T140000
-DTEND;TZID=Europe/Paris:20261122T170000
-SUMMARY:Week-end chantant Les Baladins
-LOCATION:Salle des Glaces\, place du Bosquet\, 07210 Chomérac\, Ardèche\,
-  France
-DESCRIPTION:Samedi 21 novembre : accueil 13h30\, chants 14h–19h. Dimanche
-  22 novembre : reprise 9h\, restitution 17h. Travail de quatre chants poly
- phoniques avec deux chefs de chœur et piano. Tarifs : 30 € adulte\, 20 
- € étudiant ou personne en situation de handicap\, 15 € enfant. Source
-  : HelloAsso / Dance Chomérac.
-URL:https://www.helloasso.com/associations/dance-chomerac/evenements/week-e
- nd-chantant-les-baladins
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:orientation-chambonas-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261121T134500
-DTEND;TZID=Europe/Paris:20261121T170000
-SUMMARY:Entraînement orientation – Chambonas
-LOCATION:Parking face au cimetière\, Chambonas\, Ardèche\, France
-DESCRIPTION:Rendez-vous 13h45\, séance 14h–17h\, tous niveaux dès 8 ans
-  \; mineurs accompagnés. Gratuit adhérents et parents accompagnateurs \;
-  5 € non-adhérents. Inscription jusqu’au 19 novembre à 20h. Source :
-  HelloAsso / Chassezac Sports Nature.
-URL:https://www.helloasso.com/associations/chassezac-sports-nature/evenemen
- ts/entrainement-orientation-21-novembre-chambonas
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:concert-gospel-alba-20261121@evenements-alboussiere
-DTSTAMP:20261118045600Z
-DTSTART;TZID=Europe/Paris:20261121T200000
-DTEND;TZID=Europe/Paris:20261121T220000
-SUMMARY:Concert Gospel – Ard’Gospel
-LOCATION:Église La Plaine\, 07400 Alba-la-Romaine\, Ardèche\, France
-DESCRIPTION:Concert solidaire d’Ardèche Afrique Solidaires pour financer
-  un projet de collège en Guinée. Environ trente choristes accompagnés a
- u piano. Participation libre et consciente\, minimum conseillé 10 €. So
- urce : HelloAsso.
-URL:https://www.helloasso.com/associations/ardeche-afrique-solidaires/evene
- ments/concert-gospel
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:bourse-2-roues-lavoulte-20261205@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261205T070000
 DTEND;TZID=Europe/Paris:20261205T180000
 SUMMARY:Bourse du 2 roues – motos et pièces détachées
@@ -3416,7 +2472,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:rando-moto-telethon-saint-felicien-20261205@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261205T080000
 DTEND;TZID=Europe/Paris:20261205T180000
 SUMMARY:Randonnée moto / quad / buggy du Téléthon – Saint-Félicien
@@ -3433,7 +2489,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:soirees-chauvet-20261219@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270104
 SUMMARY:Les Soirées de Chauvet – parcours lumineux et sonore
@@ -3450,7 +2506,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:concert-avent-chabeuil-20261211@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T213000
 SUMMARY:Concert de l’Avent – De Bach à Prévert
@@ -3467,7 +2523,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-concert-noel-joel-valence-20261219@evenements-alboussiere
-DTSTAMP:20261118045600Z
+DTSTAMP:20261126T103000Z
 DTSTART;TZID=Europe/Paris:20261219T200000
 DTEND;TZID=Europe/Paris:20261219T220000
 SUMMARY:Le Grand Concert de Noël – Joël Valence
@@ -3479,6 +2535,162 @@ DESCRIPTION:Concert de chants de Noël par Joël Valence\, accompagné sur
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/le-grand-co
  ncert-de-noel-joel-valence-8055226/
 CATEGORIES:Culture et loisir
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lynxs-lyon-20261128@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20261128T184000
+DTEND:20261128T210000
+SUMMARY:Match de hockey – Les Lynxs vs Lyon
+LOCATION:Patinoire Jo Boyadjian, allée Raymond Mias, 26000 Valence, Drôme, France
+CATEGORIES:Sport
+DESCRIPTION:11e match de la saison. Coup d’envoi à 18h40. Tarifs non communiqués sur la fiche de l’office de tourisme.
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/match-de-hockey-les-lynxs-vs-lyon-7976416/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:etoile-valence-20261205@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20261205T153000
+DTEND:20261205T163000
+SUMMARY:Spectacle – Comment attraper une étoile
+LOCATION:Médiathèque François Mitterrand – Latour Maubourg, 26 place Latour Maubourg, 26000 Valence, Drôme, France
+CATEGORIES:Famille et nature
+DESCRIPTION:Spectacle mêlant théâtre, marionnette et cinéma d’animation, inspiré de l’œuvre d’Oliver Jeffers. Deux séances annoncées : 15h30 et 17h. Gratuit.
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/spectacle-comment-attraper-une-etoile-8045934/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lynxs-dunkerque-20261205@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20261205T200000
+DTEND:20261205T220000
+SUMMARY:Match de hockey – Les Lynxs vs Dunkerque
+LOCATION:Patinoire Jo Boyadjian, allée Raymond Mias, 26000 Valence, Drôme, France
+CATEGORIES:Sport
+DESCRIPTION:13e match de la saison. Coup d’envoi à 20h. Tarifs non communiqués.
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/x-0/match-de-hockey-les-lynxs-vs-dunkerque-7976449/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tain-flambeaux-20261208@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20261208T184000
+DTEND:20261208T200000
+SUMMARY:Hivernales de Tain – Descente aux flambeaux
+LOCATION:Coteaux de l’Hermitage puis place du Taurobole, 26600 Tain-l’Hermitage, Drôme, France
+CATEGORIES:Famille et nature
+DESCRIPTION:Navettes gratuites dès 18h depuis le square Fellbach (réservation au 04 75 08 30 32). Départ de la descente à 18h40 ; arrivée place du Taurobole vers 19h15, lampions pour les enfants et animations. Gratuit.
+URL:https://www.ville-tain.fr/fr/actus/2026/11/09/les-hivernales-2026/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:privas-odelia-20261208@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20261208T123000
+DTEND:20261208T133000
+SUMMARY:Concert-sandwich – Duo Odelia, guitare romantique
+LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Concert-sandwich à 12h30. Entrée libre.
+URL:https://www.theatredeprivas.com/saison
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:privas-tempos-20261213@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20261213T170000
+DTEND:20261213T183000
+SUMMARY:TempoS – Alain Reynaud, Les Nouveaux Nez & Cie
+LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Spectacle programmé dimanche 13 décembre à 17h. Vérifier les tarifs et disponibilités sur le site du théâtre.
+URL:https://www.theatredeprivas.com/saison
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:halles-romanaises-20261211@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20261211
+DTEND:20261228
+SUMMARY:Halles Romanaises – Noël à Romans
+LOCATION:La Canopée, place Jean Jaurès, 26100 Romans-sur-Isère, Drôme, France
+CATEGORIES:Vie locale
+DESCRIPTION:Événement du 11 au 27 décembre : 12 chalets de restauration, concerts, DJ, animations et patinoire enfants ouverte à partir du 14 décembre (5 € pour 15 à 20 minutes). Horaires variables selon les jours ; consulter la fiche officielle.
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/halles-romanaises-noel-a-romans-8062725/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:privas-theatre-20261217@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20261217T200000
+DTEND:20261217T211000
+SUMMARY:Théâtre – Il n’est pas trop tard puisqu’on est là
+LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Création de Maïa Jarville / Compagnie La Ligne. Spectacle dès 11 ans, durée 1h10. Tarif annoncé : 5 à 15 €.
+URL:https://theatredeprivas.com/saison/26-27/il-nest-pas-trop-tard-puisquon-est
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:privas-chamoux-20261218@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20261218T200000
+DTEND:20261218T213000
+SUMMARY:Humour – Camille Chamoux : Ça va, ça va
+LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:One-woman-show annoncé vendredi 18 décembre à 20h. Réservation sur le site du Théâtre de Privas.
+URL:https://www.theatredeprivas.com/saison
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:lynxs-epinal-20261219@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20261219T203000
+DTEND:20261219T223000
+SUMMARY:Match de hockey – Les Lynxs vs Épinal
+LOCATION:Patinoire Jo Boyadjian, allée Raymond Mias, 26000 Valence, Drôme, France
+CATEGORIES:Sport
+DESCRIPTION:15e match de la saison. Coup d’envoi à 20h30. Tarifs non communiqués.
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/match-de-hockey-les-lynxs-vs-epinal-7976458/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:privas-michal-20270105@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20270105T123000
+DTEND:20270105T133000
+SUMMARY:Concert-sandwich – Michal Novak & Sophie Chalencon
+LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Concert de musique de chambre à 12h30. Entrée libre.
+URL:https://www.theatredeprivas.com/saison
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:privas-raphael-20270108@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20270108T200000
+DTEND:20270108T213000
+SUMMARY:Théâtre – Raphaël, karaoké
+LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Spectacle programmé vendredi 8 janvier à 20h. Réservation sur le site du Théâtre de Privas.
+URL:https://www.theatredeprivas.com/saison
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:romans-jacquemart-20261204@evenements-alboussiere
+DTSTAMP:20261126T103000Z
+DTSTART:20261204
+DTEND:20270104
+SUMMARY:Le Mystère de la 13e heure – jeu de piste de Noël à Romans
+LOCATION:Centre-ville, 26100 Romans-sur-Isère, Drôme, France
+CATEGORIES:Famille et nature
+DESCRIPTION:Jeu de piste familial en centre-ville du 4 décembre 2026 au 3 janvier 2027. Récupérer le livret-jeu gratuit chez les commerçants et partenaires culturels. Vérifier les modalités auprès de l’office de tourisme.
+URL:https://www.dromeetcompagnie.com/enfants-noel-drome-2026/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
