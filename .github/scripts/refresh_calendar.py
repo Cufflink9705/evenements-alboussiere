@@ -221,10 +221,14 @@ def is_vtt_event(summary: str, description: str = "", categories: str = "") -> b
     return any(re.search(r"\b" + re.escape(term) + r"\b", hay) for term in VTT_TERMS)
 
 def categorize(summary: str, description: str, schema_type: str = "") -> str:
-    hay = f"{summary} {description} {schema_type}".lower()
+    # Match complete words/phrases only. Substring matching classified words such as
+    # "spectateurs" as Sport because they contain "sport", and caused false categories.
+    hay = unicodedata.normalize("NFKC", f"{summary} {description} {schema_type}").casefold()
     for category, terms in CATEGORY_MAP.items():
-        if any(term in hay for term in terms):
-            return category
+        for term in terms:
+            pattern = r"(?<!\\w)" + re.escape(term.casefold()) + r"(?:s)?(?!\\w)"
+            if re.search(pattern, hay):
+                return category
     return "Autre"
 
 def haversine_km(lat1, lon1, lat2, lon2):
