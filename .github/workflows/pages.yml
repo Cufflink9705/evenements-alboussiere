@@ -58,6 +58,8 @@ jobs:
           name: github-pages-${{ github.run_attempt }}-${{ github.job }}
       - name: Deploy to GitHub Pages
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}-${{ github.job }}
         timeout-minutes: 10
       - name: Vérifier le site publié
         shell: bash
@@ -112,6 +114,8 @@ jobs:
           name: github-pages-${{ github.run_attempt }}-${{ github.job }}
       - name: Deploy to GitHub Pages (nouvel essai)
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}-${{ github.job }}
         timeout-minutes: 10
       - name: Vérifier le site publié
         shell: bash
@@ -144,6 +148,8 @@ jobs:
           name: github-pages-${{ github.run_attempt }}-${{ github.job }}
       - name: Deploy to GitHub Pages (dernier essai)
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}-${{ github.job }}
         timeout-minutes: 10
       - name: Vérifier le site publié
         shell: bash
