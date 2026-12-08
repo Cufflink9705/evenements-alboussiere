@@ -11,9 +11,8 @@ on:
       - "nouveautes.json"
       - "surveillance.json"
       - "veille.json"
+      - "actualites.json"
   schedule:
-    # GitHub utilise UTC : une exécution à 04 h et une à 05 h UTC permettent
-    # de viser 06 h en Europe/Paris été comme hiver. Le job gate ignore l'autre.
     - cron: "0 4 * * *"
     - cron: "0 5 * * *"
   workflow_dispatch:
@@ -32,12 +31,12 @@ jobs:
     name: Vérifier l'heure locale
     runs-on: ubuntu-latest
     outputs:
-      proceed: ${{ steps.clock.outputs.proceed }}
+      proceed: \${{ steps.clock.outputs.proceed }}
     steps:
       - id: clock
         shell: bash
         env:
-          GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
+          GITHUB_EVENT_SCHEDULE: \${{ github.event.schedule }}
         run: |
           if [ "$GITHUB_EVENT_NAME" != "schedule" ]; then
             echo "proceed=true" >> "$GITHUB_OUTPUT"
@@ -48,16 +47,16 @@ jobs:
           if { [ "$scheduled_cron" = "0 4 * * *" ] && [ "$local_offset" = "+0200" ]; } ||
              { [ "$scheduled_cron" = "0 5 * * *" ] && [ "$local_offset" = "+0100" ]; }; then
             echo "proceed=true" >> "$GITHUB_OUTPUT"
-            echo "Veille quotidienne lancée pour le créneau 06 h Paris : $(TZ=Europe/Paris date '+%Y-%m-%d %H:%M:%S %Z')."
+            echo "Collecte quotidienne : $(TZ=Europe/Paris date '+%Y-%m-%d %H:%M:%S %Z')."
           else
             echo "proceed=false" >> "$GITHUB_OUTPUT"
-            echo "Créneau UTC non correspondant à l'heure saisonnière française ($scheduled_cron / $local_offset) : on ignore."
+            echo "Créneau UTC non correspondant à l'heure saisonnière française : on ignore."
           fi
 
   build:
     name: Collecter, actualiser et préparer le site
     needs: gate
-    if: ${{ needs.gate.outputs.proceed == 'true' }}
+    if: \${{ needs.gate.outputs.proceed == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -90,9 +89,30 @@ jobs:
           git add evenements-web.ics evenements.ics config.json nouveautes.json surveillance.json veille.json actualites.json
           if git diff --cached --quiet; then
             echo "Aucun changement de données à enregistrer."
-          else
-            git commit -m "Actualise automatiquement la veille de l'agenda"
-            git push origin HEAD:main
+            exit 0
+          fi
+
+          git commit -m "Actualise automatiquement la veille de l'agenda"
+
+          # Réintègre les commits manuels arrivés pendant la collecte.
+          pushed=false
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              echo "::error::Conflit lors de la réintégration des données. Rien n'a été forcé sur main."
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              pushed=true
+              break
+            fi
+            echo "Branche distante modifiée pendant le push (essai $attempt/5)."
+            sleep 2
+          done
+          if [ "$pushed" != "true" ]; then
+            echo "::error::Impossible de pousser les données après cinq tentatives."
+            exit 1
           fi
 
       - name: Configurer GitHub Pages
@@ -104,23 +124,23 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
-          name: agenda-pages-${{ github.run_attempt }}-build
+          name: agenda-pages-\${{ github.run_attempt }}-build
 
   deploy:
     name: Publication Pages (tentative 1/3)
     needs: build
-    if: ${{ needs.build.result == 'success' }}
+    if: \${{ needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: \${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Déployer l'artefact préparé
         id: deployment
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: agenda-pages-${{ github.run_attempt }}-build
+          artifact_name: agenda-pages-\${{ github.run_attempt }}-build
         timeout-minutes: 10
 
       - name: Vérifier le site publié
@@ -143,25 +163,25 @@ jobs:
   deploy_retry:
     name: Publication Pages (tentative 2/3)
     needs: [build, deploy]
-    if: ${{ always() && needs.build.result == 'success' && needs.deploy.result == 'failure' }}
+    if: \${{ always() && needs.build.result == 'success' && needs.deploy.result == 'failure' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Redéployer le même artefact (sans le dupliquer)
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: agenda-pages-${{ github.run_attempt }}-build
+          artifact_name: agenda-pages-\${{ github.run_attempt }}-build
         timeout-minutes: 10
 
   deploy_final_retry:
     name: Publication Pages (tentative 3/3)
     needs: [build, deploy, deploy_retry]
-    if: ${{ always() && needs.build.result == 'success' && needs.deploy.result == 'failure' && needs.deploy_retry.result == 'failure' }}
+    if: \${{ always() && needs.build.result == 'success' && needs.deploy.result == 'failure' && needs.deploy_retry.result == 'failure' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - name: Dernier déploiement du même artefact
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: agenda-pages-${{ github.run_attempt }}-build
+          artifact_name: agenda-pages-\${{ github.run_attempt }}-build
         timeout-minutes: 10
