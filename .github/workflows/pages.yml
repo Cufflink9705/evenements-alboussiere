@@ -134,7 +134,7 @@ jobs:
           echo "::error::Le site n'est pas accessible après le déploiement."
           exit 1
 
-  deploy-retry:
+  deploy_retry:
     name: Publication Pages (tentative 2/3)
     needs: [build, deploy]
     if: ${{ always() && needs.build.result == 'success' && needs.deploy.result == 'failure' }}
@@ -147,10 +147,10 @@ jobs:
           artifact_name: agenda-pages-${{ github.run_attempt }}-build
         timeout-minutes: 10
 
-  deploy-final-retry:
+  deploy_final_retry:
     name: Publication Pages (tentative 3/3)
-    needs: [build, deploy, deploy-retry]
-    if: ${{ always() && needs.build.result == 'success' && needs.deploy.result == 'failure' && needs.deploy-retry.result == 'failure' }}
+    needs: [build, deploy, deploy_retry]
+    if: ${{ always() && needs.build.result == 'success' && needs.deploy.result == 'failure' && needs.deploy_retry.result == 'failure' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
