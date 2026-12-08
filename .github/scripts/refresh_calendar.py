@@ -555,8 +555,8 @@ def read_existing_events(days: int):
     for component in cal.walk("VEVENT"):
         comp = copy.deepcopy(component)
         if event_active_and_in_window(comp, days):
-            comp.add("DTSTAMP", UTC_NOW)
-            comp.add("LAST-MODIFIED", UTC_NOW)
+            comp["DTSTAMP"] = UTC_NOW
+            comp["LAST-MODIFIED"] = UTC_NOW
             retained.append(comp)
         else:
             expired += 1
