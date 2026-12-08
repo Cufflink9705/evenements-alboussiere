@@ -14,6 +14,7 @@ import math
 import re
 import sys
 import time
+import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, time as dtime, timedelta, timezone
 from html.parser import HTMLParser
@@ -44,15 +45,17 @@ SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 TIMEOUT = (10, 25)
 MAX_BODY = 5 * 1024 * 1024
-MAX_DETAIL_PAGES = 35
+MAX_DETAIL_PAGES = 90
 
 SOURCE_PAGES = [
     ("Valence-Romans Tourisme", "https://www.valence-romans-tourisme.com/fr/sorganiser/sorties/tous-les-evenements/"),
     ("Théâtre de Privas", "https://www.theatredeprivas.com/saison"),
-    ("Ardèche Guide", "https://www.ardeche-guide.com/agenda/"),
-    ("Ardèche Grand Air", "https://www.ardechegrandair.com/agenda/sport-rando-loisirs/"),
+    ("Ardèche Guide – Agenda", "https://www.ardeche-guide.com/agenda/"),
+    ("Ardèche Guide – Temps forts", "https://www.ardeche-guide.com/agenda/agenda-top-evenement/"),
+    ("Ardèche Guide – Nouveautés", "https://www.ardeche-guide.com/espace-presse/nouveautes/"),
+    ("Ardèche Grand Air – Temps forts", "https://www.ardechegrandair.com/agenda/les-grands-evenements-de-lannee/"),
+    ("Ardèche Grand Air – Agenda de la semaine", "https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-semaine/"),
     ("Ardèche Hautes Vallées", "https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/"),
-    ("Drôme C'est ma nature", "https://www.drome-cestmanature.com/votre-sejour/sortir/tout-lagenda/"),
     ("Vallée de la Drôme Tourisme", "https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagenda/"),
     ("Sport-Nature VTT", "https://www.sport-nature.net/agenda-vtt/auvergne-rhone-alpes/"),
     ("Pays de Lamastre Tourisme", "https://www.pays-lamastre-tourisme.com/fr/agenda/"),
@@ -67,6 +70,20 @@ NEWS_QUERIES = [
     'compétition sportive Ardèche Drôme janvier février 2027',
 ]
 NEWS_RSS = "https://news.google.com/rss/search"
+
+# Priority detail pages are official, dated listings already found in the user's
+# region. They are re-read daily until they leave the 60-day window.
+PRIORITY_EVENT_PAGES = [
+    ("Théâtre de Privas", "https://www.theatredeprivas.com/saison/26-27/octet"),
+    ("Théâtre de Privas", "https://www.theatredeprivas.com/saison/26-27/mini-new"),
+    ("Théâtre de Privas", "https://www.theatredeprivas.com/saison/26-27/bruno-angelini"),
+    ("Théâtre de Privas", "https://www.theatredeprivas.com/saison/26-27/diner-chez-francais-de-v-giscard-destaing"),
+    ("Théâtre de Privas", "https://www.theatredeprivas.com/saison/26-27/cabaret-chansons-primeur-11"),
+    ("Valence-Romans Tourisme", "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/salon-truffe-vin-chocolat-4eme-edition-7402778/"),
+    ("Valence-Romans Tourisme", "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/coupe-de-france-d-escalade-de-bloc-et-de-vitesse-8064244/"),
+    ("Valence-Romans Tourisme", "https://www.valence-romans-tourisme.com/fr/catalogue/detail/conference-les-puces-electroniques-mal-connues-mais-omnipresentes-et-indispensables-8023053/"),
+    ("Ardèche Guide", "https://www.ardeche-guide.com/fete-manifestation/rallye-de-monte-carlo-historique-passage-en-ardeche-125726/"),
+]
 
 EXCLUDED = [
     "cyclotourisme", "vélo de route", "velo de route", "gravel",
@@ -361,6 +378,166 @@ def parse_html(body: str):
         events.extend(find_event_nodes(data))
     return events, parser.links
 
+
+def parse_french_month(token: str):
+    token = unicodedata.normalize("NFKD", token).encode("ascii", "ignore").decode("ascii").lower().rstrip(".")
+    if token.startswith("jan"):
+        return 1
+    if token.startswith("fev"):
+        return 2
+    if token.startswith("mar"):
+        return 3
+    if token.startswith("avr"):
+        return 4
+    if token == "mai":
+        return 5
+    if token.startswith("juin"):
+        return 6
+    if token.startswith("juil"):
+        return 7
+    if token.startswith("aout"):
+        return 8
+    if token.startswith("sep"):
+        return 9
+    if token.startswith("oct"):
+        return 10
+    if token.startswith("nov"):
+        return 11
+    if token.startswith("dec"):
+        return 12
+    return None
+
+def parse_french_date_tokens(text: str, allow_inferred_year: bool):
+    normalized = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+    normalized = re.sub(r"\s+", " ", normalized)
+    month_re = r"(?:jan(?:v(?:ier)?)?|fev(?:r(?:ier)?)?|mars?|avr(?:il)?|mai|juin|juil(?:let)?|aout|sept?(?:embre)?|oct(?:obre)?|nov(?:embre)?|dec(?:embre)?)"
+    # Same-month ranges such as "du samedi 23 au dimanche 24 janvier 2027".
+    range_match = re.search(
+        rf"\b(?:du\s+)?(?P<d1>\d{{1,2}})\s+(?:au|a)\s+(?:(?:lun|mar|mer|jeu|ven|sam|dim)[a-z.]*\s+)?(?P<d2>\d{{1,2}})\s+(?P<month>{month_re})\.?\s*(?P<year>20\d{{2}})?",
+        normalized, re.I
+    )
+    if range_match:
+        month = parse_french_month(range_match.group("month"))
+        year = int(range_match.group("year")) if range_match.group("year") else None
+        if year is None and not allow_inferred_year:
+            return None, None, None
+        year = year or (TODAY.year + (1 if month < TODAY.month else 0))
+        start = date(year, month, int(range_match.group("d1")))
+        end = date(year, month, int(range_match.group("d2")))
+        return start, end, range_match.end()
+    # Cross-month or repeated-month ranges, e.g. "05 février 15 février 2027".
+    token_re = re.compile(rf"\b(?P<day>\d{{1,2}})\s+(?P<month>{month_re})\.?\s*(?P<year>20\d{{2}})?", re.I)
+    tokens = list(token_re.finditer(normalized))
+    if not tokens:
+        return None, None, None
+    def as_date(m):
+        month = parse_french_month(m.group("month"))
+        year = int(m.group("year")) if m.group("year") else None
+        if year is None and not allow_inferred_year:
+            return None
+        year = year or (TODAY.year + (1 if month < TODAY.month else 0))
+        try:
+            candidate = date(year, month, int(m.group("day")))
+        except ValueError:
+            return None
+        if not m.group("year") and candidate < TODAY - timedelta(days=20):
+            candidate = date(year + 1, month, int(m.group("day")))
+        return candidate
+    start = as_date(tokens[0])
+    if start is None:
+        return None, None, None
+    end = None
+    if len(tokens) > 1:
+        candidate_end = as_date(tokens[1])
+        if candidate_end and candidate_end >= start and (candidate_end - start).days <= 90:
+            end = candidate_end
+    return start, end, tokens[0].end()
+
+def fallback_event_from_detail(page_url: str, body: str, source_name: str):
+    """Read event detail pages without JSON-LD (common on local tourism websites)."""
+    try:
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(body, "html.parser")
+    except Exception:
+        return None
+    host = urlparse(page_url).netloc.lower()
+    path = urlparse(page_url).path.lower()
+    allowed_path = (
+        "/saison/26-27/" in path or "/catalogue/detail/" in path
+        or "/fete-manifestation/" in path
+        or ("/agenda/" in path and "page/" not in path and "agenda-top-evenement" not in path)
+    )
+    if not allowed_path:
+        return None
+    title = ""
+    meta_title = soup.find("meta", attrs={"property": "og:title"})
+    if meta_title:
+        title = clean_text(meta_title.get("content"))
+    if not title:
+        h = soup.find(["h1", "h2"])
+        title = clean_text(h.get_text(" ", strip=True)) if h else ""
+    title = re.split(r"\s+[|–—/]\s+", title)[0].strip()
+    if not title:
+        return None
+    page_text = soup.get_text(" ", strip=True)
+    allow_inferred_year = host.endswith("theatredeprivas.com") and "/saison/26-27/" in path
+    start_date, end_date, date_end = parse_french_date_tokens(page_text, allow_inferred_year)
+    if start_date is None:
+        t = soup.find("time", attrs={"datetime": True})
+        if t:
+            start_date = parse_date(t.get("datetime"))
+            end_date = None
+            date_end = None
+    if start_date is None:
+        return None
+    date_zone = page_text[date_end or 0:(date_end or 0) + 100] if date_end is not None else page_text
+    time_matches = list(re.finditer(r"(?:a|à)\s*(\d{1,2})\s*h(?:\s*(\d{2}))?", date_zone, re.I))
+    start_value = start_date
+    end_value = end_date
+    if time_matches:
+        hm = time_matches[0]
+        hour, minute = int(hm.group(1)), int(hm.group(2) or 0)
+        start_value = datetime.combine(start_date, dtime(hour, minute), TZ)
+        if end_date == start_date and len(time_matches) > 1:
+            hm2 = time_matches[1]
+            end_value = datetime.combine(start_date, dtime(int(hm2.group(1)), int(hm2.group(2) or 0)), TZ)
+    location = ""
+    if host.endswith("theatredeprivas.com"):
+        if "vernoux-en-vivarais" in page_text.lower() or "espace louis nodon" in page_text.lower():
+            location = "Espace Louis Nodon, 07240 Vernoux-en-Vivarais, Ardèche, France"
+        else:
+            location = "Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France"
+    else:
+        postal = re.search(r"\b(0[0-9]{4}|[1-9][0-9]{4})\s+([A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ '’-]{1,40})", page_text)
+        if postal:
+            postal_code = postal.group(1)
+            town = re.sub(r"\s+", " ", postal.group(2)).strip(" -'")
+            department = "Ardèche" if postal_code.startswith("07") else ("Drôme" if postal_code.startswith("26") else "France")
+            location = f"{postal_code} {town.title()}, {department}, France"
+        if not location and host.endswith("valence-romans-tourisme.com"):
+            location = "26000 Valence, Drôme, France"
+        if not location:
+            towns = ["Annonay", "Privas", "Peaugres", "Le Cheylard", "Valence", "Tournon-sur-Rhône",
+                     "Saint-Agrève", "Vernoux-en-Vivarais", "Meyras", "Cornas"]
+            for town in towns:
+                if town.lower() in page_text.lower():
+                    postal_code = "07000" if town.lower() == "privas" else ("26000" if town.lower() == "valence" else "")
+                    location = f"{postal_code + ' ' if postal_code else ''}{town}, France"
+                    break
+    if not location:
+        return None
+    desc_tag = soup.find("meta", attrs={"name": "description"})
+    description = clean_text(desc_tag.get("content")) if desc_tag else page_text[:700]
+    return {
+        "name": title,
+        "description": description[:900],
+        "startDate": start_value.isoformat(),
+        "endDate": end_value.isoformat() if end_value else None,
+        "location": location,
+        "url": page_url,
+        "@type": "Event",
+    }
+
 def fetch_html(url: str):
     r = SESSION.get(url, timeout=TIMEOUT, allow_redirects=True)
     r.raise_for_status()
@@ -464,7 +641,7 @@ def fetch_source_pages(center, days):
                 if not full.startswith("http") or full.rstrip("/") == final_url.rstrip("/"):
                     continue
                 hint = (title + " " + full).lower()
-                if any(term in hint for term in LINK_TERMS):
+                if any(term in hint for term in LINK_TERMS) or "/catalogue/detail/" in full or "/saison/26-27/" in full or "/fete-manifestation/" in full:
                     detail_urls.append((name, full))
         except Exception as exc:
             status = f"erreur: {type(exc).__name__}: {str(exc)[:180]}"
@@ -507,7 +684,7 @@ def fetch_source_pages(center, days):
     # Visit a limited number of event detail pages to keep the daily run polite and bounded.
     seen_urls = set()
     queue = []
-    for source_name, url in detail_urls + rss_candidate_urls:
+    for source_name, url in PRIORITY_EVENT_PAGES + detail_urls + rss_candidate_urls:
         canonical = url.split("#", 1)[0]
         if canonical not in seen_urls:
             seen_urls.add(canonical)
@@ -518,6 +695,11 @@ def fetch_source_pages(center, days):
             raw_events, _ = parse_html(body)
             for raw in raw_events:
                 normalized = normalize_event(raw, final_url, source_name, center, days)
+                if normalized:
+                    candidates.append(normalized)
+            fallback = fallback_event_from_detail(final_url, body, source_name)
+            if fallback:
+                normalized = normalize_event(fallback, final_url, source_name, center, days)
                 if normalized:
                     candidates.append(normalized)
         except Exception:
@@ -534,9 +716,12 @@ def main():
     existing, expired = read_existing_events(days)
     old_ids = set()
     old_keys = set()
+    old_urls = set()
     for e in existing:
         old_ids.add(get_text(e, "UID"))
         old_keys.add(event_identity(get_text(e, "SUMMARY"), e.get("DTSTART").dt, get_text(e, "LOCATION")))
+        if e.get("URL"):
+            old_urls.add(get_text(e, "URL"))
 
     candidates, source_report, rss_report, source_ok, rss_ok, detail_count = fetch_source_pages(center, days)
     if source_ok < 3 and rss_ok < 2:
@@ -555,10 +740,11 @@ def main():
 
     additions = []
     for key, (_, item) in by_key.items():
-        if key in old_keys:
+        if key in old_keys or item["url"] in old_urls:
             continue
         additions.append(item)
         old_keys.add(key)
+        old_urls.add(item["url"])
 
     all_components = existing + [event_component(x) for x in additions]
     all_components.sort(key=lambda e: (
