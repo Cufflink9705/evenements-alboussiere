@@ -24,7 +24,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: agenda-alboussiere
+  group: agenda-alboussiere-v2
   cancel-in-progress: false
 
 jobs:
@@ -76,7 +76,6 @@ jobs:
 
       - name: Enregistrer les données actualisées dans main
         env:
-          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
