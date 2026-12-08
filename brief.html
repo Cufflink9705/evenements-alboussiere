@@ -11,19 +11,52 @@
 <body>
 <header><div class="w"><div class="sub">VEILLE D’INFORMATION · ACTUALISATION AUTOMATIQUE</div><h1>Actualités</h1><div class="sub">Drôme-Ardèche, France et international. Articles locaux des 7 derniers jours ; France et international des dernières 48 heures.</div><div class="actions"><a class="btn primary" href="index.html">Agenda des événements</a><a class="btn" href="evenements.ics">Calendrier VTT (ICS)</a><a class="btn" href="evenements-web.ics">Agenda complet (ICS)</a><button class="btn" id="refresh" type="button">Rafraîchir</button></div><div class="sub" id="last-update">Chargement de la dernière édition…</div></div></header>
 <main class="w">
-<section id="local"><div class="sh"><h2>Drôme-Ardèche et région</h2><p>Informations locales récentes.</p></div><div class="grid" id="local-grid"></div><div class="empty" id="local-empty" hidden>Aucune information locale récente n’est disponible pour le moment.</div></section>
+<section id="local"><div class="sh"><h2>Drôme-Ardèche et région</h2><p>Informations locales récentes.</p></div><div class="grid" id="local-grid"></div><div class="empty" id="local-empty" hidden></div></section>
 <section id="news"><div class="sh"><h2>France et international</h2><p>Articles publiés au cours des dernières 48 heures.</p></div><div class="filters" role="group" aria-label="Filtrer les actualités"><button class="f active" data-filter="all" type="button">Toutes</button><button class="f" data-filter="france" type="button">France</button><button class="f" data-filter="international" type="button">International</button></div><div class="grid" id="news-grid"></div><div class="empty" id="news-empty" hidden>Aucune actualité récente dans ce filtre.</div></section>
-<div class="note">Les articles sont récupérés automatiquement depuis des flux publics d’actualité. La date de publication d’origine est conservée ; aucun ancien article n’est présenté comme une nouveauté.</div>
+<div class="note">Les articles proviennent de flux RSS publics. La date de publication d’origine est conservée. Les programmes TV, annonces de replay et articles trop anciens sont écartés.</div>
 </main>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=s=>new Intl.DateTimeFormat("fr-FR",{dateStyle:"medium",timeStyle:"short"}).format(new Date(s));
-let items=[];
-function card(x){return '<article class="card"><span class="tag">'+esc(({local:"Drôme-Ardèche",france:"France",international:"International"})[x.category]||x.category)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.description)+'</p><div class="source">'+esc(x.source)+' · '+fmt(x.published)+'</div><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">Lire l’article →</a></article>'}
-function render(){const local=items.filter(x=>x.category==="local");const news=items.filter(x=>x.category!=="local");$("#local-grid").innerHTML=local.map(card).join("");$("#local-empty").hidden=local.length>0;const filter=document.querySelector(".f.active")?.dataset.filter||"all";const visible=news.filter(x=>filter==="all"||x.category===filter);$("#news-grid").innerHTML=visible.map(card).join("");$("#news-empty").hidden=visible.length>0}
-async function load(){const r=await fetch("actualites.json?v="+Date.now(),{cache:"no-store"});if(!r.ok)throw new Error("actualites.json indisponible ("+r.status+")");const data=await r.json();items=Array.isArray(data.items)?data.items:[];if(!items.length)throw new Error("Aucun article frais dans le flux");$("#last-update").textContent="Dernière collecte : "+fmt(data.generated_at)+" · "+items.length+" articles";render()}
+let items=[],sourceSummary={};
+function card(x){
+ const description=x.description?'<p>'+esc(x.description)+'</p>':'';
+ return '<article class="card"><span class="tag">'+esc(({local:"Drôme-Ardèche",france:"France",international:"International"})[x.category]||x.category)+'</span><h3>'+esc(x.title)+'</h3>'+description+'<div class="source">'+esc(x.source)+' · '+fmt(x.published)+'</div><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">Lire l’article →</a></article>'
+}
+function render(){
+ const local=items.filter(x=>x.category==="local");
+ const news=items.filter(x=>x.category!=="local");
+ $("#local-grid").innerHTML=local.map(card).join("");
+ const empty=$("#local-empty");
+ empty.hidden=local.length>0;
+ if(!local.length){
+  const successful=Number(sourceSummary.local_feeds_successful||0);
+  const total=Number(sourceSummary.local_feeds_total||0);
+  empty.textContent=successful>0
+   ?"Aucun article local récent n’a été publié dans les flux Drôme-Ardèche suivis au cours des 7 derniers jours."
+   :"Les flux locaux Drôme-Ardèche n’ont pas répondu. La collecte est signalée comme incomplète ; les rubriques France et international restent disponibles.";
+ }
+ const filter=document.querySelector(".f.active")?.dataset.filter||"all";
+ const visible=news.filter(x=>filter==="all"||x.category===filter);
+ $("#news-grid").innerHTML=visible.map(card).join("");
+ $("#news-empty").hidden=visible.length>0;
+}
+async function load(){
+ const r=await fetch("actualites.json?v="+Date.now(),{cache:"no-store"});
+ if(!r.ok)throw new Error("actualites.json indisponible ("+r.status+")");
+ const data=await r.json();
+ items=Array.isArray(data.items)?data.items:[];
+ sourceSummary=data.source_summary||{};
+ if(!items.length)throw new Error("Aucun article frais dans les flux");
+ const counts=data.counts||{};
+ const localCount=Number(counts.local||items.filter(x=>x.category==="local").length);
+ const feeds=Number(sourceSummary.local_feeds_successful||0);
+ const totalFeeds=Number(sourceSummary.local_feeds_total||0);
+ $("#last-update").textContent="Dernière collecte : "+fmt(data.generated_at)+" · "+items.length+" articles, dont "+localCount+" locaux · Sources locales : "+feeds+"/"+totalFeeds;
+ render();
+}
 document.querySelectorAll(".f").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".f").forEach(x=>x.classList.toggle("active",x===b));render()}));
 $("#refresh").addEventListener("click",()=>load().catch(e=>$("#last-update").textContent="Actualisation impossible : "+e.message));
-load().catch(e=>{$("#last-update").textContent="Actualités indisponibles : "+e.message;$("#local-empty").hidden=false;$("#news-empty").hidden=false});
+load().catch(e=>{$("#last-update").textContent="Actualités indisponibles : "+e.message;$("#local-empty").hidden=false;$("#local-empty").textContent="Impossible de charger les actualités : "+e.message;$("#news-empty").hidden=false});
 </script></body></html>
