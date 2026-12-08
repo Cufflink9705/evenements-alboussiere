@@ -83,6 +83,7 @@ PRIORITY_EVENT_PAGES = [
     ("Valence-Romans Tourisme", "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/coupe-de-france-d-escalade-de-bloc-et-de-vitesse-8064244/"),
     ("Valence-Romans Tourisme", "https://www.valence-romans-tourisme.com/fr/catalogue/detail/conference-les-puces-electroniques-mal-connues-mais-omnipresentes-et-indispensables-8023053/"),
     ("Ardèche Guide", "https://www.ardeche-guide.com/fete-manifestation/rallye-de-monte-carlo-historique-passage-en-ardeche-125726/"),
+    ("Ardèche Guide", "https://www.ardeche-guide.com/fete-manifestation/festival-international-du-premier-film-559826/"),
 ]
 
 EXCLUDED = [
@@ -430,9 +431,10 @@ def parse_french_date_tokens(text: str, allow_inferred_year: bool):
     tokens = list(token_re.finditer(normalized))
     if not tokens:
         return None, None, None
+    year_hint = next((int(token.group("year")) for token in tokens if token.group("year")), None)
     def as_date(m):
         month = parse_french_month(m.group("month"))
-        year = int(m.group("year")) if m.group("year") else None
+        year = int(m.group("year")) if m.group("year") else year_hint
         if year is None and not allow_inferred_year:
             return None
         year = year or (TODAY.year + (1 if month < TODAY.month else 0))
@@ -470,12 +472,13 @@ def fallback_event_from_detail(page_url: str, body: str, source_name: str):
     if not allowed_path:
         return None
     title = ""
-    meta_title = soup.find("meta", attrs={"property": "og:title"})
-    if meta_title:
-        title = clean_text(meta_title.get("content"))
+    h = soup.find(["h1", "h2"])
+    if h:
+        title = clean_text(h.get_text(" ", strip=True))
     if not title:
-        h = soup.find(["h1", "h2"])
-        title = clean_text(h.get_text(" ", strip=True)) if h else ""
+        meta_title = soup.find("meta", attrs={"property": "og:title"})
+        if meta_title:
+            title = clean_text(meta_title.get("content"))
     title = re.split(r"\s+[|–—/]\s+", title)[0].strip()
     if not title:
         return None
@@ -508,10 +511,14 @@ def fallback_event_from_detail(page_url: str, body: str, source_name: str):
         else:
             location = "Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France"
     else:
-        postal = re.search(r"\b(0[0-9]{4}|[1-9][0-9]{4})\s+([A-ZÀ-ÖØ-Þ][A-ZÀ-ÖØ-Þ '’-]{1,40})", page_text)
+        postal = re.search(r"\b(0[0-9]{4}|[1-9][0-9]{4})\s+([A-Za-zÀ-ÿ][A-Za-zÀ-ÿ'’-]{1,30})", page_text)
         if postal:
             postal_code = postal.group(1)
-            town = re.sub(r"\s+", " ", postal.group(2)).strip(" -'")
+            town = postal.group(2).strip(" -'")
+            if town.lower() in {"le", "la", "les", "saint", "sainte", "bourg"}:
+                rest = page_text[postal.end():].lstrip().split()
+                if rest:
+                    town += " " + rest[0]
             department = "Ardèche" if postal_code.startswith("07") else ("Drôme" if postal_code.startswith("26") else "France")
             location = f"{postal_code} {town.title()}, {department}, France"
         if not location and host.endswith("valence-romans-tourisme.com"):
