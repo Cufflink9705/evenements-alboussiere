@@ -26,8 +26,7 @@ HEADERS = {
 }
 TIMEOUT = (10, 25)
 
-# Flux locaux dédiés à la Drôme et à l'Ardèche. Ils évitent de dépendre d'une
-# requête Google News contenant plusieurs communes à la fois (trop restrictive).
+# Flux locaux dédiés à la Drôme et à l'Ardèche.
 LOCAL_FEEDS = [
     ("Le Dauphiné Libéré — Ardèche", "https://www.ledauphine.com/ardeche/rss"),
     ("Le Dauphiné Libéré — Drôme", "https://www.ledauphine.com/drome/rss"),
@@ -54,7 +53,6 @@ BROADCAST_PATTERNS = [
     r"\bprogramme tv\b",
     r"\bémission du (?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\b",
     r"\binédit\b",
-    r"\bvendredi \d{1,2} décembre à \d{1,2}h",
 ]
 URL_TEXT = re.compile(r"https?://\S+", re.I)
 TAG_TEXT = re.compile(r"<[^>]+>")
@@ -85,13 +83,11 @@ def norm(value: str) -> str:
 def parse_date(value: str | None) -> datetime | None:
     if not value:
         return None
-    value = value.strip()
     try:
-        # Handles RFC 822 RSS dates and ISO-8601 Atom dates.
         try:
-            dt = parsedate_to_datetime(value)
+            dt = parsedate_to_datetime(value.strip())
         except (TypeError, ValueError, OverflowError):
-            dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+            dt = datetime.fromisoformat(value.strip().replace("Z", "+00:00"))
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=timezone.utc)
         return dt.astimezone(timezone.utc)
@@ -115,14 +111,15 @@ def child_text(node: ET.Element, *names: str) -> str:
 def extract_entries(xml_text: str):
     root = ET.fromstring(xml_text)
     for node in root.iter():
-        local = node.tag.rsplit("}", 1)[-1].casefold()
-        if local not in {"item", "entry"}:
+        if node.tag.rsplit("}", 1)[-1].casefold() not in {"item", "entry"}:
             continue
-        title = child_text(node, "title")
-        link = child_text(node, "link")
-        description = child_text(node, "description", "summary", "content", "encoded")
-        published = child_text(node, "pubDate", "published", "updated", "date")
-        yield title, link, description, published
+        yield (
+            child_text(node, "title"),
+            child_text(node, "link"),
+            child_text(node, "description", "summary", "content", "encoded"),
+            child_text(node, "pubDate", "published", "updated", "date"),
+            child_text(node, "source"),
+        )
 
 
 def add_entry(category: str, title: str, link: str, description: str,
@@ -139,12 +136,11 @@ def add_entry(category: str, title: str, link: str, description: str,
     if not title:
         return False
 
-    # Drop television schedules and replay listings masquerading as news.
+    # Écarte les horaires TV et les annonces de replay qui polluent les flux.
     haystack = f"{title} {description}".casefold()
     if any(re.search(pattern, haystack, re.I) for pattern in BROADCAST_PATTERNS):
         return False
 
-    # Remove a source suffix already supplied separately by the RSS feed.
     if source:
         title = re.sub(rf"\s*[-–|]\s*{re.escape(source)}\s*$", "", title, flags=re.I).strip()
     if not title:
@@ -153,10 +149,10 @@ def add_entry(category: str, title: str, link: str, description: str,
     title_key = norm(title)
     parsed = urlparse(link)
     url_key = (parsed.netloc.casefold() + parsed.path.rstrip("/")).casefold()
-    if title_key in seen_titles or url_key in seen_urls:
+    if not title_key or title_key in seen_titles or url_key in seen_urls:
         return False
 
-    # Feed descriptions often repeat the headline verbatim. Keep the card clean.
+    # Les flux répètent souvent le titre dans la description.
     if norm(description) == title_key:
         description = ""
 
@@ -173,81 +169,52 @@ def add_entry(category: str, title: str, link: str, description: str,
     return True
 
 
-# 1) Load geography-specific feeds first so an article repeated by a national
-#    feed keeps its local classification.
+# 1) Flux locaux spécialisés, en priorité pour conserver le classement local.
 local_success = 0
 for source, url in LOCAL_FEEDS:
     try:
         response = session.get(url, timeout=TIMEOUT)
         response.raise_for_status()
-        entries = list(extract_entries(response.text))
         added = 0
-        for title, link, description, raw_date in entries:
+        for title, link, description, raw_date, _feed_source in extract_entries(response.text):
             published = parse_date(raw_date)
-            if published and add_entry("local", title, link, description, published,
-                                       source, LOCAL_WINDOW):
+            if published and add_entry("local", title, link, description,
+                                       published, source, LOCAL_WINDOW):
                 added += 1
         local_success += 1
         source_status.append({"name": source, "ok": True, "articles_added": added})
     except Exception as exc:
-        message = f"{source}: {type(exc).__name__}: {exc}"
-        source_errors.append(message)
+        source_errors.append(f"{source}: {type(exc).__name__}: {exc}")
         source_status.append({"name": source, "ok": False, "error": str(exc)})
 
-# 2) Google News is a fallback for local reporting and the main French/world
-#    headlines. Local searches are intentionally narrow and separate.
+# 2) Google News complète les flux locaux et fournit les grands titres nationaux.
 google_success = 0
 for category, query in GOOGLE_QUERIES:
     url = "https://news.google.com/rss/search?" + urlencode({
-        "q": query,
-        "hl": "fr",
-        "gl": "FR",
-        "ceid": "FR:fr",
+        "q": query, "hl": "fr", "gl": "FR", "ceid": "FR:fr"
     })
     max_age = LOCAL_WINDOW if category == "local" else NEWS_WINDOW
     try:
         response = session.get(url, timeout=TIMEOUT)
         response.raise_for_status()
-        entries = list(extract_entries(response.text))
         added = 0
-        for title, link, description, raw_date in entries:
+        for title, link, description, raw_date, source in extract_entries(response.text):
             published = parse_date(raw_date)
-            source = ""
-            # Google News places its publisher in a nested <source> element.
-            try:
-                root = ET.fromstring(response.text)
-                break
-            except ET.ParseError:
-                root = None
-        if root is not None:
-            for node in root.findall("./channel/item"):
-                title = child_text(node, "title")
-                link = child_text(node, "link")
-                description = child_text(node, "description")
-                raw_date = child_text(node, "pubDate")
-                source_node = next((c for c in list(node)
-                                    if c.tag.rsplit("}", 1)[-1].casefold() == "source"), None)
-                source = plain(source_node.text if source_node is not None else "")
-                published = parse_date(raw_date)
-                if published and add_entry(category, title, link, description,
-                                           published, source, max_age):
-                    added += 1
+            if published and add_entry(category, title, link, description,
+                                       published, source, max_age):
+                added += 1
         google_success += 1
-        source_status.append({"name": f"Google News — {query}", "ok": True,
-                              "articles_added": added})
+        source_status.append({
+            "name": f"Google News — {query}", "ok": True, "articles_added": added
+        })
     except Exception as exc:
-        message = f"Google News — {query}: {type(exc).__name__}: {exc}"
-        source_errors.append(message)
-        source_status.append({"name": f"Google News — {query}", "ok": False,
-                              "error": str(exc)})
+        source_errors.append(f"Google News — {query}: {type(exc).__name__}: {exc}")
+        source_status.append({
+            "name": f"Google News — {query}", "ok": False, "error": str(exc)
+        })
 
-# Avoid a very long page while keeping a useful spread of recent articles.
 items.sort(key=lambda item: item["published"], reverse=True)
 limits = {"local": 25, "france": 25, "international": 20}
-counts_before_limit = {
-    category: sum(1 for item in items if item["category"] == category)
-    for category in limits
-}
 kept: list[dict] = []
 for category, limit in limits.items():
     kept.extend([item for item in items if item["category"] == category][:limit])
