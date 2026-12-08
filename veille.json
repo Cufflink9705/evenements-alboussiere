@@ -1,20 +1,20 @@
 {
   "status": "ok",
-  "scan_at": "2026-12-08T15:30:23+01:00",
+  "scan_at": "2026-12-08T15:39:09+01:00",
   "timezone": "Europe/Paris",
   "schedule": "06:00 local Europe/Paris",
   "window_days": 60,
   "center": "Alboussière (07440), Ardèche, France",
-  "source_pages_successful": 7,
-  "source_pages_total": 9,
+  "source_pages_successful": 11,
+  "source_pages_total": 11,
   "rss_successful": 6,
   "rss_total": 6,
-  "detail_pages_visited": 35,
-  "structured_event_candidates": 0,
-  "new_events_added": 0,
-  "expired_or_out_of_window_removed": 97,
-  "active_events_published": 96,
-  "vtt_events_published": 0,
+  "detail_pages_visited": 90,
+  "structured_event_candidates": 46,
+  "new_events_added": 32,
+  "expired_or_out_of_window_removed": 0,
+  "active_events_published": 128,
+  "vtt_events_published": 2,
   "sources": [
     {
       "name": "Valence-Romans Tourisme",
@@ -29,27 +29,39 @@
       "events": 0
     },
     {
-      "name": "Ardèche Guide",
+      "name": "Ardèche Guide – Agenda",
       "url": "https://www.ardeche-guide.com/agenda/",
       "status": "ok",
       "events": 0
     },
     {
-      "name": "Ardèche Grand Air",
-      "url": "https://www.ardechegrandair.com/agenda/sport-rando-loisirs/",
-      "status": "erreur: HTTPError: 404 Client Error: Not Found for url: https://www.ardechegrandair.com/agenda/sport-rando-loisirs/",
+      "name": "Ardèche Guide – Temps forts",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-top-evenement/",
+      "status": "ok",
+      "events": 0
+    },
+    {
+      "name": "Ardèche Guide – Nouveautés",
+      "url": "https://www.ardeche-guide.com/espace-presse/nouveautes/",
+      "status": "ok",
+      "events": 0
+    },
+    {
+      "name": "Ardèche Grand Air – Temps forts",
+      "url": "https://www.ardechegrandair.com/agenda/les-grands-evenements-de-lannee/",
+      "status": "ok",
+      "events": 0
+    },
+    {
+      "name": "Ardèche Grand Air – Agenda de la semaine",
+      "url": "https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-semaine/",
+      "status": "ok",
       "events": 0
     },
     {
       "name": "Ardèche Hautes Vallées",
       "url": "https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/",
       "status": "ok",
-      "events": 0
-    },
-    {
-      "name": "Drôme C'est ma nature",
-      "url": "https://www.drome-cestmanature.com/votre-sejour/sortir/tout-lagenda/",
-      "status": "erreur: HTTPError: 404 Client Error: Not Found for url: https://www.drome-cestmanature.com/votre-sejour/sortir/tout-lagenda/",
       "events": 0
     },
     {
@@ -75,7 +87,7 @@
     {
       "name": "Google Actualités : agenda événement Ardèche Drôme décembre 2026 janvier 2027",
       "status": "ok",
-      "items": 40,
+      "items": 39,
       "selected": 5
     },
     {
@@ -109,5 +121,246 @@
       "selected": 0
     }
   ],
-  "new_events": []
+  "new_events": [
+    {
+      "title": "Fééries d'Hiver : Grande roue",
+      "date": "14/11/2026",
+      "location": "26000 Valence, Drôme, France",
+      "category": "Autre",
+      "description": "Prenez de la hauteur et laissez-vous émerveiller ! À 35 mètres au-dessus du sol, profitez d’une vue imprenable sur la ville depuis la grande roue de Valence. Une expérience",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/feeries-d-hiver-grande-roue-8050563/"
+    },
+    {
+      "title": "Exposition de photographies, objets, films : Gilbert Garcin",
+      "date": "27/11/2026",
+      "location": "26000 Valence, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Un parcours dans l’œuvre de Gilbert Garcin, dont l’univers poétique et surréaliste continue de fasciner. Il explore avec humour les paradoxes de l’existence et offre une vision tendre et dérisoi",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/exposition-de-photographies-objets-films-gilbert-garcin-7906118/"
+    },
+    {
+      "title": "Fééries d'Hiver : Illuminations",
+      "date": "27/11/2026",
+      "location": "26000 Valence, Drôme, France",
+      "category": "Autre",
+      "description": "Valence se transforme en un véritable écrin de lumière et de magie à lʼoccasion des Féeries dʼHi",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/feeries-d-hiver-illuminations-8050569/"
+    },
+    {
+      "title": "Célébration des 90 ans de la Maison Pic",
+      "date": "01/12/2026",
+      "location": "26000 Valence, Drôme, France",
+      "category": "VTT",
+      "description": "Pour célébrer les 90 ans de la Maison, Anne-Sophie Pic compose un menu anniversaire exceptionnel en neuf haltes, où les créations emblématiques du répertoire familial dialoguent avec sa sensibilité contempora",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/celebration-des-90-ans-de-la-maison-pic-8079936/"
+    },
+    {
+      "title": "Parcours des illuminations - Noël à Romans",
+      "date": "04/12/2026",
+      "location": "26100 Romans-Sur-Isère, Drôme, France",
+      "category": "Vie locale",
+      "description": "Plongez dans la magie des fêtes et venez admirer les grands sapins, le chalet du Père Noël et plus d'une dizaine de structures lumineuses. Immortalisez ce moment en vous prena",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-isere-2983011/parcours-des-illuminations-noel-a-romans-8067009/"
+    },
+    {
+      "title": "Le Mystère de la 13e heure - Noël à Romans",
+      "date": "04/12/2026",
+      "location": "26100 Romans-Sur-Isère, Drôme, France",
+      "category": "Famille et nature",
+      "description": "Cette année, Noël est un grand jeu de piste : 60 Minutes se sont cachées dans Romans, à vous de les retrouv",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-isere-2983011/le-mystere-de-la-13e-heure-noel-a-romans-8067053/"
+    },
+    {
+      "title": "Crèche des Balmes - Noël à Romans",
+      "date": "04/12/2026",
+      "location": "26100 Romans-Sur-Isère, Drôme, France",
+      "category": "Famille et nature",
+      "description": "Organisé par l’association Les Amis des Balmes. Environ 300 grands santons mis en scène dans un immense décor provençal et local de 30 mètres de l",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-isere-2983011/creche-des-balmes-noel-a-romans-8067136/"
+    },
+    {
+      "title": "Marché de Noël d'artistes de Chabeuil",
+      "date": "05/12/2026",
+      "location": "26120 Chabeuil, Drôme, France",
+      "category": "Vie locale",
+      "description": "« Noël, le sacré en partage », Un marché de Noël d'art et d'artisanat où dix artistes présentent leurs créations et des ateliers créatifs: bougies, bijoux ,sculpture Raku, peinture",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/chabeuil-3027705/marche-de-noel-d-artistes-de-chabeuil-8066149/"
+    },
+    {
+      "title": "Déjeuner dansant de Noël (spécial séniors romanais + 65 ans)",
+      "date": "07/12/2026",
+      "location": "26380 Peyrins, Drôme, France",
+      "category": "Famille et nature",
+      "description": "Le Pôle séniors de la ville de Romans organise son traditionnel déjeuner dansant de Noël pour les Romanais à partir de 65",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/peyrins-2987484/dejeuner-dansant-de-noel-special-seniors-romanais-65-ans-8053409/"
+    },
+    {
+      "title": "Exposition : peinture, sculpture et dessins",
+      "date": "08/12/2026",
+      "location": "26750 Génissieux, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
+    },
+    {
+      "title": "Visite de la ferme Intégrale",
+      "date": "08/12/2026",
+      "location": "26730 La Baume-D’Hostun, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Rangez vos bottes de cheval, à la Ferme Intégrale on ne parle pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remis au goût du jour cette méthode",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite-de-la-ferme-integrale-6395122/"
+    },
+    {
+      "title": "Spectacle de danse jeune public : Murmures",
+      "date": "08/12/2026",
+      "location": "26000 Valence, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Nathalie Pernette vous invite à explorer un univers féérique où la forêt devient scène. Une pièce accessible au jeune public qui joue d’oscillations entre apparitions et dispariti",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/spectacle-de-danse-jeune-public-murmures-7906136/"
+    },
+    {
+      "title": "Braderie solidaire",
+      "date": "08/12/2026",
+      "location": "26800 Portes-Lès-Valence, Drôme, France",
+      "category": "Autre",
+      "description": "Venez trouver des vêtements et accessoires d'occasion à la braderie du vestiaire solidaire. Tous les vêtements sont",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/portes-les-valence-2985987/braderie-solidaire-8052995/"
+    },
+    {
+      "title": "TempoS Alain Reynaud / Les nouveaux nez &CIE",
+      "date": "13/12/2026 à 00:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Culture et loisir",
+      "description": "Saison 26/27 • Après Claricello, Les Nouveaux Nez reviennent avec une création où cirque et musique s’entrelacent en un quatuor de corps et de sons. . « Si on faisait une prise de sens au clown que je suis, l’ADN serait le cirque et le rhésus M… Musique ! », confie Alain Reynaud. Invité par la Philharmonie du Luxembourg, le circassien imagine un espace resserré où cohabitent deux acrobates, une cl",
+      "url": "https://www.theatredeprivas.com/saison/26-27/tempos"
+    },
+    {
+      "title": "Il n'est pas trop tard puisqu'on est là Maïa Jarville / Compagnie La Ligne",
+      "date": "17/12/2026 à 20:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Sport",
+      "description": "Saison 26/27 • Après un an de recherche et d’entretiens menés auprès d’habitants, d’élus et de scientifiques, la Compagnie La Ligne n’a pas réussi à faire un spectacle sur la transition écologique. Sur scène, ses interprètes racontent cet échec, ses raisons, ses détours et s’interrogent : comment « bien » rater ? . Entre fausse conférence et véritable forme théâtrale, cette pièce nous entraîne dan",
+      "url": "https://www.theatredeprivas.com/saison/26-27/il-nest-pas-trop-tard-puisquon-est"
+    },
+    {
+      "title": "Camille Chamoux Ça va ça va /",
+      "date": "18/12/2026 à 20:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Culture et loisir",
+      "description": "Saison 26/27 • Révélée en 2014 avec son premier spectacle, Née sous Giscard, Camille Chamoux s’est imposée sur le petit et le grand écran. Elle revient sur scène avec cette nouvelle création dans laquelle elle aborde avec humour la santé et le vieillissement. . Tout part d’un « pépin de santé » comme elle le raconte : une chute à ski qui devient le point de départ d’une réflexion plus large sur le",
+      "url": "https://www.theatredeprivas.com/saison/26-27/camille-chamoux"
+    },
+    {
+      "title": "Michal Novak Sophie Chalencon Musique de chambre / Concert-sandwichs #21",
+      "date": "05/01/2027 à 12:30",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Sport",
+      "description": "Saison 26/27 • . Sophie Chalencon et Michał Nowak vous proposent un voyage dans la musique française. À travers les œuvres de Maurice Ravel, André Caplet et Paule Maurice, le saxophone et le piano explorent des couleurs variées, entre douceur et éclat. Le Tombeau de Ravel du compositeur belge Piet Swerts prolonge cet univers en rendant hommage à Ravel. Un programme plein de nuances, entre poésie e",
+      "url": "https://www.theatredeprivas.com/saison/26-27/michal-novak-sophie-chalencon"
+    },
+    {
+      "title": "Raphaël Karaoké / En collaboration artistique avec Cyril Teste",
+      "date": "08/01/2027 à 20:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Culture et loisir",
+      "description": "Saison 26/27 • Le chanteur Raphaël s’affranchit des codes du concert. Avec le metteur en scène Cyril Teste, il imagine ce spectacle musical à la croisée du théâtre et des arts visuels. . Depuis vingt ans, Raphaël nous émeut par ses textes à fleur de peau. Caravane, Sur la route, Ne partons pas fâchés… Pour replonger dans ces tubes, quoi de mieux qu’un karaoké géant ? Sur scène, Raphaël navigue aux",
+      "url": "https://www.theatredeprivas.com/saison/26-27/raphael"
+    },
+    {
+      "title": "Coupe de France d'escalade de bloc et de vitesse",
+      "date": "09/01/2027",
+      "location": "26000 Valence, Drôme, France",
+      "category": "Sport",
+      "description": "Les 800 meilleur(e)s grimpeur(se)s français(es) de bloc et vitesse se donnent rendez-vous à Valen",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/coupe-de-france-d-escalade-de-bloc-et-de-vitesse-8064244/"
+    },
+    {
+      "title": "Conférence : \"Les puces électroniques : mal connues mais omniprésentes et indispensables\"",
+      "date": "11/01/2027 à 18:00",
+      "location": "26000 Valence, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Les puces électroniques, petites par leur taille mais géantes quant à leurs enjeux géopolitiques, font tourner le mo",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/conference-les-puces-electroniques-mal-connues-mais-omnipresentes-et-indispensables-8023053/"
+    },
+    {
+      "title": "Et puis on a sauté ! Odile Grosset-Grange / Théâtre Nouvelle génération - CDN de Lyon",
+      "date": "12/01/2027 à 10:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Culture et loisir",
+      "description": "Saison 26/27 • Dans ce théâtre-récit malicieux, les enfants s’adressent aux spectateurs pour raconter leur histoire au présent. Une question les traverse : pourquoi les adultes sont-ils toujours si occupés ? . Juliette et Elias s’ennuient. Contraints à un « temps calme » pendant que leurs parents parlent planning, ils tentent d’attirer leur attention. Et pour cela, quoi de mieux qu’une énorme bêti",
+      "url": "https://www.theatredeprivas.com/saison/26-27/et-puis-on-a-saute"
+    },
+    {
+      "title": "Parle, envole-toi ! ou comment le théâtre m’a sauvé la vie Bruno Abraham-Kremer / Théâtre de l'Invisible",
+      "date": "14/01/2027 à 20:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Culture et loisir",
+      "description": "Saison 26/27 • Le récit tragi-comique d’un acteur en vol libre ! . 1963. Bruno a 5 ans lorsqu’un voyage dans les pays de l’Est bouleverse son existence. Il découvre qu’il est un enfant juif. Soixante ans plus tard, au chevet de son père malade, il remonte le fil de sa vie. Seul sur scène, Bruno Abraham-Kremer raconte son enfance et l’itinéraire mouvementé d’un petit garçon esseulé qui, pas à pas, ",
+      "url": "https://www.theatredeprivas.com/saison/26-27/parle-envole-toi-ou-comment-theatre-ma-sauve-vie"
+    },
+    {
+      "title": "Immobile et Rebondi #1 Compagnie Lamento /",
+      "date": "19/01/2027 à 10:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Culture et loisir",
+      "description": "Saison 26/27 • Le danseur Sylvère Lamotte et l’autrice-illustratrice Betty Bone explorent le vertige de la page blanche dans cette aventure ludique et haute en couleur. . Premier volet d’un diptyque, Immobile & Rebondi #1 s’intéresse au mystère de la création, à l’émergence d’une idée, au dialogue entre immobilité et mouvement. Dans un univers graphique en noir et blanc, Immobile, artiste brillant",
+      "url": "https://www.theatredeprivas.com/saison/26-27/immobile-et-rebondi-1"
+    },
+    {
+      "title": "Zéphyr Mourad Merzouki / Compagnie Käfig",
+      "date": "20/01/2027 à 20:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Culture et loisir",
+      "description": "Saison 26/27 • Créée à l’occasion du Vendée Globe 2021, cette pièce chorégraphique de Mourad Merzouki fait s’envoler le hip-hop. . Depuis plus de vingt ans, Mourad Merzouki repousse les limites de la danse. S’inspirant de la célèbre maxime du navigateur Loïck Peyron, « Le plus beau voyage est celui que l’on n’a pas encore fait », le chorégraphe embarque le public dans une traversée où se succèdent",
+      "url": "https://www.theatredeprivas.com/saison/26-27/zephyr"
+    },
+    {
+      "title": "Salon Truffe, Vin & Chocolat - 4ème édition",
+      "date": "23/01/2027",
+      "location": "26000 Valence, Drôme, France",
+      "category": "VTT",
+      "description": "Cet événement gourmand a su séduire les amateurs de produits d’exception, mettant en lumière trois fleurons de notre terroir : la truffe, le vin et le choco",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/salon-truffe-vin-chocolat-4eme-edition-7402778/"
+    },
+    {
+      "title": "Octet Compagnie Mise à feu /",
+      "date": "26/01/2027 à 20:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Culture et loisir",
+      "description": "Saison 26/27 • Et vous, sur quelle application ou quel site passez-vous le plus de temps ? . Sur scène, huit accros au numérique se retrouvent dans un groupe de parole pour tenter de reprendre le contrôle. Quatre femmes et quatre hommes livrent des témoignages aussi lucides que troublants, évoquant leurs habitudes compulsives : du défilement infini aux jeux addictifs comme Candy Crush, jusqu’à l’a",
+      "url": "https://www.theatredeprivas.com/saison/26-27/octet"
+    },
+    {
+      "title": "Mini New Dans le cadre du HAPPY DAYS#1 / le nouvel événement phare de la saison",
+      "date": "31/01/2027 à 17:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Sport",
+      "description": "Saison 26/27 • Festif et chaleureux, Happy Days constitue le nouvel événement phare de la saison. Le concept est clair : un spectacle familial à apprécier ensemble, venant couronner une journée riche en découvertes et en surprises. (Programmation de la journée en cours) . Dans ce spectacle interactif, rien n’est écrit à l’avance : tout s’invente en direct, au fil des idées des enfants et de leurs ",
+      "url": "https://www.theatredeprivas.com/saison/26-27/mini-new"
+    },
+    {
+      "title": "Rallye de Monte Carlo Historique - Passage en Ardèche",
+      "date": "31/01/2027",
+      "location": "07000, Privas, Privas Centre Ardèche (CAPCA), FR",
+      "category": "Sport",
+      "description": "Ça ronronne et ça pétarade en sentant l’huile brûlée ! les voitures anciennes aux sonorités de moteurs originales arrivent sur nos routes ardéchoises pour ce rallye Monte Carlo historique.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/rallye-de-monte-carlo-historique-passage-en-ardeche-125726/"
+    },
+    {
+      "title": "Bruno Angelini Solo / Concert-sandwichs #22",
+      "date": "02/02/2027 à 12:30",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Culture et loisir",
+      "description": "Saison 26/27 • . À partir de morceaux de grands compositeurs et interprètes tels que Nina Simone, Ornette Coleman, Billie Holiday, Marvin Gaye, Max Roach, Gill Scott-Heron, Charles Mingus, Archie Shepp, Kendrick Lamar…Bruno Angelini propose un programme personnel dans lequel on retrouve les aspects fondamentaux de sa musique : goût pour l’espace et les silences, lyrisme brut, free jazz, ancrage da",
+      "url": "https://www.theatredeprivas.com/saison/26-27/bruno-angelini"
+    },
+    {
+      "title": "Le Dîner chez les Français de V. Giscard d’Estaing Léo Cohen-Paperman / Compagnie des Animaux en paradis",
+      "date": "04/02/2027 à 20:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Autre",
+      "description": "Saison 26/27 • Après La vie et la mort de J. Chirac, Génération Mitterrand et Sarkhollande, le metteur en scène Léo Cohen-Paperman poursuit sa saga consacrée aux présidents de la Ve République. Place désormais à Valéry Giscard d’Estaing. . Dès son arrivée à l’Élysée en 1974, Valéry Giscard d’Estaing souhaite prendre le pouls du pays en s’invitant à manger chez les Français. Avec Léo Cohen-Paperman",
+      "url": "https://www.theatredeprivas.com/saison/26-27/diner-chez-francais-de-v-giscard-destaing"
+    }
+  ]
 }

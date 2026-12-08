@@ -7,4 +7,43 @@ X-WR-CALDESC:VTT\, VTTAE et enduro autour d’Alboussière \; actualisé l
  e 08/12/2026.
 X-WR-CALNAME:Agenda VTT autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
+BEGIN:VEVENT
+SUMMARY:Célébration des 90 ans de la Maison Pic
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261220
+DTSTAMP:20261208T143909Z
+UID:clbrationdes90ansdelamaisonpic2026120126000valencedrmefrance@evenement
+ s-alboussiere
+CATEGORIES:VTT
+DESCRIPTION:Pour célébrer les 90 ans de la Maison\, Anne-Sophie Pic comp
+ ose un menu anniversaire exceptionnel en neuf haltes\, où les créations 
+ emblématiques du répertoire familial dialoguent avec sa sensibilité con
+ tempora\n\nSource vérifiée : https://www.valence-romans-tourisme.com/fr/
+ catalogue/detail/valence-2971053/celebration-des-90-ans-de-la-maison-pic-8
+ 079936/ | Découverte : 2026-12-08T15:39:09+01:00 | Distance approximative
+  depuis Alboussière : 17.3 km
+LAST-MODIFIED:20261208T143909Z
+LOCATION:26000 Valence\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/celebration-des-90-ans-de-la-maison-pic-8079936/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Salon Truffe\, Vin & Chocolat - 4ème édition
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+DTSTAMP:20261208T143909Z
+UID:salontruffevinchocolat4medition2027012326000valencedrmefrance@evenemen
+ ts-alboussiere
+CATEGORIES:VTT
+DESCRIPTION:Cet événement gourmand a su séduire les amateurs de produit
+ s d’exception\, mettant en lumière trois fleurons de notre terroir : la
+  truffe\, le vin et le choco\n\nSource vérifiée : https://www.valence-ro
+ mans-tourisme.com/fr/catalogue/detail/valence-2971053/salon-truffe-vin-cho
+ colat-4eme-edition-7402778/ | Découverte : 2026-12-08T15:39:09+01:00 | Di
+ stance approximative depuis Alboussière : 17.3 km
+LAST-MODIFIED:20261208T143909Z
+LOCATION:26000 Valence\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/salon-truffe-vin-chocolat-4eme-edition-7402778/
+END:VEVENT
 END:VCALENDAR
