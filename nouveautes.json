@@ -1,39 +1,6 @@
 {
-  "generatedAt": "2026-11-26T10:30:00+01:00",
-  "publishedAt": "2026-11-26T10:30:00+01:00",
-  "expiresAt": "2026-11-27T10:30:00+01:00",
-  "items": [
-    {
-      "title": "Nouveaux rendez-vous au Théâtre de Privas",
-      "date": "8, 13, 17 et 18 décembre 2026 ; 5 et 8 janvier 2027",
-      "location": "Théâtre de Privas, Privas (07)",
-      "category": "Culture et loisir",
-      "description": "Concerts, cirque, théâtre et humour ajoutés à l’agenda à partir de la programmation officielle 2026–2027.",
-      "url": "https://www.theatredeprivas.com/saison"
-    },
-    {
-      "title": "Hivernales de Tain – Descente aux flambeaux",
-      "date": "8 décembre 2026, dès 18h",
-      "location": "Tain-l’Hermitage (26)",
-      "category": "Famille et nature",
-      "description": "Navettes gratuites dès 18h, descente à 18h40 et arrivée place du Taurobole vers 19h15.",
-      "url": "https://www.ville-tain.fr/fr/actus/2026/11/09/les-hivernales-2026/"
-    },
-    {
-      "title": "Halles Romanaises – Noël à Romans",
-      "date": "11 au 27 décembre 2026",
-      "location": "La Canopée, Romans-sur-Isère (26)",
-      "category": "Vie locale",
-      "description": "Chalets de restauration, animations, concerts et patinoire enfants à partir du 14 décembre.",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/halles-romanaises-noel-a-romans-8062725/"
-    },
-    {
-      "title": "Matchs des Lynxs de Valence",
-      "date": "28 novembre, 5 et 19 décembre 2026",
-      "location": "Patinoire Jo Boyadjian, Valence (26)",
-      "category": "Sport",
-      "description": "Trois matchs à domicile confirmés contre Lyon, Dunkerque et Épinal.",
-      "url": "https://www.valence-romans-tourisme.com/fr/sorganiser/sorties/tous-les-evenements/"
-    }
-  ]
+  "generatedAt": "2026-12-08T15:30:23+01:00",
+  "publishedAt": "2026-12-08T15:30:23+01:00",
+  "expiresAt": "2026-12-09T15:30:23+01:00",
+  "items": []
 }

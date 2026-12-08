@@ -1,43 +1,10 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Cufflink9705//Agenda VTT Alboussier
- e//FR
+PRODID:-//Cufflink9705//Agenda Alboussiere//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Agenda VTT / VTTAE
-  autour d’Alboussière
+X-WR-CALDESC:VTT\, VTTAE et enduro autour d’Alboussière \; actualisé l
+ e 08/12/2026.
+X-WR-CALNAME:Agenda VTT autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
-X-WR-CALDESC:VTT, VT
- TAE, enduro VTT, endurando, XC et DH uniquement. Exclusion vélo de route,
-  cyclotourisme, Gravel et enduro moto.
-BEGIN:VEVENT
-UID:vtt-frontonas@evenements-alboussiere
-DTSTAMP:20261117T052906Z
-DTSTART:20261205T083000
-DTEND:20261205T133000
-SUMMARY:Rando VTT du Téléthon de Frontonas
-LOCATION:Halle des sports\, 38290 Frontonas
-DESCRIPTION:Randonnée VTT solidaire au profit de l’AFM-Téléthon. Trois
-  parcours : 12 km (D+130 m)\, 25 km (D+430 m) et 39 km (D+680 m). Départs
-  libres entre 8h30 et 10h\, clôture à 13h30. VTTAE autorisés. Inscripti
- on : 8 € dès 16 ans\, 6 € moins de 16 ans. Distance estimée depuis A
- lboussière : ≈80 km.
-URL:https://www.helloasso.com/associations/afm-telethon-frontonas/evenement
- s/rando-vtt-du-telethon
-CATEGORIES:VTT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:telethon-bastide-vtt@evenements-alboussiere
-DTSTAMP:20261117T052906Z
-DTSTART:20261205T140000
-SUMMARY:Téléthon – randonnée VTT électrique
-LOCATION:Salle polyvalente\, 48250 La Bastide-Puylaurent
-DESCRIPTION:Samedi 5 décembre à 14h. Randonnée VTT électrique \; tarif 
- annoncé : 10 € par personne. Environ 75 km à vol d’oiseau d’Albous
- sière.
-URL:https://www.jds.fr/manifestations/telethon-1838483_A
-CATEGORIES:VTT
-STATUS:CONFIRMED
-END:VEVENT
 END:VCALENDAR

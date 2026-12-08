@@ -1,0 +1,113 @@
+{
+  "status": "ok",
+  "scan_at": "2026-12-08T15:30:23+01:00",
+  "timezone": "Europe/Paris",
+  "schedule": "06:00 local Europe/Paris",
+  "window_days": 60,
+  "center": "Alboussière (07440), Ardèche, France",
+  "source_pages_successful": 7,
+  "source_pages_total": 9,
+  "rss_successful": 6,
+  "rss_total": 6,
+  "detail_pages_visited": 35,
+  "structured_event_candidates": 0,
+  "new_events_added": 0,
+  "expired_or_out_of_window_removed": 97,
+  "active_events_published": 96,
+  "vtt_events_published": 0,
+  "sources": [
+    {
+      "name": "Valence-Romans Tourisme",
+      "url": "https://www.valence-romans-tourisme.com/fr/sorganiser/sorties/tous-les-evenements/",
+      "status": "ok",
+      "events": 0
+    },
+    {
+      "name": "Théâtre de Privas",
+      "url": "https://www.theatredeprivas.com/saison",
+      "status": "ok",
+      "events": 0
+    },
+    {
+      "name": "Ardèche Guide",
+      "url": "https://www.ardeche-guide.com/agenda/",
+      "status": "ok",
+      "events": 0
+    },
+    {
+      "name": "Ardèche Grand Air",
+      "url": "https://www.ardechegrandair.com/agenda/sport-rando-loisirs/",
+      "status": "erreur: HTTPError: 404 Client Error: Not Found for url: https://www.ardechegrandair.com/agenda/sport-rando-loisirs/",
+      "events": 0
+    },
+    {
+      "name": "Ardèche Hautes Vallées",
+      "url": "https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/",
+      "status": "ok",
+      "events": 0
+    },
+    {
+      "name": "Drôme C'est ma nature",
+      "url": "https://www.drome-cestmanature.com/votre-sejour/sortir/tout-lagenda/",
+      "status": "erreur: HTTPError: 404 Client Error: Not Found for url: https://www.drome-cestmanature.com/votre-sejour/sortir/tout-lagenda/",
+      "events": 0
+    },
+    {
+      "name": "Vallée de la Drôme Tourisme",
+      "url": "https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagenda/",
+      "status": "ok",
+      "events": 0
+    },
+    {
+      "name": "Sport-Nature VTT",
+      "url": "https://www.sport-nature.net/agenda-vtt/auvergne-rhone-alpes/",
+      "status": "ok",
+      "events": 0
+    },
+    {
+      "name": "Pays de Lamastre Tourisme",
+      "url": "https://www.pays-lamastre-tourisme.com/fr/agenda/",
+      "status": "ok",
+      "events": 0
+    }
+  ],
+  "rss_queries": [
+    {
+      "name": "Google Actualités : agenda événement Ardèche Drôme décembre 2026 janvier 2027",
+      "status": "ok",
+      "items": 40,
+      "selected": 5
+    },
+    {
+      "name": "Google Actualités : concert spectacle exposition Valence Privas Annonay janvier 2027",
+      "status": "ok",
+      "items": 0,
+      "selected": 0
+    },
+    {
+      "name": "Google Actualités : randonnée VTT Ardèche Drôme 2027",
+      "status": "ok",
+      "items": 1,
+      "selected": 1
+    },
+    {
+      "name": "Google Actualités : brocante bourse vide grenier Ardèche Drôme janvier 2027",
+      "status": "ok",
+      "items": 0,
+      "selected": 0
+    },
+    {
+      "name": "Google Actualités : événement famille enfants Ardèche Drôme vacances hiver 2027",
+      "status": "ok",
+      "items": 5,
+      "selected": 3
+    },
+    {
+      "name": "Google Actualités : compétition sportive Ardèche Drôme janvier février 2027",
+      "status": "ok",
+      "items": 0,
+      "selected": 0
+    }
+  ],
+  "new_events": []
+}

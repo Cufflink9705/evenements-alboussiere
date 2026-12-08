@@ -3,2754 +3,1581 @@ VERSION:2.0
 PRODID:-//Cufflink9705//Agenda Alboussiere//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
+X-WR-CALDESC:Événements publics autour d’Alboussière \; horizon 60 jo
+ urs \; calendrier actualisé le 08/12/2026 à 15:30 (Europe/Paris).
 X-WR-CALNAME:Agenda événements autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
-X-WR-CALDESC:Événements publics autour d’Alboussière ; horizon 60 jours ; calendrier actualisé le 26 novembre 2026.
 BEGIN:VEVENT
-UID:un-debut-a-tout-privas-20260318@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Exposition « Un début à tout – Les premières fois qui ont fa
+ it l’Ardèche »
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20270101
-SUMMARY:Exposition « Un début à tout – Les premières fois qui ont fai
- t l’Ardèche »
-LOCATION:Archives départementales de l’Ardèche\, 14 place André Malrau
- x\, 07000 Privas\, France
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:un-debut-a-tout-privas-20260318@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Documents d’archives autour des premières innovations ardéc
- hoises et des transformations du territoire. Du 18 mars au 31 décembre 20
- 26. Ouvert lundi 10h–12h et 13h30–17h \; mardi–jeudi 8h30–12h et 1
- 3h30–17h. Fermé vendredi et week-end. Gratuit. Source : Ardèche Guide 
- / Archives départementales de l’Ardèche.
-URL:https://www.ardeche-guide.com/fete-manifestation/exposition-un-debut-a-
- tout-les-premieres-fois-qui-ont-fait-lardeche-7723486/
+DESCRIPTION:Documents d’archives autour des premières innovations ardé
+ choises et des transformations du territoire. Du 18 mars au 31 décembre 2
+ 026. Ouvert lundi 10h–12h et 13h30–17h \; mardi–jeudi 8h30–12h et 
+ 13h30–17h. Fermé vendredi et week-end. Gratuit. Source : Ardèche Guide
+  / Archives départementales de l’Ardèche.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Archives départementales de l’Ardèche\, 14 place André Malra
+ ux\, 07000 Privas\, France
 STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/exposition-un-debut-a
+ -tout-les-premieres-fois-qui-ont-fait-lardeche-7723486/
 END:VEVENT
 BEGIN:VEVENT
-UID:plus-belle-mort-orgnac-20261114@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Exposition – Plus belle la mort : rites funéraires de la Préhi
+ stoire
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20281116
-SUMMARY:Exposition – Plus belle la mort : rites funéraires de la Préhis
- toire
-LOCATION:Grand Site de France de l’Aven d’Orgnac\, 07150 Orgnac-l’Ave
- n\, France
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:plus-belle-mort-orgnac-20261114@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition archéologique en cours du 8 mai 2026 au 15 novembre
-  2028. Horaires et tarif selon le site de l’Aven d’Orgnac. Distance es
- timée : ≈85 km.
-URL:https://www.ardeche-guide.com/agenda/page/377/
+DESCRIPTION:Exposition archéologique en cours du 8 mai 2026 au 15 novembr
+ e 2028. Horaires et tarif selon le site de l’Aven d’Orgnac. Distance e
+ stimée : ≈85 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Grand Site de France de l’Aven d’Orgnac\, 07150 Orgnac-l’Av
+ en\, France
 STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/agenda/page/377/
 END:VEVENT
 BEGIN:VEVENT
-UID:sabine-fischer-cheylard-20261114@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Exposition photos de Sabine Fischer
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20270105
-SUMMARY:Exposition photos de Sabine Fischer
-LOCATION:RDB – Radio des Boutières\, 20 rue de la République\, 07160 Le
-  Cheylard\, France
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:sabine-fischer-cheylard-20261114@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition photos de Sabine Fischer. Du 9 septembre 2026 au 4 j
- anvier 2027. Ouvert du lundi au vendredi de 9h à 12h et de 13h à 16h. En
- trée libre. Source : Office de tourisme Ardèche Hautes Vallées.
-URL:https://www.ardeche-hautes-vallees.fr/agenda/exposition-photos-de-sabin
- e-fischer/occ/137/
+DESCRIPTION:Exposition photos de Sabine Fischer. Du 9 septembre 2026 au 4 
+ janvier 2027. Ouvert du lundi au vendredi de 9h à 12h et de 13h à 16h. E
+ ntrée libre. Source : Office de tourisme Ardèche Hautes Vallées.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:RDB – Radio des Boutières\, 20 rue de la République\, 07160 L
+ e Cheylard\, France
 STATUS:CONFIRMED
+URL:https://www.ardeche-hautes-vallees.fr/agenda/exposition-photos-de-sabi
+ ne-fischer/occ/137/
 END:VEVENT
 BEGIN:VEVENT
-UID:la-ou-elle-pose-privas-20261003@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Exposition « Là où elle pose\, quand l’intime s’habille ave
+ c style »
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270213
-SUMMARY:Exposition « Là où elle pose\, quand l’intime s’habille avec
-  style »
-LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, France
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:la-ou-elle-pose-privas-20261003@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Photographies\, danse et films autour de la poésie du quotidie
- n. Du 3 octobre 2026 au 12 février 2027. Ouvert mercredi 9h30–12h30 et 
- 13h30–17h\, jeudi et vendredi 13h30–17h\, jours de spectacle à partir
-  de 13h30 \; ouvert les samedis 21 novembre et 5 décembre\, et dimanche 1
- 3 décembre. Fermeture annuelle du 20 décembre au 3 janvier. Gratuit. Sou
- rce : Théâtre de Privas.
-URL:https://www.theatredeprivas.com/saison/26-27/ou-elle-pose
+DESCRIPTION:Photographies\, danse et films autour de la poésie du quotidi
+ en. Du 3 octobre 2026 au 12 février 2027. Ouvert mercredi 9h30–12h30 et
+  13h30–17h\, jeudi et vendredi 13h30–17h\, jours de spectacle à parti
+ r de 13h30 \; ouvert les samedis 21 novembre et 5 décembre\, et dimanche 
+ 13 décembre. Fermeture annuelle du 20 décembre au 3 janvier. Gratuit. So
+ urce : Théâtre de Privas.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Franc
+ e
 STATUS:CONFIRMED
+URL:https://www.theatredeprivas.com/saison/26-27/ou-elle-pose
 END:VEVENT
 BEGIN:VEVENT
-UID:resilience-cpa-20261015@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Exposition « Résilience – Histoires de femmes inspirant le cha
+ ngement »
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20270301
-SUMMARY:Exposition « Résilience – Histoires de femmes inspirant le chan
- gement »
-LOCATION:Centre du Patrimoine Arménien\, 14 rue Louis Gallet\, 26000 Valen
- ce\, France
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:resilience-cpa-20261015@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition collective de photographies issues de reportages Wor
- ld Press Photo\, sur les femmes confrontées à l’adversité\, les droit
- s et l’égalité. Du 15 octobre 2026 au 28 février 2027. Ouvert mardi
+DESCRIPTION:Exposition collective de photographies issues de reportages Wo
+ rld Press Photo\, sur les femmes confrontées à l’adversité\, les droi
+ ts et l’égalité. Du 15 octobre 2026 au 28 février 2027. Ouvert mardi
  –vendredi 10h–13h et 14h–18h\, week-ends 14h–18h \; fermé lundi e
  t jours fériés. Visites guidées 12 décembre et 9 janvier à 15h \; vis
  ites éclairages 21 et 28 novembre\, 5 décembre et 2 et 16 janvier à 15h
  . Plein tarif 5 €\, réduit 4 €\, gratuit pour les étudiants de moins
   de 26 ans. Source : Valence Romans Tourisme / Centre du Patrimoine Armén
  ien.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/exposition-
- resilience-histoires-de-femmes-inspirant-le-changement-7955769/
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre du Patrimoine Arménien\, 14 rue Louis Gallet\, 26000 Vale
+ nce\, France
 STATUS:CONFIRMED
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/exposition
+ -resilience-histoires-de-femmes-inspirant-le-changement-7955769/
 END:VEVENT
 BEGIN:VEVENT
-UID:initiation-moulinette-20261101@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261201
-SUMMARY:Initiation moulinette gratuite en novembre
-LOCATION:The Roof Salle d’escalade\, 155 allée des Deux Sœurs\, 26300 B
- ourg-de-Péage\, France
-CATEGORIES:Sport
-DESCRIPTION:Initiation gratuite à l’assurage en moulinette\, tout au lon
- g du mois de novembre sauf les 24 et 28 novembre. À partir de 18 ans\, sa
- ns niveau préalable. Créneaux limités\, réservation nécessaire auprè
- s de The Roof. Source : Valence Romans Tourisme / The Roof.
-URL:https://www.valence-romans-tourisme.com/nl/catalogus/detail/bourg-de-pe
- age-3031020/initiation-moulinette-gratuite-en-novembre-8057658/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:grande-guerre-plan-20261103@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261128
-SUMMARY:Exposition « La Grande Guerre en Drôme » – Médiathèque du Pl
- an
-LOCATION:Maison Pour Tous – Médiathèque du Plan\, place des Aravis\, 26
- 000 Valence\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition sur la vie quotidienne des soldats et des civils pen
- dant la Première Guerre mondiale. Du 3 au 27 novembre. Horaires : mardi 1
- 5h–18h \; mercredi 9h30–12h et 14h–18h \; jeudi et vendredi 15h–18
- h. Entrée libre. L’exposition est également présentée à Fontbarlett
- es et Valence Sud. Source : Valence Romans Tourisme.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-297
- 1053/exposition-la-grande-guerre-en-drome-au-dela-des-tranchees-8032047/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:grande-guerre-fontbarlettes-20261103@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261128
-SUMMARY:Exposition « La Grande Guerre en Drôme » – Médiathèque Fontb
- arlettes
-LOCATION:Médiathèque Fontbarlettes\, 1 place Saint-Saëns\, 26000 Valence
- \, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition sur la vie quotidienne des soldats et des civils pen
- dant la Première Guerre mondiale. Du 3 au 27 novembre. Horaires : mardi 1
- 0h–12h et 15h–18h \; mercredi 10h–12h et 14h–18h \; jeudi et vendr
- edi 15h–18h \; samedi 9h30–12h30. Entrée libre. L’exposition est é
- galement présentée au Plan et à Valence Sud. Source : Valence Romans To
- urisme.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-297
- 1053/exposition-la-grande-guerre-en-drome-au-dela-des-tranchees-8031988/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:grande-guerre-valence-sud-20261103@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261128
-SUMMARY:Exposition « La Grande Guerre en Drôme » – Médiathèque Valen
- ce Sud
-LOCATION:Médiathèque Valence Sud\, 33 rue Albert Thomas\, 26000 Valence\,
-  France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition sur la vie quotidienne des soldats et des civils pen
- dant la Première Guerre mondiale. Du 3 au 27 novembre. Horaires : mardi e
- t mercredi 10h–13h et 15h–18h \; jeudi 15h–18h \; vendredi et samedi
-  10h–13h. Entrée libre. L’exposition est également présentée au Pl
- an et à Fontbarlettes. Source : Valence Romans Tourisme.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-297
- 1053/exposition-la-grande-guerre-en-drome-au-dela-des-tranchees-8032067/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:pigments-lumieres-vernoux-20261103@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261129
-SUMMARY:Exposition « Pigments et lumières »
-LOCATION:Le Mix\, 24 avenue Vincent d’Indy\, 07240 Vernoux-en-Vivarais\, 
- France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Aquarelles de Laurette Gévaudan et photographies d’Alex Perr
- et. Du 3 au 28 novembre\, du mardi au samedi 14h–19h. Entrée libre. Sou
- rce : Office de tourisme Cœur d’Ardèche.
-URL:https://www.coeur-ardeche.fr/fete-manifestation/exposition-pigments-et-
- lumieres-peintures-de-laurettre-gevaudan-et-photographies-dalex-perret-805
- 5744/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:paroles-coeur-perdues-annonay-20261107@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261129
-SUMMARY:Exposition « Paroles de cœur perdues »
-LOCATION:Moustache et Dentelles\, 22 rue Franki Kramer\, 07100 Annonay\, Fr
- ance
-CATEGORIES:Culture et loisir
-DESCRIPTION:Calligraphies et aquarelles de Caroline Morel autour des parole
- s et émotions amoureuses. Du 7 au 28 novembre\, du mardi au vendredi 14h
- –17h \; présence de l’artiste samedi 28 novembre de 10h à 17h. Accè
- s libre. Source : Ardèche Guide.
-URL:https://www.ardeche-guide.com/fete-manifestation/exposition-paroles-de-
- coeur-perdues-8058182/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lumières-sauvages-peaugres-20261114@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:6e Festival Lumières Sauvages – Safari de Peaugres
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270328
-SUMMARY:6e Festival Lumières Sauvages – Safari de Peaugres
-LOCATION:Safari de Peaugres\, D821\, 07340 Peaugres\, France
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:lumières-sauvages-peaugres-20261114@evenements-alboussiere
 CATEGORIES:Famille et nature
 DESCRIPTION:Parcours nocturne de lanternes. Séances selon calendrier \; v
  érifier les jours exacts avant déplacement. Distance estimée : ≈36 km
  .
-URL:https://www.ardeche-guide.com/fete-manifestation/6eme-festival-lumieres
- -sauvages-au-safari-de-peaugres-5853831/
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Safari de Peaugres\, D821\, 07340 Peaugres\, France
 STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/6eme-festival-lumiere
+ s-sauvages-au-safari-de-peaugres-5853831/
 END:VEVENT
 BEGIN:VEVENT
-UID:au-fil-rhone-montelimar-20261114@evenements-alboussiere
+SUMMARY:Exposition Carrefour des Arts – Olivier Muhlhoff
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270101
 DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:carrefour-arts-lalouvesc-20261114@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Photographies « Arborescence » autour du végétal et du pay
+ sage. Accès libre\, jusqu’au 31 décembre. Distance estimée : ≈28 km
+ .
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Autour de la Basilique\, 07520 Lalouvesc\, France
+STATUS:CONFIRMED
+URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-se
+ maine/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition photo graphique – Révélation\, l’âme de l’eau
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261216
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:revelation-eau-anneyron-20261114@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Photographies de nature\, reflets et illusions. Horaires : mar
+ di et vendredi 16h–18h30\, mercredi 10h–12h et 14h–17h\, samedi 10h
+ –12h et 14h–16h. Gratuit. Distance estimée : ≈38 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Médiathèque Jacques et Aimé Bertrand\, 5 bis rue Victor Hugo\,
+  26140 Anneyron\, France
+STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/exposition-photo-grap
+ hique-revelation-lame-de-leau-8006687/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition « POUET POUET\, Images de cirque »
+DTSTART:20261114
+DTEND:20270130
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:expo-pouet-pouet@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Œuvres de 14 artistes : gravures\, sérigraphies\, risographi
+ es\, textiles et micro-édition. Du 14 novembre au 29 janvier. Accès libr
+ e. Environ 65 km à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:La Cascade\, Pôle National Cirque\, 9 avenue Marc-Pradelle\, 077
+ 00 Bourg-Saint-Andéol
+STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/exposition-pouet-poue
+ t-images-de-cirque-7976966/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition – Au fil du Rhône
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261213
-SUMMARY:Exposition – Au fil du Rhône
-LOCATION:Centre culturel des Carmes\, rue Monnaie Vieille\, 18 RN7\, 26200 
- Montélimar\, France
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:au-fil-rhone-montelimar-20261114@evenements-alboussiere
 CATEGORIES:Culture et loisir
 DESCRIPTION:Patrimoine\, géologie\, préhistoire et histoire du bassin Rh
  ône-Drôme-Ardèche. Ouvert mercredi et samedi 14h–18h. Gratuit. Distan
  ce estimée : ≈55 km.
-URL:https://www.drome-cestmanature.com/fiches/exposition-au-fil-du-rhone/
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre culturel des Carmes\, rue Monnaie Vieille\, 18 RN7\, 26200
+  Montélimar\, France
 STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/exposition-au-fil-du-rhone/
 END:VEVENT
 BEGIN:VEVENT
-UID:nature-assiette-annonay-20261114@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Exposition – De la nature à l’assiette
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270227
-SUMMARY:Exposition – De la nature à l’assiette
-LOCATION:Musée du Parchemin\, 4 La Combe du Prieuré\, 07100 Annonay\, Fra
- nce
-CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition sur l’histoire gourmande des produits naturels. Ou
- vert du lundi au vendredi 14h–18h. Distance estimée : ≈34 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:irene-dondey-vals-20261114@evenements-alboussiere
 DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261130
-SUMMARY:Exposition – Irène Dondey et Julie Gilgenmann
-LOCATION:Salle Volane\, 3 avenue Claude Expilly\, 07600 Vals-les-Bains\, Fr
+DTSTAMP:20261208T143023Z
+UID:nature-assiette-annonay-20261114@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Exposition sur l’histoire gourmande des produits naturels. O
+ uvert du lundi au vendredi 14h–18h. Distance estimée : ≈34 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Musée du Parchemin\, 4 La Combe du Prieuré\, 07100 Annonay\, Fr
  ance
-CATEGORIES:Culture et loisir
-DESCRIPTION:Sculpture céramique et peinture. Horaires publiés : semaine 9
- h–12h et 13h30–17h30 \; week-end selon les artistes. Entrée libre. Di
- stance estimée : ≈50 km.
-URL:https://www.ardeche-guide.com/agenda/page/78/
 STATUS:CONFIRMED
+URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-se
+ maine/
 END:VEVENT
 BEGIN:VEVENT
-UID:biodiversite-montpezat-20261114@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261129
-SUMMARY:Exposition – La biodiversité s’expose
-LOCATION:Médiathèque\, place de la République\, 07560 Montpezat-sous-Bau
- zon\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Photographies de la faune ardéchoise. Horaires de la médiath
- èque \; accès libre. Distance estimée : ≈55 km.
-URL:https://www.ardeche-guide.com/agenda/page/78/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:johannot-davezieux-20261114@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Exposition – Les Johannot\, des papetiers de talent
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261221
-SUMMARY:Exposition – Les Johannot\, des papetiers de talent
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:johannot-davezieux-20261114@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Histoire du papier et de la famille Johannot. Ouvert mercredi 
+ et dimanche 14h30–18h. Distance estimée : ≈35 km.
+LAST-MODIFIED:20261208T143023Z
 LOCATION:700 rue de Vidalon\, 07430 Davézieux\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Histoire du papier et de la famille Johannot. Ouvert mercredi e
- t dimanche 14h30–18h. Distance estimée : ≈35 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
 STATUS:CONFIRMED
+URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-se
+ maine/
 END:VEVENT
 BEGIN:VEVENT
-UID:expo-pouet-pouet@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261114
-DTEND:20270130
-SUMMARY:Exposition « POUET POUET\, Images de cirque »
-LOCATION:La Cascade\, Pôle National Cirque\, 9 avenue Marc-Pradelle\, 0770
- 0 Bourg-Saint-Andéol
-DESCRIPTION:Œuvres de 14 artistes : gravures\, sérigraphies\, risographie
- s\, textiles et micro-édition. Du 14 novembre au 29 janvier. Accès libre
- . Environ 65 km à vol d’oiseau.
-URL:https://www.ardeche-guide.com/fete-manifestation/exposition-pouet-pouet
- -images-de-cirque-7976966/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:carrefour-arts-lalouvesc-20261114@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20270101
-SUMMARY:Exposition Carrefour des Arts – Olivier Muhlhoff
-LOCATION:Autour de la Basilique\, 07520 Lalouvesc\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Photographies « Arborescence » autour du végétal et du pays
- age. Accès libre\, jusqu’au 31 décembre. Distance estimée : ≈28 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:astronomie-davezieux-20261114@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261129
-SUMMARY:Exposition et animations autour de l’astronomie
-LOCATION:Médiathèque\, 15 place des Anciens Combattants\, 07430 Davézieu
- x\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Exposition accessible selon les horaires de la médiathèque \;
-  animations annoncées jusqu’au 28 novembre. Vérifier le programme dét
- aillé. Distance estimée : ≈35 km.
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-sem
- aine/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:revelation-eau-anneyron-20261114@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261216
-SUMMARY:Exposition photo graphique – Révélation\, l’âme de l’eau
-LOCATION:Médiathèque Jacques et Aimé Bertrand\, 5 bis rue Victor Hugo\, 
- 26140 Anneyron\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Photographies de nature\, reflets et illusions. Horaires : mard
- i et vendredi 16h–18h30\, mercredi 10h–12h et 14h–17h\, samedi 10h
- –12h et 14h–16h. Gratuit. Distance estimée : ≈38 km.
-URL:https://www.ardeche-guide.com/fete-manifestation/exposition-photo-graph
- ique-revelation-lame-de-leau-8006687/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:boite-noel@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Fééries d’Hiver – Boîte aux lettres du Père Noël
 DTSTART:20261114
 DTEND:20261216
-SUMMARY:Fééries d’Hiver – Boîte aux lettres du Père Noël
-LOCATION:Centre-ville\, 26000 Valence
-DESCRIPTION:Boîte installée du 14 novembre au 15 décembre. Accès libre 
- \; emplacement exact à vérifier.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-boite-aux-lettres
- -du-pere-noel/
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:boite-noel@evenements-alboussiere
 CATEGORIES:Famille et nature
+DESCRIPTION:Boîte installée du 14 novembre au 15 décembre. Accès libre
+  \; emplacement exact à vérifier.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, 26000 Valence
 STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-boite-aux-lettre
+ s-du-pere-noel/
 END:VEVENT
 BEGIN:VEVENT
-UID:grande-roue@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Fééries d’Hiver – Grande roue
 DTSTART:20261114
 DTEND:20270111
-SUMMARY:Fééries d’Hiver – Grande roue
-LOCATION:Champ de Mars\, 26000 Valence
-DESCRIPTION:Du 14 novembre au 10 janvier\, ouverture annoncée à partir de
-  11h. 5 €\, gratuit moins de 3 ans.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-grande-roue/
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:grande-roue@evenements-alboussiere
 CATEGORIES:Famille et nature
+DESCRIPTION:Du 14 novembre au 10 janvier\, ouverture annoncée à partir d
+ e 11h. 5 €\, gratuit moins de 3 ans.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Champ de Mars\, 26000 Valence
 STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-grande-roue/
 END:VEVENT
 BEGIN:VEVENT
-UID:abbatiale-cruas-20261114@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Visite libre de l’Abbatiale de Cruas
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261224
-SUMMARY:Visite libre de l’Abbatiale de Cruas
-LOCATION:1 place de la Liberté\, 07350 Cruas\, France
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:abbatiale-cruas-20261114@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Découverte de l’architecture romane\, de la crypte\, de la t
- ribune monastique et de la mosaïque. Ouvert du mardi au vendredi 9h30–1
- 2h et 14h–17h\, sauf jours fériés et vacances de Noël. Distance estim
- ée : ≈35 km.
-URL:https://www.ardeche-guide.com/agenda/
+DESCRIPTION:Découverte de l’architecture romane\, de la crypte\, de la 
+ tribune monastique et de la mosaïque. Ouvert du mardi au vendredi 9h30–
+ 12h et 14h–17h\, sauf jours fériés et vacances de Noël. Distance esti
+ mée : ≈35 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:1 place de la Liberté\, 07350 Cruas\, France
 STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/agenda/
 END:VEVENT
 BEGIN:VEVENT
-UID:expo-cycles-vivant-cliousclat-20261116@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Exposition « Les cycles du vivant »
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261221
-SUMMARY:Exposition « Les cycles du vivant »
-LOCATION:18 venelle de la Motte\, 26270 Cliousclat\, France
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:expo-cycles-vivant-cliousclat-20261116@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Du 16 novembre au 20 décembre 2026. L’agenda touristique ind
- ique 10h–18h30 ; jours d’ouverture à confirmer.
-URL:https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagen
- da/
+DESCRIPTION:Du 16 novembre au 20 décembre 2026. L’agenda touristique in
+ dique 10h–18h30 \; jours d’ouverture à confirmer.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:18 venelle de la Motte\, 26270 Cliousclat\, France
 STATUS:CONFIRMED
+URL:https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lage
+ nda/
 END:VEVENT
 BEGIN:VEVENT
-UID:expo-ocean-crest-20261118@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Exposition « Océan – Une plongée insolite »
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270301
-SUMMARY:Exposition « Océan – Une plongée insolite »
-LOCATION:Champ de Mars\, 26400 Crest\, France
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:expo-ocean-crest-20261118@evenements-alboussiere
 CATEGORIES:Culture et loisir
 DESCRIPTION:Exposition annoncée du 18 novembre 2026 au 28 février 2027.
-URL:https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagen
- da/
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Champ de Mars\, 26400 Crest\, France
 STATUS:CONFIRMED
+URL:https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lage
+ nda/
 END:VEVENT
 BEGIN:VEVENT
-UID:rando-boussoulet@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261126T133000
-SUMMARY:Rando Saint-Agrèvoise – Boussoulet
-LOCATION:Boussoulet\, Ardèche
-DESCRIPTION:Randonnée jeudi 26 novembre à 13h30\, environ 11 km / 340 mD+
- . Participation occasionnelle annoncée à 2 €.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /3/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:joga-bonito@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261126T200000
-SUMMARY:Joga Bonito – spectacle hip-hop et freestyle
-LOCATION:Théâtre de Privas\, place André-Malraux\, 07000 Privas
-DESCRIPTION:Spectacle jeudi 26 novembre à 20h. Tarifs annoncés environ 13
- –20 € selon catégorie \; vérifier la billetterie.
-URL:https://www.theatredeprivas.com/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:illuminations@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261127
-DTEND:20270111
-SUMMARY:Fééries d’Hiver – Illuminations de Noël
-LOCATION:Centre-ville\, 26000 Valence
-DESCRIPTION:Du 27 novembre au 10 janvier. Accès libre \; allumage à la to
- mbée de la nuit.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-illuminations/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:village-noel-livron-20261127@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261130
-SUMMARY:Village de Noël de Livron-sur-Drôme
-LOCATION:Place de l’Hôtel de Ville\, 26250 Livron-sur-Drôme\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Village de Noël annoncé du 27 au 29 novembre 2026. Horaires n
- on précisés dans l’agenda consulté.
-URL:https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagen
- da/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:vannerie-grozon@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261127T080000
-DTEND:20261128T180000
-SUMMARY:Stage de vannerie
-LOCATION:Salle des associations\, ancienne école de Grozon\, 07270 Saint-B
- arthélemy-Grozon
-DESCRIPTION:Stage les 27 et 28 novembre\, 8h–18h. Tarif publié : 75 € 
- par journée. Inscription auprès de l’organisateur.
-URL:https://www.saintbarthelemygrozon.fr/agenda/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261127-marche-noel-art-des-choix-annonay@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261127T153000
-DTEND;TZID=Europe/Paris:20261127T200000
-SUMMARY:Marché de Noël de l’Art des Choix
-LOCATION:8 quai de Merle\, 07100 Annonay\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Vendredi 27 novembre\, 15h30–20h. Marché de Noël de créate
- urs et artisans\, petite restauration annoncée. Accès gratuit annoncé. 
- Source : agenda local relayant Ardèche Guide \; confirmer les horaires au
- près de l’organisateur.
-URL:https://brocantes-et-marches.fr/villes/annonay/marche-de-noel-de-lart-d
- es-choix-a-annonay
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:village-noel@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261127T180000
-DTEND:20261228T000000
-SUMMARY:Fééries d’Hiver – Village de Noël
-LOCATION:Boulevards Bancel et Maurice-Clerc\, 26000 Valence
-DESCRIPTION:Village de Noël du 27 novembre au 27 décembre. Marché et ani
- mations en centre-ville \; horaires selon les journées.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-village-de-noel/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:soft-rock@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Fééries d’Hiver – Concerts Soft Rock
 DTSTART:20261127T183000
 DTEND:20261220T203000
-SUMMARY:Fééries d’Hiver – Concerts Soft Rock
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Sessions annoncées les 27 novembre et 19 décembre\, 18h30–2
- 0h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-concert-soft-rock
- /
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:soft-rock@evenements-alboussiere
 CATEGORIES:Culture et loisir
+DESCRIPTION:Sessions annoncées les 27 novembre et 19 décembre\, 18h30–
+ 20h30. Accès libre.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Village de Noël\, centre-ville\, 26000 Valence
 STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-concert-soft-roc
+ k/
 END:VEVENT
 BEGIN:VEVENT
-UID:expo-traditions-herbasse@evenements-alboussiere
+SUMMARY:Fééries d’Hiver – Illuminations de Noël
+DTSTART:20261127
+DTEND:20270111
 DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:illuminations@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Du 27 novembre au 10 janvier. Accès libre \; allumage à la t
+ ombée de la nuit.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-illuminations/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Village de Noël
+DTSTART:20261127T180000
+DTEND:20261228T000000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:village-noel@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Village de Noël du 27 novembre au 27 décembre. Marché et an
+ imations en centre-ville \; horaires selon les journées.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Boulevards Bancel et Maurice-Clerc\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-village-de-noel/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition « Traditions des fêtes de fin d’année »
 DTSTART:20261128
 DTEND:20270201
-SUMMARY:Exposition « Traditions des fêtes de fin d’année »
-LOCATION:Patrimoine du Pays de l’Herbasse\, 27 rue Pasteur\, 26260 Saint-
- Donat-sur-l’Herbasse
-DESCRIPTION:Exposition sur les coutumes familiales de Noël et du Nouvel An
- . Du 28 novembre au 31 janvier\, week-ends 10h-12h. Gratuit. Environ 22 km
-  à vol d’oiseau.
-URL:https://www.drome-cestmanature.com/fiches/exposition-traditions-des-fet
- es-de-fin-dannee-patrimoine-herbasse/
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:expo-traditions-herbasse@evenements-alboussiere
 CATEGORIES:Culture et loisir
+DESCRIPTION:Exposition sur les coutumes familiales de Noël et du Nouvel A
+ n. Du 28 novembre au 31 janvier\, week-ends 10h-12h. Gratuit. Environ 22 k
+ m à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Patrimoine du Pays de l’Herbasse\, 27 rue Pasteur\, 26260 Saint
+ -Donat-sur-l’Herbasse
 STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/exposition-traditions-des-fe
+ tes-de-fin-dannee-patrimoine-herbasse/
 END:VEVENT
 BEGIN:VEVENT
-UID:ateliers-creatifs@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261128
-DTEND:20261224
 SUMMARY:Fééries d’Hiver – Ateliers créatifs
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Sessions annoncées les 28 novembre\, 5\, 13\, 19 et 23 décemb
- re\, principalement l’après-midi. Vérifier les horaires précis de cha
- que date.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-ateliers-creatifs
- /
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-saint-donat@evenements-alboussiere
-DTSTAMP:20261126T103000Z
 DTSTART:20261128
-DTEND:20261130
-SUMMARY:Marché de Noël de Saint-Donat-sur-l’Herbasse
-LOCATION:Avenues Danthony et Georges-Bert\, collégiale\, 26260 Saint-Donat
- -sur-l’Herbasse
-DESCRIPTION:Artisans\, créateurs\, producteurs\, calèche\, Père et Mère
-  Noël et spectacles. Sam. 9h30-19h\, dim. 10h-17h. Gratuit. Environ 22 km
-  à vol d’oiseau.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-saint-donat-su
- r-lherbasse-2/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-taulignan@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261128
-DTEND:20261130
-SUMMARY:Marché de Noël médiéval de Taulignan
-LOCATION:Centre historique\, 26770 Taulignan
-DESCRIPTION:Marché médiéval avec environ 120 artisans\, animations gratu
- ites\, spectacle de feu et feu d’artifice. Horaires annoncés autour de 
- 10h-21h. Environ 57 km à vol d’oiseau.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-medieval/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:trophee-rene-vicat-mours-bmx-20261128@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261128T080000
-DTEND:20261128T170000
-SUMMARY:BMX – 6e Trophée René Vicat\, Mours / Romans
-LOCATION:Piste de BMX de Mours\, place de l’Europe\, 26540 Mours-Saint-Eu
- sèbe\, France
-CATEGORIES:Sport
-DESCRIPTION:Compétition BMX organisée par la municipalité de Mours-Saint
- -Eusèbe et BMX Mours Romans. Inscriptions 20 pouces et cruiser : 13 €. 
- Accès spectateurs non précisé : confirmer auprès de l’organisateur. 
- Distance estimée : ≈40 km.
-URL:https://www.helloasso.com/associations/bc-portois/evenements/trophee-re
- ne-vicat-bmx-mours-romans-1
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-telethon-cheylard@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261128T080000
-SUMMARY:Randonnée au profit du Téléthon – Le Cheylard
-LOCATION:Le Cheylard\, départ communiqué par le club
-DESCRIPTION:Randonnée solidaire samedi 28 novembre à partir de 8h. Plusie
- urs parcours annoncés \; vérifier distances et tarifs auprès de l’org
- anisateur.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261128-marche-noel-issarles@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261128T090000
-DTEND;TZID=Europe/Paris:20261128T170000
-SUMMARY:Marché de Noël et vin nouveau d’Issarlès
-LOCATION:Salle polyvalente Vispron\, 07470 Issarlès\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Samedi 28 novembre\, 9h–17h. Exposants du plateau ardéchois\
- , artisanat et gastronomie. En soirée : fête du vin nouveau et concert d
- e Mathieu Pirro \; horaire du concert non publié. Accès libre. Source : 
- office de tourisme Montagne d’Ardèche.
-URL:https://www.ardeche.com/issarles/marche-de-noel-et-vin-nouveau-431406.h
- tml
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:foire-skis-valence-20261128@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261128T093000
-DTEND;TZID=Europe/Paris:20261128T163000
-SUMMARY:Foire aux skis du Schuss Valentinois
-LOCATION:Palais des Expositions\, 16 avenue Georges Clemenceau\, 26000 Vale
- nce\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Vente de matériel et vêtements techniques de ski neufs et d
- ’occasion\, avec exposants professionnels et particuliers. Samedi 28 nov
- embre\, 9h30–16h30. Entrée libre. Source : Valence Romans Tourisme / Sc
- huss Valentinois.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/foire-aux-s
- kis-8024980/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:bazart-clevos-20261128@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261128T100000
-DTEND;TZID=Europe/Paris:20261128T190000
-SUMMARY:2e édition : Baz’art imaginaire et récréatif – Les p’tits 
- Z’éclats
-LOCATION:Domaine des Clévos\, 390 route de Marmans\, 26800 Étoile-sur-Rh
- ône\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Journée d’activités pour enfants et parents : imaginer\, d
- écouvrir\, créer et s’émerveiller. Gratuit \; certains ateliers sur r
- éservation sur place\, spectacles à participation libre. L’horaire d
- ’ouverture officiel indique 10h–19h\, tandis que le descriptif mention
- ne 10h–18h : fermeture à confirmer. Source : Valence Romans Tourisme.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/2eme-editio
- n-baz-art-imaginaire-et-recreatif-les-p-tits-z-eclats-8035581/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:magie-noel-saint-michel-20261128@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261128T100000
-DTEND;TZID=Europe/Paris:20261128T170000
-SUMMARY:La magie de Noël pour tous les enfants
-LOCATION:Le Village\, place Val Fontaine\, 26750 Saint-Michel-sur-Savasse\,
-  France
-CATEGORIES:Famille et nature
-DESCRIPTION:Journée familiale et solidaire : un jouet offert à chaque enf
- ant\, mascottes\, musique\, lectures de Noël\, jeux en bois\, Père Noël
-  et Mère Noël\, petite restauration. Samedi 28 novembre\, 10h–17h. Gra
- tuit. Source : Valence Romans Tourisme.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/saint-miche
- l-sur-savasse-2977950/la-magie-de-noel-pour-tous-les-enfants-8029087/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-domaine-pradelle-20261128@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261128T100000
-DTEND:20261128T183000
-SUMMARY:Marché de Noël au Domaine Pradelle – Chanos-Curson
-LOCATION:Domaine Pradelle\, 5 rue du Riou\, 26600 Chanos-Curson\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Artisans et créateurs locaux\, dégustation de vins et huître
- s. Dégustation d’huîtres 10h–13h30 \; 12 huîtres 12 €. Marché 10
- h–18h30\, accès libre. Distance estimée : ≈25 km.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-au-domaine-pradel
- le-chanos-curson/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261128-marche-noel-viviers@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261128T103000
-DTEND;TZID=Europe/Paris:20261129T180000
-SUMMARY:Marché de Noël de Viviers
-LOCATION:Hostellerie Charles de Foucauld\, 1 place Riquet\, 07220 Viviers\,
-  France
-CATEGORIES:Vie locale
-DESCRIPTION:Samedi 28 novembre\, 10h30–20h \; dimanche 29 novembre\, 10h3
- 0–18h. Artisans locaux\, chants et contes\, maquillage\, jeux\, Père et
-  Mère Noël\, restauration et buvette. Accès libre. Source : Ardèche Gu
- ide / agenda institutionnel.
-URL:https://allezonsort.fr/evenement/marche-de-noel-viviers/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-loriol-20261128@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261128T110000
-DTEND;TZID=Europe/Paris:20261128T170000
-SUMMARY:Marché de Noël de Loriol-sur-Drôme
-LOCATION:Rue Louis d’Arbalestier\, 26270 Loriol-sur-Drôme\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché de Noël annoncé samedi 28 novembre 2026 de 11h à 17h
- .
-URL:https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagen
- da/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-loriol@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261128T110000
-DTEND:20261128T170000
-SUMMARY:Marché de Noël gourmand des Oliviers
-LOCATION:Les Oliviers Hôtel Spa\, rue Louis-d’Arbalestier\, 26270 Loriol
- -sur-Drôme
-DESCRIPTION:Marché gourmand et familial\, ateliers\, dégustations et anim
- ations. Accès gratuit. Environ 25 km à vol d’oiseau.
-URL:https://www.drome-cestmanature.com/sit/le-marche-de-noel/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-saint-laurent-royans@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261128T140000
-DTEND:20261128T210000
-SUMMARY:Marché de Noël de Saint-Laurent-en-Royans
-LOCATION:26190 Saint-Laurent-en-Royans
-DESCRIPTION:Artisans locaux\, animations\, arrivée du Père Noël vers 16h
- \, buvette et restauration. Entrée libre. Environ 48 km à vol d’oiseau
- .
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-14/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:clown-patto@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261128T143000
-DTEND:20261128T163000
-SUMMARY:Fééries d’Hiver – Spectacle du clown Patto
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Samedi 28 novembre\, 14h30–16h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-spectacle-clown-p
- atto/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261128-marche-noel-amis-hopital-bourg-saint-andeol@evenements-albouss
- iere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261128T143000
-DTEND;TZID=Europe/Paris:20261128T170000
-SUMMARY:Marché de Noël des Amis de l’Hôpital
-LOCATION:Cloître de l’hôpital intercommunal\, entrées quai Fabry et av
- enue Notre-Dame\, 07700 Bourg-Saint-Andéol\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Samedi 28 novembre\, 14h30–17h. Nombreux exposants\, crêpes\
- , gâteaux et boissons chaudes. Entrée libre. Source : Gorges de l’Ard
- èche – Pont d’Arc / Ardèche Guide.
-URL:https://www.berg-coiron-tourisme.com/gastronomie/marches-hebdomadaires/
- marche-de-noel-des-amis-de-lhopital-91-8029576/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261128-marche-noel-guilherand-granges@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261128T150000
-DTEND;TZID=Europe/Paris:20261129T180000
-SUMMARY:Marché de Noël de Guilherand-Granges
-LOCATION:Abords de la mairie\, place des 5 Continents\, 07500 Guilherand-Gr
- anges\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Samedi 28 novembre\, 15h–20h \; dimanche 29 novembre\, 10h–
- 18h. Stands\, artisanat\, produits du terroir et animations. Samedi : déa
- mbulation lumineuse à 17h15 puis feu d’artifice à 18h. Accès libre. S
- ource : mairie de Guilherand-Granges.
-URL:https://www.guilherand-granges.fr/je-souhaite/consulter-l-agenda
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261128-marche-noel-grospierres@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261128T160000
-DTEND;TZID=Europe/Paris:20261128T220000
-SUMMARY:Marché de Noël de Grospierres
-LOCATION:Parc du château de Bournet\, 110 route du Château de Bournet\, 0
- 7120 Grospierres\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Samedi 28 novembre\, 16h–22h. Environ 40 exposants annoncés\
- , artisans\, producteurs locaux et gourmandises. Accès libre. Source : of
- fice de tourisme Gorges de l’Ardèche / fiche événement vérifiée.
-URL:https://brocantes-et-marches.fr/villes/grospierres/marche-de-noel-de-gr
- ospierres
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:dj-releve@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261128T183000
-DTEND:20261128T203000
-SUMMARY:Fééries d’Hiver – Concert DJ La Relève
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Samedi 28 novembre\, 18h30–20h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-concert-dj-la-rel
- eve/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-saint-felicien@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261129
-DTEND:20261130
-SUMMARY:Marché de Noël
-LOCATION:Gymnase\, Saint-Félicien\, Ardèche
-DESCRIPTION:Dimanche 29 novembre 2026. Marché organisé par le comité des
-  fêtes. Horaires et tarifs non communiqués. Source : Ardèche Actu.
-URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-saint-f
- elicien-7971715/
-STATUS:CONFIRMED
-CATEGORIES:Autre
-END:VEVENT
-BEGIN:VEVENT
-UID:20261129-marche-noel-lentilleres@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261129T090000
-DTEND;TZID=Europe/Paris:20261129T180000
-SUMMARY:22e marché de Noël de Lentillères
-LOCATION:Place du village\, 07200 Lentillères\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Dimanche 29 novembre\, 9h–18h. Artisans\, créateurs\, produc
- teurs locaux\, Père Noël\, tombola\, buvette et petite restauration. Gra
- tuit. Source : Ardèche Guide / office de tourisme du Pays d’Aubenas-Val
- s.
-URL:https://www.ardeche-guide.com/fete-manifestation/22eme-edition-du-march
- e-de-noel-lentilleres-574876/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:bourse-jouets-vinsobres-20261129@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261129T090000
-DTEND;TZID=Europe/Paris:20261129T170000
-SUMMARY:Bourse aux jouets et vêtements de Vinsobres
-LOCATION:Salle polyvalente\, traverse Butavent\, 26110 Vinsobres\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Jouets\, vêtements enfants\, livres\, jeux et articles de pué
- riculture. Bénéfices reversés à la MAM Grandir à petits pas. Dimanche
-  29 novembre\, 9h–17h. Entrée gratuite \; table exposant 5 €. Buvette
-  et restauration. Source : Office de tourisme du Pays de Dieulefit-Bourdea
- ux.
-URL:https://www.dieulefit-tourisme.com/fete-manifestation/bourse-aux-jouets
- -et-vetements/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:bourse-jouets-peaugres-20261129@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261129T090000
-DTEND;TZID=Europe/Paris:20261129T160000
-SUMMARY:Bourse aux jouets\, vêtements et puériculture de Peaugres
-LOCATION:Salle de l’Entre 2\, route de la Boissonnette\, 07340 Peaugres\,
-  France
-CATEGORIES:Vie locale
-DESCRIPTION:Bourse organisée par l’Amicale laïque des Champs Fleuris : 
- jouets\, vêtements et puériculture\, animations enfants\, Père Noël le
-  matin\, buvette et restauration. Accueil public 9h–16h. Tarif visiteurs
-  non précisé \; exposants : 5 € la table\, 2 € le portant. Source : 
- HelloAsso / Amicale laïque de Peaugres.
-URL:https://www.helloasso.com/associations/amicale-laique-des-champs-fleuri
- s-de-peaugres/evenements/bourse-aux-jouets-amicale-laique-peaugres
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-saint-jean-muzols-20261129@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261129T100000
-SUMMARY:Marché de Noël artisanal – Saint-Jean-de-Muzols
-LOCATION:Espace Noël Passas\, place des Droits de l’Homme\, 07300 Saint-
- Jean-de-Muzols\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché artisanal\, exposants\, buvette\, vin chaud\, crêpes e
- t Père Noël. Ouverture à partir de 10h \; heure de fin non publiée. Ac
- cès libre. Distance estimée : ≈15 km.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-artisanal-sain
- t-jean-de-muzols/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261129-marche-noel-ozon@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261129T100000
-DTEND;TZID=Europe/Paris:20261129T180000
-SUMMARY:Marché de Noël d’Ozon
-LOCATION:Salle des fêtes René Rochegue\, 415 route des Sables\, 07370 Ozo
- n\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Dimanche 29 novembre\, 10h–18h. Stands de produits locaux et 
- artisanaux\, buvette\, buffet sucré et Père Noël. Accès libre. Source 
- : Ardèche Guide / fiche événement vérifiée.
-URL:https://brocantes-et-marches.fr/villes/ozon/marche-de-noel-dozon
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261129-marche-noel-lachamp-raphael@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261129T100000
-DTEND;TZID=Europe/Paris:20261129T180000
-SUMMARY:Marché de Noël de Lachamp-Raphaël
-LOCATION:Espace Raphaël\, 07530 Lachamp-Raphaël\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Dimanche 29 novembre\, 10h–18h. Exposants en extérieur\, art
- isans et créateurs en salle\, produits locaux \; randonnée canine avec u
- n musher annoncée toute la journée. Accès libre. Source : Ardèche Guid
- e.
-URL:https://brocantes-et-marches.fr/villes/lachamp-raphael/marche-de-noel-d
- e-lachamp-raphael
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261129-marche-noel-vagnas@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261129T100000
-DTEND;TZID=Europe/Paris:20261129T180000
-SUMMARY:Marché de Noël de Vagnas
-LOCATION:Centre du village\, 07150 Vagnas\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Dimanche 29 novembre\, 10h–18h. 80 exposants annoncés\, arti
- sanat local\, déambulations\, chorales\, maquillage\, jeux en bois\, peti
- t manège et tombola. Accès libre. Source : Ardèche Guide.
-URL:https://brocantes-et-marches.fr/villes/vagnas/marche-de-noel-de-vagnas
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:20261129-marche-noel-le-beage@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261129T100000
-DTEND;TZID=Europe/Paris:20261129T180000
-SUMMARY:Marché de Noël du Béage
-LOCATION:Salle du Montfol\, 07630 Le Béage\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Dimanche 29 novembre\, 10h–18h. Artisans\, producteurs locaux
- \, cosmétiques\, décoration\, buvette\, crêpes et gâteaux. À partir d
- e 13h30 : maquillage\, sculpture de ballons et Père Noël. Accès libre. 
- Source : office de tourisme / fiche événement vérifiée.
-URL:https://brocantes-et-marches.fr/villes/le-beage/marche-de-noel-du-beage
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:oshala@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261129T143000
-DTEND:20261129T163000
-SUMMARY:Fééries d’Hiver – Concert Oshalâ
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Dimanche 29 novembre\, 14h30–16h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-concert-oshala/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:ferme-pedago@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261202T140000
-DTEND:20261202T173000
-SUMMARY:Fééries d’Hiver – Ferme pédagogique
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Mercredi 2 décembre\, 14h–17h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-la-ferme-pedagogi
- que/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:enfant-siecle@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261202T203000
-SUMMARY:Enfant du siècle – spectacle
-LOCATION:Centre culturel Les Quinconces\, 3 avenue Claude Expilly\, 07600Va
- ls-les-Bains
-DESCRIPTION:Spectacle mercredi 2 décembre à 20h30. Tarif et disponibilit
- é à vérifier auprès de la billetterie.
-URL:https://lesquinconces.com/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-egyas@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261203T093000
-SUMMARY:Randonneurs des Boutières – Vallée des Eygas
-LOCATION:Vallée des Eygas\, Ardèche
-DESCRIPTION:Sortie pédestre jeudi 3 décembre à 9h30. Départ\, distance 
- et dénivelé à confirmer.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marches-jeudi-limony-20261203@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261203T133000
-DTEND:20261203T163000
-SUMMARY:Les Marches du Jeudi – Limony et Charnas
-LOCATION:Parking du Moulin du Roy\, 07100 Saint-Marcel-lès-Annonay\, Franc
- e
-CATEGORIES:Sport
-DESCRIPTION:Randonnée pédestre annoncée dans l’agenda sportif local \;
-  détails du parcours à confirmer. Distance estimée : ≈30 km.
-URL:https://www.ardechegrandair.com/agenda/sport-rando-loisirs/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-saint-agreve@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261203T133000
-SUMMARY:Rando Saint-Agrèvoise – circuit de Saint-Agrève
-LOCATION:Saint-Agrève\, Ardèche
-DESCRIPTION:Randonnée jeudi 3 décembre à 13h30\, environ 10 km / 350 mD+
- . Participation occasionnelle annoncée à 2 €.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-st-cierge@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261203T133000
-SUMMARY:Rando Saint-Agrèvoise – Saint-Cierge-sous-le-Cheylard
-LOCATION:Saint-Cierge-sous-le-Cheylard\, Ardèche
-DESCRIPTION:Randonnée jeudi 3 décembre à 13h30\, environ 10 km / 500 mD+
- . Participation occasionnelle annoncée à 2 €.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:museal-pere-noel@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204
-DTEND:20261207
-SUMMARY:Le Père Noël est à MuséAl
-LOCATION:MuséAl\, 99 route de Viviers\, 07400 Alba-la-Romaine
-DESCRIPTION:Rencontre avec le Père Noël et la Mère Noël\, photo souveni
- r et entrée gratuite au musée du 4 au 6 décembre\, 10h-12h30 et 13h30-1
- 6h30. Visite guidée gratuite le 6 décembre à 15h. Environ 45 km à vol 
- d’oiseau.
-URL:https://www.sud-ardeche-tourisme.com/se-divertir/animations-et-festivit
- es/8054322_le-pere-noel-est-a-museal/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-vins-cornas@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204
-DTEND:20261207
-SUMMARY:Marché aux vins de Cornas
-LOCATION:Cornas\, Ardèche
-DESCRIPTION:Événement annoncé du 4 au 6 décembre 2026. Horaires\, tarif
- s et programme détaillé à vérifier auprès de l’organisateur. Source
-  : Ardèche Guide.
-URL:https://www.ardeche-guide.com/agenda/agenda-top-evenement/
-STATUS:CONFIRMED
-CATEGORIES:Autre
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-pierrelatte-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-SUMMARY:Noël à Pierrelatte
-LOCATION:Divers lieux du centre-ville\, 26700 Pierrelatte\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Trois jours de festivités de Noël en centre-ville\, du vendre
- di 4 au dimanche 6 décembre. Accès libre. Distance estimée : ≈70 km.
-URL:https://www.drome-cestmanature.com/fiches/noel-a-pierrelatte/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-saint-peray@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204
-DTEND:20261207
-SUMMARY:Saint-Péray\, un week-end scintillant
-LOCATION:CEP du Prieuré\, place Louis-Alexandre-Faure\, 07130 Saint-Péray
-DESCRIPTION:Marché de Noël et animations : ven. 17h-21h\, sam. 10h30-18h3
- 0\, dim. 10h-17h30 \; spectacle et feu d’artifice. Accès libre. Environ
-  8 km à vol d’oiseau.
-URL:https://www.ardeche-guide.com/fete-manifestation/saint-peray-un-week-en
- d-scintillant-399459/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:bourse-vaisselle-valence-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261204T080000
-DTEND;TZID=Europe/Paris:20261205T180000
-SUMMARY:Bourse à la vaisselle et au linge de maison
-LOCATION:MJC Châteauvert\, 3 place des Buissonnets\, 26000 Valence\, Franc
- e
-CATEGORIES:Vie locale
-DESCRIPTION:Dépôt vendredi 4 décembre de 8h à 15h \; vente vendredi de 
- 16h à 19h et samedi 5 de 9h à 12h30 \; retrait des invendus samedi de 17
- h à 18h. Accès gratuit. Source : Valence Romans Tourisme / MJC Châteauv
- ert.
-URL:https://www.valence-romans-tourisme.com/en/catalog/detail/valence-29710
- 53/bourse-a-la-vaisselle-et-au-linge-de-maison-8053912/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:visite-musee-yvon-pierrelatte-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204T100000
-DTEND:20261206T183000
-SUMMARY:Visite du musée Yvon Guéret
-LOCATION:Musée Yvon Guéret\, 26700 Pierrelatte\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Visite proposée du 4 au 6 décembre\, 10h–18h30. Tarif et mo
- dalités à vérifier auprès du musée. Distance estimée : ≈70 km.
-URL:https://www.drome-cestmanature.com/tous-les-evenements-de-noel-dans-la-
- drome/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:visite-village-provencal-pierrelatte-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204T100000
-DTEND:20261206T183000
-SUMMARY:Visite du village provençal Aimé et Simone Brun
-LOCATION:Village provençal Aimé et Simone Brun\, 26700 Pierrelatte\, Fran
- ce
-CATEGORIES:Culture et loisir
-DESCRIPTION:Visite proposée du 4 au 6 décembre\, 10h–18h30. Tarif et mo
- dalités à vérifier auprès de l’organisateur. Distance estimée : ≈
- 70 km.
-URL:https://www.drome-cestmanature.com/tous-les-evenements-de-noel-dans-la-
- drome/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-beaumont-monteux-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204T163000
-DTEND:20261204T230000
-SUMMARY:Marché de Noël – Beaumont-Monteux
-LOCATION:Place de la Mairie\, 26600 Beaumont-Monteux\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché en musique avec chants de Noël interprétés par les e
- nfants des écoles. Accès libre. Distance estimée : ≈20 km.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-beaumont-monteux/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:creche-vivante-pierrelatte-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204T173000
-DTEND:20261206T180000
-SUMMARY:Crèche vivante à l’église Saint-Jean-Baptiste
-LOCATION:Église Saint-Jean-Baptiste\, place de l’Église\, 26700 Pierrel
- atte\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Vendredi 4 et samedi 5 décembre 17h30–19h30 \; dimanche 6 d
- écembre 15h–18h. Gratuit. Distance estimée : ≈70 km.
-URL:https://www.drome-cestmanature.com/fiches/creche-vivante-a-leglise/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:facteurs-noel-pierrelatte-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204T173000
-DTEND:20261204T193000
-SUMMARY:Les facteurs de Noël
-LOCATION:Centre-ville\, 26700 Pierrelatte\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Balade circassienne et musicale\, deux déambulations à 17h30 
- et 19h. Gratuit. Distance estimée : ≈70 km.
-URL:https://www.drome-cestmanature.com/fiches/les-facteurs-de-noel/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-saint-barthelemy-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204T180000
-DTEND:20261204T210000
-SUMMARY:Marché de Noël de Saint-Barthélemy-le-Plain
-LOCATION:Centre du village\, 07300 Saint-Barthélemy-le-Plain\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché de Noël\, chants des enfants à 19h30 et feu d’artif
- ice à 20h. Accès libre. Distance estimée : ≈20 km.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-saint-barthelemy-
- le-plain/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-nocturne-vinzieux-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204T180000
-DTEND:20261204T200000
-SUMMARY:Randonnée nocturne de Vinzieux
-LOCATION:Nouvelle mairie\, 07340 Vinzieux\, France
-CATEGORIES:Sport
-DESCRIPTION:Marche nocturne d’environ 9 km. Prévoir lampe et équipement
-  adapté \; participation minimale annoncée de 5 €. Distance estimée :
-  ≈38 km.
-URL:https://www.ardechegrandair.com/agenda/sport-rando-loisirs/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:pierrelatte-crepuscule-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204T180000
-DTEND:20261204T193000
-SUMMARY:Visite commentée – Pierrelatte au crépuscule
-LOCATION:Centre-ville\, 26700 Pierrelatte\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Visite guidée du centre-ville\, 18h–19h30. Réservation reco
- mmandée. Distance estimée : ≈70 km.
-URL:https://www.drome-cestmanature.com/tous-les-evenements-de-noel-dans-la-
- drome/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:laurane@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204T183000
-DTEND:20261204T203000
-SUMMARY:Fééries d’Hiver – Concert Laurane Jolly
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Vendredi 4 décembre\, 18h30–20h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-concert-laurane-j
- olly/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:yongoyely-annonay-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261204T203000
-DTEND:20261204T223000
-SUMMARY:Cirque – Yongoyély
-LOCATION:Théâtre des Cordeliers\, place des Cordeliers\, 07100 Annonay\, 
- France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Spectacle du cirque guinéen Circus Baobab\, à partir de 7 ans
- . Distance estimée : ≈34 km.
-URL:https://www.ardechegrandair.com/agenda/7978738_cirque-yongoyely/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:magie-creches-colombier-jeune@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205
-DTEND:20270111
-SUMMARY:La magie des crèches au Mas Girodier – Colombier-le-Jeune
-LOCATION:Le Mas Girodier\, 910 route de Lamastre\, 07270 Colombier-le-Jeune
-DESCRIPTION:Grande crèche et parcours de crèches dans le village jusqu’
- à l’église. Dates : 5-6\, 12-13\, 19-20 décembre \; 21-24 décembre 1
- 4h-17h \; 26 décembre-3 janvier 14h-17h \; 9-10 janvier 14h-17h. Accès l
- ibre. Environ 7 km à vol d’oiseau.
-URL:https://www.ardeche-guide.com/fete-manifestation/la-magie-des-creches-a
- u-mas-girodier-colombier-le-jeune-8047543/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:maison-pere-noel-boulieu@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205
-DTEND:20261223
-SUMMARY:Maison du Père Noël de Boulieu-lès-Annonay
-LOCATION:Rue du Gris\, 07100 Boulieu-lès-Annonay
-DESCRIPTION:Rencontre gratuite avec le Père Noël : 5-6 déc. 15h-18h \; 9
-  déc. 15h-18h \; 12 déc. 14h-20h30 avec feu d’artifice à 19h30 \; 13 
- déc. 10h-12h et 15h-18h \; 16 déc. 15h-18h \; 19-22 déc. 15h-18h. Envir
- on 34 km à vol d’oiseau.
-URL:https://www.ardeche-guide.com/fete-manifestation/maison-du-pere-noel-80
- 45880/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-rousset-vignes@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205
-DTEND:20261207
-SUMMARY:Marché de Noël de Rousset-les-Vignes
-LOCATION:Centre du village\, 26770 Rousset-les-Vignes
-DESCRIPTION:Sam. 14h-20h30 et dim. 10h-18h30 \; artisans\, créateurs\, pro
- ducteurs et Père Noël à 16h les deux jours. Environ 63 km à vol d’oi
- seau.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-de-rousset-les
- -vignes/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-maoche@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T080000
-SUMMARY:Téléthon – randonnée maoche à Usclades-et-Rieutord
-LOCATION:Usclades-et-Rieutord\, 07510
-DESCRIPTION:Randonnée solidaire samedi 5 décembre\, départ le matin. Par
- cours annoncé autour de 14\,15 km / 411 m D+ \; repas et tarif à vérifi
- er.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:vide-grenier-noel-bourg-les-valence-20261205@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261205T080000
-DTEND;TZID=Europe/Paris:20261205T140000
-SUMMARY:Vide-grenier de Noël
-LOCATION:Salle polyvalente\, 11 passage René Cotty\, 26500 Bourg-lès-Vale
- nce\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Vide-grenier organisé par l’APE Jacques Reynaud\, buvette et
-  restauration sur place. Samedi 5 décembre\, 8h–14h. Accès libre. Sour
- ce : Valence Romans Tourisme / La Drôme Tourisme.
-URL:https://www.drome-cestmanature.com/fiches/vide-grenier-de-noel/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:grande-braderie-jouets-montelimar-20261205@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261205T083000
-DTEND;TZID=Europe/Paris:20261205T160000
-SUMMARY:Grande Braderie de Jouets – Croix-Rouge
-LOCATION:41 chemin de la Nitrière\, 26200 Montélimar\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Braderie de jouets organisée par la Croix-Rouge. Samedi 5 déc
- embre\, 8h30–16h. Entrée gratuite \; environ 10 exposants annoncés. So
- urce : vide-greniers.org.
-URL:https://vide-greniers.org/evenement/1044871
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:vtt-frontonas@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T083000
-DTEND:20261205T133000
-SUMMARY:Rando VTT du Téléthon de Frontonas
-LOCATION:Halle des sports\, 38290 Frontonas
-DESCRIPTION:Randonnée VTT solidaire au profit de l’AFM-Téléthon. Trois
-  parcours : 12 km (D+130 m)\, 25 km (D+430 m) et 39 km (D+680 m). Départs
-  libres entre 8h30 et 10h\, clôture à 13h30. VTTAE autorisés. Inscripti
- on : 8 € dès 16 ans\, 6 € moins de 16 ans. Distance estimée depuis A
- lboussière : ≈80 km.
-URL:https://www.helloasso.com/associations/afm-telethon-frontonas/evenement
- s/rando-vtt-du-telethon
-CATEGORIES:VTT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:telethon-bastide-moto@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T090000
-SUMMARY:Téléthon – randonnées quad et moto
-LOCATION:Salle polyvalente\, 48250 La Bastide-Puylaurent
-DESCRIPTION:Samedi 5 décembre\, départs annoncés à 9h et 14h. Randonné
- es quad et moto \; tarif annoncé : 10 € par personne. Réservation du r
- epas avant le 1er décembre.
-URL:https://www.jds.fr/manifestations/telethon-1838483_A
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-mirmande@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T100000
-DTEND:20261205T210000
-SUMMARY:Marché de Noël de Mirmande
-LOCATION:Place du Champ-de-Mars\, 26270 Mirmande
-DESCRIPTION:Marché 10h-18h\, montée aux flambeaux à partir de 18h et feu
-  d’artifice à 20h30. Gratuit. Environ 30 km à vol d’oiseau.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-de-mirmande/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:a-vos-jouets-pierrelatte-20261205@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T113000
-DTEND:20261205T180000
-SUMMARY:Spectacle déambulatoire – À vos jouets
-LOCATION:Centre-ville\, 26700 Pierrelatte\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Les casse-noisettes de la compagnie RATAFIA Théâtre déambule
- nt à 11h30\, 15h et 18h. Gratuit. Distance estimée : ≈70 km.
-URL:https://www.drome-cestmanature.com/fiches/a-vos-jouets/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-telethon-st-agreve@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T133000
-SUMMARY:Téléthon – randonnée pédestre à Saint-Agrève
-LOCATION:Saint-Agrève\, lieu communiqué par l’organisateur
-DESCRIPTION:Randonnée solidaire samedi 5 décembre à 13h30. Parcours etta
- rif à confirmer.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:telethon-bastide-marche@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T133000
-SUMMARY:Téléthon – randonnées pédestres 5 et 10 km
-LOCATION:Salle polyvalente\, 48250 La Bastide-Puylaurent
-DESCRIPTION:Samedi 5 décembre : marche 10 km à 13h30 et 5 km à 14h30. Ta
- rif annoncé : 5 € par personne. Repas du terroir en option\, 20 € sur
-  réservation.
-URL:https://www.jds.fr/manifestations/telethon-1838483_A
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:telethon-labatie@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T133000
-DTEND:20261205T170000
-SUMMARY:Téléthon de la Ritournelle – randonnée
-LOCATION:Salle municipale Jean Norton Cru\, Labatie-d’Andaure\, Ardèche
-DESCRIPTION:Randonnée annoncée le 5 décembre à partir de 13 h 30. Déta
- ils du parcours et participation à confirmer auprès de l’organisateur.
-  Source : agenda local référencé dans le dépôt.
-URL:https://www.ardeche-guide.com/Agenda/
-STATUS:CONFIRMED
-CATEGORIES:Sport
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-vernoux@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T140000
-DTEND:20261205T200000
-SUMMARY:Marché de Noël artisanal de Vernoux-en-Vivarais
-LOCATION:Place Pasteur\, 07240 Vernoux-en-Vivarais
-DESCRIPTION:65 exposants\, photo avec la Mère Noël\, cinéma à 14h30\, g
- oûter offert aux enfants à 16h et spectacle de feu à 18h. Accès libre 
- \; cinéma payant. Environ 9 km à vol d’oiseau.
-URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-artisan
- al-7822282/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-sainte-eulalie@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T140000
-SUMMARY:Téléthon – randonnée pédestre à Sainte-Eulalie
-LOCATION:Sainte-Eulalie\, 07510
-DESCRIPTION:Randonnée solidaire samedi 5 décembre à 14h\, environ 15\,3 
- km / 429 m D+. Participation annoncée autour de 8 € hors repas.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:telethon-bastide-vtt@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T140000
-SUMMARY:Téléthon – randonnée VTT électrique
-LOCATION:Salle polyvalente\, 48250 La Bastide-Puylaurent
-DESCRIPTION:Samedi 5 décembre à 14h. Randonnée VTT électrique \; tarif 
- annoncé : 10 € par personne. Environ 75 km à vol d’oiseau d’Albous
- sière.
-URL:https://www.jds.fr/manifestations/telethon-1838483_A
-CATEGORIES:VTT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-felines@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T143000
-DTEND:20261205T183000
-SUMMARY:Marché de Noël de Félines
-LOCATION:Salle des fêtes\, 92 rue du Sordeau\, ZA La Boissonnette\, 07340 
- Félines
-DESCRIPTION:Une trentaine d’exposants. Accès libre. Environ 34 km à vol
-  d’oiseau.
-URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-8046776
- /
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-etables-20261205@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T150000
-DTEND:20261205T220000
-SUMMARY:Marché de Noël – Étables
-LOCATION:Salle Sully\, salle des fêtes\, 07300 Étables\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Artisans de bouche et de décoration\, buvette\, Père Noël et
-  feu d’artifice en soirée. Gratuit. Distance estimée : ≈20 km.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-etables/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:aurore-rennes-pierrelatte-20261205@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T153000
-DTEND:20261205T193000
-SUMMARY:Aurore des rennes
-LOCATION:Centre-ville\, 26700 Pierrelatte\, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Déambulation lumineuse de trois rennes géants\, séances à 1
- 5h30\, 17h30 et 19h30. Gratuit. Distance estimée : ≈70 km.
-URL:https://www.drome-cestmanature.com/sit/aurore-des-rennes/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-montchenu-20261205@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T173000
-DTEND:20261205T220000
-SUMMARY:Marché de Noël de Montchenu
-LOCATION:Devant l’école communale\, rue Louis Aragon\, 26350 Montchenu\,
-  France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché\, concert à 18h et feu d’artifice pour clôturer la 
- soirée. Entrée libre. Distance estimée : ≈38 km.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-montchenu/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:parade-noel@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T183000
-SUMMARY:Fééries d’Hiver – Grande parade de Noël et feux d’artifice
-LOCATION:Centre-ville et Champ de Mars\, 26000 Valence
-DESCRIPTION:Samedi 5 décembre à partir de 18h30 \; feu d’artifice annon
- cé dans la soirée. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-la-grande-parade-
- de-noel-et-feux-dartifices/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-laviolle@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261206
-DTEND:20261207
-SUMMARY:Marché de Noël de Laviolle
-LOCATION:Le village\, 07530 Laviolle
-DESCRIPTION:Marché d’artisans et créateurs locaux. Entrée libre \; hor
- aires non publiés. Environ 43 km à vol d’oiseau. Horaire à confirmer 
- auprès de l’organisateur.
-URL:https://villagedenoel.fr/evenement/marche-de-noel-laviolle
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-chantemerle-20261206@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261206T090000
-DTEND:20261206T170000
-SUMMARY:Marché de Noël de Chantemerle-les-Blés
-LOCATION:Complexe sportif Michel Martin\, 26600 Chantemerle-les-Blés\, Fra
- nce
-CATEGORIES:Vie locale
-DESCRIPTION:Environ 50 exposants\, buvette\, restauration et animations. En
- trée libre. Distance estimée : ≈32 km.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-chantemerle-les-b
- les/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-balcons@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261206T093000
-SUMMARY:Randonneurs des Boutières – Les Balcons de l’Eyrieux
-LOCATION:Vallée de l’Eyrieux\, Ardèche
-DESCRIPTION:Sortie pédestre dimanche 6 décembre à 9h30. Distance et dén
- ivelé à confirmer.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:atelier-pere-noel-pierrelatte-20261206@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261206T100000
-DTEND:20261206T160000
-SUMMARY:L’atelier du Père Noël
-LOCATION:Chapelle des Pénitents\, rue des Pénitents\, 26700 Pierrelatte\,
-  France
-CATEGORIES:Famille et nature
-DESCRIPTION:Spectacle familial\, séances à 10h et 16h. Réservation néce
- ssaire\, nombre de places limité. Distance estimée : ≈70 km.
-URL:https://www.drome-cestmanature.com/fiches/latelier-du-pere-noel/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-serves-20261206@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261206T100000
-DTEND:20261206T180000
-SUMMARY:Marché de Noël de Serves-sur-Rhône
-LOCATION:Salle La Route Bleue\, rue Impériale\, 26600 Serves-sur-Rhône\, 
- France
-CATEGORIES:Vie locale
-DESCRIPTION:Artisans\, petite restauration\, buvette et tombola. Heure de f
- in non publiée. Distance estimée : ≈22 km.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-serves-sur-rho
- ne/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rosa-lune-davezieux-20261206@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261206T110000
-DTEND:20261206T160000
-SUMMARY:Conte – Rosa Lune
-LOCATION:Espace Montgolfier\, 327 rue des Pâtureaux\, 07430 Davézieux\, F
- rance
-CATEGORIES:Famille et nature
-DESCRIPTION:Conte musical à partir de 4 ans \; deux représentations à 11
- h et 16h. Distance estimée : ≈35 km.
-URL:https://www.ardechegrandair.com/agenda/7978760_conte-rosa-lune/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:chants-noel@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261206T143000
-DTEND:20261206T153000
-SUMMARY:Fééries d’Hiver – Chants de Noël
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Dimanche 6 décembre\, 14h30–15h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-chants-de-noel/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:country-danse@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261206T163000
-DTEND:20261206T173000
-SUMMARY:Fééries d’Hiver – Country danse
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Dimanche 6 décembre\, 16h30–17h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-country-danse/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:debroussaillage@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261208T090000
-SUMMARY:Chantier de débroussaillage des sentiers
-LOCATION:Sentiers des Boutières\, départ communiqué par le club
-DESCRIPTION:Chantier bénévole mardi 8 décembre à 9h pour l’entretien 
- des sentiers. Équipement adapté requis.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-chanos-curson-20261208@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261208T160000
-DTEND:20261208T213000
-SUMMARY:Marché de Noël – Chanos-Curson
-LOCATION:Salle des fêtes\, rue de la Tuilerie\, 26600 Chanos-Curson\, Fran
- ce
-CATEGORIES:Vie locale
-DESCRIPTION:Marché de Noël de la commune. Accès libre. Distance estimée
-  : ≈25 km.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-chanos-curson/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:ateliers-jeux@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261209
-DTEND:20261221
-SUMMARY:Fééries d’Hiver – Ateliers de jeux
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Sessions annoncées les 9\, 12 et 20 décembre. Horaires variab
- les selon la date\, généralement l’après-midi \; accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-ateliers-de-jeux/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-villebrion@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261210T093000
-SUMMARY:Randonneurs des Boutières – Autour de Villebrion
-LOCATION:Villebrion\, Ardèche
-DESCRIPTION:Sortie pédestre jeudi 10 décembre à 9h30. Distance et déniv
- elé à confirmer.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marches-jeudi-atticieux-20261210@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261210T133000
-DTEND:20261210T163000
-SUMMARY:Les Marches du Jeudi – Saint-Jacques-d’Atticieux
-LOCATION:Parking du Moulin du Roy\, 07100 Saint-Marcel-lès-Annonay\, Franc
- e
-CATEGORIES:Sport
-DESCRIPTION:Randonnée pédestre annoncée dans l’agenda sportif local \;
-  détails du parcours à confirmer. Distance estimée : ≈30 km.
-URL:https://www.ardechegrandair.com/agenda/sport-rando-loisirs/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-montgros@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261210T133000
-SUMMARY:Rando Saint-Agrèvoise – Bois de Montgros
-LOCATION:Bois de Montgros\, Ardèche
-DESCRIPTION:Randonnée jeudi 10 décembre à 13h30\, environ 10 km / 200 m 
- D+. Participation occasionnelle annoncée à 2 €.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-pailhares@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261210T133000
-SUMMARY:Rando Saint-Agrèvoise – Pailharès
-LOCATION:Pailharès\, Ardèche
-DESCRIPTION:Randonnée jeudi 10 décembre à 13h30\, environ 10 km / 407 m 
- D+. Participation occasionnelle annoncée à 2 €.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /2/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noel-animaux@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261211
-DTEND:20261214
-SUMMARY:Fééries d’Hiver – Noël des animaux avec le refuge Saint-Roch
-LOCATION:Refuge Saint-Roch\, Valence
-DESCRIPTION:Animation annoncée du 11 au 13 décembre. Horaires et modalit
- és à vérifier auprès du refuge.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-noel-des-animaux-
- avec-le-refuge-saint-roch/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-plats-20261211@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Marché de Noël – Plats
-LOCATION:Village\, 07300 Plats\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché de Noël annoncé le vendredi 11 décembre \; horaires 
- non publiés. Distance estimée : ≈15 km.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-plats/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:dj-sub@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261211T183000
-DTEND:20261211T203000
-SUMMARY:Fééries d’Hiver – Concert DJ Sub
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Vendredi 11 décembre\, 18h30–20h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-concert-dj-sub/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-etoile@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212
-DTEND:20261214
-SUMMARY:Marché de Noël d’Étoile-sur-Rhône
-LOCATION:Domaine des Clévos\, 390 route de Marmans\, 26800 Étoile-sur-Rh
- ône
-DESCRIPTION:Plus de 50 exposants\, Père Noël\, buvette et restauration. S
- am. 10h-21h\, dim. 10h-18h. Entrée libre. Environ 15 km à vol d’oiseau
- .
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-38/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-soyons@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212
-DTEND:20261214
-SUMMARY:Marché de Noël de Soyons
-LOCATION:Place de la mairie\, 75 rue Vincent-d’Indy\, 07130 Soyons
-DESCRIPTION:Une cinquantaine d’exposants et animations familiales. Sam. 1
- 4h-22h\, dim. 10h-18h. Accès libre. Environ 18 km à vol d’oiseau.
-URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-4872521
- /
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noel-aubenas-2026@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212
-DTEND:20261228
-SUMMARY:Noël à Aubenas 2026 – animations en centre-ville
-LOCATION:Centre-ville\, 07200 Aubenas
-DESCRIPTION:Programme municipal de Noël du 12 au 27 décembre\, animations
-  et surprises pour petits et grands \; horaires variables selon les animat
- ions. Environ 42 km à vol d’oiseau.
-URL:https://www.ville-aubenas.fr/actualites-et-sorties/agenda/noel-aubenas-
- 2026
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-la-source@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212T100000
-DTEND:20261212T190000
-SUMMARY:Marché de Noël – La Source
-LOCATION:Bar artistique La Source\, 1010 route de Bel-Air\, 07570 Désaigne
- s
-DESCRIPTION:Marché de Noël de bijoux\, prêt-à-porter et artisanat. Entr
- ée libre. Environ 18 km à vol d’oiseau.
-URL:https://www.pays-lamastre-tourisme.com/fr/catalogue/activite/marche-de-
- noel-la-source-8051407/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-etoile-20261212@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212T100000
-DTEND:20261213T180000
-SUMMARY:Marché de Noël d’Étoile-sur-Rhône
-LOCATION:Domaine des Clévos, 390 route de Marmans, 26800 Étoile-sur-Rhôn
- e, France
-CATEGORIES:Vie locale
-DESCRIPTION:Plus de 50 exposants\, venue du Père Noël\, buvette et restau
- ration. Samedi 12 décembre 10h–21h\, dimanche 13 décembre 10h–18h. E
- ntrée libre. Distance estimée : ≈25 km à vol d’oiseau depuis Albous
- sière.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-38/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-bourdeaux-20261212@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212T100000
-DTEND:20261212T180000
-SUMMARY:Marché de Noël de Bourdeaux
-LOCATION:Place de l’Église\, 26460 Bourdeaux\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché animé par les associations et commerçants du village\
- , animations familiales et gourmandises. Distance estimée : ≈55 km.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-30/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-saint-michel-savasse@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212T100000
-DTEND:20261212T210000
-SUMMARY:Marché de Noël de Saint-Michel-sur-Savasse
-LOCATION:Espace du Bagnol\, route du Bagnol\, 26750 Saint-Michel-sur-Savass
- e
-DESCRIPTION:Plus de 50 exposants\, Père Noël\, buvette et restauration \;
-  feu d’artifice à 20h. Entrée libre. Environ 30 km à vol d’oiseau.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-graines-buisson-plats-20261212@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212T140000
-DTEND:20261213T190000
-SUMMARY:Marché de Noël à la ferme – Graines de Buisson
-LOCATION:Graines de Buisson\, 25 chemin de Simondon\, 07300 Plats\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Producteurs et artisans locaux. Samedi 12 et dimanche 13 décem
- bre\, 14h–19h. Accès libre. Distance estimée : ≈15 km.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-a-la-ferme-graine
- s-de-buisson/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-tain-20261212@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212T163000
-DTEND:20261212T220000
-SUMMARY:Marché de Noël – Les Hivernales de Tain
-LOCATION:Place du Taurobole\, 26600 Tain-l’Hermitage\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Environ 50 exposants\, Père Noël\, restauration et animations
-  \; ouverture officielle à 16h30. Gratuit. Distance estimée : ≈18 km.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-les-hivernales
- -de-tain/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-marges-20261212@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212T170000
-DTEND:20261213T170000
-SUMMARY:Marché artisanal de Noël – Margès
-LOCATION:Centre du village\, 26260 Margès\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché artisanal\, animations\, dégustations\, artisans locau
- x et feu d’artifice. Samedi 12 décembre 17h–22h\, dimanche 13 décemb
- re 10h–17h. Accès libre. Distance estimée : ≈35 km.
-URL:https://www.drome-cestmanature.com/sit/marche-artisanal-de-noel-marges/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:aja-caez@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212T183000
-DTEND:20261212T203000
-SUMMARY:Fééries d’Hiver – Concert Aja Caez
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Samedi 12 décembre\, 18h30–20h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-concert-aja-caez/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:chant-lions@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261212T203000
-SUMMARY:Le Chant des Lions – spectacle
-LOCATION:Centre culturel Les Quinconces\, 3 avenue Claude Expilly\, 07600Va
- ls-les-Bains
-DESCRIPTION:Spectacle samedi 12 décembre à 20h30. Tarif et disponibilité
-  à vérifier auprès de la billetterie.
-URL:https://lesquinconces.com/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-lemps-20261213@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261213T100000
-DTEND:20261213T170000
-SUMMARY:Marché de Noël de Lemps
-LOCATION:Salle des fêtes\, route de la Tuillière\, 07610 Lemps\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Producteurs\, artisans\, animations enfants\, tombola et venue 
- du Père Noël. Gratuit. Distance estimée : ≈16 km.
-URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-lemps/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-tournon-20261213@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261213T100000
-DTEND:20261213T190000
-SUMMARY:Marché de Noël de Tournon-sur-Rhône
-LOCATION:Place Carnot, 07300 Tournon-sur-Rhône, France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché de Noël en centre-ville \; animations musicales et sta
- nds annoncés. Horaires de fin à confirmer. Distance estimée : ≈16 km.
-URL:https://www.drome-cestmanature.com/fiches/marches-de-noel-tournon-sur-r
- hone/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:guinguette@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261213T110000
-DTEND:20261213T140000
-SUMMARY:Fééries d’Hiver – Guinguette de Noël
-LOCATION:Centre-ville\, 26000 Valence
-DESCRIPTION:Dimanche 13 décembre\, 11h–14h. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-guinguette-de-noe
- l/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:dj-velo-tournon-20261213@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261213T140000
-DTEND:20261213T190000
-SUMMARY:Concert – DJ Vélo de Bryan Funky au marché de Noël
-LOCATION:Place de la Résistance\, 07300 Tournon-sur-Rhône\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Animation musicale du marché de Noël\, gratuite. Distance est
- imée : ≈16 km.
-URL:https://www.drome-cestmanature.com/fiches/dj-velo-de-bryan-funky-au-mar
- che-de-noel-tournon/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:echassieres@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261213T163000
-DTEND:20261213T183000
-SUMMARY:Fééries d’Hiver – Échassières lumineuses
-LOCATION:Centre-ville\, 26000 Valence
-DESCRIPTION:Dimanche 13 décembre\, 16h30–18h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-echassieres-lumin
- euses/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-larnage-20261215@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261215T160000
-DTEND:20261215T190000
-SUMMARY:Marché de Noël de Larnage
-LOCATION:Salle de la Fabrique\, 26600 Larnage\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Stands de producteurs\, artisans et caves locales. Distance est
- imée : ≈20 km.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-larnage/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:caleche@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261216
-DTEND:20261225
-SUMMARY:Fééries d’Hiver – Balades en calèche
-LOCATION:Centre-ville\, 26000 Valence
-DESCRIPTION:Balades annoncées les 16\, 19\, 20\, 22\, 23 et 24 décembre. 
- Tarif annoncé : 3 €. Horaires variables selon la journée.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-balades-en-calech
- e/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:pere-noel@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261216
-DTEND:20261223
-SUMMARY:Fééries d’Hiver – Rencontre avec le Père Noël
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-DESCRIPTION:Rencontres annoncées les 16\, 19\, 20 et 22 décembre\, l’ap
- rès-midi. Horaires précis à vérifier.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-a-la-rencontre-du
- -pere-noel/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:parents-dec@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261216T090000
-SUMMARY:Atelier parents-enfants
-LOCATION:Centre socioculturel\, Saint-Agrève
-DESCRIPTION:Atelier mercredi 16 décembre à 9h. Public familial \; tarifet
-  âge conseillé à confirmer.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /3/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:sculpture-glace@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261216T140000
-DTEND:20261216T163000
-SUMMARY:Fééries d’Hiver – Atelier sculpture sur glace
-LOCATION:Centre-ville\, 26000 Valence
-DESCRIPTION:Mercredi 16 décembre\, 14h–16h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-atelier-sculpture
- -sur-glace/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:buzz-eclair@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261216T143000
-DTEND:20261216T163000
-SUMMARY:Fééries d’Hiver – Rencontre avec Buzz l’Éclair
-LOCATION:Centre-ville\, 26000 Valence
-DESCRIPTION:Mercredi 16 décembre\, 14h30–16h30. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-buzz-leclair/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-cheylard@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261217T130000
-SUMMARY:Rando Saint-Agrèvoise – Le Cheylard
-LOCATION:Le Cheylard\, Ardèche
-DESCRIPTION:Randonnée jeudi 17 décembre à 13h. Départ et caractéristiq
- ues à confirmer.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /3/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marches-jeudi-saint-marcel-20261217@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261217T133000
-DTEND:20261217T163000
-SUMMARY:Les Marches du Jeudi – Saint-Marcel-lès-Annonay
-LOCATION:Parking du Moulin du Roy\, 07100 Saint-Marcel-lès-Annonay\, Franc
- e
-CATEGORIES:Sport
-DESCRIPTION:Randonnée pédestre annoncée dans l’agenda sportif local \;
-  détails du parcours à confirmer. Distance estimée : ≈30 km.
-URL:https://www.ardechegrandair.com/agenda/sport-rando-loisirs/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-ribes@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261217T133000
-SUMMARY:Rando Saint-Agrèvoise – Les Ribes
-LOCATION:Les Ribes\, Ardèche
-DESCRIPTION:Randonnée jeudi 17 décembre à 13h30. Départ et caractérist
- iques à confirmer.
-URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/page
- /3/
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-desaignes@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261218T170000
-DTEND:20261218T230000
-SUMMARY:Marché de Noël nocturne de Désaignes
-LOCATION:Espace culturel\, montée des Écoles\, 07570 Désaignes
-DESCRIPTION:Dernier marché nocturne de l’année : producteurs\, créateu
- rs et artisans locaux avec l’Amicale laïque. Gratuit. Environ 18 km à 
- vol d’oiseau \; heure de fin indicative.
-URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-desaign
- es-6267906/
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:deambulations@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261219
 DTEND:20261224
-SUMMARY:Fééries d’Hiver – Déambulations musicales
-LOCATION:Centre-ville\, 26000 Valence
-DESCRIPTION:Déambulations annoncées les 19\, 20 et 23 décembre\, l’apr
- ès-midi. Accès libre.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-deambulations-mus
- icales/
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:ateliers-creatifs@evenements-alboussiere
 CATEGORIES:Famille et nature
+DESCRIPTION:Sessions annoncées les 28 novembre\, 5\, 13\, 19 et 23 décem
+ bre\, principalement l’après-midi. Vérifier les horaires précis de ch
+ aque date.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Village de Noël\, centre-ville\, 26000 Valence
 STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-ateliers-creatif
+ s/
 END:VEVENT
 BEGIN:VEVENT
-UID:marche-noel-annonay@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261219
-DTEND:20261221
-SUMMARY:Marché de Noël d’Annonay
-LOCATION:Salle des fêtes\, 5 rue Joséphine-Baker\, 07100 Annonay
-DESCRIPTION:Marché en salle. Sam. 10h-19h\, dim. 10h-18h. Entrée gratuite
-  \; programme détaillé à confirmer. Environ 33 km à vol d’oiseau.
-URL:https://villagedenoel.fr/evenement/marche-de-noel-annonay
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-cornas@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261219
-DTEND:20261221
-SUMMARY:Marché de Noël de Cornas
-LOCATION:Salle des fêtes\, place de la Salle des Fêtes\, 07130 Cornas
-DESCRIPTION:Deuxième édition du marché de Noël\, créateurs\, artisanat
-  et produits locaux. Entrée libre \; horaires détaillés non publiés. E
- nviron 10 km à vol d’oiseau.
-URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-7379693
- /
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-saint-agreve@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261219T090000
-DTEND:20261219T180000
-SUMMARY:Marché de Noël de Saint-Agrève
-LOCATION:Centre-ville\, salle polyvalente et salle Fernand-Roux\, 07320 Sai
- nt-Agrève
-DESCRIPTION:Producteurs\, artisans et animations sur le thème d’Alice au
-  pays des merveilles \; parade lumineuse à 18h. Accès libre. Environ 36 
- km à vol d’oiseau.
-URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-6338587
- /
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-la-roche-20261219@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261219T110000
-DTEND:20261219T180000
-SUMMARY:Marché de Noël de La Roche-de-Glun
-LOCATION:Place de la Mairie\, 26600 La Roche-de-Glun\, France
-CATEGORIES:Vie locale
-DESCRIPTION:Marché de Noël et animations au cœur du village. Heure de fi
- n non précisée par la source. Distance estimée : ≈15 km.
-URL:https://www.drome-cestmanature.com/sit/marche-de-noel-la-roche-de-glun/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:noel-chat@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261220
-SUMMARY:Fééries d’Hiver – Noël des animaux avec l’École du Chat
-LOCATION:Valence
-DESCRIPTION:Animation annoncée dimanche 20 décembre. Horaires à vérifie
- r sur la fiche officielle.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-noel-des-animaux-
- avec-lecole-du-chat/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:marche-noel-tournon-20261220@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261220T100000
-DTEND:20261220T190000
-SUMMARY:Marché de Noël de Tournon-sur-Rhône
-LOCATION:Place Carnot, 07300 Tournon-sur-Rhône, France
-CATEGORIES:Vie locale
-DESCRIPTION:Deuxième date annoncée du marché de Noël\, animations music
- ales et stands en centre-ville. Horaires de fin à confirmer. Distance est
- imée : ≈16 km.
-URL:https://www.drome-cestmanature.com/fiches/marches-de-noel-tournon-sur-r
- hone/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:pas-a-pas-20@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261220T140000
-SUMMARY:Balade « Pas à pas l’hiver » aux Estables
-LOCATION:Les Estables\, 43150
-DESCRIPTION:Balade hivernale guidée dimanche 20 décembre à 14h. Tarif et
-  équipement à confirmer \; vérifier la météo.
-URL:https://www.lesestables.fr/agenda/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:dj-velo-tournon-20261220@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261220T140000
-DTEND:20261220T190000
-SUMMARY:Concert – DJ Vélo de Bryan Funky au marché de Noël
-LOCATION:Place de la Résistance\, 07300 Tournon-sur-Rhône\, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Deuxième animation musicale du marché de Noël\, gratuite. Di
- stance estimée : ≈16 km.
-URL:https://www.drome-cestmanature.com/fiches/dj-velo-de-bryan-funky-au-mar
- che-de-noel-tournon/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:glissades-21@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261221T143000
-SUMMARY:Glissades givrées – activité neige aux Estables
-LOCATION:Les Estables\, 43150
-DESCRIPTION:Animation lundi 21 décembre à 14h30. Enneigement\, tarif etma
- tériel à confirmer.
-URL:https://www.lesestables.fr/agenda/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:mascottes@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261222
-DTEND:20261227
-SUMMARY:Fééries d’Hiver – Mascottes surprises de Noël
-LOCATION:Centre-ville\, 26000 Valence
-DESCRIPTION:Rencontres annoncées les 22 et 26 décembre\, l’après-midi.
-  Horaires précis à vérifier.
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-mascottes-surpris
- es-de-noel/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:balade-noel-dieulefit-20261223@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261223T173000
-DTEND:20261223T190000
-SUMMARY:Balade de Noël à Dieulefit
-LOCATION:Office de Tourisme\, 1 place Abbé Magnet\, 26220 Dieulefit\, Fran
- ce
-CATEGORIES:Famille et nature
-DESCRIPTION:Balade familiale guidée et contée dans le centre ancien\, ave
- c jus de pomme chaud et friandises. Inscription obligatoire\, places limit
- ées. Distance estimée : ≈75 km.
-URL:https://www.drome-cestmanature.com/fiches/balade-de-noel-a-dieulefit/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:pas-a-pas-27@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261227T140000
-SUMMARY:Balade « Pas à pas l’hiver » aux Estables
-LOCATION:Les Estables\, 43150
-DESCRIPTION:Balade hivernale guidée dimanche 27 décembre à 14h. Tarif et
-  équipement à confirmer \; vérifier la météo.
-URL:https://www.lesestables.fr/agenda/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:glissades-28@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261228T143000
-SUMMARY:Glissades givrées – activité neige aux Estables
-LOCATION:Les Estables\, 43150
-DESCRIPTION:Animation lundi 28 décembre à 14h30. Enneigement\, tarif etma
- tériel à confirmer.
-URL:https://www.lesestables.fr/agenda/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:etoiles-30@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261230T190000
-SUMMARY:Balade « La tête dans les étoiles »
-LOCATION:Les Estables\, 43150
-DESCRIPTION:Sortie nature mercredi 30 décembre à 19h. Tarif annoncé : 23
-  €. Réservation et météo à vérifier.
-URL:https://www.lesestables.fr/agenda/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:aperitif-31@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261231T170000
-SUMMARY:Balade apéro du pré-réveillon
-LOCATION:Les Estables\, 43150
-DESCRIPTION:Sortie nature jeudi 31 décembre à 17h. Tarif annoncé : 33 
- €. Réservation et météo à vérifier.
-URL:https://www.lesestables.fr/agenda/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:concert-nouvel-an-valence@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20270109
-DTEND:20270111
-SUMMARY:Concert du Nouvel An – Valence
-LOCATION:Théâtre de la Ville\, place de la Liberté\, 26000 Valence
-DESCRIPTION:Samedi 9 janvier : 15h-16h30 et 20h30-22h \; dimanche 10 janvie
- r : 17h-18h30. Tarifs 14-35 €\, réduit 11-28 €. Réservation conseill
- ée. Environ 13 km à vol d’oiseau.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/concert-du-
- nouvel-an-7918904/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:heure-exquise-annonay-20270109@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20270109T203000
-DTEND:20270109T223000
-SUMMARY:Cabaret – L’Heure exquise
-LOCATION:Théâtre des Cordeliers\, place des Cordeliers\, 07100 Annonay\, 
- France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Rocky-lyrique-créature show\, à partir de 14 ans. Distance es
- timée : ≈34 km.
-URL:https://www.ardechegrandair.com/agenda/7978780_cabaret-lheure-exquise/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:chambre-claire-davezieux-20270110@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20270110T160000
-DTEND:20270110T173000
-SUMMARY:Théâtre – La Chambre claire
-LOCATION:Espace Montgolfier\, 327 rue des Pâtureaux\, 07430 Davézieux\, F
- rance
-CATEGORIES:Famille et nature
-DESCRIPTION:Spectacle autour de la photographie et de la lumière\, à part
- ir de 6 ans. Distance estimée : ≈35 km.
-URL:https://www.ardechegrandair.com/agenda/7978795_theatre-la-chambre-clair
- e/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:bourse-2-roues-lavoulte-20261205@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261205T070000
-DTEND;TZID=Europe/Paris:20261205T180000
-SUMMARY:Bourse du 2 roues – motos et pièces détachées
-LOCATION:Terrain de motocross\, ruelle du Rhône\, 07800 La Voulte-sur-Rhô
- ne\, Ardèche\, France
-DESCRIPTION:Deuxième marché de la moto et de la pièce détachée\, parti
- culiers et professionnels\, buvette et restauration. Entrée visiteurs gra
- tuite \; stand exposant 10 € pour 4 × 4 m. Source : Moto Club La Voulte
-  / HelloAsso \; horaires visiteurs recoupés avec AgendaAutoMoto.
-URL:https://www.helloasso.com/associations/motoclub-la-voulte/evenements/bo
- urse-du-2-roues
-CATEGORIES:Vie locale
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:rando-moto-telethon-saint-felicien-20261205@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261205T080000
-DTEND;TZID=Europe/Paris:20261205T180000
-SUMMARY:Randonnée moto / quad / buggy du Téléthon – Saint-Félicien
-LOCATION:Saint-Félicien\, Ardèche\, France (lieu de départ à confirmer)
-DESCRIPTION:Randonnée conviviale pour motos enduro\, quads et buggys homol
- ogués\, avec repas et produits locaux \; une partie des recettes est reve
- rsée au Téléthon. Inscription 50 €. La page HelloAsso indiquait 104 p
- laces disponibles lors du contrôle. Source : HelloAsso / La Moto Fa Fait 
- Mal.
-URL:https://www.helloasso.com/associations/la-moto-fa-fait-mal/evenements/r
- ando-moto-telethon-saint-felicien-07
-CATEGORIES:Sport
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:soirees-chauvet-20261219@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270104
-SUMMARY:Les Soirées de Chauvet – parcours lumineux et sonore
-LOCATION:Grotte Chauvet 2 – Ardèche\, 4941 route de Bourg-Saint-Andéol\
- , 07150 Vallon-Pont-d’Arc\, Ardèche\, France
-DESCRIPTION:Du 19 décembre 2026 au 3 janvier 2027. Parcours lumineux et so
- nore à la tombée de la nuit\, durée environ 1h30. Horaires variables se
- lon les jours \; gratuit pour les moins de 10 ans\, autres tarifs selon bi
- lletterie. Source : Office de tourisme Cévennes d’Ardèche.
-URL:https://www.cevennes-ardeche.com/evenement/les-soirees-de-chauvet-penda
- nt-les-vacances-de-noel-6935090/
-CATEGORIES:Famille et nature
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:concert-avent-chabeuil-20261211@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261211T200000
-DTEND;TZID=Europe/Paris:20261211T213000
-SUMMARY:Concert de l’Avent – De Bach à Prévert
-LOCATION:La Fontaine d’Ananda\, 2055 route des Sylvains\, 26120 Chabeuil\
- , Drôme\, France
-DESCRIPTION:Marine Beelen (soprano) et Martin Bauer (viole de gambe et flû
- te à bec) proposent un programme de Bach à Prévert dans le cadre du mar
- ché de Noël. Tarifs : 15 € adulte\, 20 € tarif de soutien\, gratuit 
- moins de 16 ans. Source : Valence Romans Tourisme / HelloAsso.
-URL:https://www.helloasso.com/associations/la-fontaine-d-ananda/evenements/
- concert-de-l-avent-de-bach-a-prevert
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:grand-concert-noel-joel-valence-20261219@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART;TZID=Europe/Paris:20261219T200000
-DTEND;TZID=Europe/Paris:20261219T220000
-SUMMARY:Le Grand Concert de Noël – Joël Valence
-LOCATION:Église Notre-Dame-de-Lourdes\, 22 place Jean Jaurès\, 26100 Roma
- ns-sur-Isère\, Drôme\, France
-DESCRIPTION:Concert de chants de Noël par Joël Valence\, accompagné sur 
- plusieurs titres par une chorale. Ouverture des portes à 19h15\, placemen
- t libre. Tarif unique : 18 €. Source : Valence Romans Tourisme.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/le-grand-co
- ncert-de-noel-joel-valence-8055226/
-CATEGORIES:Culture et loisir
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lynxs-lyon-20261128@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261128T184000
-DTEND:20261128T210000
-SUMMARY:Match de hockey – Les Lynxs vs Lyon
-LOCATION:Patinoire Jo Boyadjian, allée Raymond Mias, 26000 Valence, Drôme, France
-CATEGORIES:Sport
-DESCRIPTION:11e match de la saison. Coup d’envoi à 18h40. Tarifs non communiqués sur la fiche de l’office de tourisme.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/match-de-hockey-les-lynxs-vs-lyon-7976416/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:etoile-valence-20261205@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T153000
-DTEND:20261205T163000
-SUMMARY:Spectacle – Comment attraper une étoile
-LOCATION:Médiathèque François Mitterrand – Latour Maubourg, 26 place Latour Maubourg, 26000 Valence, Drôme, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Spectacle mêlant théâtre, marionnette et cinéma d’animation, inspiré de l’œuvre d’Oliver Jeffers. Deux séances annoncées : 15h30 et 17h. Gratuit.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/spectacle-comment-attraper-une-etoile-8045934/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lynxs-dunkerque-20261205@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261205T200000
-DTEND:20261205T220000
-SUMMARY:Match de hockey – Les Lynxs vs Dunkerque
-LOCATION:Patinoire Jo Boyadjian, allée Raymond Mias, 26000 Valence, Drôme, France
-CATEGORIES:Sport
-DESCRIPTION:13e match de la saison. Coup d’envoi à 20h. Tarifs non communiqués.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/x-0/match-de-hockey-les-lynxs-vs-dunkerque-7976449/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:tain-flambeaux-20261208@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261208T184000
-DTEND:20261208T200000
-SUMMARY:Hivernales de Tain – Descente aux flambeaux
-LOCATION:Coteaux de l’Hermitage puis place du Taurobole, 26600 Tain-l’Hermitage, Drôme, France
-CATEGORIES:Famille et nature
-DESCRIPTION:Navettes gratuites dès 18h depuis le square Fellbach (réservation au 04 75 08 30 32). Départ de la descente à 18h40 ; arrivée place du Taurobole vers 19h15, lampions pour les enfants et animations. Gratuit.
-URL:https://www.ville-tain.fr/fr/actus/2026/11/09/les-hivernales-2026/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:privas-odelia-20261208@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261208T123000
-DTEND:20261208T133000
-SUMMARY:Concert-sandwich – Duo Odelia, guitare romantique
-LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Concert-sandwich à 12h30. Entrée libre.
-URL:https://www.theatredeprivas.com/saison
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:privas-tempos-20261213@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261213T170000
-DTEND:20261213T183000
-SUMMARY:TempoS – Alain Reynaud, Les Nouveaux Nez & Cie
-LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Spectacle programmé dimanche 13 décembre à 17h. Vérifier les tarifs et disponibilités sur le site du théâtre.
-URL:https://www.theatredeprivas.com/saison
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:halles-romanaises-20261211@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261211
-DTEND:20261228
-SUMMARY:Halles Romanaises – Noël à Romans
-LOCATION:La Canopée, place Jean Jaurès, 26100 Romans-sur-Isère, Drôme, France
-CATEGORIES:Vie locale
-DESCRIPTION:Événement du 11 au 27 décembre : 12 chalets de restauration, concerts, DJ, animations et patinoire enfants ouverte à partir du 14 décembre (5 € pour 15 à 20 minutes). Horaires variables selon les jours ; consulter la fiche officielle.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/halles-romanaises-noel-a-romans-8062725/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:privas-theatre-20261217@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261217T200000
-DTEND:20261217T211000
-SUMMARY:Théâtre – Il n’est pas trop tard puisqu’on est là
-LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Création de Maïa Jarville / Compagnie La Ligne. Spectacle dès 11 ans, durée 1h10. Tarif annoncé : 5 à 15 €.
-URL:https://theatredeprivas.com/saison/26-27/il-nest-pas-trop-tard-puisquon-est
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:privas-chamoux-20261218@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261218T200000
-DTEND:20261218T213000
-SUMMARY:Humour – Camille Chamoux : Ça va, ça va
-LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:One-woman-show annoncé vendredi 18 décembre à 20h. Réservation sur le site du Théâtre de Privas.
-URL:https://www.theatredeprivas.com/saison
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:lynxs-epinal-20261219@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20261219T203000
-DTEND:20261219T223000
-SUMMARY:Match de hockey – Les Lynxs vs Épinal
-LOCATION:Patinoire Jo Boyadjian, allée Raymond Mias, 26000 Valence, Drôme, France
-CATEGORIES:Sport
-DESCRIPTION:15e match de la saison. Coup d’envoi à 20h30. Tarifs non communiqués.
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/match-de-hockey-les-lynxs-vs-epinal-7976458/
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:privas-michal-20270105@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20270105T123000
-DTEND:20270105T133000
-SUMMARY:Concert-sandwich – Michal Novak & Sophie Chalencon
-LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Concert de musique de chambre à 12h30. Entrée libre.
-URL:https://www.theatredeprivas.com/saison
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:privas-raphael-20270108@evenements-alboussiere
-DTSTAMP:20261126T103000Z
-DTSTART:20270108T200000
-DTEND:20270108T213000
-SUMMARY:Théâtre – Raphaël, karaoké
-LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
-CATEGORIES:Culture et loisir
-DESCRIPTION:Spectacle programmé vendredi 8 janvier à 20h. Réservation sur le site du Théâtre de Privas.
-URL:https://www.theatredeprivas.com/saison
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:romans-jacquemart-20261204@evenements-alboussiere
-DTSTAMP:20261126T103000Z
+SUMMARY:Le Mystère de la 13e heure – jeu de piste de Noël à Romans
 DTSTART:20261204
 DTEND:20270104
-SUMMARY:Le Mystère de la 13e heure – jeu de piste de Noël à Romans
-LOCATION:Centre-ville, 26100 Romans-sur-Isère, Drôme, France
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:romans-jacquemart-20261204@evenements-alboussiere
 CATEGORIES:Famille et nature
-DESCRIPTION:Jeu de piste familial en centre-ville du 4 décembre 2026 au 3 janvier 2027. Récupérer le livret-jeu gratuit chez les commerçants et partenaires culturels. Vérifier les modalités auprès de l’office de tourisme.
-URL:https://www.dromeetcompagnie.com/enfants-noel-drome-2026/
+DESCRIPTION:Jeu de piste familial en centre-ville du 4 décembre 2026 au 3
+  janvier 2027. Récupérer le livret-jeu gratuit chez les commerçants et 
+ partenaires culturels. Vérifier les modalités auprès de l’office de t
+ ourisme.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, 26100 Romans-sur-Isère\, Drôme\, France
 STATUS:CONFIRMED
+URL:https://www.dromeetcompagnie.com/enfants-noel-drome-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:privas-saute-10-20270112@evenements-alboussiere
-DTSTAMP:20261126T104500Z
+SUMMARY:La magie des crèches au Mas Girodier – Colombier-le-Jeune
+DTSTART:20261205
+DTEND:20270111
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:magie-creches-colombier-jeune@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Grande crèche et parcours de crèches dans le village jusqu
+ ’à l’église. Dates : 5-6\, 12-13\, 19-20 décembre \; 21-24 décembr
+ e 14h-17h \; 26 décembre-3 janvier 14h-17h \; 9-10 janvier 14h-17h. Accè
+ s libre. Environ 7 km à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Le Mas Girodier\, 910 route de Lamastre\, 07270 Colombier-le-Jeun
+ e
+STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/la-magie-des-creches-
+ au-mas-girodier-colombier-le-jeune-8047543/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Maison du Père Noël de Boulieu-lès-Annonay
+DTSTART:20261205
+DTEND:20261223
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:maison-pere-noel-boulieu@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Rencontre gratuite avec le Père Noël : 5-6 déc. 15h-18h \; 
+ 9 déc. 15h-18h \; 12 déc. 14h-20h30 avec feu d’artifice à 19h30 \; 13
+  déc. 10h-12h et 15h-18h \; 16 déc. 15h-18h \; 19-22 déc. 15h-18h. Envi
+ ron 34 km à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Rue du Gris\, 07100 Boulieu-lès-Annonay
+STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/maison-du-pere-noel-8
+ 045880/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hivernales de Tain – Descente aux flambeaux
+DTSTART:20261208T184000
+DTEND:20261208T200000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:tain-flambeaux-20261208@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Navettes gratuites dès 18h depuis le square Fellbach (réserv
+ ation au 04 75 08 30 32). Départ de la descente à 18h40 \; arrivée plac
+ e du Taurobole vers 19h15\, lampions pour les enfants et animations. Gratu
+ it.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Coteaux de l’Hermitage puis place du Taurobole\, 26600 Tain-l
+ ’Hermitage\, Drôme\, France
+STATUS:CONFIRMED
+URL:https://www.ville-tain.fr/fr/actus/2026/11/09/les-hivernales-2026/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël – Chanos-Curson
+DTSTART:20261208T160000
+DTEND:20261208T213000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-chanos-curson-20261208@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Marché de Noël de la commune. Accès libre. Distance estimé
+ e : ≈25 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Salle des fêtes\, rue de la Tuilerie\, 26600 Chanos-Curson\, Fra
+ nce
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/marche-de-noel-chanos-curson/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Ateliers de jeux
+DTSTART:20261209
+DTEND:20261221
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:ateliers-jeux@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Sessions annoncées les 9\, 12 et 20 décembre. Horaires varia
+ bles selon la date\, généralement l’après-midi \; accès libre.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Village de Noël\, centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-ateliers-de-jeux
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Les Marches du Jeudi – Saint-Jacques-d’Atticieux
+DTSTART:20261210T133000
+DTEND:20261210T163000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marches-jeudi-atticieux-20261210@evenements-alboussiere
+CATEGORIES:Sport
+DESCRIPTION:Randonnée pédestre annoncée dans l’agenda sportif local \
+ ; détails du parcours à confirmer. Distance estimée : ≈30 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Parking du Moulin du Roy\, 07100 Saint-Marcel-lès-Annonay\, Fran
+ ce
+STATUS:CONFIRMED
+URL:https://www.ardechegrandair.com/agenda/sport-rando-loisirs/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rando Saint-Agrèvoise – Bois de Montgros
+DTSTART:20261210T133000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:rando-montgros@evenements-alboussiere
+CATEGORIES:Sport
+DESCRIPTION:Randonnée jeudi 10 décembre à 13h30\, environ 10 km / 200 m
+  D+. Participation occasionnelle annoncée à 2 €.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Bois de Montgros\, Ardèche
+STATUS:CONFIRMED
+URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/pag
+ e/2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rando Saint-Agrèvoise – Pailharès
+DTSTART:20261210T133000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:rando-pailhares@evenements-alboussiere
+CATEGORIES:Sport
+DESCRIPTION:Randonnée jeudi 10 décembre à 13h30\, environ 10 km / 407 m
+  D+. Participation occasionnelle annoncée à 2 €.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Pailharès\, Ardèche
+STATUS:CONFIRMED
+URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/pag
+ e/2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Randonneurs des Boutières – Autour de Villebrion
+DTSTART:20261210T093000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:rando-villebrion@evenements-alboussiere
+CATEGORIES:Sport
+DESCRIPTION:Sortie pédestre jeudi 10 décembre à 9h30. Distance et déni
+ velé à confirmer.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Villebrion\, Ardèche
+STATUS:CONFIRMED
+URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/pag
+ e/2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concert de l’Avent – De Bach à Prévert
+DTSTART;TZID=Europe/Paris:20261211T200000
+DTEND;TZID=Europe/Paris:20261211T213000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:concert-avent-chabeuil-20261211@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Marine Beelen (soprano) et Martin Bauer (viole de gambe et fl
+ ûte à bec) proposent un programme de Bach à Prévert dans le cadre du m
+ arché de Noël. Tarifs : 15 € adulte\, 20 € tarif de soutien\, gratui
+ t moins de 16 ans. Source : Valence Romans Tourisme / HelloAsso.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:La Fontaine d’Ananda\, 2055 route des Sylvains\, 26120 Chabeuil
+ \, Drôme\, France
+STATUS:CONFIRMED
+URL:https://www.helloasso.com/associations/la-fontaine-d-ananda/evenements
+ /concert-de-l-avent-de-bach-a-prevert
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Concert DJ Sub
+DTSTART:20261211T183000
+DTEND:20261211T203000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:dj-sub@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Vendredi 11 décembre\, 18h30–20h30. Accès libre.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Village de Noël\, centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-concert-dj-sub/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Noël des animaux avec le refuge Saint-Roc
+ h
+DTSTART:20261211
+DTEND:20261214
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:noel-animaux@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Animation annoncée du 11 au 13 décembre. Horaires et modalit
+ és à vérifier auprès du refuge.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Refuge Saint-Roch\, Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-noel-des-animaux
+ -avec-le-refuge-saint-roch/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Halles Romanaises – Noël à Romans
+DTSTART:20261211
+DTEND:20261228
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:halles-romanaises-20261211@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Événement du 11 au 27 décembre : 12 chalets de restauration
+ \, concerts\, DJ\, animations et patinoire enfants ouverte à partir du 14
+  décembre (5 € pour 15 à 20 minutes). Horaires variables selon les jou
+ rs \; consulter la fiche officielle.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:La Canopée\, place Jean Jaurès\, 26100 Romans-sur-Isère\, Drô
+ me\, France
+STATUS:CONFIRMED
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/halles-rom
+ anaises-noel-a-romans-8062725/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël – Plats
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-plats-20261211@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Marché de Noël annoncé le vendredi 11 décembre \; horaires
+  non publiés. Distance estimée : ≈15 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Village\, 07300 Plats\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-plats/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Concert Aja Caez
+DTSTART:20261212T183000
+DTEND:20261212T203000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:aja-caez@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Samedi 12 décembre\, 18h30–20h30. Accès libre.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Village de Noël\, centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-concert-aja-caez
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le Chant des Lions – spectacle
+DTSTART:20261212T203000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:chant-lions@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Spectacle samedi 12 décembre à 20h30. Tarif et disponibilit
+ é à vérifier auprès de la billetterie.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre culturel Les Quinconces\, 3 avenue Claude Expilly\, 07600V
+ als-les-Bains
+STATUS:CONFIRMED
+URL:https://lesquinconces.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché artisanal de Noël – Margès
+DTSTART:20261212T170000
+DTEND:20261213T170000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-marges-20261212@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Marché artisanal\, animations\, dégustations\, artisans loca
+ ux et feu d’artifice. Samedi 12 décembre 17h–22h\, dimanche 13 décem
+ bre 10h–17h. Accès libre. Distance estimée : ≈35 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre du village\, 26260 Margès\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/marche-artisanal-de-noel-marges
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël de Bourdeaux
+DTSTART:20261212T100000
+DTEND:20261212T180000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-bourdeaux-20261212@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Marché animé par les associations et commerçants du village
+ \, animations familiales et gourmandises. Distance estimée : ≈55 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Place de l’Église\, 26460 Bourdeaux\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/marche-de-noel-30/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël de Saint-Michel-sur-Savasse
+DTSTART:20261212T100000
+DTEND:20261212T210000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-saint-michel-savasse@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Plus de 50 exposants\, Père Noël\, buvette et restauration \
+ ; feu d’artifice à 20h. Entrée libre. Environ 30 km à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Espace du Bagnol\, route du Bagnol\, 26750 Saint-Michel-sur-Savas
+ se
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/marche-de-noel/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël de Soyons
+DTSTART:20261212
+DTEND:20261214
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-soyons@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Une cinquantaine d’exposants et animations familiales. Sam. 
+ 14h-22h\, dim. 10h-18h. Accès libre. Environ 18 km à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Place de la mairie\, 75 rue Vincent-d’Indy\, 07130 Soyons
+STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-487252
+ 1/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël d’Étoile-sur-Rhône
+DTSTART:20261212
+DTEND:20261214
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-etoile@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Plus de 50 exposants\, Père Noël\, buvette et restauration. 
+ Sam. 10h-21h\, dim. 10h-18h. Entrée libre. Environ 15 km à vol d’oisea
+ u.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Domaine des Clévos\, 390 route de Marmans\, 26800 Étoile-sur-Rh
+ ône
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/marche-de-noel-38/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël d’Étoile-sur-Rhône
+DTSTART:20261212T100000
+DTEND:20261213T180000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-etoile-20261212@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Plus de 50 exposants\, venue du Père Noël\, buvette et resta
+ uration. Samedi 12 décembre 10h–21h\, dimanche 13 décembre 10h–18h. 
+ Entrée libre. Distance estimée : ≈25 km à vol d’oiseau depuis Albou
+ ssière.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Domaine des Clévos\, 390 route de Marmans\, 26800 Étoile-sur-Rh
+ ône\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/marche-de-noel-38/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël à la ferme – Graines de Buisson
+DTSTART:20261212T140000
+DTEND:20261213T190000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-graines-buisson-plats-20261212@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Producteurs et artisans locaux. Samedi 12 et dimanche 13 déce
+ mbre\, 14h–19h. Accès libre. Distance estimée : ≈15 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Graines de Buisson\, 25 chemin de Simondon\, 07300 Plats\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/marche-de-noel-a-la-ferme-grain
+ es-de-buisson/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël – La Source
+DTSTART:20261212T100000
+DTEND:20261212T190000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-la-source@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Marché de Noël de bijoux\, prêt-à-porter et artisanat. Ent
+ rée libre. Environ 18 km à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Bar artistique La Source\, 1010 route de Bel-Air\, 07570 Désaign
+ es
+STATUS:CONFIRMED
+URL:https://www.pays-lamastre-tourisme.com/fr/catalogue/activite/marche-de
+ -noel-la-source-8051407/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël – Les Hivernales de Tain
+DTSTART:20261212T163000
+DTEND:20261212T220000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-tain-20261212@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Environ 50 exposants\, Père Noël\, restauration et animation
+ s \; ouverture officielle à 16h30. Gratuit. Distance estimée : ≈18 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Place du Taurobole\, 26600 Tain-l’Hermitage\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-les-hivernale
+ s-de-tain/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Noël à Aubenas 2026 – animations en centre-ville
+DTSTART:20261212
+DTEND:20261228
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:noel-aubenas-2026@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Programme municipal de Noël du 12 au 27 décembre\, animation
+ s et surprises pour petits et grands \; horaires variables selon les anima
+ tions. Environ 42 km à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, 07200 Aubenas
+STATUS:CONFIRMED
+URL:https://www.ville-aubenas.fr/actualites-et-sorties/agenda/noel-aubenas
+ -2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concert – DJ Vélo de Bryan Funky au marché de Noël
+DTSTART:20261213T140000
+DTEND:20261213T190000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:dj-velo-tournon-20261213@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Animation musicale du marché de Noël\, gratuite. Distance es
+ timée : ≈16 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Place de la Résistance\, 07300 Tournon-sur-Rhône\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/dj-velo-de-bryan-funky-au-ma
+ rche-de-noel-tournon/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Guinguette de Noël
+DTSTART:20261213T110000
+DTEND:20261213T140000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:guinguette@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Dimanche 13 décembre\, 11h–14h. Accès libre.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-guinguette-de-no
+ el/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Échassières lumineuses
+DTSTART:20261213T163000
+DTEND:20261213T183000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:echassieres@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Dimanche 13 décembre\, 16h30–18h30. Accès libre.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-echassieres-lumi
+ neuses/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël de Lemps
+DTSTART:20261213T100000
+DTEND:20261213T170000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-lemps-20261213@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Producteurs\, artisans\, animations enfants\, tombola et venue
+  du Père Noël. Gratuit. Distance estimée : ≈16 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Salle des fêtes\, route de la Tuillière\, 07610 Lemps\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/marche-de-noel-lemps/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël de Tournon-sur-Rhône
+DTSTART:20261213T100000
+DTEND:20261213T190000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-tournon-20261213@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Marché de Noël en centre-ville \; animations musicales et st
+ ands annoncés. Horaires de fin à confirmer. Distance estimée : ≈16 km
+ .
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Place Carnot\, 07300 Tournon-sur-Rhône\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/marches-de-noel-tournon-sur-
+ rhone/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:TempoS – Alain Reynaud\, Les Nouveaux Nez & Cie
+DTSTART:20261213T170000
+DTEND:20261213T183000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:privas-tempos-20261213@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Spectacle programmé dimanche 13 décembre à 17h. Vérifier l
+ es tarifs et disponibilités sur le site du théâtre.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Ardè
+ che\, France
+STATUS:CONFIRMED
+URL:https://www.theatredeprivas.com/saison
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël de Larnage
+DTSTART:20261215T160000
+DTEND:20261215T190000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-larnage-20261215@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Stands de producteurs\, artisans et caves locales. Distance es
+ timée : ≈20 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Salle de la Fabrique\, 26600 Larnage\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/marche-de-noel-larnage/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atelier parents-enfants
+DTSTART:20261216T090000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:parents-dec@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Atelier mercredi 16 décembre à 9h. Public familial \; tarife
+ t âge conseillé à confirmer.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre socioculturel\, Saint-Agrève
+STATUS:CONFIRMED
+URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/pag
+ e/3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Atelier sculpture sur glace
+DTSTART:20261216T140000
+DTEND:20261216T163000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:sculpture-glace@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Mercredi 16 décembre\, 14h–16h30. Accès libre.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-atelier-sculptur
+ e-sur-glace/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Balades en calèche
+DTSTART:20261216
+DTEND:20261225
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:caleche@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Balades annoncées les 16\, 19\, 20\, 22\, 23 et 24 décembre.
+  Tarif annoncé : 3 €. Horaires variables selon la journée.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-balades-en-calec
+ he/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Rencontre avec Buzz l’Éclair
+DTSTART:20261216T143000
+DTEND:20261216T163000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:buzz-eclair@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Mercredi 16 décembre\, 14h30–16h30. Accès libre.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-buzz-leclair/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Rencontre avec le Père Noël
+DTSTART:20261216
+DTEND:20261223
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:pere-noel@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Rencontres annoncées les 16\, 19\, 20 et 22 décembre\, l’a
+ près-midi. Horaires précis à vérifier.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Village de Noël\, centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-a-la-rencontre-d
+ u-pere-noel/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Les Marches du Jeudi – Saint-Marcel-lès-Annonay
+DTSTART:20261217T133000
+DTEND:20261217T163000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marches-jeudi-saint-marcel-20261217@evenements-alboussiere
+CATEGORIES:Sport
+DESCRIPTION:Randonnée pédestre annoncée dans l’agenda sportif local \
+ ; détails du parcours à confirmer. Distance estimée : ≈30 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Parking du Moulin du Roy\, 07100 Saint-Marcel-lès-Annonay\, Fran
+ ce
+STATUS:CONFIRMED
+URL:https://www.ardechegrandair.com/agenda/sport-rando-loisirs/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rando Saint-Agrèvoise – Le Cheylard
+DTSTART:20261217T130000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:rando-cheylard@evenements-alboussiere
+CATEGORIES:Sport
+DESCRIPTION:Randonnée jeudi 17 décembre à 13h. Départ et caractéristi
+ ques à confirmer.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Le Cheylard\, Ardèche
+STATUS:CONFIRMED
+URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/pag
+ e/3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rando Saint-Agrèvoise – Les Ribes
+DTSTART:20261217T133000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:rando-ribes@evenements-alboussiere
+CATEGORIES:Sport
+DESCRIPTION:Randonnée jeudi 17 décembre à 13h30. Départ et caractéris
+ tiques à confirmer.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Les Ribes\, Ardèche
+STATUS:CONFIRMED
+URL:https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/pag
+ e/3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Théâtre – Il n’est pas trop tard puisqu’on est là
+DTSTART:20261217T200000
+DTEND:20261217T211000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:privas-theatre-20261217@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Création de Maïa Jarville / Compagnie La Ligne. Spectacle d
+ ès 11 ans\, durée 1h10. Tarif annoncé : 5 à 15 €.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Ardè
+ che\, France
+STATUS:CONFIRMED
+URL:https://theatredeprivas.com/saison/26-27/il-nest-pas-trop-tard-puisquo
+ n-est
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Humour – Camille Chamoux : Ça va\, ça va
+DTSTART:20261218T200000
+DTEND:20261218T213000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:privas-chamoux-20261218@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:One-woman-show annoncé vendredi 18 décembre à 20h. Réserva
+ tion sur le site du Théâtre de Privas.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Ardè
+ che\, France
+STATUS:CONFIRMED
+URL:https://www.theatredeprivas.com/saison
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël nocturne de Désaignes
+DTSTART:20261218T170000
+DTEND:20261218T230000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-desaignes@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Dernier marché nocturne de l’année : producteurs\, créate
+ urs et artisans locaux avec l’Amicale laïque. Gratuit. Environ 18 km à
+  vol d’oiseau \; heure de fin indicative.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Espace culturel\, montée des Écoles\, 07570 Désaignes
+STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-desaig
+ nes-6267906/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Déambulations musicales
+DTSTART:20261219
+DTEND:20261224
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:deambulations@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Déambulations annoncées les 19\, 20 et 23 décembre\, l’ap
+ rès-midi. Accès libre.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-deambulations-mu
+ sicales/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le Grand Concert de Noël – Joël Valence
+DTSTART;TZID=Europe/Paris:20261219T200000
+DTEND;TZID=Europe/Paris:20261219T220000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:grand-concert-noel-joel-valence-20261219@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Concert de chants de Noël par Joël Valence\, accompagné sur
+  plusieurs titres par une chorale. Ouverture des portes à 19h15\, placeme
+ nt libre. Tarif unique : 18 €. Source : Valence Romans Tourisme.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Église Notre-Dame-de-Lourdes\, 22 place Jean Jaurès\, 26100 Rom
+ ans-sur-Isère\, Drôme\, France
+STATUS:CONFIRMED
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/le-grand-c
+ oncert-de-noel-joel-valence-8055226/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Les Soirées de Chauvet – parcours lumineux et sonore
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:soirees-chauvet-20261219@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Du 19 décembre 2026 au 3 janvier 2027. Parcours lumineux et s
+ onore à la tombée de la nuit\, durée environ 1h30. Horaires variables s
+ elon les jours \; gratuit pour les moins de 10 ans\, autres tarifs selon b
+ illetterie. Source : Office de tourisme Cévennes d’Ardèche.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Grotte Chauvet 2 – Ardèche\, 4941 route de Bourg-Saint-Andéol
+ \, 07150 Vallon-Pont-d’Arc\, Ardèche\, France
+STATUS:CONFIRMED
+URL:https://www.cevennes-ardeche.com/evenement/les-soirees-de-chauvet-pend
+ ant-les-vacances-de-noel-6935090/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël de Cornas
+DTSTART:20261219
+DTEND:20261221
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-cornas@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Deuxième édition du marché de Noël\, créateurs\, artisana
+ t et produits locaux. Entrée libre \; horaires détaillés non publiés. 
+ Environ 10 km à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Salle des fêtes\, place de la Salle des Fêtes\, 07130 Cornas
+STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-737969
+ 3/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël de La Roche-de-Glun
+DTSTART:20261219T110000
+DTEND:20261219T180000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-la-roche-20261219@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Marché de Noël et animations au cœur du village. Heure de f
+ in non précisée par la source. Distance estimée : ≈15 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Place de la Mairie\, 26600 La Roche-de-Glun\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/marche-de-noel-la-roche-de-glun
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël de Saint-Agrève
+DTSTART:20261219T090000
+DTEND:20261219T180000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-saint-agreve@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Producteurs\, artisans et animations sur le thème d’Alice a
+ u pays des merveilles \; parade lumineuse à 18h. Accès libre. Environ 36
+  km à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, salle polyvalente et salle Fernand-Roux\, 07320 Sa
+ int-Agrève
+STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-633858
+ 7/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël d’Annonay
+DTSTART:20261219
+DTEND:20261221
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-annonay@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Marché en salle. Sam. 10h-19h\, dim. 10h-18h. Entrée gratuit
+ e \; programme détaillé à confirmer. Environ 33 km à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Salle des fêtes\, 5 rue Joséphine-Baker\, 07100 Annonay
+STATUS:CONFIRMED
+URL:https://villagedenoel.fr/evenement/marche-de-noel-annonay
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Match de hockey – Les Lynxs vs Épinal
+DTSTART:20261219T203000
+DTEND:20261219T223000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:lynxs-epinal-20261219@evenements-alboussiere
+CATEGORIES:Sport
+DESCRIPTION:15e match de la saison. Coup d’envoi à 20h30. Tarifs non co
+ mmuniqués.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Patinoire Jo Boyadjian\, allée Raymond Mias\, 26000 Valence\, Dr
+ ôme\, France
+STATUS:CONFIRMED
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/match-de-hockey-les-lynxs-vs-epinal-7976458/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Balade « Pas à pas l’hiver » aux Estables
+DTSTART:20261220T140000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:pas-a-pas-20@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Balade hivernale guidée dimanche 20 décembre à 14h. Tarif e
+ t équipement à confirmer \; vérifier la météo.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Les Estables\, 43150
+STATUS:CONFIRMED
+URL:https://www.lesestables.fr/agenda/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concert – DJ Vélo de Bryan Funky au marché de Noël
+DTSTART:20261220T140000
+DTEND:20261220T190000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:dj-velo-tournon-20261220@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Deuxième animation musicale du marché de Noël\, gratuite. D
+ istance estimée : ≈16 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Place de la Résistance\, 07300 Tournon-sur-Rhône\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/dj-velo-de-bryan-funky-au-ma
+ rche-de-noel-tournon/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Noël des animaux avec l’École du Chat
+DTSTART:20261220
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:noel-chat@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Animation annoncée dimanche 20 décembre. Horaires à vérifi
+ er sur la fiche officielle.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-noel-des-animaux
+ -avec-lecole-du-chat/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marché de Noël de Tournon-sur-Rhône
+DTSTART:20261220T100000
+DTEND:20261220T190000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:marche-noel-tournon-20261220@evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Deuxième date annoncée du marché de Noël\, animations musi
+ cales et stands en centre-ville. Horaires de fin à confirmer. Distance es
+ timée : ≈16 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Place Carnot\, 07300 Tournon-sur-Rhône\, France
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/marches-de-noel-tournon-sur-
+ rhone/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Glissades givrées – activité neige aux Estables
+DTSTART:20261221T143000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:glissades-21@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Animation lundi 21 décembre à 14h30. Enneigement\, tarif etm
+ atériel à confirmer.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Les Estables\, 43150
+STATUS:CONFIRMED
+URL:https://www.lesestables.fr/agenda/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d’Hiver – Mascottes surprises de Noël
+DTSTART:20261222
+DTEND:20261227
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:mascottes@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Rencontres annoncées les 22 et 26 décembre\, l’après-midi
+ . Horaires précis à vérifier.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Centre-ville\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-mascottes-surpri
+ ses-de-noel/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Balade de Noël à Dieulefit
+DTSTART:20261223T173000
+DTEND:20261223T190000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:balade-noel-dieulefit-20261223@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Balade familiale guidée et contée dans le centre ancien\, av
+ ec jus de pomme chaud et friandises. Inscription obligatoire\, places limi
+ tées. Distance estimée : ≈75 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Office de Tourisme\, 1 place Abbé Magnet\, 26220 Dieulefit\, Fra
+ nce
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/balade-de-noel-a-dieulefit/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Balade « Pas à pas l’hiver » aux Estables
+DTSTART:20261227T140000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:pas-a-pas-27@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Balade hivernale guidée dimanche 27 décembre à 14h. Tarif e
+ t équipement à confirmer \; vérifier la météo.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Les Estables\, 43150
+STATUS:CONFIRMED
+URL:https://www.lesestables.fr/agenda/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Glissades givrées – activité neige aux Estables
+DTSTART:20261228T143000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:glissades-28@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Animation lundi 28 décembre à 14h30. Enneigement\, tarif etm
+ atériel à confirmer.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Les Estables\, 43150
+STATUS:CONFIRMED
+URL:https://www.lesestables.fr/agenda/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Balade « La tête dans les étoiles »
+DTSTART:20261230T190000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:etoiles-30@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Sortie nature mercredi 30 décembre à 19h. Tarif annoncé : 2
+ 3 €. Réservation et météo à vérifier.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Les Estables\, 43150
+STATUS:CONFIRMED
+URL:https://www.lesestables.fr/agenda/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Balade apéro du pré-réveillon
+DTSTART:20261231T170000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:aperitif-31@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Sortie nature jeudi 31 décembre à 17h. Tarif annoncé : 33 
+ €. Réservation et météo à vérifier.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Les Estables\, 43150
+STATUS:CONFIRMED
+URL:https://www.lesestables.fr/agenda/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concert-sandwich – Michal Novak & Sophie Chalencon
+DTSTART:20270105T123000
+DTEND:20270105T133000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:privas-michal-20270105@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Concert de musique de chambre à 12h30. Entrée libre.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Ardè
+ che\, France
+STATUS:CONFIRMED
+URL:https://www.theatredeprivas.com/saison
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Théâtre – Raphaël\, karaoké
+DTSTART:20270108T200000
+DTEND:20270108T213000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:privas-raphael-20270108@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Spectacle programmé vendredi 8 janvier à 20h. Réservation s
+ ur le site du Théâtre de Privas.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Ardè
+ che\, France
+STATUS:CONFIRMED
+URL:https://www.theatredeprivas.com/saison
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cabaret – L’Heure exquise
+DTSTART:20270109T203000
+DTEND:20270109T223000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:heure-exquise-annonay-20270109@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Rocky-lyrique-créature show\, à partir de 14 ans. Distance e
+ stimée : ≈34 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre des Cordeliers\, place des Cordeliers\, 07100 Annonay\,
+  France
+STATUS:CONFIRMED
+URL:https://www.ardechegrandair.com/agenda/7978780_cabaret-lheure-exquise/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concert du Nouvel An – Valence
+DTSTART:20270109
+DTEND:20270111
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:concert-nouvel-an-valence@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Samedi 9 janvier : 15h-16h30 et 20h30-22h \; dimanche 10 janvi
+ er : 17h-18h30. Tarifs 14-35 €\, réduit 11-28 €. Réservation conseil
+ lée. Environ 13 km à vol d’oiseau.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre de la Ville\, place de la Liberté\, 26000 Valence
+STATUS:CONFIRMED
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/concert-du
+ -nouvel-an-7918904/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Théâtre – La Chambre claire
+DTSTART:20270110T160000
+DTEND:20270110T173000
+DTSTAMP:20261126T103000Z
+DTSTAMP:20261208T143023Z
+UID:chambre-claire-davezieux-20270110@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Spectacle autour de la photographie et de la lumière\, à par
+ tir de 6 ans. Distance estimée : ≈35 km.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Espace Montgolfier\, 327 rue des Pâtureaux\, 07430 Davézieux\, 
+ France
+STATUS:CONFIRMED
+URL:https://www.ardechegrandair.com/agenda/7978795_theatre-la-chambre-clai
+ re/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jeune public – Et puis on a sauté ! (séance 10h)
 DTSTART:20270112T100000
 DTEND:20270112T111000
-SUMMARY:Jeune public – Et puis on a sauté ! (séance 10h)
-LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+DTSTAMP:20261126T104500Z
+DTSTAMP:20261208T143023Z
+UID:privas-saute-10-20270112@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Théâtre dès 8 ans, durée 1h10. Séance à 10h. Tarif annoncé : 10 à 20 €.
-URL:https://theatredeprivas.com/saison/26-27/et-puis-on-a-saute
+DESCRIPTION:Théâtre dès 8 ans\, durée 1h10. Séance à 10h. Tarif anno
+ ncé : 10 à 20 €.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Ardè
+ che\, France
 STATUS:CONFIRMED
+URL:https://theatredeprivas.com/saison/26-27/et-puis-on-a-saute
 END:VEVENT
 BEGIN:VEVENT
-UID:privas-saute-14-20270112@evenements-alboussiere
-DTSTAMP:20261126T104500Z
+SUMMARY:Jeune public – Et puis on a sauté ! (séance 14h)
 DTSTART:20270112T140000
 DTEND:20270112T151000
-SUMMARY:Jeune public – Et puis on a sauté ! (séance 14h)
-LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+DTSTAMP:20261126T104500Z
+DTSTAMP:20261208T143023Z
+UID:privas-saute-14-20270112@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Théâtre dès 8 ans, durée 1h10. Séance à 14h. Tarif annoncé : 10 à 20 €.
-URL:https://theatredeprivas.com/saison/26-27/et-puis-on-a-saute
+DESCRIPTION:Théâtre dès 8 ans\, durée 1h10. Séance à 14h. Tarif anno
+ ncé : 10 à 20 €.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Ardè
+ che\, France
 STATUS:CONFIRMED
+URL:https://theatredeprivas.com/saison/26-27/et-puis-on-a-saute
 END:VEVENT
 BEGIN:VEVENT
-UID:privas-parle-20270114@evenements-alboussiere
-DTSTAMP:20261126T104500Z
+SUMMARY:Théâtre – Parle\, envole-toi ! ou comment le théâtre m’a s
+ auvé la vie
 DTSTART:20270114T200000
 DTEND:20270114T212000
-SUMMARY:Théâtre – Parle, envole-toi ! ou comment le théâtre m’a sauvé la vie
-LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+DTSTAMP:20261126T104500Z
+DTSTAMP:20261208T143023Z
+UID:privas-parle-20270114@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Seul en scène de Bruno Abraham-Kremer, dès 12 ans, durée 1h20. Tarif annoncé : 10 à 22 €.
-URL:https://theatredeprivas.com/saison/26-27/parle-envole-toi-ou-comment-theatre-ma-sauve-vie
+DESCRIPTION:Seul en scène de Bruno Abraham-Kremer\, dès 12 ans\, durée 
+ 1h20. Tarif annoncé : 10 à 22 €.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Ardè
+ che\, France
 STATUS:CONFIRMED
+URL:https://theatredeprivas.com/saison/26-27/parle-envole-toi-ou-comment-t
+ heatre-ma-sauve-vie
 END:VEVENT
 BEGIN:VEVENT
-UID:vernoux-parle-20270115@evenements-alboussiere
-DTSTAMP:20261126T104500Z
+SUMMARY:Théâtre – Parle\, envole-toi ! (Vernoux-en-Vivarais)
 DTSTART:20270115T200000
 DTEND:20270115T212000
-SUMMARY:Théâtre – Parle, envole-toi ! (Vernoux-en-Vivarais)
-LOCATION:Espace Louis Nodon, Vernoux-en-Vivarais, Ardèche, France
+DTSTAMP:20261126T104500Z
+DTSTAMP:20261208T143023Z
+UID:vernoux-parle-20270115@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Représentation vendredi 15 janvier à 20h. Seul en scène de Bruno Abraham-Kremer, dès 12 ans, durée 1h20. Tarif annoncé : 10 à 22 €.
-URL:https://theatredeprivas.com/saison/26-27/parle-envole-toi-ou-comment-theatre-ma-sauve-vie
+DESCRIPTION:Représentation vendredi 15 janvier à 20h. Seul en scène de 
+ Bruno Abraham-Kremer\, dès 12 ans\, durée 1h20. Tarif annoncé : 10 à 2
+ 2 €.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Espace Louis Nodon\, Vernoux-en-Vivarais\, Ardèche\, France
 STATUS:CONFIRMED
+URL:https://theatredeprivas.com/saison/26-27/parle-envole-toi-ou-comment-t
+ heatre-ma-sauve-vie
 END:VEVENT
 BEGIN:VEVENT
-UID:privas-zephyr-20270120@evenements-alboussiere
-DTSTAMP:20261126T104500Z
+SUMMARY:Danse hip-hop – Zéphyr\, Mourad Merzouki / Compagnie Käfig
 DTSTART:20270120T200000
 DTEND:20270120T211000
-SUMMARY:Danse hip-hop – Zéphyr, Mourad Merzouki / Compagnie Käfig
-LOCATION:Théâtre de Privas, place André Malraux, 07000 Privas, Ardèche, France
+DTSTAMP:20261126T104500Z
+DTSTAMP:20261208T143023Z
+UID:privas-zephyr-20270120@evenements-alboussiere
 CATEGORIES:Culture et loisir
-DESCRIPTION:Spectacle dès 7 ans, durée 1h10. Tarif annoncé : 28 à 35 €.
-URL:https://theatredeprivas.com/saison/26-27/zephyr
+DESCRIPTION:Spectacle dès 7 ans\, durée 1h10. Tarif annoncé : 28 à 35 
+ €.
+LAST-MODIFIED:20261208T143023Z
+LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Ardè
+ che\, France
 STATUS:CONFIRMED
+URL:https://theatredeprivas.com/saison/26-27/zephyr
 END:VEVENT
 END:VCALENDAR
