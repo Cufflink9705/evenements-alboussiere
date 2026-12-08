@@ -31,7 +31,7 @@ for category, query in QUERIES:
             title = (node.findtext("title") or "").strip()
             link = (node.findtext("link") or "").strip()
             description = re.sub(r"<[^>]+>", " ", node.findtext("description") or "")
-            description = re.sub(r"\\s+", " ", html.unescape(description)).strip()
+            description = re.sub(r"\s+", " ", html.unescape(description)).strip()
             pub = node.findtext("pubDate") or ""
             source_node = node.find("source")
             source = (source_node.text or "").strip() if source_node is not None else "Source RSS"
@@ -46,7 +46,7 @@ for category, query in QUERIES:
             age = NOW - published
             if not title or not link.startswith("http") or age < timedelta(minutes=-10) or age > max_age:
                 continue
-            key = re.sub(r"\\W+", "", title.casefold())
+            key = re.sub(r"\W+", "", title.casefold())
             if key in seen:
                 continue
             seen.add(key)
@@ -66,7 +66,7 @@ payload = {
     "items": items,
     "source_errors": errors,
 }
-OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"{len(items)} actualité(s) retenue(s), {len(errors)} erreur(s) de source.")
 if not items:
     print("::error::Aucune actualité fraîche récupérée : publication refusée pour éviter une page vide ou périmée.")
