@@ -1,73 +1,132 @@
-name: Deploy calendar to GitHub Pages
+name: Veille quotidienne et publication de l'agenda
 
 on:
   push:
     branches: ["main"]
+    paths-ignore:
+      - "evenements-web.ics"
+      - "evenements.ics"
+      - "event-ics/**"
+      - "config.json"
+      - "nouveautes.json"
+      - "surveillance.json"
+      - "veille.json"
   schedule:
-    - cron: "17 */2 * * *"
+    # GitHub utilise UTC : une exécution à 04 h et une à 05 h UTC permettent
+    # de viser 06 h en Europe/Paris été comme hiver. Le job gate ignore l'autre.
+    - cron: "0 4 * * *"
+    - cron: "0 5 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
 concurrency:
-  group: pages
+  group: agenda-alboussiere
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    name: Publication (tentative 1/3)
+  gate:
+    name: Vérifier l'heure locale
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    outputs:
+      proceed: \${{ steps.clock.outputs.proceed }}
+    steps:
+      - id: clock
+        shell: bash
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != "schedule" ]; then
+            echo "proceed=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          local_hour="$(TZ=Europe/Paris date +%H)"
+          if [ "$local_hour" = "06" ]; then
+            echo "proceed=true" >> "$GITHUB_OUTPUT"
+            echo "Veille lancée à $(TZ=Europe/Paris date '+%Y-%m-%d %H:%M:%S %Z')."
+          else
+            echo "proceed=false" >> "$GITHUB_OUTPUT"
+            echo "Déclenchement UTC de contrôle : il n'est pas 06 h à Paris, on ignore ce créneau."
+          fi
+
+  build:
+    name: Collecter, actualiser et préparer le site
+    needs: gate
+    if: \${{ needs.gate.outputs.proceed == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Vérifier les fichiers du site
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: python -m pip install --disable-pip-version-check "icalendar==6.1.3" "requests==2.32.3"
+
+      - name: Collecter et actualiser les événements
+        run: python .github/scripts/refresh_calendar.py
+
+      - name: Enregistrer les données actualisées dans main
+        env:
+          GH_TOKEN: \${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          test -s index.html
-          test -s evenements.ics
-          test -s evenements-web.ics
-          test -s brief.html
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          for name in ("config.json", "nouveautes.json", "surveillance.json"):
-              json.loads(Path(name).read_text(encoding="utf-8"))
-          for name in ("index.html", "brief.html"):
-              text = Path(name).read_text(encoding="utf-8")
-              if "<html" not in text.lower():
-                  raise SystemExit(f"{name}: document HTML invalide")
-          for name in ("evenements.ics", "evenements-web.ics"):
-              text = Path(name).read_text(encoding="utf-8")
-              if "BEGIN:VCALENDAR" not in text or "END:VCALENDAR" not in text:
-                  raise SystemExit(f"{name}: calendrier ICS invalide")
-          print("Contrôles du site réussis.")
-          PY
-      - name: Setup Pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add evenements-web.ics evenements.ics config.json nouveautes.json surveillance.json veille.json
+          if git diff --cached --quiet; then
+            echo "Aucun changement de données à enregistrer."
+          else
+            git commit -m "Actualise automatiquement la veille de l'agenda"
+            git push origin HEAD:main
+          fi
+
+      - name: Configurer GitHub Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Upload artifact
+
+      - name: Préparer l'artefact Pages
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
-          name: github-pages-${{ github.run_attempt }}-${{ github.job }}
-      - name: Deploy to GitHub Pages
+          name: agenda-pages-\${{ github.run_attempt }}-build
+
+  deploy:
+    name: Publication Pages (tentative 1/3)
+    needs: build
+    if: \${{ needs.build.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: \${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Déployer l'artefact préparé
+        id: deployment
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: github-pages-${{ github.run_attempt }}-${{ github.job }}
+          artifact_name: agenda-pages-\${{ github.run_attempt }}-build
         timeout-minutes: 10
+
       - name: Vérifier le site publié
         shell: bash
         run: |
           set -euo pipefail
           for attempt in {1..8}; do
-            if curl --fail --silent --show-error --location "https://cufflink9705.github.io/evenements-alboussiere/" -o /tmp/site.html &&
-               grep -qi "<html" /tmp/site.html; then
+            if curl --fail --silent --show-error --location \
+              "https://cufflink9705.github.io/evenements-alboussiere/?check=$(date +%s)" \
+              -o /tmp/site.html && grep -qi "<html" /tmp/site.html; then
               echo "Site publié et accessible."
               exit 0
             fi
@@ -78,86 +137,27 @@ jobs:
           exit 1
 
   deploy-retry:
-    name: Publication (tentative 2/3)
-    needs: deploy
-    if: ${{ needs.deploy.result == 'failure' }}
+    name: Publication Pages (tentative 2/3)
+    needs: [build, deploy]
+    if: \${{ always() && needs.build.result == 'success' && needs.deploy.result == 'failure' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Vérifier les fichiers du site
-        shell: bash
-        run: |
-          set -euo pipefail
-          test -s index.html
-          test -s evenements.ics
-          test -s evenements-web.ics
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          for name in ("config.json", "nouveautes.json", "surveillance.json"):
-              json.loads(Path(name).read_text(encoding="utf-8"))
-          for name in ("evenements.ics", "evenements-web.ics"):
-              text = Path(name).read_text(encoding="utf-8")
-              if "BEGIN:VCALENDAR" not in text or "END:VCALENDAR" not in text:
-                  raise SystemExit(f"{name}: calendrier ICS invalide")
-          PY
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-          name: github-pages-${{ github.run_attempt }}-${{ github.job }}
-      - name: Deploy to GitHub Pages (nouvel essai)
+      - name: Redéployer le même artefact (sans le dupliquer)
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: github-pages-${{ github.run_attempt }}-${{ github.job }}
+          artifact_name: agenda-pages-\${{ github.run_attempt }}-build
         timeout-minutes: 10
-      - name: Vérifier le site publié
-        shell: bash
-        run: |
-          set -euo pipefail
-          for attempt in {1..8}; do
-            if curl --fail --silent --show-error --location "https://cufflink9705.github.io/evenements-alboussiere/" -o /tmp/site.html &&
-               grep -qi "<html" /tmp/site.html; then exit 0; fi
-            sleep 10
-          done
-          exit 1
 
   deploy-final-retry:
-    name: Publication (tentative 3/3)
-    needs: [deploy, deploy-retry]
-    if: ${{ always() && (needs.deploy.result == 'failure') && (needs.deploy-retry.result == 'failure') }}
+    name: Publication Pages (tentative 3/3)
+    needs: [build, deploy, deploy-retry]
+    if: \${{ always() && needs.build.result == 'success' && needs.deploy.result == 'failure' && needs.deploy-retry.result == 'failure' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-          name: github-pages-${{ github.run_attempt }}-${{ github.job }}
-      - name: Deploy to GitHub Pages (dernier essai)
+      - name: Dernier déploiement du même artefact
         uses: actions/deploy-pages@v4
         with:
-          artifact_name: github-pages-${{ github.run_attempt }}-${{ github.job }}
+          artifact_name: agenda-pages-\${{ github.run_attempt }}-build
         timeout-minutes: 10
-      - name: Vérifier le site publié
-        shell: bash
-        run: |
-          set -euo pipefail
-          for attempt in {1..8}; do
-            if curl --fail --silent --show-error --location "https://cufflink9705.github.io/evenements-alboussiere/" -o /tmp/site.html &&
-               grep -qi "<html" /tmp/site.html; then exit 0; fi
-            sleep 10
-          done
-          exit 1
