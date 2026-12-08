@@ -294,6 +294,8 @@ def normalize_event(raw, page_url: str, source_name: str, center, horizon_days: 
     if not name or start is None:
         return None
     start_date = as_start(start)
+    if isinstance(start, datetime) and start < NOW and (end is None or (isinstance(end, datetime) and end < NOW)):
+        return None
     if start_date < TODAY or start_date > TODAY + timedelta(days=horizon_days):
         # Keep a multi-day event only when its explicit end date is still in the future.
         if not (end and as_start(end) >= TODAY and start_date <= TODAY):
@@ -376,8 +378,8 @@ def read_existing_events(days: int):
     for component in cal.walk("VEVENT"):
         comp = copy.deepcopy(component)
         if event_active_and_in_window(comp, days):
-            comp.add("DTSTAMP", UTC_NOW, encode=0)
-            comp.add("LAST-MODIFIED", UTC_NOW, encode=0)
+            comp.add("DTSTAMP", UTC_NOW)
+            comp.add("LAST-MODIFIED", UTC_NOW)
             retained.append(comp)
         else:
             expired += 1
