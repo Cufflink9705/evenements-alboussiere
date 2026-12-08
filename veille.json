@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "scan_at": "2026-12-08T16:32:23+01:00",
+  "scan_at": "2026-12-08T16:53:31+01:00",
   "timezone": "Europe/Paris",
   "schedule": "06:00 local Europe/Paris",
   "window_days": 60,
@@ -87,7 +87,7 @@
     {
       "name": "Google Actualités : agenda événement Ardèche Drôme décembre 2026 janvier 2027",
       "status": "ok",
-      "items": 39,
+      "items": 38,
       "selected": 5
     },
     {
@@ -111,7 +111,7 @@
     {
       "name": "Google Actualités : événement famille enfants Ardèche Drôme vacances hiver 2027",
       "status": "ok",
-      "items": 5,
+      "items": 4,
       "selected": 3
     },
     {
