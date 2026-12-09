@@ -1,4 +1,5 @@
 name: Veille quotidienne et publication de l'agenda
+# Déclenchement manuel par push : relance immédiate de la collecte et vérification de la publication.
 
 on:
   push:
