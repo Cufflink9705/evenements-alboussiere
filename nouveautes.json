@@ -1,6 +1,31 @@
 {
-  "generatedAt": "2026-12-08T16:53:31+01:00",
-  "publishedAt": "2026-12-08T16:53:31+01:00",
-  "expiresAt": "2026-12-09T16:53:31+01:00",
-  "items": []
+  "generatedAt": "2026-12-09T09:35:11+01:00",
+  "publishedAt": "2026-12-09T09:35:11+01:00",
+  "expiresAt": "2026-12-10T09:35:11+01:00",
+  "items": [
+    {
+      "title": "Fééries d'Hiver : Village de Noël",
+      "date": "28/11/2026",
+      "location": "26000 Valence, Drôme, France",
+      "category": "Vie locale",
+      "description": "Sous les lumières scintillantes des boulevards, découvrez le marché de Noël de Valence et son atmosphère féérique Flânez entre les chalets où s’exposent douceurs et savoir-faire d’artisans passionnés, parfums gourmands,rir",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/feeries-d-hiver-village-de-noel-7402764/"
+    },
+    {
+      "title": "Exposition : peinture, sculpture et dessins",
+      "date": "09/12/2026",
+      "location": "26750 Génissieux, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
+    },
+    {
+      "title": "Visite de la ferme Intégrale",
+      "date": "09/12/2026",
+      "location": "26730 La Baume-D’Hostun, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Rangez vos bottes de cheval, à la Ferme Intégrale on ne parle pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remis au goût du jour cette méthode",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite-de-la-ferme-integrale-6395122/"
+    }
+  ]
 }
