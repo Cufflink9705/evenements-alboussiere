@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-11-18T06:11:18+01:00",
+  "updated_at": "2026-12-09T09:45:00+01:00",
   "results": [
     {
       "title": "Banquet Drômois – Le Canon Français",
-      "date": "8 mai 2027, 12h–17h",
+      "date": "7 au 9 mai 2027 (7 mai 19h–23h55 ; 8 et 9 mai 12h–17h)",
       "location": "Palais des Congrès Charles Aznavour, avenue du 14 Juillet 1789, 26200 Montélimar, Drôme, France",
       "price": "79,99 €",
-      "url": "https://www.billetweb.fr/banquet-dromois3",
-      "source": "Billetterie officielle Billetweb ; dernière vérification exploitable le 17 novembre 2026. Page non accessible lors du contrôle du 18 novembre.",
-      "checked_at": "2026-11-17T06:29:06+01:00",
-      "description": "Dernière confirmation connue le 17 novembre 2026 : date, lieu, horaires et tarif publiés sur la billetterie. La page Billetweb n’a pas pu être ouverte le 18 novembre ; statut non revalidé ce jour."
+      "url": "https://lecanonfrancais.fr/banquets/montelimar/",
+      "source": "Site officiel Le Canon Français et billetterie officielle consultés le 9 décembre 2026.",
+      "checked_at": "2026-12-09T09:45:00+01:00",
+      "description": "La page officielle annonce trois sessions du 7 au 9 mai 2027. Les sessions du vendredi 7 et du samedi 8 sont indiquées complètes avec liste d’attente ; la page officielle consultée affiche également les sessions comme complètes. Vérifier directement la billetterie avant tout déplacement ou achat."
     },
     {
       "title": "Banquet Roannais – Le Canon Français",
       "date": "28 août 2027, 12h–17h",
       "location": "Le Scarabée, rue du Marclet, 42153 Riorges, Loire, France",
       "price": "79,99 €",
-      "url": "https://www.billetweb.fr/banquet-roannais1",
-      "source": "Site officiel Le Canon Français et billetterie officielle Billetweb, vérifiés le 18 novembre 2026",
-      "checked_at": "2026-11-18T05:56:00+01:00",
-      "description": "Nouvelle date officielle confirmée pour la troisième édition dans la Loire ; ouverture des portes à 12h, fin annoncée à 17h."
+      "url": "https://lecanonfrancais.fr/banquets/",
+      "source": "Site officiel Le Canon Français ; information précédemment vérifiée le 18 novembre 2026, nouvelle disponibilité non confirmée lors de cette vérification.",
+      "checked_at": "2026-12-09T09:45:00+01:00",
+      "description": "Date conservée en surveillance, mais la page officielle consultée ne permet pas de revalider précisément cette session aujourd’hui."
     },
     {
-      "title": "Rammstein – aucune date française officielle nouvelle confirmée",
-      "date": "Vérification du 18 novembre 2026",
+      "title": "Rammstein – aucune nouvelle date française officielle confirmée",
+      "date": "Vérification du 9 décembre 2026",
       "location": "France",
       "url": "https://www.rammstein.de/en/tour/",
-      "source": "Recherche sur le site officiel Rammstein ; page de tournée non accessible lors du contrôle",
-      "checked_at": "2026-11-18T05:56:00+01:00",
-      "description": "Aucune nouvelle annonce officielle de concert du groupe Rammstein en France repérée dans les sources consultables. La page de tournée officielle n’a pas rendu de contenu exploitable lors de cette vérification ; contrôle partiel. Les concerts de Till Lindemann en solo et les spectacles tribute/covers ne sont pas comptés."
+      "source": "Site officiel Rammstein – page tournée et actualités officielles consultées le 9 décembre 2026.",
+      "checked_at": "2026-12-09T09:45:00+01:00",
+      "description": "Aucune nouvelle date française de concert n’a été confirmée sur les pages officielles consultées. Les annonces de Till Lindemann en solo, fan-clubs et sites non officiels ne sont pas comptées comme dates Rammstein."
     }
   ],
   "agenda_checked_at": "2026-12-09T09:35:11+01:00",
