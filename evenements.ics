@@ -17,4 +17,16 @@ DESCRIPTION:Randonnée VTT et VTTAE balisée : 10, 23, 32 et 43 km ; départs d�
 URL:https://www.bikecompanion.app/cyclos/fr/la-8eme-randos-de-noel/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:vbc-christmas-day-20261220@evenements-alboussiere
+DTSTAMP:20261210T050147Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:VBC Christmas Day – journée ride de Noël
+CATEGORIES:VTT
+LOCATION:VBC Bike Park, 310 chemin des Sernes, 26300 Saint-Vincent-la-Commanderie, France
+DESCRIPTION:Journée de ride et animations de Noël au bike park. Le parc reste accessible aux conditions habituelles ; remise annoncée pour les riders déguisés. Tarifs selon forfaits du parc. Horaires détaillés non publiés.
+URL:https://www.vbcbikepark.com/evenements-vtt-drome
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
