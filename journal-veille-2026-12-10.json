@@ -1,0 +1,158 @@
+{
+  "run_date": "2026-12-10",
+  "timezone": "Europe/Paris",
+  "status": "succès partiel",
+  "duration": "non disponible",
+  "entries": [
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "RUN_START",
+      "detail": "Début de l’exécution coordonnée."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "SEARCH_AGENDA_START",
+      "detail": "Recherche des événements publics dans la fenêtre des 60 jours."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "SEARCH_AGENDA_END",
+      "detail": "125 fiches existantes comparées. Sources consultées : Vallée de la Drôme Tourisme, Twende, BikeCompanion, vetete.com, VBC Bike Park, Valence-Info, Ardèche Guide. 2 événements expirés supprimés ; 2 nouveautés VTT retenues. Recherche non exhaustive ; aucun autre événement vérifiable trouvé dans les résultats accessibles."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "SEARCH_NEWS_START",
+      "detail": "Collecte de l’actualité locale, nationale et internationale."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "SEARCH_NEWS_END",
+      "detail": "52 articles existants horodatés dans les dernières 24 h examinés : 25 locaux, 25 France, 2 internationaux. Sources consultées : Le Dauphiné Ardèche/Drôme, archives Le Monde des 9 et 10 décembre, Euronews du 9 décembre, Reuters via reprise Boursorama, TF1/AFP. Le flux ICI Drôme-Ardèche n’a pas été accessible par le moteur (robots.txt). Pas de mise à jour de actualites.json/brief.html : les données fraîches ne fournissent que 2 sujets internationaux et ne permettent pas de composer 20 cartes conformes, avec 6 locales équilibrées et 14 nationales/internationales."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "SPECIAL_WATCH_START",
+      "detail": "Vérification du groupe Rammstein et du Canon Français."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "SPECIAL_WATCH_END",
+      "detail": "Rammstein : aucune nouveauté confirmée, aucune date française officielle annoncée. Canon Français : disponibilité nouvelle confirmée le 9 mai 2027, 12h–17h, 79,99 € ; les 7 et 8 mai sont complets."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "PREPARATION_START",
+      "detail": "Comparaison, filtrage des événements et préparation des fichiers."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "PREPARATION_END",
+      "detail": "125 événements finaux dans l’agenda complet (125 examinés, 2 expirés supprimés, 2 ajoutés). Contrôle DTEND : aucun événement terminé. 2 événements dans le calendrier VTT, sans entrée hors catégorie."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "READ_FILE",
+      "file": "evenements-web.ics",
+      "detail": "SHA initial 6386828d01fc9eb9e4ccdb5724ead37ba141ffe6."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "evenements-web.ics",
+      "commit": "c0d4bc93cd0bdcd0aa20cba01e52c4539d217f33",
+      "sha": "e4ab4427dc988b71ce4ef20a38b0d275b136d9a5"
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "evenements-web.ics",
+      "detail": "Relecture main ; contenu identique ; SHA e4ab4427dc988b71ce4ef20a38b0d275b136d9a5."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "READ_FILE",
+      "file": "evenements.ics",
+      "detail": "SHA initial ce290562885cdcd7c9b55246d928aaa05410b9e2."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "evenements.ics",
+      "commit": "5a4f69af482b981c9034573df25d871970c5595a",
+      "sha": "171445333a8f7ec08a78ce2ea507b3926c0b32a9"
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "evenements.ics",
+      "detail": "Première version relue puis complétée avec VBC Christmas Day ; commit complémentaire a8ee3d1ffbd1d0458c8946e169bce7a54a2692ef ; SHA final a04f00af1c597df3ee70bac83d62f6f0c69b65b1 ; 2 événements."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "READ_FILE",
+      "file": "nouveautes.json",
+      "detail": "SHA initial 1745f3825091e5fe0dd930020301d8eecb498a48."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "nouveautes.json",
+      "commit": "a236b46dd6853db6afd98e3c438327a6ecfb4805",
+      "sha": "39accc7ecfc0e2c6d84b320b47851ecba0a80653"
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "nouveautes.json",
+      "detail": "Relecture main ; contenu identique ; SHA 39accc7ecfc0e2c6d84b320b47851ecba0a80653."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "READ_FILE",
+      "file": "surveillance.json",
+      "detail": "SHA initial 6675f20b67c20f35c9cc56ece3451301660e8410."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "surveillance.json",
+      "commit": "b1e7592d6b17992f059e6925a5cac3183b9099ca",
+      "sha": "8990d11ebdeadd8892b2710e271430f8b1dc7c23"
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "surveillance.json",
+      "detail": "Première relecture a renvoyé un SHA antérieur (6675f20b67c20f35c9cc56ece3451301660e8410), puis nouvelle lecture indépendante a confirmé le contenu attendu et le SHA 8990d11ebdeadd8892b2710e271430f8b1dc7c23."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "WRITE_FILE_ERROR",
+      "file": "journal-veille-2026-12-10.json",
+      "detail": "Tentative initiale d’update sur un fichier absent : NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":404}. Reprise prévue par création."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "PAGES_CHECK_START",
+      "detail": "Vérification du déploiement GitHub Pages."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "PAGES_CHECK_END",
+      "detail": "Non vérifié ; aucun état de déploiement accessible."
+    },
+    {
+      "time": "2026-12-10T06:01:47+01:00",
+      "event": "RUN_END",
+      "detail": "Publication agenda et veilles spéciales vérifiée ; actualités non actualisées faute de corpus conforme."
+    }
+  ],
+  "unchanged_files": [
+    "brief.html",
+    "actualites.json",
+    "index.html",
+    "config.json"
+  ],
+  "pages_deployment": "non vérifié",
+  "note": "Le journal ne contient aucun secret. Les entrées sont horodatées au point de contrôle initial lorsque l’heure précise de transition n’a pas été fournie par l’outil."
+}
