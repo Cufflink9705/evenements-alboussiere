@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:45:00+01:00",
+  "updated_at": "2026-12-10T06:01:47+01:00",
   "results": [
     {
       "title": "Banquet Drômois – Le Canon Français",
@@ -7,9 +7,9 @@
       "location": "Palais des Congrès Charles Aznavour, avenue du 14 Juillet 1789, 26200 Montélimar, Drôme, France",
       "price": "79,99 €",
       "url": "https://lecanonfrancais.fr/banquets/montelimar/",
-      "source": "Site officiel Le Canon Français et billetterie officielle consultés le 9 décembre 2026.",
-      "checked_at": "2026-12-09T09:45:00+01:00",
-      "description": "La page officielle annonce trois sessions du 7 au 9 mai 2027. Les sessions du vendredi 7 et du samedi 8 sont indiquées complètes avec liste d’attente ; la page officielle consultée affiche également les sessions comme complètes. Vérifier directement la billetterie avant tout déplacement ou achat."
+      "source": "Site officiel Le Canon Français consulté le 10 décembre 2026.",
+      "checked_at": "2026-12-10T06:01:47+01:00",
+      "description": "Mise à jour confirmée : vendredi 7 et samedi 8 mai complets ; une place est annoncée disponible pour le dimanche 9 mai, 12h–17h. Vérifier la billetterie officielle avant réservation."
     },
     {
       "title": "Banquet Roannais – Le Canon Français",
@@ -26,9 +26,9 @@
       "date": "Vérification du 9 décembre 2026",
       "location": "France",
       "url": "https://www.rammstein.de/en/tour/",
-      "source": "Site officiel Rammstein – page tournée et actualités officielles consultées le 9 décembre 2026.",
-      "checked_at": "2026-12-09T09:45:00+01:00",
-      "description": "Aucune nouvelle date française de concert n’a été confirmée sur les pages officielles consultées. Les annonces de Till Lindemann en solo, fan-clubs et sites non officiels ne sont pas comptées comme dates Rammstein."
+      "source": "Site officiel Rammstein et page de dates Rammstein World consultés le 10 décembre 2026.",
+      "checked_at": "2026-12-10T06:01:47+01:00",
+      "description": "Aucune nouveauté confirmée : aucune date française annoncée par le groupe. Les dates non officielles et projets solo sont exclus."
     }
   ],
   "agenda_checked_at": "2026-12-09T19:43:59+01:00",
