@@ -1,23 +1,31 @@
 {
-  "generatedAt": "2026-12-10T06:01:47+01:00",
-  "publishedAt": "2026-12-10T06:01:47+01:00",
-  "expiresAt": "2026-12-11T06:01:47+01:00",
+  "generatedAt": "2026-12-10T06:04:10+01:00",
+  "publishedAt": "2026-12-10T06:04:10+01:00",
+  "expiresAt": "2026-12-11T06:04:10+01:00",
   "items": [
     {
-      "title": "La 8ème Randos de Noël – VTT et VTTAE",
-      "date": "12 décembre 2026 dès 8h30",
-      "location": "Jardin public Docteur Neuvialle, Vallon-Pont-d’Arc",
-      "price": "8 € en ligne / 10 € sur place ; gratuit moins de 12 ans",
-      "description": "Quatre parcours VTT/VTTAE de 10 à 43 km. Nouvelle entrée dans l’agenda.",
-      "url": "https://www.bikecompanion.app/cyclos/fr/la-8eme-randos-de-noel/"
+      "title": "Exposition : peinture, sculpture et dessins",
+      "date": "10/12/2026",
+      "location": "26750 Génissieux, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
     },
     {
-      "title": "VBC Christmas Day – journée ride de Noël",
-      "date": "20 décembre 2026",
-      "location": "VBC Bike Park, Saint-Vincent-la-Commanderie",
-      "price": "Selon forfaits du parc",
-      "description": "Journée ride, animations et remise annoncée pour les riders déguisés.",
-      "url": "https://www.vbcbikepark.com/evenements-vtt-drome"
+      "title": "Visite de la ferme Intégrale",
+      "date": "10/12/2026",
+      "location": "26730 La Baume-D’Hostun, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Rangez vos bottes de cheval, à la Ferme Intégrale on ne parle pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remis au goût du jour cette méthode",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite-de-la-ferme-integrale-6395122/"
+    },
+    {
+      "title": "Marché bio, local & solidaire - Graine de Cocagne",
+      "date": "10/12/2026",
+      "location": "26380 Peyrins, Drôme, France",
+      "category": "Vie locale",
+      "description": "Légumes de la Ferme et quelques produits de producteurs partenaires (pain, œufs, fruits, tisanes, miels, produits andalous,.",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/peyrins-2987484/marche-bio-local-solidaire-graine-de-cocagne-6583254/"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "scan_at": "2026-12-09T19:43:59+01:00",
+  "scan_at": "2026-12-10T06:04:10+01:00",
   "timezone": "Europe/Paris",
   "schedule": "06:00 local Europe/Paris",
   "window_days": 60,
@@ -10,11 +10,11 @@
   "rss_successful": 6,
   "rss_total": 6,
   "detail_pages_visited": 90,
-  "structured_event_candidates": 44,
-  "new_events_added": 0,
+  "structured_event_candidates": 45,
+  "new_events_added": 3,
   "expired_or_out_of_window_removed": 0,
-  "active_events_published": 125,
-  "vtt_events_published": 2,
+  "active_events_published": 128,
+  "vtt_events_published": 4,
   "sources": [
     {
       "name": "Valence-Romans Tourisme",
@@ -87,7 +87,7 @@
     {
       "name": "Google Actualités : agenda événement Ardèche Drôme décembre 2026 janvier 2027",
       "status": "ok",
-      "items": 30,
+      "items": 26,
       "selected": 5
     },
     {
@@ -111,8 +111,8 @@
     {
       "name": "Google Actualités : événement famille enfants Ardèche Drôme vacances hiver 2027",
       "status": "ok",
-      "items": 6,
-      "selected": 4
+      "items": 4,
+      "selected": 3
     },
     {
       "name": "Google Actualités : compétition sportive Ardèche Drôme janvier février 2027",
@@ -121,5 +121,30 @@
       "selected": 0
     }
   ],
-  "new_events": []
+  "new_events": [
+    {
+      "title": "Exposition : peinture, sculpture et dessins",
+      "date": "10/12/2026",
+      "location": "26750 Génissieux, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
+    },
+    {
+      "title": "Visite de la ferme Intégrale",
+      "date": "10/12/2026",
+      "location": "26730 La Baume-D’Hostun, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Rangez vos bottes de cheval, à la Ferme Intégrale on ne parle pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remis au goût du jour cette méthode",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite-de-la-ferme-integrale-6395122/"
+    },
+    {
+      "title": "Marché bio, local & solidaire - Graine de Cocagne",
+      "date": "10/12/2026",
+      "location": "26380 Peyrins, Drôme, France",
+      "category": "Vie locale",
+      "description": "Légumes de la Ferme et quelques produits de producteurs partenaires (pain, œufs, fruits, tisanes, miels, produits andalous,.",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/peyrins-2987484/marche-bio-local-solidaire-graine-de-cocagne-6583254/"
+    }
+  ]
 }
