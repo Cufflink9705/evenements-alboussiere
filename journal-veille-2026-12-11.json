@@ -1,0 +1,158 @@
+{
+  "run_date": "2026-12-11",
+  "timezone": "Europe/Paris",
+  "status": "succès partiel",
+  "started_at": "2026-12-11T05:55:29+01:00",
+  "finished_at": "non disponible",
+  "duration": "non disponible",
+  "agenda": {
+    "examined": 124,
+    "retained": 120,
+    "added": 0,
+    "modified": 0,
+    "expired_or_removed": 4,
+    "vtt_published": 2,
+    "limits": "Recherche web non exhaustive ; les sources consultées ont livré des événements complémentaires sans validation croisée suffisante pour ajout."
+  },
+  "news": {
+    "examined": "non disponible",
+    "published": 0,
+    "local_drome": "non disponible",
+    "local_ardeche": "non disponible",
+    "france_international": "non disponible",
+    "sources": [
+      "Le Dauphiné Libéré",
+      "Reuters",
+      "Associated Press",
+      "The Guardian",
+      "Le Monde"
+    ],
+    "reason": "Moins de 20 sujets frais et fiables disponibles dans les résultats accessibles ; ICI Drôme-Ardèche bloqué par robots.txt. brief.html et actualites.json laissés inchangés."
+  },
+  "special_watch": {
+    "rammstein": "Aucune nouveauté confirmée ; les annonces solo de Till Lindemann sont exclues.",
+    "canon_francais": "Montélimar : les 7, 8 et 9 mai 2027 sont complets selon la page officielle."
+  },
+  "publication": [
+    {
+      "file": "evenements-web.ics",
+      "commit_sha": "non disponible dans le résultat de l’exécution",
+      "readback_sha": "e69dda6e35133a731b02be579b7f230565d24d46",
+      "verified": true
+    },
+    {
+      "file": "evenements.ics",
+      "commit_sha": "08792f4cab16800895caec4d3be90a1a1ffe72d3",
+      "readback_sha": "8ffcde8b0a91a553ccfb5055ff7171eb7804b",
+      "verified": true
+    },
+    {
+      "file": "nouveautes.json",
+      "commit_sha": "non disponible dans le résultat de l’exécution",
+      "readback_sha": "8d5df8a664c399cd99799dd55ca58b1eacfd14a5",
+      "verified": true
+    },
+    {
+      "file": "surveillance.json",
+      "commit_sha": "non disponible dans le résultat de l’exécution",
+      "readback_sha": "d67a0faacea3a10bea3e36ae4c51ed26259e3297",
+      "verified": true
+    }
+  ],
+  "unchanged": [
+    "brief.html",
+    "actualites.json",
+    "index.html"
+  ],
+  "pages": "non vérifié",
+  "errors": [
+    "Préparation initiale interrompue : ReferenceError: TextEncoder is not defined. Aucune écriture n’avait été effectuée pendant cette tentative.",
+    "Deuxième exécution interrompue par la limite d’appels d’outils : Script Error: Code Mode exceeded the maximum number of tool calls. Quatre premiers fichiers publiés ; le journal n’avait pas encore été créé. Le calendrier VTT a ensuite été corrigé séquentiellement et relu."
+  ],
+  "entries": [
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "RUN_START",
+      "detail": "Début de l’exécution coordonnée."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "SEARCH_AGENDA_START",
+      "detail": "Recherche agenda et lecture des calendriers existants."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "SEARCH_AGENDA_END",
+      "detail": "124 événements examinés dans le calendrier général ; 4 fiches dans le calendrier VTT. 4 événements expirés supprimés du calendrier général. Sources web : Valence-Romans Tourisme, Ardèche Guide, Le Dauphiné, Vivop et icimarue."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "SEARCH_NEWS_START",
+      "detail": "Collecte locale, France et international."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "SEARCH_NEWS_END",
+      "detail": "Recherche Reuters, AP, Guardian, Le Monde et Le Dauphiné. Impossible de constituer 20 cartes conformes ; ICI inaccessible au moteur (robots.txt)."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "SPECIAL_WATCH_START",
+      "detail": "Contrôle Rammstein et Canon Français."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "SPECIAL_WATCH_END",
+      "detail": "Rammstein : aucune nouveauté confirmée. Canon Français Montélimar : trois dates complètes."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "PREPARATION_START",
+      "detail": "Filtrage DTEND, débuts passés sans DTEND, correction du calendrier VTT et préparation des nouveautés."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "PREPARATION_END",
+      "detail": "Calendrier général : 120 conservés sur 124 ; 4 expirés retirés. Calendrier VTT : deux événements retenus après correction."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "evenements-web.ics",
+      "detail": "Relecture confirmée, SHA e69dda6e35133a731b02be579b7f230565d24d46."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "evenements.ics",
+      "detail": "Commit correctif 08792f4cab16800895caec4d3be90a1a1ffe72d3 ; relecture confirmée, SHA 8ffcde8b0a91a553ccfb5055ff7171eb7804b."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "nouveautes.json",
+      "detail": "Relecture confirmée, SHA 8d5df8a664c399cd99799dd55ca58b1eacfd14a5."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "surveillance.json",
+      "detail": "Relecture confirmée, SHA d67a0faacea3a10bea3e36ae4c51ed26259e3297."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "PAGES_CHECK_START",
+      "detail": "Vérification du déploiement GitHub Pages."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "PAGES_CHECK_END",
+      "detail": "Non vérifié."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "RUN_END",
+      "detail": "Quatre fichiers mis à jour et relus ; brief.html et actualites.json non modifiés."
+    }
+  ]
+}
