@@ -36,26 +36,34 @@
   "publication": [
     {
       "file": "evenements-web.ics",
-      "commit_sha": "non disponible dans le résultat de l’exécution",
+      "commit_sha": "e78b6a5cb6c1bd803f97a9f1fb041a8ab0de541c",
       "readback_sha": "e69dda6e35133a731b02be579b7f230565d24d46",
       "verified": true
     },
     {
       "file": "evenements.ics",
-      "commit_sha": "08792f4cab16800895caec4d3be90a1a1ffe72d3",
+      "commit_sha": "1154782b4de8800a1d8e250fb6b9ddb1f9e9e11f",
       "readback_sha": "8ffcde8b0a91a553ccfb5055ff7171eb7804b",
-      "verified": true
+      "verified": true,
+      "correction_commit_sha": "08792f4cab16800895caec4d3be90a1a1ffe72d3"
     },
     {
       "file": "nouveautes.json",
-      "commit_sha": "non disponible dans le résultat de l’exécution",
-      "readback_sha": "8d5df8a664c399cd99799dd55ca58b1eacfd14a5",
-      "verified": true
+      "commit_sha": "2d7a3e67c5abb945365c94d1d463c0d8f5cc9a57",
+      "readback_sha": "1b9b35d539fdf78f51ddb8ccbc19700879a3857e",
+      "verified": true,
+      "correction_commit_sha": "c390ee76208b832d58f4cebfc6ed9b78530b783b"
     },
     {
       "file": "surveillance.json",
-      "commit_sha": "non disponible dans le résultat de l’exécution",
+      "commit_sha": "ed1dc337a6c32c8777a156c204581ebcb6686714",
       "readback_sha": "d67a0faacea3a10bea3e36ae4c51ed26259e3297",
+      "verified": true
+    },
+    {
+      "file": "nouveautes.json — correction expiration",
+      "commit_sha": "c390ee76208b832d58f4cebfc6ed9b78530b783b",
+      "readback_sha": "1b9b35d539fdf78f51ddb8ccbc19700879a3857e",
       "verified": true
     }
   ],
@@ -153,6 +161,12 @@
       "time": "2026-12-11T05:55:29+01:00",
       "event": "RUN_END",
       "detail": "Quatre fichiers mis à jour et relus ; brief.html et actualites.json non modifiés."
+    },
+    {
+      "time": "2026-12-11T05:55:29+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "nouveautes.json",
+      "detail": "Expiration de la tuile corrigée à 2026-12-11T21:39:42+01:00 ; commit c390ee76208b832d58f4cebfc6ed9b78530b783b ; relecture SHA 1b9b35d539fdf78f51ddb8ccbc19700879a3857e."
     }
   ]
 }
