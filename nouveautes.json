@@ -1,23 +1,247 @@
 {
-  "generatedAt": "2026-12-11T05:55:29+01:00",
-  "publishedAt": "2026-12-10T21:39:42+01:00",
-  "expiresAt": "2026-12-11T21:39:42+01:00",
+  "generatedAt": "2026-12-11T05:58:19+01:00",
+  "publishedAt": "2026-12-11T05:58:19+01:00",
+  "expiresAt": "2026-12-12T05:58:19+01:00",
   "items": [
     {
-      "title": "La 8ème Randos de Noël – VTT et VTTAE",
-      "date": "12 décembre 2026 · départs dès 8h30",
-      "location": "Jardin public Docteur Neuvialle, Vallon-Pont-d’Arc",
-      "price": "8 € en ligne · 10 € sur place · gratuit moins de 12 ans",
-      "description": "Randonnée balisée de 10, 23, 32 ou 43 km ; randonnée pédestre également proposée.",
-      "url": "https://www.bikecompanion.app/cyclos/fr/la-8eme-randos-de-noel/"
+      "title": "Exposition photos de Sabine Fischer",
+      "date": "09/09/2026",
+      "location": "20 rue de La République, 07160, Le Cheylard, Pays du Cheylard, FR",
+      "category": "Culture et loisir",
+      "description": "Exposition photos de paysages Ardéchois, un instant qui invite à ralentir pour admirer la nature qui nous entoure. Des tableaux, des posters à découvrir de l'artiste Sabine Fischer.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/exposition-photos-de-sabine-fischer-7977604/"
     },
     {
-      "title": "VBC Christmas Day – journée ride de Noël",
-      "date": "20 décembre 2026",
-      "location": "VBC Bike Park, Saint-Vincent-la-Commanderie",
-      "price": "Tarifs selon forfaits du parc",
-      "description": "Journée ride et animations de Noël ; horaires détaillés non publiés.",
-      "url": "https://www.vbcbikepark.com/evenements-vtt-drome"
+      "title": "Exposition Photo - Marc Defortescu",
+      "date": "24/09/2026",
+      "location": "1 place du château, 07210, Saint-Vincent-de-Barrès, CCI Ardèche Méridionale, FR",
+      "category": "Culture et loisir",
+      "description": "Exposition atypique et originale de photos",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/exposition-photo-marc-defortescu-8008683/"
+    },
+    {
+      "title": "Exposition d'Alice Grun",
+      "date": "26/10/2026",
+      "location": "140 chemin de Champvert, 07140, Les Vans, Com-com Pays des Vans en Cévennes, FR",
+      "category": "Culture et loisir",
+      "description": "Découvrez l'exposition d'Alice Grun, illustratrice et graphiste, à l'Atelier Pluriel. Un vernissage est prévu le jeudi 29 octobre à 18h.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/exposition-dalice-grun-8044547/"
+    },
+    {
+      "title": "Visite libre de l'Abbatiale de Cruas",
+      "date": "02/11/2026",
+      "location": "07350, Cruas, Sur les bords du Rhône, FR",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir à votre rythme, la majestueuse abbatiale de Cruas ! Chef d’œuvre de l’architecture romane, elle recèle de nombreux trésors : la crypte et son fabuleux bestiaire, une mosaïque, et surtout la rare tribune monastique et ses chapiteaux.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/visite-libre-de-labbatiale-de-cruas-6828533/"
+    },
+    {
+      "title": "Marianne s'expose !",
+      "date": "05/11/2026",
+      "location": "2 Avenue Mendès France, 07220, Viviers, Sur les bords du Rhône, FR",
+      "category": "Autre",
+      "description": "L'événement met à l'honneur des œuvres artistiques et des représentations autour de la figure de Marianne, symbole de la République française.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/marianne-sexpose-8022644/"
+    },
+    {
+      "title": "Exposition \"De la nature des choses\"",
+      "date": "17/11/2026",
+      "location": "Place André Malraux, 07000, Privas, Privas Centre Ardèche (CAPCA), FR",
+      "category": "Culture et loisir",
+      "description": "Exposition de peinture et poésie proposée par le collectif Rhapsodie (Wendy Atkinson, Christeen Bénéfice, Jacques Dortel et Philippe Kaskassian). Vernissage le 17 novembre 2026 à 18h (lecture suivi d'un cocktail).",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/exposition-de-la-nature-des-choses-8049442/"
+    },
+    {
+      "title": "Exposition photos de FRIDOM",
+      "date": "23/11/2026",
+      "location": "141 Rue André Philip, 07000, Privas, Privas Centre Ardèche (CAPCA), FR",
+      "category": "Culture et loisir",
+      "description": "Sélection de photos prises par Dominique Frisicano, alias FRIDOM, à découvrir dans le hall de la MJC.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/exposition-photos-de-fridom-8073747/"
+    },
+    {
+      "title": "Exposition : Pourquoi pas",
+      "date": "27/11/2026",
+      "location": "26000 Valence, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Pourquoi pas, une exposition collective avec Joël Ducorroy, Philippe Chitarrini et Clément San",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/exposition-pourquoi-pas-8057154/"
+    },
+    {
+      "title": "Marché de Noël : May Wook, l'atelier de Jika, Lotty Création & Chez Melano",
+      "date": "30/11/2026",
+      "location": "3 avenue Claude Expilly, 07600, Vals-les-Bains, Plus beaux détours de France, FR",
+      "category": "Vie locale",
+      "description": "À la salle Volane, découvrez un marché de Noël artisanal réunissant quatre créatrices et artisans ardéchois ! Cuir, céramique, bijoux et accessoires faits main : faites le plein d'idées cadeaux originaux et locaux !",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-may-wook-latelier-de-jika-lotty-creation-chez-melano-7987215/"
+    },
+    {
+      "title": "Exposition",
+      "date": "01/12/2026",
+      "location": "Quartier Tine Rodet n°8, 07340, Champagne, Sur les bords du Rhône, FR",
+      "category": "Culture et loisir",
+      "description": "Plonger dans l'histoire de la viticulture ardéchoise grâce à cette exposition.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/exposition-8090315/"
+    },
+    {
+      "title": "Boutique éphémère de Noël : exposition-vente proposée par des artisans-créateurs",
+      "date": "08/12/2026",
+      "location": "2 Rue Montévrain (Place de l'église), 07240, Vernoux-en-Vivarais, Pays de Vernoux, FR",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir les œuvres de cinq potières et d'une artiste plasticienne, et peut-être trouver de belles idées de cadeaux à l'approche des fêtes de fin d'année !",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/boutique-ephemere-de-noel-exposition-vente-proposee-par-des-artisans-createurs-7908297/"
+    },
+    {
+      "title": "Atelier \"Café-Poterie\" | durée 1h",
+      "date": "08/12/2026",
+      "location": "2 Rue Montévrain (Place de l'église), 07240, Vernoux-en-Vivarais, Pays de Vernoux, FR",
+      "category": "Famille et nature",
+      "description": "Profitez d'une pause créative et conviviale ! Choisissez une pièce en céramique tournée par les potières de l'atelier Le Potào, et décorez-la à l'aide de peintures colorées. Sans réservation (atelier proposé en contenu, selon les places disponibles).",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/atelier-cafe-poterie-duree-1h-8091187/"
+    },
+    {
+      "title": "Exposition - L ’Art en présents",
+      "date": "08/12/2026",
+      "location": "24 Rue Franki Kramer, 07100, Annonay, Ardèche Grand Air, FR",
+      "category": "Culture et loisir",
+      "description": "Huit artistes vous proposent une exposition-vente, chacun proposera son univers, son savoir-faire et son talent original",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/exposition-l-art-en-presents-8075579/"
+    },
+    {
+      "title": "Exposition : peinture, sculpture et dessins",
+      "date": "11/12/2026",
+      "location": "26750 Génissieux, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
+    },
+    {
+      "title": "Visite de la ferme Intégrale",
+      "date": "11/12/2026",
+      "location": "26730 La Baume-D’Hostun, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Rangez vos bottes de cheval, à la Ferme Intégrale on ne parle pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remis au goût du jour cette méthode",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite-de-la-ferme-integrale-6395122/"
+    },
+    {
+      "title": "Agenda thématique",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Autre",
+      "description": "Evènements selon vos envies",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-thematique/"
+    },
+    {
+      "title": "Les évènements gastronomiques en Ardèche",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Vie locale",
+      "description": "Foires, salons et fêtes gastronomiques pour déguster l'Ardèche En Ardèche, la culture du bien manger est dans notre ADN. Amateurs de saveurs authentiques,",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-thematique/agenda-gastro/"
+    },
+    {
+      "title": "Les évènements artistiques et culturels en Ardèche",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Autre",
+      "description": "En Ardèche, la vie culturelle est riche et permet à toutes les formes d’art de s’exprimer. Chaque rendez-vous rythme la vie locale. Qu’il s’agisse de",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-thematique/agenda-art-culture/"
+    },
+    {
+      "title": "Les marchés d'Ardèche",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Vie locale",
+      "description": "Une autre façon de découvrir l'Ardèche De nombreux marchés et brocantes ont lieu dans les villes et villages d'Ardèche. Flâner dans ces endroits",
+      "url": "https://www.ardeche-guide.com/agenda/marches-ardeche/"
+    },
+    {
+      "title": "Marchés locaux en Ardèche",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Vie locale",
+      "description": "Flâner au bonheur des marchés Festival de saveurs et de senteurs, les marchés vous livrent leurs trésors au fil des saisons. Les produits sont une source",
+      "url": "https://www.ardeche-guide.com/agenda/marches-ardeche/marches-locaux/"
+    },
+    {
+      "title": "Marchés nocturnes en Ardèche",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Vie locale",
+      "description": "Passer une belle soirée d'été Quel plaisir de flâner parmi les étals lors d'une douce soirée estivale, à dénicher de jolies créations artisanales ou à",
+      "url": "https://www.ardeche-guide.com/agenda/marches-ardeche/marches-nocturnes/"
+    },
+    {
+      "title": "Que faire en Ardèche cette semaine ?",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Sport",
+      "description": "L'agenda de la semaine Chaque semaine, l’agenda vous propose un éventail d'activités : marchés locaux, ateliers, évènements sportifs, sans oublier les",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-semaine/"
+    },
+    {
+      "title": "Que faire en Ardèche aujourd’hui ?",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Famille et nature",
+      "description": "L'agenda du jour Grâce à l'agenda du jour, planifier sa journée en fonction de ses préférences et découvrir la diversité culturelle, naturelle de",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-aujourdhui/"
+    },
+    {
+      "title": "Que faire en Ardèche ce week-end ?",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Autre",
+      "description": "L'agenda du week-end Chaque week-end l’Ardèche s’anime de mille façons et l'agenda devient ainsi un compagnon précieux pour se programmer une escapade sur",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-weekend/"
+    },
+    {
+      "title": "Les évènements gratuits",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Autre",
+      "description": "L'agenda des évènements gratuits L'Ardèche dévoile son charme sans retenue avec une myriade d’activités gratuites. Des randonnées panoramiques, chasses",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-gratuit/"
+    },
+    {
+      "title": "Les évènements en famille",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Famille et nature",
+      "description": "L'agenda des évènements ardéchois en famille Faire le plein d’oxygène, s’activer au grand air, s’amuser sur un terrain de jeu fabuleux… En Ardèche, pas",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-thematique/agenda-famille/"
+    },
+    {
+      "title": "Festivals en Ardèche",
+      "date": "11/12/2026",
+      "location": "07000 Privas, Ardèche, France",
+      "category": "Culture et loisir",
+      "description": "Tout au long de l’année, des festivals ont lieu en Ardèche. Musique, sciences, cinéma, gastronomie…, il y en a pour tous les goûts. -",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-thematique/festivals/"
+    },
+    {
+      "title": "Atelier vannerie",
+      "date": "11/12/2026",
+      "location": "07270, Saint-Barthélemy-Grozon, Pays de Lamastre, FR",
+      "category": "Famille et nature",
+      "description": "Comme chaque année, l’association Amusaté é Boujaté vous propose de découvrir l’art de la vannerie lors d’ateliers animés par Paul Babin. Apprenez à confectionner une corbeille en paille de seigle en une journée ou un panier en osier sur deux journées.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/atelier-vannerie-8035935/"
+    },
+    {
+      "title": "Exposition Domaine des Arcandres - Chanos-Curson",
+      "date": "11/12/2026",
+      "location": "905 route de Tain, 26600, Chanos-Curson, Pays de l'Hermitage, FR",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir l'exposition de Marie Martine, Sandrine Anno, et Daniel Gerussi autour de peintures, dessins, céramiques, raku et sculptures.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/exposition-domaine-des-arcandres-chanos-curson-8054280/"
+    },
+    {
+      "title": "Les bébés aiment lire",
+      "date": "11/12/2026",
+      "location": "07560 Montpezat-Sous-Bauzon, Ardèche, France",
+      "category": "Culture et loisir",
+      "description": "Les bébés aiment lire ! Cycle d'accueil autour de livres tout doux, jeux, musique. De 0 à 3 ans.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/les-bebes-aiment-lire-7905581/"
     }
   ]
 }
