@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:01:47+01:00",
+  "updated_at": "2026-12-11T05:55:29+01:00",
   "results": [
     {
       "title": "Banquet Drômois – Le Canon Français",
@@ -7,9 +7,9 @@
       "location": "Palais des Congrès Charles Aznavour, avenue du 14 Juillet 1789, 26200 Montélimar, Drôme, France",
       "price": "79,99 €",
       "url": "https://lecanonfrancais.fr/banquets/montelimar/",
-      "source": "Site officiel Le Canon Français consulté le 10 décembre 2026.",
-      "checked_at": "2026-12-10T06:01:47+01:00",
-      "description": "Mise à jour confirmée : vendredi 7 et samedi 8 mai complets ; une place est annoncée disponible pour le dimanche 9 mai, 12h–17h. Vérifier la billetterie officielle avant réservation."
+      "source": "Site officiel Le Canon Français consulté le 11 décembre 2026.",
+      "checked_at": "2026-12-11T05:55:29+01:00",
+      "description": "Disponibilité revérifiée : les trois sessions (7, 8 et 9 mai) sont indiquées complètes avec liste d’attente. La page officielle consultée ne confirme plus de place disponible."
     },
     {
       "title": "Banquet Roannais – Le Canon Français",
@@ -23,14 +23,14 @@
     },
     {
       "title": "Rammstein – aucune nouvelle date française officielle confirmée",
-      "date": "Vérification du 9 décembre 2026",
+      "date": "Vérification du 11 décembre 2026",
       "location": "France",
-      "url": "https://www.rammstein.de/en/tour/",
-      "source": "Site officiel Rammstein et page de dates Rammstein World consultés le 10 décembre 2026.",
-      "checked_at": "2026-12-10T06:01:47+01:00",
-      "description": "Aucune nouveauté confirmée : aucune date française annoncée par le groupe. Les dates non officielles et projets solo sont exclus."
+      "url": "https://www.rammsteinworld.com/live/dates",
+      "source": "Page de dates Rammstein World consultée le 11 décembre 2026.",
+      "checked_at": "2026-12-11T05:55:29+01:00",
+      "description": "Aucune nouveauté confirmée : aucune date française annoncée par Rammstein. Les tournées solo de Till Lindemann et les tribute/covers sont exclues."
     }
   ],
-  "agenda_checked_at": "2026-12-10T21:39:42+01:00",
+  "agenda_checked_at": "2026-12-11T05:55:29+01:00",
   "agenda_sources_ok": 17
 }
