@@ -23,4 +23,21 @@ LOCATION:Jardin public Docteur Neuvialle\, 07150 Vallon-Pont-d’Arc\, Fra
 STATUS:CONFIRMED
 URL:https://www.bikecompanion.app/cyclos/fr/la-8eme-randos-de-noel/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:VBC Christmas Day – journée ride de Noël
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+DTSTAMP:20261212T045614Z
+UID:vbc-christmas-day-20261220@evenements-alboussiere
+CATEGORIES:VTT
+DESCRIPTION:Journée de ride et animations de Noël au bike park. Le parc 
+ reste accessible aux conditions habituelles \; remise annoncée pour les r
+ iders déguisés. Tarifs selon forfaits du parc. Horaires détaillés non 
+ publiés.
+LAST-MODIFIED:20261212T045614Z
+LOCATION:VBC Bike Park\, 310 chemin des Sernes\, 26300 Saint-Vincent-la-Co
+ mmanderie\, France
+STATUS:CONFIRMED
+URL:https://www.vbcbikepark.com/evenements-vtt-drome
+END:VEVENT
 END:VCALENDAR
