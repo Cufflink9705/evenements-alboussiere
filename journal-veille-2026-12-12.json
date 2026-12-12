@@ -68,6 +68,17 @@
       "time": "2026-12-12T05:56:14+01:00",
       "event": "RUN_END",
       "detail": "Trois fichiers mis à jour et relus. brief.html, actualites.json et index.html laissés inchangés. GitHub Pages non vérifié."
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "evenements.ics",
+      "detail": "Correction : ajout de VBC Christmas Day depuis la fiche du calendrier général. Deux événements VTT dédiés relus ; SHA fa0032e8e11824dca5eaf1256b647f9454e5575d."
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "PAGES_CHECK_END",
+      "detail": "URL GitHub Pages testée mais inaccessible via l'outil de consultation ; déploiement non vérifié."
     }
   ],
   "agenda": {
@@ -121,7 +132,9 @@
         "kept": 1,
         "expired": 0,
         "excluded": 3
-      }
+      },
+      "correction_commit": "c6f40ed031a7f134fb091f4dc739dd2764525748",
+      "final_readback_sha": "fa0032e8e11824dca5eaf1256b647f9454e5575d"
     },
     {
       "path": "surveillance.json",
