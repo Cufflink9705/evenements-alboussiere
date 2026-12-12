@@ -4,20 +4,40 @@ PRODID:-//Cufflink9705//Agenda Alboussiere//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALDESC:VTT\, VTTAE et enduro autour d’Alboussière \; actualisé l
- e 11/12/2026.
+ e 12/12/2026.
 X-WR-CALNAME:Agenda VTT autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
+SUMMARY:Célébration des 90 ans de la Maison Pic
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261220
+DTSTAMP:2026-12-12 04:57:57+00:00
+UID:clbrationdes90ansdelamaisonpic2026120126000valencedrmefrance@evenement
+ s-alboussiere
+CATEGORIES:VTT
+DESCRIPTION:Pour célébrer les 90 ans de la Maison\, Anne-Sophie Pic comp
+ ose un menu anniversaire exceptionnel en neuf haltes\, où les créations 
+ emblématiques du répertoire familial dialoguent avec sa sensibilité con
+ tempora\n\nSource vérifiée : https://www.valence-romans-tourisme.com/fr/
+ catalogue/detail/valence-2971053/celebration-des-90-ans-de-la-maison-pic-8
+ 079936/ | Découverte : 2026-12-08T15:39:09+01:00 | Distance approximative
+  depuis Alboussière : 17.3 km
+LAST-MODIFIED:2026-12-12 04:57:57+00:00
+LOCATION:26000 Valence\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/celebration-des-90-ans-de-la-maison-pic-8079936/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La 8ème Randos de Noël – VTT et VTTAE
 DTSTART;TZID=Europe/Paris:20261212T083000
-DTSTAMP:20261212T045614Z
+DTSTAMP:2026-12-12 04:57:57+00:00
 UID:randos-noel-vallon-20261212@evenements-alboussiere
 CATEGORIES:VTT
 DESCRIPTION:Randonnée VTT et VTTAE balisée : 10\, 23\, 32 et 43 km \; d
  éparts dès 8h30. Randonnée pédestre également proposée. Inscription 
  annoncée à 8 € en ligne et 10 € sur place \; gratuit moins de 12 ans
  . Fin non publiée.
-LAST-MODIFIED:20261212T045614Z
+LAST-MODIFIED:2026-12-12 04:57:57+00:00
 LOCATION:Jardin public Docteur Neuvialle\, 07150 Vallon-Pont-d’Arc\, Fra
  nce
 STATUS:CONFIRMED
@@ -27,17 +47,36 @@ BEGIN:VEVENT
 SUMMARY:VBC Christmas Day – journée ride de Noël
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261212T045614Z
+DTSTAMP:2026-12-12 04:57:57+00:00
 UID:vbc-christmas-day-20261220@evenements-alboussiere
 CATEGORIES:VTT
 DESCRIPTION:Journée de ride et animations de Noël au bike park. Le parc 
  reste accessible aux conditions habituelles \; remise annoncée pour les r
  iders déguisés. Tarifs selon forfaits du parc. Horaires détaillés non 
  publiés.
-LAST-MODIFIED:20261212T045614Z
+LAST-MODIFIED:2026-12-12 04:57:57+00:00
 LOCATION:VBC Bike Park\, 310 chemin des Sernes\, 26300 Saint-Vincent-la-Co
  mmanderie\, France
 STATUS:CONFIRMED
 URL:https://www.vbcbikepark.com/evenements-vtt-drome
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Salon Truffe\, Vin & Chocolat - 4ème édition
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+DTSTAMP:2026-12-12 04:57:57+00:00
+UID:salontruffevinchocolat4medition2027012326000valencedrmefrance@evenemen
+ ts-alboussiere
+CATEGORIES:VTT
+DESCRIPTION:Cet événement gourmand a su séduire les amateurs de produit
+ s d’exception\, mettant en lumière trois fleurons de notre terroir : la
+  truffe\, le vin et le choco\n\nSource vérifiée : https://www.valence-ro
+ mans-tourisme.com/fr/catalogue/detail/valence-2971053/salon-truffe-vin-cho
+ colat-4eme-edition-7402778/ | Découverte : 2026-12-08T15:39:09+01:00 | Di
+ stance approximative depuis Alboussière : 17.3 km
+LAST-MODIFIED:2026-12-12 04:57:57+00:00
+LOCATION:26000 Valence\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/salon-truffe-vin-chocolat-4eme-edition-7402778/
 END:VEVENT
 END:VCALENDAR

@@ -1,15 +1,31 @@
 {
-  "generatedAt": "2026-12-11T22:45:07+01:00",
-  "publishedAt": "2026-12-11T22:45:07+01:00",
-  "expiresAt": "2026-12-12T22:45:07+01:00",
+  "generatedAt": "2026-12-12T05:57:57+01:00",
+  "publishedAt": "2026-12-12T05:57:57+01:00",
+  "expiresAt": "2026-12-13T05:57:57+01:00",
   "items": [
     {
-      "title": "Exposition : \"Hors des tiroirs vers les murs\"",
-      "date": "09/12/2026",
+      "title": "Exposition Paper Art : Le papier raconte... Une histoire de soie",
+      "date": "26/11/2026",
       "location": "26000 Valence, Drôme, France",
       "category": "Culture et loisir",
-      "description": "L’ÉSAD Valence présente Hors des tiroirs, vers les murs, une exposition consacrée à son fonds d’estampes constitué depuis 1978, ces œuvres témoignent d’une longue tradition de l’image imprimée à l’ÉSA",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/exposition-hors-des-tiroirs-vers-les-murs-8076434/"
+      "description": "Une vision atypique et unique de ce tissu précieux, exprimée artistiquement en pap",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/exposition-paper-art-le-papier-raconte-une-histoire-de-soie-7814399/"
+    },
+    {
+      "title": "Exposition : peinture, sculpture et dessins",
+      "date": "12/12/2026",
+      "location": "26750 Génissieux, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
+    },
+    {
+      "title": "Méliès dans tous ses états Bruno Angelini Quintet / Tournée du Théâtre de Privas",
+      "date": "10/02/2027 à 20:00",
+      "location": "Place André Malraux, 07000, Privas, FR",
+      "category": "Culture et loisir",
+      "description": "Saison 26/27 • Bruno Angelini signe la musique de ce ciné-concert mettant à l’honneur onze courts-métrages de Georges Méliès. Une occasion rare de redécouvrir ces chefs d’œuvre récemment restaurés par la Cinémathèque française. . Entouré de quatre musiciens issus de la scène jazz, le pianiste propose une immersion dans l’univers foisonnant et merveilleux de Méliès, pionnier des effets spéciaux et ",
+      "url": "https://www.theatredeprivas.com/saison/26-27/melies-dans-tous-ses-etats"
     }
   ]
 }
