@@ -151,7 +151,9 @@
     "nouveautes.json"
   ],
   "pages": "non vérifié",
-  "errors": [],
+  "errors": [
+    "Récupération historique du calendrier VTT avec la référence blob 640c1d7d94158ed321f48bb7195eb6f3b7c1f3b1 impossible : NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"No commit found for the ref 640c1d7d94158ed321f48bb7195eb6f3b1\",\"documentation_url\":\"https://docs.github.com/v3/repos/contents/\",\"status\":\"404\"}. Reprise en extrayant la fiche VBC Christmas Day depuis evenements-web.ics publié, puis ajout et relecture du calendrier VTT réussis."
+  ],
   "controls_not_done": [
     "Vérification complète de toutes les pages d'organisateurs de l'agenda",
     "Publication des actualités",
