@@ -1,0 +1,147 @@
+{
+  "run_date": "2026-12-12",
+  "timezone": "Europe/Paris",
+  "status": "succès partiel",
+  "started_at": "2026-12-12T05:56:14+01:00",
+  "finished_at": "non disponible",
+  "duration": "non disponible",
+  "entries": [
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "RUN_START",
+      "detail": "Début de l'exécution coordonnée."
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "SEARCH_AGENDA_START",
+      "detail": "Lecture des deux calendriers existants et recherche locale ; sources de recherche : Le Dauphiné, éditions Valence, Annonay et Aubenas/Privas, Valence-Romans Tourisme, Ardèche Guide."
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "SEARCH_AGENDA_END",
+      "detail": "Lecture du calendrier général : 154 blocs VEVENT ; calendrier VTT : 4 blocs VEVENT. Recherche externe partielle, pas de nouvel événement vérifié ajouté."
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "SEARCH_NEWS_START",
+      "detail": "Recherche locale et internationale via Le Dauphiné, AP, Reuters, Le Monde, The Guardian et archives du Monde."
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "SEARCH_NEWS_END",
+      "detail": "Plusieurs sujets frais repérés, mais pas 20 cartes conformes vérifiables avec dates, liens directs, images et crédits ; aucune publication actualités préparée."
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "SPECIAL_WATCH_START",
+      "detail": "Contrôle des pages officielles Rammstein et Canon Français."
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "SPECIAL_WATCH_END",
+      "detail": "Rammstein : aucune date française prévue. Canon : Montélimar 7–9 mai 2027 complet ; Roanne 28 août 2027 annoncé, disponibilité non confirmée."
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "PREPARATION_END",
+      "detail": "Calendriers filtrés sur DTEND ; VTT réduit aux manifestations explicitement VTT/VTTAE/enduro/XC/DH ; surveillance spéciale actualisée."
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "evenements-web.ics",
+      "detail": "{\"path\":\"evenements-web.ics\",\"commit\":\"9b1f64f8a49fb524efc399c166df0c7da44fe29d\",\"blob_sha\":\"f24aaf414007e905e18c0d8f6f91e94cad8423d0\",\"readback_sha\":\"f24aaf414007e905e18c0d8f6f91e94cad8423d0\",\"verified\":true,\"counts\":{\"kept\":139,\"expired\":15,\"excluded\":0}}"
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "evenements.ics",
+      "detail": "{\"path\":\"evenements.ics\",\"commit\":\"19aa75b41eb1a2f582e859a1c4d4a3530d4af74a\",\"blob_sha\":\"174ff0f9be75c52f244922333ef350f6a1f2aa6e\",\"readback_sha\":\"174ff0f9be75c52f244922333ef350f6a1f2aa6e\",\"verified\":true,\"counts\":{\"kept\":1,\"expired\":0,\"excluded\":3}}"
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "surveillance.json",
+      "detail": "{\"path\":\"surveillance.json\",\"commit\":\"8b606cb73ab52623bd05d50b1335164c3ec6e063\",\"blob_sha\":\"f50f7bb50074a6bd3739e55dace237328cc21275\",\"readback_sha\":\"f50f7bb50074a6bd3739e55dace237328cc21275\",\"verified\":true}"
+    },
+    {
+      "time": "2026-12-12T05:56:14+01:00",
+      "event": "RUN_END",
+      "detail": "Trois fichiers mis à jour et relus. brief.html, actualites.json et index.html laissés inchangés. GitHub Pages non vérifié."
+    }
+  ],
+  "agenda": {
+    "examined": 154,
+    "retained": 139,
+    "added": 0,
+    "modified": 0,
+    "expired_or_removed": 15,
+    "vtt_published": 2,
+    "limits": "Recherche web non exhaustive ; 15 blocs non-événementiels de type agenda générique supprimés car terminés."
+  },
+  "news": {
+    "examined": "non disponible",
+    "published": 0,
+    "local_drome": "non disponible",
+    "local_ardeche": "non disponible",
+    "france_international": "non disponible",
+    "sources": [
+      "Le Dauphiné",
+      "Associated Press",
+      "Reuters",
+      "Le Monde",
+      "The Guardian"
+    ],
+    "reason": "Moins de 20 cartes entièrement vérifiables ; images et crédits précis non validés pour une publication sûre."
+  },
+  "special_watch": {
+    "rammstein": "Aucune nouveauté confirmée ; aucune date prévue sur le calendrier consulté.",
+    "canon_francais": "Montélimar 7–9 mai 2027 complet ; Roanne 28 août 2027 annoncé, disponibilité non confirmée."
+  },
+  "publication": [
+    {
+      "path": "evenements-web.ics",
+      "commit": "9b1f64f8a49fb524efc399c166df0c7da44fe29d",
+      "blob_sha": "f24aaf414007e905e18c0d8f6f91e94cad8423d0",
+      "readback_sha": "f24aaf414007e905e18c0d8f6f91e94cad8423d0",
+      "verified": true,
+      "counts": {
+        "kept": 139,
+        "expired": 15,
+        "excluded": 0
+      }
+    },
+    {
+      "path": "evenements.ics",
+      "commit": "19aa75b41eb1a2f582e859a1c4d4a3530d4af74a",
+      "blob_sha": "174ff0f9be75c52f244922333ef350f6a1f2aa6e",
+      "readback_sha": "174ff0f9be75c52f244922333ef350f6a1f2aa6e",
+      "verified": true,
+      "counts": {
+        "kept": 1,
+        "expired": 0,
+        "excluded": 3
+      }
+    },
+    {
+      "path": "surveillance.json",
+      "commit": "8b606cb73ab52623bd05d50b1335164c3ec6e063",
+      "blob_sha": "f50f7bb50074a6bd3739e55dace237328cc21275",
+      "readback_sha": "f50f7bb50074a6bd3739e55dace237328cc21275",
+      "verified": true
+    }
+  ],
+  "unchanged": [
+    "brief.html",
+    "actualites.json",
+    "index.html",
+    "nouveautes.json"
+  ],
+  "pages": "non vérifié",
+  "errors": [],
+  "controls_not_done": [
+    "Vérification complète de toutes les pages d'organisateurs de l'agenda",
+    "Publication des actualités",
+    "Contrôle effectif GitHub Pages"
+  ]
+}
