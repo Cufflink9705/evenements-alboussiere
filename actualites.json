@@ -177,12 +177,7 @@
       "source": "20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUloxclFReml5YVVVbkNLWWw1UnAxQTJWd3ZGN0NoTERTUEloeXczZWhNalA2NkxuMVdLRkVVbUNrOWtBVkh6TGMwSXRlcDVucFVxM3U0LTdRRVRPMnNKREo1aWdQVFBBUkRtQTJQUmZ5OG1udkpveXJnQW9wb3kxLWxXUWdIT0UxQkJOLU5xazhLMzd5MHlObmpaUTV1eWtBXzBRWEFCTmcyTTd4MExfRnhFUXNYQW9CV0F6MGotVzNMdHI3R2RLSnJqZFk1QQ?oc=5",
       "published": "2026-12-13T01:14:00+00:00",
-      "location": {
-        "name": "Paris",
-        "lat": 48.857,
-        "lon": 2.352,
-        "zoom": 10
-      }
+      "location": null
     },
     {
       "category": "france",
@@ -569,12 +564,7 @@
       "source": "Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWEtoNF8tZkxyOWVWRWVoZURWMUhmSi1ybHpDVHNBWGViekRpTDA3aFdmSHhVeGxsa0h3SEV6dTJHb0wySGZZQ1BBa2IxNTl2Q0p2V1BSQ0hQWW5uSWlCel9iaGtZeTVqb1pTV001Qld5b1BNcHlIVVRVS2Nlb1hqaXhuUXhPczJlT0FuU1M5emZTTmZYOUlINTgwRjhEeTloenB6Mnl6cEdqMnV6WmRpTzIybkdCazhDWWx1dDUtVVRVcEVYb1U0dGp4UERYc3JMVkxSYi1KeGpfOWxOclZLS1FvMTlVZUhSZ1JJN2hVVUQtUVBFeS1z?oc=5",
       "published": "2026-12-12T19:40:01+00:00",
-      "location": {
-        "name": "Balleroy",
-        "lat": 49.18,
-        "lon": -0.84,
-        "zoom": 10
-      }
+      "location": null
     },
     {
       "category": "local",
@@ -765,12 +755,7 @@
       "source": "Le Point",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTl9LaU9IWk5nWGF1azNQMVpHOWVKSUdyY2NNMnJ6RkRuQ1l0NnhvVDlONkluXzlfUzM3M2MteGRxbGVOWF94QVlQVFFUaDYyYnBweUF5c3RGc01qVENUaGNPUXNzNXNURU9ud2VadTBMbFFzbEJ1WUFnTEloS0ZiTk9Vd1Npb1NvanJnVWdzRDRwX1BPS2NidzY5V3U5d1NEQ2xfSFpoY2k3S01nWEFFVmpseWU?oc=5",
       "published": "2026-12-12T18:00:00+00:00",
-      "location": {
-        "name": "Israël",
-        "lat": 31.5,
-        "lon": 34.9,
-        "zoom": 6
-      }
+      "location": null
     },
     {
       "category": "france",
@@ -858,12 +843,7 @@
       "source": "L'Humanité",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSUtTNEZSU1NqQjF5ZHljWEdvLUxIalVuX2xTbGJRelhiRWZNZE5VM0VfWmc2M2lKeENJNjlUUmlxS2F4am5YVXhERGJxS0xFQWJpZ3IxREkzdXZfT0NBUGdCYmxlMEQwY0YxdGViemhENExiVjJSaDNtbHp4MF9NRExXenpVUURaNi1kZ181Wk5XR3VSWGE4Qk5hQUZnVmZ0M1lMOFIyVEJxMFg2NHR6MFdreXZNYldGM0RTMHdtRTY0cjJlNmlhaGFNY1VBOXBYS0MzVVIxS3dRazJMcEd5S1pkZGtEbnJvTlBFbFUyM0ZKVGpqMXU3UWczSGtuZnlyNGp5WlctQ1otMjd5MVhaa3gyLVVoSDJGMWRRNXctd2JtU0lMMy1OYTgyX05GcldrSUNaTk9IX3plNWg5QjFuRg?oc=5",
       "published": "2026-12-11T07:00:00+00:00",
-      "location": {
-        "name": "Israël / Ukraine / Iran",
-        "lat": 35,
-        "lon": 38,
-        "zoom": 4
-      }
+      "location": null
     },
     {
       "category": "international",
