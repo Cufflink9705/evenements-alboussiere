@@ -1,0 +1,246 @@
+{
+  "run_date": "2026-12-13",
+  "timezone": "Europe/Paris",
+  "status": "succès partiel",
+  "started_at": "2026-12-13T06:00:19+01:00",
+  "finished_at": "2026-12-13T06:04:00+01:00",
+  "duration": "environ 3 min 41 s (heure de fin arrondie)",
+  "entries": [
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "RUN_START",
+      "detail": "Début de l’exécution coordonnée."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "SEARCH_AGENDA_START",
+      "detail": "Lecture de evenements-web.ics et evenements.ics depuis main ; recherche de la fraîcheur sur les 60 prochains jours."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "SEARCH_AGENDA_END",
+      "detail": "136 VEVENT dans le calendrier général ; 3 dans le calendrier VTT ; 7 événements terminés détectés ; aucun doublon UID détecté. Recherche externe complémentaire non exhaustive."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "SEARCH_NEWS_START",
+      "detail": "Consultation des six rubriques Le Dauphiné demandées, des éditions Valence, Annonay et Aubenas-Privas, de sources AFP/AP/Reuters/Le Monde/France 24 et des pages ICI."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "SEARCH_NEWS_END",
+      "detail": "55 articles présents dans actualites.json ; 50 horodatés dans les 24 dernières heures, dont 25 locaux (17 Drôme, 6 Ardèche, 3 non attribués), 25 France et 0 classé international. ICI inaccessible par robots.txt. Aucun item ne contient les champs image, image_alt et image_credit requis ; 0 publié."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "SPECIAL_WATCH_START",
+      "detail": "Vérification du calendrier Rammstein et du calendrier officiel du Canon Français."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "SPECIAL_WATCH_END",
+      "detail": "Rammstein : aucune nouvelle date française confirmée. Canon Français : Montélimar 7–9 mai 2027 complet ; Roannais à Riorges 28 août 2027 annoncé, disponibilité non confirmée."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "PREPARATION_START",
+      "detail": "Filtrage iCalendar sur DTEND réel et contrôle du périmètre VTT ; préparation du filtre actualités."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "PREPARATION_END",
+      "detail": "Calendrier général : 129 fiches retenues sur 136, 7 expirées supprimées. Calendrier VTT : 1 fiche confirmée conservée sur 3, 2 mal classées retirées. Brief configuré pour ne montrer que les cartes complètes des dernières 24 h."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "READ_FILE",
+      "file": "evenements-web.ics",
+      "detail": "Lecture de la version actuelle depuis main immédiatement avant publication."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "READ_FILE",
+      "file": "evenements.ics",
+      "detail": "Lecture de la version actuelle depuis main immédiatement avant publication."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "READ_FILE",
+      "file": "surveillance.json",
+      "detail": "Lecture de la version actuelle depuis main immédiatement avant publication."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "READ_FILE",
+      "file": "brief.html",
+      "detail": "Lecture de la version actuelle depuis main immédiatement avant publication."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "PREPARE_FILE",
+      "file": "evenements-web.ics",
+      "detail": "Contenu final préparé et contrôlé en mémoire."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "PREPARE_FILE",
+      "file": "evenements.ics",
+      "detail": "Contenu final préparé et contrôlé en mémoire."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "PREPARE_FILE",
+      "file": "surveillance.json",
+      "detail": "Contenu final préparé et contrôlé en mémoire."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "PREPARE_FILE",
+      "file": "brief.html",
+      "detail": "Contenu final préparé et contrôlé en mémoire."
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "evenements-web.ics",
+      "detail": "{\"path\":\"evenements-web.ics\",\"commit_sha\":\"08a4753b5201cddc6d35e6691c7171b75865a2b6\",\"blob_sha\":\"211e6862496ad8d2d58dbf3fd46b18556efddddd\"}"
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "evenements.ics",
+      "detail": "{\"path\":\"evenements.ics\",\"commit_sha\":\"4cddba88eec4e2b73b344de2911aab03e2e900b6\",\"blob_sha\":\"323285a2a30b06fde17b3fc9ad30d00c9c235f52\"}"
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "surveillance.json",
+      "detail": "{\"path\":\"surveillance.json\",\"commit_sha\":\"bb77af70b10377c2662d5d544e3dfdae4fa96ee2\",\"blob_sha\":\"bac1fd2f7a5f1c63a509dec574724d88100308c0\"}"
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "WRITE_FILE_SUCCESS",
+      "file": "brief.html",
+      "detail": "{\"path\":\"brief.html\",\"commit_sha\":\"ee165a62ee4526b16753e0bcf10dff35443c9d03\",\"blob_sha\":\"1673b6f560296ade80cd93482a71e256fb081a23\"}"
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "evenements-web.ics",
+      "detail": "{\"path\":\"evenements-web.ics\",\"readback_sha\":\"211e6862496ad8d2d58dbf3fd46b18556efddddd\",\"content_matches\":true}"
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "evenements.ics",
+      "detail": "{\"path\":\"evenements.ics\",\"readback_sha\":\"323285a2a30b06fde17b3fc9ad30d00c9c235f52\",\"content_matches\":true}"
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "surveillance.json",
+      "detail": "{\"path\":\"surveillance.json\",\"readback_sha\":\"bac1fd2f7a5f1c63a509dec574724d88100308c0\",\"content_matches\":true}"
+    },
+    {
+      "time": "2026-12-13T06:00:19+01:00",
+      "event": "VERIFY_FILE_SUCCESS",
+      "file": "brief.html",
+      "detail": "{\"path\":\"brief.html\",\"readback_sha\":\"1673b6f560296ade80cd93482a71e256fb081a23\",\"content_matches\":true}"
+    },
+    {
+      "time": "2026-12-13T06:04:00+01:00",
+      "event": "PAGES_CHECK_END",
+      "detail": "Déploiement GitHub Pages non vérifié ; aucun état de déploiement n’est déduit des commits."
+    },
+    {
+      "time": "2026-12-13T06:04:00+01:00",
+      "event": "RUN_END",
+      "detail": "Quatre fichiers mis à jour séquentiellement et relus. Aucun conflit SHA constaté."
+    }
+  ],
+  "agenda": {
+    "examined": 136,
+    "retained": 129,
+    "added": 0,
+    "modified": 0,
+    "expired_or_removed": 7,
+    "vtt_examined": 3,
+    "vtt_published": 1,
+    "duplicates": 0,
+    "ongoing": 61,
+    "limits": "Recherche web non exhaustive ; 26 fiches sans DTEND conservées uniquement si leur début est futur. Les événements en cours sont présentés dans une section distincte de index.html."
+  },
+  "news": {
+    "examined": 55,
+    "fresh_within_24h": 50,
+    "published": 0,
+    "local_drome": 17,
+    "local_ardeche": 6,
+    "local_unassigned": 3,
+    "france": 25,
+    "international": 0,
+    "sources": [
+      "Le Dauphiné Libéré — Ardèche",
+      "Le Dauphiné Libéré — Drôme",
+      "Le Dauphiné — éditions Valence/Rhône Crussol, Annonay/Nord Ardèche, Aubenas/Privas",
+      "Associated Press",
+      "Reuters via reprises",
+      "AFP",
+      "Le Monde",
+      "France 24",
+      "ICI Drôme-Ardèche (accès bloqué robots.txt)"
+    ],
+    "reason": "Aucun des 55 items existants ne contient image, texte alternatif et crédit image vérifiables ; 0 carte publiable selon le schéma exigé."
+  },
+  "special_watch": {
+    "rammstein": "Aucune nouveauté confirmée.",
+    "canon_francais": "Montélimar 7–9 mai 2027 complet ; Roannais 28 août 2027 annoncé, disponibilité non confirmée."
+  },
+  "publication": [
+    {
+      "path": "evenements-web.ics",
+      "commit_sha": "08a4753b5201cddc6d35e6691c7171b75865a2b6",
+      "blob_sha": "211e6862496ad8d2d58dbf3fd46b18556efddddd",
+      "readback_sha": "211e6862496ad8d2d58dbf3fd46b18556efddddd",
+      "content_matches": true,
+      "verified": true
+    },
+    {
+      "path": "evenements.ics",
+      "commit_sha": "4cddba88eec4e2b73b344de2911aab03e2e900b6",
+      "blob_sha": "323285a2a30b06fde17b3fc9ad30d00c9c235f52",
+      "readback_sha": "323285a2a30b06fde17b3fc9ad30d00c9c235f52",
+      "content_matches": true,
+      "verified": true
+    },
+    {
+      "path": "surveillance.json",
+      "commit_sha": "bb77af70b10377c2662d5d544e3dfdae4fa96ee2",
+      "blob_sha": "bac1fd2f7a5f1c63a509dec574724d88100308c0",
+      "readback_sha": "bac1fd2f7a5f1c63a509dec574724d88100308c0",
+      "content_matches": true,
+      "verified": true
+    },
+    {
+      "path": "brief.html",
+      "commit_sha": "ee165a62ee4526b16753e0bcf10dff35443c9d03",
+      "blob_sha": "1673b6f560296ade80cd93482a71e256fb081a23",
+      "readback_sha": "1673b6f560296ade80cd93482a71e256fb081a23",
+      "content_matches": true,
+      "verified": true
+    }
+  ],
+  "unchanged": [
+    "actualites.json",
+    "index.html",
+    "nouveautes.json",
+    "config.json"
+  ],
+  "pages": "non vérifié",
+  "errors": [],
+  "controls_not_done": [
+    "Recherche exhaustive de tous les agendas municipaux et associatifs dans le rayon 75–150 km",
+    "Publication de 20 cartes d’actualité",
+    "Vérification effective du déploiement GitHub Pages"
+  ]
+}
