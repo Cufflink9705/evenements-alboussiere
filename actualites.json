@@ -92,7 +92,13 @@
       "description": "S’ils sont renvoyés temporairement, les élèves du collège Marc-Seignobos de Chabeuil pourront passer ce temps d’exclusion dans un service municipal.",
       "source": "Le Dauphiné Libéré — Drôme",
       "url": "https://www.ledauphine.com/education/2026/12/13/en-cas-d-exclusion-de-ce-college-dromois-direction-la-mairie-plutot-que-la-maison",
-      "published": "2026-12-13T05:01:00+00:00"
+      "published": "2026-12-13T05:01:00+00:00",
+      "location": {
+        "name": "Chabeuil",
+        "lat": 44.902,
+        "lon": 5.016,
+        "zoom": 11
+      }
     },
     {
       "category": "local",
@@ -100,7 +106,13 @@
       "description": "La RD104 est fermée ce dimanche 12 décembre entre Saint-Étienne-de-Fontbellon et Vinezac, de 8 h à 12 h. Une grande battue aux sangliers est organisée toute la matinée, puisque les signalements se multiplient au bord de la route. La voie verte est également concernée.",
       "source": "ici — Drôme-Ardèche",
       "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/vinezac/ardeche-la-rd104-fermee-toute-la-matinee-entre-saint-etienne-de-fontbellon-et-vinezac-pour-une-grande-battue-1755267?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-13T05:00:03+00:00"
+      "published": "2026-12-13T05:00:03+00:00",
+      "location": {
+        "name": "Vinezac",
+        "lat": 44.546,
+        "lon": 4.369,
+        "zoom": 11
+      }
     },
     {
       "category": "local",
@@ -108,7 +120,13 @@
       "description": "Un accident s'est produit ce dimanche 13 décembre sur la route des Confluences, à Étoile-sur-Rhône, en limite de la commune de Beauchastel. Une voiture a terminé sa course dans la rivière Eyrieux. Le conducteur a réussi à sortir seul de l'habitacle avant l'arrivée des secours.",
       "source": "ici — Drôme-Ardèche",
       "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/etoile-sur-rhone/etoile-sur-rhone-une-voiture-chute-dans-l-eyrieux-le-conducteur-reussit-a-sortir-seul-8461833?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-13T04:49:55+00:00"
+      "published": "2026-12-13T04:49:55+00:00",
+      "location": {
+        "name": "Étoile-sur-Rhône",
+        "lat": 44.837,
+        "lon": 4.891,
+        "zoom": 11
+      }
     },
     {
       "category": "local",
@@ -116,7 +134,13 @@
       "description": "Un incendie a ravagé trois voitures dans la nuit du dimanche 13 décembre, rue du Pilat à Annonay. Totalement détruits par les flammes, les véhicules étaient stationnés devant un immeuble de quatre étages. Grâce à l'intervention des sapeurs-pompiers, les flammes ne se sont pas propagées au bâtiment.",
       "source": "ici — Drôme-Ardèche",
       "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/annonay/annonay-trois-vehicules-entierement-detruits-par-un-incendie-rue-du-pilat-6438196?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-13T04:39:54+00:00"
+      "published": "2026-12-13T04:39:54+00:00",
+      "location": {
+        "name": "Annonay",
+        "lat": 45.24,
+        "lon": 4.67,
+        "zoom": 11
+      }
     },
     {
       "category": "france",
@@ -124,7 +148,13 @@
       "description": "La Miss Nord-Pas-de-Calais Shana Mendes devient, à 19 ans, Miss France 2027 Orange Actualités",
       "source": "Orange Actualités",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUlYSmZBNUJRcnI3dWI2V2pzTjdRbmVKRTRuRFVKekxJT21ULWZTX3FVNU42QmszOU1Qa1hZMjhDckJ0elNFaDhyMXNHeFlrTGxnOFNhUURpdGxyT3BpXzRPSk54WXhwQjJsaHZ2aHV1UHFxUzNIcHVueVlXYUplamEyUjRYWTZJbzlDOC1BZmRfMTZOMDhqd1hSSjJWX0ZzTFZKakVwaXBOS0hKa3U3OHMwTFdJRDlRZ3VvY2hrcXE?oc=5",
-      "published": "2026-12-13T01:29:00+00:00"
+      "published": "2026-12-13T01:29:00+00:00",
+      "location": {
+        "name": "Nord-Pas-de-Calais",
+        "lat": 50.48,
+        "lon": 2.85,
+        "zoom": 7
+      }
     },
     {
       "category": "france",
@@ -132,7 +162,13 @@
       "description": "DIRECT. Miss France 2027: Shana Mendes, Miss Nord-Pas-de-Calais sacrée Miss France BFM",
       "source": "BFM",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUlJyZlNQaVlXX1hrUU1GM2dNXzhqMkVfUnpRekZEX19uTk1fOGN4UjcyenE2WjBrZk9SdUJ5aGVUREJOQUFIYjZPRkUya280cE5sc1lLcGl4dEFENTE0MnZXX0thdGpsNFRtc1duNXc2Z1F3WmRsVnoyckthd3VYRExPS3NOUkJHemRqbkxRQ09IYlVUQ25mVDRRUFNpN3VBNThhTFpoODUwZlhBSHlnMjQ2TUtsYjYwZXpnZW9laDhNSjBuUjRsOGJTa3pEekpubGJhaWtoQ3g3Y19uNHYyZXRtWjA1aE84YTdGWXliamwxMkJ5?oc=5",
-      "published": "2026-12-13T01:27:38+00:00"
+      "published": "2026-12-13T01:27:38+00:00",
+      "location": {
+        "name": "Nord-Pas-de-Calais",
+        "lat": 50.48,
+        "lon": 2.85,
+        "zoom": 7
+      }
     },
     {
       "category": "france",
@@ -140,7 +176,13 @@
       "description": "Jean-Christophe, fils aîné de l’ex-président François Mitterrand, est mort 20 Minutes",
       "source": "20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUloxclFReml5YVVVbkNLWWw1UnAxQTJWd3ZGN0NoTERTUEloeXczZWhNalA2NkxuMVdLRkVVbUNrOWtBVkh6TGMwSXRlcDVucFVxM3U0LTdRRVRPMnNKREo1aWdQVFBBUkRtQTJQUmZ5OG1udkpveXJnQW9wb3kxLWxXUWdIT0UxQkJOLU5xazhLMzd5MHlObmpaUTV1eWtBXzBRWEFCTmcyTTd4MExfRnhFUXNYQW9CV0F6MGotVzNMdHI3R2RLSnJqZFk1QQ?oc=5",
-      "published": "2026-12-13T01:14:00+00:00"
+      "published": "2026-12-13T01:14:00+00:00",
+      "location": {
+        "name": "Paris",
+        "lat": 48.857,
+        "lon": 2.352,
+        "zoom": 10
+      }
     },
     {
       "category": "france",
@@ -148,7 +190,13 @@
       "description": "CC - Coupe de France - Saint-Prouant - Élite Hommes #2 : Les partants DirectVelo",
       "source": "DirectVelo",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNampuZHJSN2J4SkZrQkVKQjFlYkdSdFBrRHN0Y3FDVFNLQnF3RWhvbkpQeEgyU1FsX1ZsN201YWFwQlNGQTBWeUhVS1NCMFkzZ3JuY3pBaFE3eTdwRGhpTU5mb2pDUTF1TjVZZi1QQ1hldnJKWkpIdHI3dllqUW1USXgxald5X3hhbUFKZm13b0VOb1FkbTlYcTlTTEg4STFYNDFMczhaaw?oc=5",
-      "published": "2026-12-13T00:46:04+00:00"
+      "published": "2026-12-13T00:46:04+00:00",
+      "location": {
+        "name": "Saint-Prouant",
+        "lat": 46.846,
+        "lon": -0.917,
+        "zoom": 11
+      }
     },
     {
       "category": "france",
@@ -156,7 +204,13 @@
       "description": "CC - Coupe de France - Saint-Prouant - U17 Garçons : Les partants DirectVelo",
       "source": "DirectVelo",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUhrZ2NfVVFTUWVCYXgtc2c0ZHdBV1J1d1d3V3FvOV9EenVtUWh3ZWgxbGYzYnFMT29CeS15TVp3LWhKUVNBQVA0enRZcXM4c05mZldqdENVSkdENEtUQUVYMl9UV3VIZGlKNHZJVzAzSnkxVXRwSFF0TXdMTlY0c1pBc21RajRrOWZDcXFvRmg1VzBSd0dRVVFscUJzSmc2MG13?oc=5",
-      "published": "2026-12-13T00:30:59+00:00"
+      "published": "2026-12-13T00:30:59+00:00",
+      "location": {
+        "name": "Saint-Prouant",
+        "lat": 46.846,
+        "lon": -0.917,
+        "zoom": 11
+      }
     },
     {
       "category": "france",
@@ -164,7 +218,13 @@
       "description": "Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027 Orange Actualités",
       "source": "Orange Actualités",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWTRJdDNDYjAwSlBpUlpMYlFfR3dpSGJZeDhuSVRGWVFvaHhzQ2s2TlFFMDNQSkRhczJqTVdpZ2tjajBmV2pLR19YajI0RlprTHJuQ0FZR1k3ZWN5MHo3WE5LUmh1RmxQNkVmRjBTNldpaFdjaVJBaHdaU1E4NDU3ZFBIcXZfNGQ3QVg5WnlGOTgtbkM2ZXNvUWl1WS1RM3R0b3drV3hOSmxUOW5Q?oc=5",
-      "published": "2026-12-13T00:17:30+00:00"
+      "published": "2026-12-13T00:17:30+00:00",
+      "location": {
+        "name": "Nord-Pas-de-Calais",
+        "lat": 50.48,
+        "lon": 2.85,
+        "zoom": 7
+      }
     },
     {
       "category": "france",
@@ -172,7 +232,13 @@
       "description": "Découvrez la gagnante et le classement de la 97ème édition de Miss France 20 Minutes",
       "source": "20 Minutes",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ3llRlFSaV80UnlkQWtmVldzd1h6MVpCM2E5LTdEMTlxVDVoeGdNMTBtRTduNnZ6WkhUQVRVQjlwZHc3dXpGVF9HTU8wZHJVRTRVcDFYLUhIOHBNV1B3SEFuRGYyRVZib2xiSkVIWE5zUTNsa2JLMHFLQ0VURktJc0t0c2hzaFg3OVl2MW5IczN0ZkVRc2g3ZU8tb0I5cHFjbnh2LVdTc0ZwdTVnTExDTmFpQm9mQmcybG81TWlOck5URjRCa2xN?oc=5",
-      "published": "2026-12-12T23:53:00+00:00"
+      "published": "2026-12-12T23:53:00+00:00",
+      "location": {
+        "name": "France",
+        "lat": 46.6,
+        "lon": 2.2,
+        "zoom": 5
+      }
     },
     {
       "category": "local",
@@ -180,7 +246,13 @@
       "description": "Les championnats de rugby se poursuivent ce week-end de l'Élite 1 féminine jusqu'à la Fédérale 3, avec des matches en retard. Retrouvez toutes les affiches de nos équipes régionales.",
       "source": "Le Dauphiné Libéré — Ardèche",
       "url": "https://www.ledauphine.com/sport/2026/12/11/un-derby-voiron-vinay-le-csbj-pour-enchainer-la-fete-a-la-maison-pour-le-so-chambery-les-affiches-du-week-end",
-      "published": "2026-12-12T23:02:00+00:00"
+      "published": "2026-12-12T23:02:00+00:00",
+      "location": {
+        "name": "Chambéry",
+        "lat": 45.564,
+        "lon": 5.917,
+        "zoom": 10
+      }
     },
     {
       "category": "local",
@@ -188,7 +260,13 @@
       "description": "Football - Régional 2. MOS3R se sait attendu dans la Drôme Le Dauphiné Libéré",
       "source": "Le Dauphiné Libéré",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWjhndk5UeERwRWV3aG9FeHc1ZkhYbUJJR3prVVVsbjZxUGo4SDFid1hhMnlKN1QxRXVsbjJuckYxMF9hbERlR2ZfM1lYb2oyUERjMEtLckhLZWttbzB2N1loeng3UmltY2YxWXdWWVJUNEd3TlBUanpLWGJDV0dwSFJDWXFlUQ?oc=5",
-      "published": "2026-12-12T22:55:49+00:00"
+      "published": "2026-12-12T22:55:49+00:00",
+      "location": {
+        "name": "Drôme",
+        "lat": 44.73,
+        "lon": 5.05,
+        "zoom": 8
+      }
     },
     {
       "category": "france",
@@ -196,7 +274,13 @@
       "description": "Jean-Christophe Mitterrand, fils aîné de l'ancien président de la République, meurt à l'âge de 79 ans TF1 Info",
       "source": "TF1 Info",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNajVNRmE4VGFOWHBvd1htVXRSUVVVallUUVlSU2NZRW1nX0FndVgtSk1hUUpEbTdIVm1XaXduUW5OdmZUa2VRck1oLVJaOGVGVjdaSGVWcDFqR0JERXlNS0tPSWt5VFFIVkt1RFlQMTlvRzZEZUVoZXFwN1RtM2VtYlBsTTByaVU3elQ5RG9mbG53SWNiVHpjakVXZ1FWa1ZjbFNxdXZMNjNmcWM0WGN0Unh2ekJIUmFvWm9wRzh3eDBwRnF1OUxsdjBEcVFkYzFoUFBuemNGcVNBM0VCdjZCUkEwcURNZw?oc=5",
-      "published": "2026-12-12T22:32:06+00:00"
+      "published": "2026-12-12T22:32:06+00:00",
+      "location": {
+        "name": "Paris",
+        "lat": 48.857,
+        "lon": 2.352,
+        "zoom": 10
+      }
     },
     {
       "category": "local",
@@ -204,7 +288,13 @@
       "description": "Il y avait longtemps que la Cité 3 n'avait pas connu pareille euphorie. En s’imposant face à Valence-d’Agen ce samedi (22-15), Tricastin a décroché sa première victoire à domicile de la saison.",
       "source": "Le Dauphiné Libéré — Drôme",
       "url": "https://www.ledauphine.com/sport/2026/12/12/tricastin-retrouve-le-sourire-a-domicile",
-      "published": "2026-12-12T22:24:00+00:00"
+      "published": "2026-12-12T22:24:00+00:00",
+      "location": {
+        "name": "Saint-Paul-Trois-Châteaux",
+        "lat": 44.348,
+        "lon": 4.766,
+        "zoom": 10
+      }
     },
     {
       "category": "local",
@@ -212,7 +302,13 @@
       "description": "Un accident de la circulation est survenu dans la nuit du samedi 12 au dimanche 13 décembre, rue Georges Bonnet à Valence.",
       "source": "Le Dauphiné Libéré — Drôme",
       "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/12/un-accident-entre-deux-voitures-entraine-des-coupures-d-electricite",
-      "published": "2026-12-12T22:17:00+00:00"
+      "published": "2026-12-12T22:17:00+00:00",
+      "location": {
+        "name": "Valence",
+        "lat": 44.933,
+        "lon": 4.892,
+        "zoom": 11
+      }
     },
     {
       "category": "france",
@@ -220,7 +316,13 @@
       "description": "Au Grand-Bornand, le biathlon déchaîne les passions franceinfo",
       "source": "franceinfo",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSXlSMU9vVk4xMFlWYkd5cl9WMXgtdnRjcG1yX3NOR0x5WGpweDhKblRzNkQ1VHUtcXItR25Jdi1hMzFlZXp5cVRhMWI2T0xpN0JKUmlvQVlkazdHWTFHeTdHME9EMlBpTE1CZFk1aUt2cmstYm9qVkdPeXE5MDNjTHhjNGpENWVQbm9CM3JsZ2FOUDdSd1FUanV5ZGZ2ckVHVGlpdkx4MlloQnJ3SGVqT1VtNWdwVEc4OE50SQ?oc=5",
-      "published": "2026-12-12T22:14:39+00:00"
+      "published": "2026-12-12T22:14:39+00:00",
+      "location": {
+        "name": "Le Grand-Bornand",
+        "lat": 45.941,
+        "lon": 6.427,
+        "zoom": 10
+      }
     },
     {
       "category": "local",
@@ -228,7 +330,13 @@
       "description": "Aubenas-Vals a conforté sa place de leader du championnat en s’imposant sur la pelouse de son dauphin nîmois ce samedi (0-18).",
       "source": "Le Dauphiné Libéré — Ardèche",
       "url": "https://www.ledauphine.com/sport/2026/12/12/aubenas-vals-seul-leader",
-      "published": "2026-12-12T21:52:00+00:00"
+      "published": "2026-12-12T21:52:00+00:00",
+      "location": {
+        "name": "Aubenas",
+        "lat": 44.62,
+        "lon": 4.39,
+        "zoom": 10
+      }
     },
     {
       "category": "local",
@@ -236,7 +344,13 @@
       "description": "Le suspense sera donc total ce dimanche entre la Team France et la Team Monde pour la troisième et dernière journée de l’Open de Bourg-de-Péage , servant de préparation pour la tournée australienne en début d’année prochaine.",
       "source": "Le Dauphiné Libéré — Drôme",
       "url": "https://www.ledauphine.com/sport/2026/12/12/le-resume-de-la-j2",
-      "published": "2026-12-12T21:33:00+00:00"
+      "published": "2026-12-12T21:33:00+00:00",
+      "location": {
+        "name": "Bourg-de-Péage",
+        "lat": 45.032,
+        "lon": 5.049,
+        "zoom": 11
+      }
     },
     {
       "category": "france",
@@ -244,7 +358,13 @@
       "description": "CC - Coupe de France - Saint-Prouant - J1 : Les photos DirectVelo",
       "source": "DirectVelo",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbU5JZTZDb3AyRWw5US1aUC1UMWIzWHlCeUlIZ2U3UFhHX2pxcGxyaEJVNGJyQ2FuT0VGbnFYNnQ1YThscm5wSUhyODRzUW5RRUkxX1FPRjVPc05xdXZMX0lrX1hGZHRqY3JocTRSMnNUTkVOVmxtWmNJOXpTM05TWVN6ZkpUTXpLdVF3YTBaZ2luWER6?oc=5",
-      "published": "2026-12-12T21:08:00+00:00"
+      "published": "2026-12-12T21:08:00+00:00",
+      "location": {
+        "name": "Saint-Prouant",
+        "lat": 46.846,
+        "lon": -0.917,
+        "zoom": 11
+      }
     },
     {
       "category": "france",
@@ -252,7 +372,13 @@
       "description": "Au cœur de la diplomatie du panda franceinfo",
       "source": "franceinfo",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRW51a1BTU25rVEtVQndBZkVGcXdOelBnRG85a05RUXhZWmNvNi1pbDV0bDdoMWZmdTk3cnpkdWpoWGlnMXlrcHdJZzl0bXk3ZjdhMmFHMDZaNlV1ZHAtc0lxZUdiaVpTMXRnRndNR2pCLTY4bUZjOXpwOG9peVU1M3J5MjJmZnU5M1NIYXlrVlJUMEg1Q01TcnJEczBqWHJ6WEtz?oc=5",
-      "published": "2026-12-12T21:00:02+00:00"
+      "published": "2026-12-12T21:00:02+00:00",
+      "location": {
+        "name": "France",
+        "lat": 46.6,
+        "lon": 2.2,
+        "zoom": 5
+      }
     },
     {
       "category": "local",
@@ -260,7 +386,13 @@
       "description": "Présent à l'Alpe d'Huez pour le lancement de la marque de vêtements d'Inoxtag, l'Ardéchois Mathis Dumas, guide montagne du youtubeur, revient sur sa relation avec lui et son rapport aux sommets.",
       "source": "Le Dauphiné Libéré — Ardèche",
       "url": "https://www.ledauphine.com/societe/2026/12/12/l-ardechois-mathis-dumas-guide-montagne-d-inoxtag-il-est-devenu-presque-un-frere",
-      "published": "2026-12-12T20:58:00+00:00"
+      "published": "2026-12-12T20:58:00+00:00",
+      "location": {
+        "name": "Alpe d'Huez",
+        "lat": 45.092,
+        "lon": 6.069,
+        "zoom": 10
+      }
     },
     {
       "category": "local",
@@ -268,7 +400,13 @@
       "description": "Crest Aouste a laissé échapper deux points face à la réserve de Rumilly Vallières. Après une première période maîtrisée et récompensée par une belle réalisation d’Argoud, les joueurs du duo El Kellali-Boujedra n’ont pas su préserver leur avantage ce samedi (1-1).",
       "source": "Le Dauphiné Libéré — Drôme",
       "url": "https://www.ledauphine.com/sport/2026/12/12/crest-aouste-rate-le-coche",
-      "published": "2026-12-12T20:40:00+00:00"
+      "published": "2026-12-12T20:40:00+00:00",
+      "location": {
+        "name": "Crest",
+        "lat": 44.728,
+        "lon": 5.022,
+        "zoom": 10
+      }
     },
     {
       "category": "france",
@@ -276,7 +414,13 @@
       "description": "En Guadeloupe, le fléau des épaves de voitures franceinfo",
       "source": "franceinfo",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHk2NTU2Tk1lLWRoRjh2QUE2b2REWnREV0ZSZkdOQVZXSlN5S0JIanRDOUtQWWR5NVk2QzVSM054TWE4MGVPbExjZjAxOUZDYWQ1NW1URE9reEJwVEFJREE5cHVMcHBPRzJmVkFhd2k1amtQUFpxZDIySGVrQjltWF91RjZlaGJmbzlNME55Nk8tQmZnZDBDRlUxSzk5bmt4SjNuaA?oc=5",
-      "published": "2026-12-12T20:36:56+00:00"
+      "published": "2026-12-12T20:36:56+00:00",
+      "location": {
+        "name": "Guadeloupe",
+        "lat": 16.265,
+        "lon": -61.551,
+        "zoom": 8
+      }
     },
     {
       "category": "local",
@@ -284,7 +428,13 @@
       "description": "Dans un match qui aurait pu basculer des deux côtés, l’Olympique de Valence et Rhône-Vallées se sont quittés sur un score nul et vierge (0-0). Un point qui arrange finalement tout le monde.",
       "source": "Le Dauphiné Libéré — Ardèche",
       "url": "https://www.ledauphine.com/sport/2026/12/12/les-joueurs-ont-besoin-de-vacances-valence-et-rhone-vallees-un-nul-qui-arrange-tout-le-monde",
-      "published": "2026-12-12T20:32:00+00:00"
+      "published": "2026-12-12T20:32:00+00:00",
+      "location": {
+        "name": "Valence",
+        "lat": 44.933,
+        "lon": 4.892,
+        "zoom": 11
+      }
     },
     {
       "category": "local",
@@ -292,7 +442,13 @@
       "description": "Ce samedi 12 décembre, à la nuit tombée, les poupées géantes de la Cie Transe Express ont déambulé dans les rues de la cité, à l’occasion de Noël à Romans.",
       "source": "Le Dauphiné Libéré — Drôme",
       "url": "https://www.ledauphine.com/culture-loisirs/2026/12/12/ces-poupees-qui-tutoient-le-ciel-et-chantent-comme-a-l-opera",
-      "published": "2026-12-12T20:06:00+00:00"
+      "published": "2026-12-12T20:06:00+00:00",
+      "location": {
+        "name": "Romans-sur-Isère",
+        "lat": 45.046,
+        "lon": 5.052,
+        "zoom": 11
+      }
     },
     {
       "category": "france",
@@ -300,7 +456,13 @@
       "description": "JT de 20h du Samedi 12 décembre 2026 franceinfo",
       "source": "franceinfo",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQblBnSGx6YVNibGRWcVJKYkZySFBsTnY4T3VYUXNzSDBEaWJjRmJjSzlfY19oRnM1WWJZN0pNWjlPM29HbmRUb1FUV2VucmtlTTNBaTFVeHZ6aEhkRDkxS0dYTUlKQk9Bek11YlBnNm5qaTY4SWNYV2htdUtKa0Uyd043LWpsVWhtbzhvY1ltYTBRQTZHS2V4T05CYTE2RUtyTHo3TjdoTQ?oc=5",
-      "published": "2026-12-12T20:03:43+00:00"
+      "published": "2026-12-12T20:03:43+00:00",
+      "location": {
+        "name": "France",
+        "lat": 46.6,
+        "lon": 2.2,
+        "zoom": 5
+      }
     },
     {
       "category": "france",
@@ -308,7 +470,13 @@
       "description": "Usine d'explosifs : quelle sécurité en France ? TF1+",
       "source": "TF1+",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1F1TzdTck1LNmZlRDdHbXhDOXdfY1AtU1V2Uy1kbTdNNkM5Q2Y1eEkzeDZVNEZxM0I4WnpjNGYzU3EzRV9HTGtXUzJDWGhoM0RPNzhfX1FiRWhNWjYzYUxYMjVFaGN2dlZ0dEF0WHhfcnF4QVlkVzRMWUNLa19HMVRrUm9Zd21BN25JY0JqdUNpLWJzUDZXaENkUXpsdXBxMjk4?oc=5",
-      "published": "2026-12-12T20:00:20+00:00"
+      "published": "2026-12-12T20:00:20+00:00",
+      "location": {
+        "name": "France",
+        "lat": 46.6,
+        "lon": 2.2,
+        "zoom": 5
+      }
     },
     {
       "category": "france",
@@ -316,7 +484,13 @@
       "description": "« Saturday Night Live », l’émission devenue culte débarque en France France TV",
       "source": "France TV",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRF9JUmRrZHRjaE8zbXh5RDJ0clhXdTZ0MWxBODJmOTEwamNDTkVlRGI0bkFoV19xZldPcDlzSWVWcWNwbk83Y1NaRU4xSzJqdkNfSUtZdmpqUGxBQk1SRFpBOEdLaU5yQmdTQ1o5alJRdFVjQ3FqTGdVMzlaVVZrVkwyeU44QWxiSk9GWG5wNkl5WEF2VXdMNDFCNEptRWdkZUVhVFNwOU5SWWNQYUNwRm5xV1VYNUNXOFpCQXRsSW9VXy01bURUc1JpU3ZWTk5oUG9BUUJYV1ZCTTZNSEprUDgzQWpQY1Yt?oc=5",
-      "published": "2026-12-12T19:58:11+00:00"
+      "published": "2026-12-12T19:58:11+00:00",
+      "location": {
+        "name": "France",
+        "lat": 46.6,
+        "lon": 2.2,
+        "zoom": 5
+      }
     },
     {
       "category": "france",
@@ -324,7 +498,13 @@
       "description": "\"On est obligé de cacher ce qu’on fait\" : le quotidien sous pression d’un surveillant pénitentiaire franceinfo",
       "source": "franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeUhjLWVZMnNvbElNLTVjWjgycWQ2eXZDTE5ST2MzT2wwall0VzlFMXozcGNTTEp5M1Vja1BDM1NzazR4ZXlXUVNMc19nYzRRclBwNmJ2WnBXZXNianJ1WmxtQ2dsS3pRdW9aV08xX2VJVHVBMXBUbEZQdWhiQVY4LXMxMXNTOXZ2NXpaR0NubWdZMlpRa0ZkblI2amdmUW9nWTFUVWotSGVmMHhkbm44VVJfWm94aEhrdFJNcnppSnNDeWVHTVk4cGtualNQVEhGeGVmazVUTnM0UQ?oc=5",
-      "published": "2026-12-12T19:52:16+00:00"
+      "published": "2026-12-12T19:52:16+00:00",
+      "location": {
+        "name": "France",
+        "lat": 46.6,
+        "lon": 2.2,
+        "zoom": 5
+      }
     },
     {
       "category": "france",
@@ -332,7 +512,13 @@
       "description": "La France a renvoyé à Bakou un agent repenti du renseignement azerbaïdjanais tv5monde",
       "source": "tv5monde",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNGVsWG1VaE12R25nNHBXX01uTTQ5M2FmbHZQT3Brb1FaYUdpOU1jdnNMTE1wRi1OMWFYVVBfWGR4Skd2cTFQb0ZPRGhWTGxmeVBLaDladjlDZzVydFdBbVdoUlVGYUNtWFBmdnFkeGJ5UzkxZGo4TndqX2NPSDVVODJnTUVqT3FwT0Zub3l6VTh3MnNqUUdJY2VkazBtOUtnbzNCQV9rald3QW54RC1uUWlHOGIyVG5hSngwLXdKN21Zek1OdEE?oc=5",
-      "published": "2026-12-12T19:50:00+00:00"
+      "published": "2026-12-12T19:50:00+00:00",
+      "location": {
+        "name": "Bakou",
+        "lat": 40.409,
+        "lon": 49.867,
+        "zoom": 9
+      }
     },
     {
       "category": "france",
@@ -340,7 +526,13 @@
       "description": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs franceinfo",
       "source": "franceinfo",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNOFQxeHVaWkNMVGg0MEp1YjFWMktQcWxRX3A2bWFlQTlPM0l6UmZZMUJDZVkyd3BybHBTZGZQOUZqTWNzMHNYTXhOTXBGM0ktWlRsbU9uNmk0S05nUDF0SGl4OVdta3JKRFR4SFV4ZzJrcGYxYmNrX01vVERmeHFFYVB0enNpTktwVlhzRFdRX3l2eVlKajVadVhtM2JHYXpiNmg0RWRaYngwaWRfMzhhVGNacmhrRk9XcWtLOWFRa1ZHUVFJX2UtRm1tZ0UzQ0FwTU1HZFAySGRzbHVqMDlvbzdnMm9HdVJjaUUwWmZoZzVjLUUzNUpYaXEtOXFGSVFQSjRGN05xVkt6MkdDQzg0?oc=5",
-      "published": "2026-12-12T19:49:38+00:00"
+      "published": "2026-12-12T19:49:38+00:00",
+      "location": {
+        "name": "France",
+        "lat": 46.6,
+        "lon": 2.2,
+        "zoom": 5
+      }
     },
     {
       "category": "local",
@@ -348,7 +540,13 @@
       "description": "Nozières. Le club Fleurs d’Ardèche annonce une assemblée générale ce mercredi Le Dauphiné Libéré",
       "source": "Le Dauphiné Libéré",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOGp5TEt2WEVyYUNWc2pYLUUtb1U4ZHduVG83Mjk5Zkd5Y21LTFpwcVdSanRSa2VYc0ZjMlhQYjdUeGFBWmh6OVVNeUZzeDZzcXFtSnpabHlwY1gtazdtdEF6QVFYWG1fMXdyY1kwWUxhV3llZU1wVXBjV1Z6WUZ3R0tEVEtaejFIMVJGX0h6ZG4wYUZ4c3QtRW1WNUFTamVvY083MW9LTlZiekdhenZ4M1hsSQ?oc=5",
-      "published": "2026-12-12T19:49:22+00:00"
+      "published": "2026-12-12T19:49:22+00:00",
+      "location": {
+        "name": "Nozières",
+        "lat": 44.96,
+        "lon": 4.55,
+        "zoom": 10
+      }
     },
     {
       "category": "local",
@@ -356,7 +554,13 @@
       "description": "Saint-Marcel-d’Ardèche. Des enfants de l’IME initiés à l’aïkido au dojo Le Dauphiné Libéré",
       "source": "Le Dauphiné Libéré",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa21GYzVtY29raGszNnpJUjgxLURnT2pIejREc0NHU2VBOUNxY3VXSHRua0d6elJ3dzdJVHhYSEVSOWhzdGJhLWwya2Y1bW9JNndWWmRuN01LT0JwcjVDUWJPcndydmF3LUhpNWZzcVhEWEZJSG8yRkhtVlZLRHhBS2Z5NUwyNGJoSmFVczFoZUVFcFEwTWc?oc=5",
-      "published": "2026-12-12T19:42:51+00:00"
+      "published": "2026-12-12T19:42:51+00:00",
+      "location": {
+        "name": "Saint-Marcel-d'Ardèche",
+        "lat": 44.33,
+        "lon": 4.62,
+        "zoom": 10
+      }
     },
     {
       "category": "local",
@@ -364,7 +568,13 @@
       "description": "La fermeture de la rue du Sapin pendant deux jours fait bondir les commerçants à Balleroy-sur-Drôme Actu.fr",
       "source": "Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWEtoNF8tZkxyOWVWRWVoZURWMUhmSi1ybHpDVHNBWGViekRpTDA3aFdmSHhVeGxsa0h3SEV6dTJHb0wySGZZQ1BBa2IxNTl2Q0p2V1BSQ0hQWW5uSWlCel9iaGtZeTVqb1pTV001Qld5b1BNcHlIVVRVS2Nlb1hqaXhuUXhPczJlT0FuU1M5emZTTmZYOUlINTgwRjhEeTloenB6Mnl6cEdqMnV6WmRpTzIybkdCazhDWWx1dDUtVVRVcEVYb1U0dGp4UERYc3JMVkxSYi1KeGpfOWxOclZLS1FvMTlVZUhSZ1JJN2hVVUQtUVBFeS1z?oc=5",
-      "published": "2026-12-12T19:40:01+00:00"
+      "published": "2026-12-12T19:40:01+00:00",
+      "location": {
+        "name": "Balleroy",
+        "lat": 49.18,
+        "lon": -0.84,
+        "zoom": 10
+      }
     },
     {
       "category": "local",
@@ -372,7 +582,13 @@
       "description": "Le vice-président du Département de l’Ardèche en charge des finances, Marc Antoine Quenette (LR), s’est prêté au lourd exercice de présentation du budget primitif 2027, lors de la séance plénière, vendredi 11 décembre.",
       "source": "Le Dauphiné Libéré — Ardèche",
       "url": "https://www.ledauphine.com/politique/2026/12/12/le-departement-boucle-son-budget-et-denonce-le-desengagement-de-l-etat",
-      "published": "2026-12-12T19:30:00+00:00"
+      "published": "2026-12-12T19:30:00+00:00",
+      "location": {
+        "name": "Ardèche",
+        "lat": 44.75,
+        "lon": 4.4,
+        "zoom": 8
+      }
     },
     {
       "category": "local",
@@ -380,7 +596,13 @@
       "description": "Réuni en conseil plénier ce jeudi 10 décembre, l'Ordre des médecins de la Drôme a décidé de porter plainte contre le Dr Pieniek, accusé d'agressions sexuelles sur mineurs. Une plainte déposée auprès de la Chambre disciplinaire de première instance (CDPI), à Lyon.",
       "source": "ici — Drôme-Ardèche",
       "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/drome-l-ordre-des-medecins-porte-plainte-contre-le-dr-pienek-apres-les-accusations-d-agressions-sexuelles-6972777?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-12T19:20:55+00:00"
+      "published": "2026-12-12T19:20:55+00:00",
+      "location": {
+        "name": "Drôme",
+        "lat": 44.73,
+        "lon": 5.05,
+        "zoom": 8
+      }
     },
     {
       "category": "local",
@@ -388,7 +610,13 @@
       "description": "Pour les sportifs, les fêtes de fin d’année riment avec un repos bien mérité. La trêve hivernale met les championnats sur pause pendant quelques semaines. Vient l’heure du premier bilan : où en sont les clubs de la capitale ardéchoise ?",
       "source": "Le Dauphiné Libéré — Ardèche",
       "url": "https://www.ledauphine.com/sport/2026/12/12/treve-hivernale-ou-en-sont-les-clubs-de-sport-locaux",
-      "published": "2026-12-12T19:09:00+00:00"
+      "published": "2026-12-12T19:09:00+00:00",
+      "location": {
+        "name": "Privas",
+        "lat": 44.735,
+        "lon": 4.599,
+        "zoom": 10
+      }
     },
     {
       "category": "france",
@@ -396,7 +624,13 @@
       "description": "Donald Trump se dit confiant dans le fait que Vladimir Poutine va cesser d'intensifier la guerre en Ukraine franceinfo",
       "source": "franceinfo",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNcVAxNml4WE4zaFhEeFBYNjNKSnRLX0JnMU1kbVczNTZJcmx6MlEzUWRxNGlKUTZtNF93N3cyOE5MN1JGLTlVdXlJei1EeGdyVklWWWVwdFd0NWRrU3lGOUFEYXdIZTlRQ2Zwc3dRSm1QWjNoMFVfb1J0VHUyY3RPX19kc29GMy0wcWczUlEyeDJ0ME55WkhtQzZ6T1ZrU21sX2VlMG9SRWhEa3NxaWFSUGZ0MWZaNmdRWUFtMnRxem1icjhiSEt6QXl6T3dyWl9GdFUtdTh5d0pUbzczaEJ4eXhlSlpLTVFJbkVDNXAzejdTMEREMF9paXRTcXB3RmU1MnJfT1hKNWJVQ0VSQUQ2UmN2aw?oc=5",
-      "published": "2026-12-12T19:07:28+00:00"
+      "published": "2026-12-12T19:07:28+00:00",
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17,
+        "zoom": 5
+      }
     },
     {
       "category": "local",
@@ -404,7 +638,13 @@
       "description": "Social Ardèche – La Passerelle des vallées lance un appel aux dons Hebdo de l'Ardèche",
       "source": "Hebdo de l'Ardèche",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObFAzYllQeE5FU1F3Z245RE5VaEpqWkJKTFRsQm83Z21BQlVlXzJ1SDdPTjB0YkdOLUpIUWxpdXJHNkxQbVVQWWk2S2VoVmNjd3JwdjhlSDhTd19hRC16eURyWTJQZTlyNjhfTmJqSjdtSExMaHVDNThQUTY1dmdWakJCdE5rMW8zblZMTkJIcWR4emE2SU1EN3Nn?oc=5",
-      "published": "2026-12-12T19:00:00+00:00"
+      "published": "2026-12-12T19:00:00+00:00",
+      "location": {
+        "name": "Ardèche",
+        "lat": 44.75,
+        "lon": 4.4,
+        "zoom": 8
+      }
     },
     {
       "category": "local",
@@ -412,7 +652,13 @@
       "description": "Résultats trail d'Annonay 2026 – Classement complet Conseils Course à Pied",
       "source": "Conseils Course à Pied",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXNDMzRwQ2lOZmhtU0RrWGM0bFVxYnRfbU1zcTBXMzVyUmNzZV9vQmRjUWl1MXk0aDZyNXhkbTBXY0FXMFRFZUFvZkxKSFlBa25qVENZb2ZvNzdENkZIOFZzM3FmOVByb0Qyc2ZyOGxHYmtkV3FQak1FaGV3b2Y3QTV5TzVhSHlkOXZoUTRCaEZSNjhNMTVLUw?oc=5",
-      "published": "2026-12-12T18:58:46+00:00"
+      "published": "2026-12-12T18:58:46+00:00",
+      "location": {
+        "name": "Annonay",
+        "lat": 45.24,
+        "lon": 4.67,
+        "zoom": 11
+      }
     },
     {
       "category": "france",
@@ -420,7 +666,13 @@
       "description": "Les pilotes d'Air France lèvent leur préavis de grève de Noël après l'abandon de la fiscalisation des indemnités de fin de carrière franceinfo",
       "source": "franceinfo",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOc25jaTYxR0NJUGVjSGhJM2Juek5MNEg0QUpvQ3ZweDJvUDhjN1RQM3RHYzA4TmJHOWkwR2ZNMzZyaXdPVTU0OXJXR2xEM25mOGNzVkNtN3lmZ1BJSkRaRFhDeFVSR2RzdGdKQWVtMVZ6X2FrSkRoa3pweENNbGFueS1ZZDdTdUtmcVpJaXNnazQxTXllRTU2RUlWcWtBOGZnOUY0VU5ERHo4eFR3WE1iLVMzUzU0TG1sTE16blhBTVYwSDNaZjg3MXB4RmRwV0dRTXpMWG8wOURSUlY2NjdMREtlUjVfTm1fVWVOb2JUS01GSS12MFhsblFfdVdIZ0VMUHR0MlJoX1oxejM5Sm5rVlEwMEhoYlU?oc=5",
-      "published": "2026-12-12T18:47:43+00:00"
+      "published": "2026-12-12T18:47:43+00:00",
+      "location": {
+        "name": "France",
+        "lat": 46.6,
+        "lon": 2.2,
+        "zoom": 5
+      }
     },
     {
       "category": "local",
@@ -428,7 +680,13 @@
       "description": "Loriol-sur-Drôme. Les Gueules de Bois préparent un carnaval haut en couleur Le Dauphiné Libéré",
       "source": "Le Dauphiné Libéré",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZU9NSmpxeV81YkV2VW9NZl93WGdQb2VGV2pDb19aRElZMjRtbzNiUWF5TVVsUi1jZFZfVzZaLXpLVERIcWgyMVNoNk5rV0xNMGo3aF9XeHNDZHZSbWtpNUlnRm9wM2s5UnF6ZzlHamVQX2Z2SzBoN0U0TjhfYW5yXzBJWFd0cmR3Zk5UQ2VURjcwcXQxLWFSMHZOOV9WRTNTbVBSS29wb19XRTVjQ3IwQw?oc=5",
-      "published": "2026-12-12T18:36:54+00:00"
+      "published": "2026-12-12T18:36:54+00:00",
+      "location": {
+        "name": "Loriol-sur-Drôme",
+        "lat": 44.747,
+        "lon": 4.817,
+        "zoom": 11
+      }
     },
     {
       "category": "local",
@@ -436,7 +694,13 @@
       "description": "Loriol-sur-Drôme. Un repas de Noël et des colis pour les aînés Le Dauphiné Libéré",
       "source": "Le Dauphiné Libéré",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOHVGc0tDdWtlWWdYc1EtbzgySmlNaDlVX19XRlpTWDRZQ1NvSjNIYnh4RzFpYXBTb2Q1NzBXd3BKOEVZTWhJUDU2cEVzanNCU1RIei01MWlqRV9wbjhPem9BRmFqdmFnT01vUW1Tb0VVNUJYc0xUbHNPdk9ySFgzU3Z6UEpRaFdyMjUtTHJ0blZQSVk?oc=5",
-      "published": "2026-12-12T18:36:52+00:00"
+      "published": "2026-12-12T18:36:52+00:00",
+      "location": {
+        "name": "Loriol-sur-Drôme",
+        "lat": 44.747,
+        "lon": 4.817,
+        "zoom": 11
+      }
     },
     {
       "category": "local",
@@ -444,7 +708,13 @@
       "description": "Loriol-sur-Drôme. La magie de Noël continue de faire vibrer ce dimanche Le Dauphiné Libéré",
       "source": "Le Dauphiné Libéré",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkJoNWY4eklzWXlKT2FwREE4VjFJNUNJa05MM3FFUHhKSE5KM2lqSElxbWNtX1VtTnpmM19oaEJwSkRkemsxR3VWODNpZERUR09OX0ptQVRMX1BJUnp0ZWFxdEtCQTVmS3cwWTJVZTIzUW56VmRPSXRIWEJjZnFRM2tFUmtCc0QyTUVFZks3NUlxeUY2bEhrTm5uU2x3QzM4Um9Qbzk3cC1xWHM?oc=5",
-      "published": "2026-12-12T18:36:52+00:00"
+      "published": "2026-12-12T18:36:52+00:00",
+      "location": {
+        "name": "Loriol-sur-Drôme",
+        "lat": 44.747,
+        "lon": 4.817,
+        "zoom": 11
+      }
     },
     {
       "category": "france",
@@ -452,7 +722,13 @@
       "description": "France : les évêques reçoivent sept victimes d’abus - ACTUALITÉ CHRÉTIENNE - Journal Chrétien",
       "source": "Journal Chrétien",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWhlY0c1QmhCbjg4Q3pQTVM3Tl9DTmIxSTR0bW1Bdmg1TU9NaXhZSkRnNF9tSExZTkNEUzVnTHdCWlE2SHgtQTlpMFpvVnZzRERmdl9pdm1QQWtKRVkwbEI1OGRPSnkyNVY3MEctaUJ1ZHNvYjVfcWN4U3lEZ1AtN0xIVzh1RS1rMFpwS01hTXNUcnRUd0x0YW8wQkhmSHFRNzRMSTZXUDFsMktpZHlZNU5xRHBjNjl3ZjlLWDBjYnJuR3c?oc=5",
-      "published": "2026-12-12T18:28:19+00:00"
+      "published": "2026-12-12T18:28:19+00:00",
+      "location": {
+        "name": "France",
+        "lat": 46.6,
+        "lon": 2.2,
+        "zoom": 5
+      }
     },
     {
       "category": "france",
@@ -460,7 +736,13 @@
       "description": "Lisnard : la France est-elle prête à un virage libéral ? France TV",
       "source": "France TV",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYWF6UTJpek5SRFJoWk12UUlnOHdsMkxTWERnSFo2UmQxbF9RNHBmZXViczR2QjU2MURERDNERlVQTGJlSTBhZjNOQjFtcWxOZGtSckNueXpOSlI4aGV6UnV3MDJoMnFsRGR4REx6cWFoQUZZS1pOZDdDVVdQRjFZb2lwb0JVelBxRVo2cWtlOHF6Wl9ONVNIa0dHM2h4OHlaTV9KaTlNQnJrSU53a0RNRVZBVldNM0M0a25Va2xpZUd0Zw?oc=5",
-      "published": "2026-12-12T18:22:41+00:00"
+      "published": "2026-12-12T18:22:41+00:00",
+      "location": {
+        "name": "Cannes",
+        "lat": 43.552,
+        "lon": 7.017,
+        "zoom": 10
+      }
     },
     {
       "category": "france",
@@ -468,7 +750,13 @@
       "description": "CC - Coupe de France - Saint-Prouant - U23 Hommes #2 : Les partants DirectVelo",
       "source": "DirectVelo",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3JRTnR4WDZXTy1kOEE5OHFpNnRqWE9vbHJTbl9lN19fekU3WmhVWEhPV0k1NlVOX25Bay1VdW8ybF9rUHM2NXJ6U3JUZ1FzV19MNzh3QXNaQW05LXY0c25mR1hIUGVNZTctcmhObjRwcWU0dmV0M25UdmNwampTNmlwUjhQS3lJb1RxVjREYnNDWm5xc3VHX3Y0YUNxdks3cFoteA?oc=5",
-      "published": "2026-12-12T18:10:27+00:00"
+      "published": "2026-12-12T18:10:27+00:00",
+      "location": {
+        "name": "Saint-Prouant",
+        "lat": 46.846,
+        "lon": -0.917,
+        "zoom": 11
+      }
     },
     {
       "category": "international",
@@ -476,7 +764,13 @@
       "description": "Trump lâche Netanyahou : « Il était devenu un boulet pour lui » Le Point",
       "source": "Le Point",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTl9LaU9IWk5nWGF1azNQMVpHOWVKSUdyY2NNMnJ6RkRuQ1l0NnhvVDlONkluXzlfUzM3M2MteGRxbGVOWF94QVlQVFFUaDYyYnBweUF5c3RGc01qVENUaGNPUXNzNXNURU9ud2VadTBMbFFzbEJ1WUFnTEloS0ZiTk9Vd1Npb1NvanJnVWdzRDRwX1BPS2NidzY5V3U5d1NEQ2xfSFpoY2k3S01nWEFFVmpseWU?oc=5",
-      "published": "2026-12-12T18:00:00+00:00"
+      "published": "2026-12-12T18:00:00+00:00",
+      "location": {
+        "name": "Israël",
+        "lat": 31.5,
+        "lon": 34.9,
+        "zoom": 6
+      }
     },
     {
       "category": "france",
@@ -484,7 +778,13 @@
       "description": "\"Si on s'arrête maintenant, on n'a rien gagné\" : après trois mois de mobilisation, des lycéens déterminés à poursuivre la lutte franceinfo",
       "source": "franceinfo",
       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQOWg5TTA4dWFEZEhMSHluMVpORHdHLWNCc2FYWDFaR0QwZW9KcDNHdWNsSGhyLTQ0akVuRldFR05NR1hWSTBFZ2o0YVFuRWZENExONWthWXJjSXFINWtWT0VNM1Y2SjZrZXloZUV1SURzSFhXcGRiN2ZCUXJtbTI2YWJkOU1YaFFGZVRDREZGSXJxTTlGMlltZTdiNGJOWkQ4cl9nOENzSkN6dFFTLUEyTGJsS2U0MUF3VEtQLXBlSWNnTzJZdFVWWGY0MG5pZnFVQmFzQXJHWEJUdjZFTlVHVGJQdUdaWjJPNnJFLVl3dlpCOUJQVXF1SE9VaGhzajlETDFpeUJ4aWZFTF9zendBa1REX1ZHb0lLZXFYSldXZW5mMGhEZjVxTFVFdWt6ZU5P?oc=5",
-      "published": "2026-12-12T17:17:30+00:00"
+      "published": "2026-12-12T17:17:30+00:00",
+      "location": {
+        "name": "France",
+        "lat": 46.6,
+        "lon": 2.2,
+        "zoom": 5
+      }
     },
     {
       "category": "france",
@@ -492,7 +792,13 @@
       "description": "France : les mennonites et l’Armée du Salut rejoignent le CNEF - ACTUALITÉ CHRÉTIENNE - Journal Chrétien",
       "source": "Journal Chrétien",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcnBZMUphcEtxZHk5VUN3Y3JDcmhmSS1ycFN5dUg0dFhnRzA3MUJIU0ZKaUg0RWdPVEtScWZyaTM3Q3VOdDBxZy1LcnpBV0g1clRldUhvbnVkemZTX3NTQkgxT0dFZlFON3VfTFl6MVl5bF80YThXSzQ3b2dOY01jV2N5WGN6N0RfUWtZdFNQUzNLdHJ4ZmRJRTItOEEwaVFUQmlBZGxQQmFJLUxGei1xTDBTZ3U0dEJFdW80d0Y2dkdJVE40dzhLS1JyeUp3SVVsemc?oc=5",
-      "published": "2026-12-12T17:09:09+00:00"
+      "published": "2026-12-12T17:09:09+00:00",
+      "location": {
+        "name": "France",
+        "lat": 46.6,
+        "lon": 2.2,
+        "zoom": 5
+      }
     },
     {
       "category": "international",
@@ -500,7 +806,13 @@
       "description": "Au Yémen, des frappes sur une prison font plus de 50 morts franceinfo",
       "source": "franceinfo",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzVUU0hWMDZyZ0JXRmp3aXZBRjhOc2JoZE1JZ0dGcXNKN0o0ZnBCaG90S1ZmaFJYZDNNZ3JhNENuci1LMVdNOWpGVDJrbVo2ZUVvUUZ2ZXVvMGxxMUJIdW5rVmtJNmVNazVwQUlwOHhqSlpfbFc0SThvRHdwamYtRDZOZGJsZ0RFbnVGb2Jha2t3VGtfSTVlZ3JyV1BIeFpTcjQydnBjSEsyUkF1aGhpMVc3Yk4tc0REQzJ0OVJ2WQ?oc=5",
-      "published": "2026-12-12T10:52:06+00:00"
+      "published": "2026-12-12T10:52:06+00:00",
+      "location": {
+        "name": "Yémen",
+        "lat": 15.55,
+        "lon": 48.52,
+        "zoom": 5
+      }
     },
     {
       "category": "international",
@@ -508,7 +820,13 @@
       "description": "Ukraine : Zelensky favorable à une trêve des fêtes, trois fenêtres de cessez-le-feu envisagées Entrevue.fr",
       "source": "Entrevue.fr",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONGpJR204Rjk2Vk51OVJ6ZnVKTEhwX3NObkV5UUY4TVZLVW5WZG9MZjZJVnBTWlpubHAzdWdpR2xaeG5BeER5cS1oMWROS2p3V0R1ajNtOHJ0MHdZRkdQeTNKeVZIZHBTQUxBSzNQZWFUaHZRTS0yWFBVSzA3Y19UcWt6dXdVZEtzYXNwNTI3N3djZ0k4YzJLNl9SQmRvcEI5WEg0VWlqbFNNUFNUMWJNcE1OWUFfcnphRUd6dg?oc=5",
-      "published": "2026-12-12T01:29:00+00:00"
+      "published": "2026-12-12T01:29:00+00:00",
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17,
+        "zoom": 5
+      }
     },
     {
       "category": "international",
@@ -516,7 +834,8 @@
       "description": "Le monde en images La Presse",
       "source": "La Presse",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkaDFUZU9kY0lhNFVMZnNsTkVXeU00M3VrSzBDdlBqRWVKc2UzZnJCc1JCZkl6TF9GblJQOC1JTUdjY2xtazF2ZVFRRnFuNXR6cU53OGltQzRFa3pOejlfZy1TZ2FIOUhTUFhUQVYwSlBwczBORUxBVjZiZw?oc=5",
-      "published": "2026-12-12T00:00:00+00:00"
+      "published": "2026-12-12T00:00:00+00:00",
+      "location": null
     },
     {
       "category": "international",
@@ -524,7 +843,13 @@
       "description": "Pour le directeur de l'Agence internationale de l'énergie atomique, la guerre américaine contre l'Iran \"n'a été qu'une perte de temps\" franceinfo",
       "source": "franceinfo",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPNXZDSkNYX2xOcnpaajR6dGFBUndtX3QzeXZrclJHTVQxR2c2WXdBeDdIeUVHWFY4VjBMdXlDcy1VU3JDQ2p6N2haT05LOGZ1NC1OTURZWjVMNFU5My0xQ0xtUDl0cGZYTDFlU1dmWDR0dG9jbEc5YnBuR2ZhTUJRaGV0eVVEYmt4dDJ0X1dEb0N4alhDck1zYXFnUXdMcTJKZi1lRHptQTduOURSVGhEdmRMRUV6cjNhR29WZU16X0llNjBHUVp3QmhfQWlPOEFCTVNlNU9tMW1sSG53TlR5aFdTcUx0STdEblVLOXRVQmcwQUdXekVYajVqZ28yU2xzcnNENFNLZ1dnWldnWVE?oc=5",
-      "published": "2026-12-11T14:36:11+00:00"
+      "published": "2026-12-11T14:36:11+00:00",
+      "location": {
+        "name": "Iran",
+        "lat": 32,
+        "lon": 53,
+        "zoom": 5
+      }
     },
     {
       "category": "international",
@@ -532,7 +857,13 @@
       "description": "Gadi Eisenkot met Netanyahou dehors, Vladimir Poutine redouble les bombardements en Ukraine après son menaçant discours annuel, pénuries d’énergie en Iran… Notre récap de l’actualité internationale L'Humanité",
       "source": "L'Humanité",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSUtTNEZSU1NqQjF5ZHljWEdvLUxIalVuX2xTbGJRelhiRWZNZE5VM0VfWmc2M2lKeENJNjlUUmlxS2F4am5YVXhERGJxS0xFQWJpZ3IxREkzdXZfT0NBUGdCYmxlMEQwY0YxdGViemhENExiVjJSaDNtbHp4MF9NRExXenpVUURaNi1kZ181Wk5XR3VSWGE4Qk5hQUZnVmZ0M1lMOFIyVEJxMFg2NHR6MFdreXZNYldGM0RTMHdtRTY0cjJlNmlhaGFNY1VBOXBYS0MzVVIxS3dRazJMcEd5S1pkZGtEbnJvTlBFbFUyM0ZKVGpqMXU3UWczSGtuZnlyNGp5WlctQ1otMjd5MVhaa3gyLVVoSDJGMWRRNXctd2JtU0lMMy1OYTgyX05GcldrSUNaTk9IX3plNWg5QjFuRg?oc=5",
-      "published": "2026-12-11T07:00:00+00:00"
+      "published": "2026-12-11T07:00:00+00:00",
+      "location": {
+        "name": "Israël / Ukraine / Iran",
+        "lat": 35,
+        "lon": 38,
+        "zoom": 4
+      }
     },
     {
       "category": "international",
@@ -540,7 +871,13 @@
       "description": "Qu’avez-vous retenu de l’actualité belge en 2026? Faites le test et gagnez des cadeaux Le Vif",
       "source": "Le Vif",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNekttR2tncmlTU0VnYVpjZlk4QnYxVUIyMVJqRGpDdnFQeG5VM0I5YzRycVdFS180dkRBNEltRmlSQktUeHBzaFJQMEE4RER3VlNDUW5DQUxoT3hqd0lxLTV6bFdnZUw1R3g2SDdZSldLenAzaWt1LUNjcHpiRVZKN3dndlR1X3VyV2dqOU5CLXZ4X2dFWVRmb1h4Mmgyb0Q3QXc?oc=5",
-      "published": "2026-12-11T05:46:22+00:00"
+      "published": "2026-12-11T05:46:22+00:00",
+      "location": {
+        "name": "Belgique",
+        "lat": 50.85,
+        "lon": 4.35,
+        "zoom": 7
+      }
     }
   ]
 }
