@@ -13,7 +13,7 @@
 <header><div class="w"><div class="sub">VEILLE D’INFORMATION · ACTUALISATION AUTOMATIQUE</div><h1>Actualités</h1><div class="sub">Drôme-Ardèche, France et international. Actualités récentes avec une mini-carte géographique et un repère rouge pour localiser chaque information.</div><div class="actions"><a class="btn primary" href="index.html">Agenda des événements</a><a class="btn" href="evenements.ics">Calendrier VTT (ICS)</a><a class="btn" href="evenements-web.ics">Agenda complet (ICS)</a><button class="btn" id="refresh" type="button">Rafraîchir</button></div><div class="sub" id="last-update">Chargement de la dernière édition…</div></div></header>
 <main class="w">
 <section id="local"><div class="sh"><h2>Drôme-Ardèche et région</h2><p>Informations locales récentes.</p></div><div class="grid" id="local-grid"></div><div class="empty" id="local-empty" hidden></div></section>
-<section id="news"><div class="sh"><h2>France et international</h2><p>Articles publiés au cours des dernières 24 heures.</p></div><div class="filters" role="group" aria-label="Filtrer les actualités"><button class="f active" data-filter="all" type="button">Toutes</button><button class="f" data-filter="france" type="button">France</button><button class="f" data-filter="international" type="button">International</button></div><div class="grid" id="news-grid"></div><div class="empty" id="news-empty" hidden>Aucune actualité récente dans ce filtre.</div></section>
+<section id="news"><div class="sh"><h2>France et international</h2><p>Articles publiés au cours des dernières 24 heures.</p></div><div class="filters" role="group" aria-label="Filtrer les actualités"><button class="f active" data-filter="all" type="button">Toutes</button><button class="f" data-filter="france" type="button">France</button><button class="f" data-filter="international" type="button">International</button></div><div class="grid" id="news-grid"></div><div class="empty" id="news-empty" hidden>Aucune nouveauté confirmée dans cette rubrique depuis la dernière édition.</div></section>
 <div class="note">Les articles proviennent de flux RSS publics. La date de publication d’origine est conservée. Les programmes TV, annonces de replay et articles trop anciens sont écartés.</div>
 </main>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
@@ -55,7 +55,7 @@ function render(){
  if(!local.length){
   const successful=Number(sourceSummary.local_feeds_successful||0);
   empty.textContent=successful>0
-   ?"Aucune actualité locale récente ne correspond aux critères de publication (24 h)."
+   ?"Aucune nouveauté locale confirmée depuis la dernière édition."
    :"Les flux locaux Drôme-Ardèche n’ont pas répondu. La collecte est signalée comme incomplète ; les rubriques France et international restent disponibles.";
  }
  const filter=document.querySelector(".f.active")?.dataset.filter||"all";
