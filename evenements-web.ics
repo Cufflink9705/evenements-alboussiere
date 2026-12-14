@@ -47,18 +47,6 @@ STATUS:CONFIRMED
 URL:https://www.ardeche-hautes-vallees.fr/agenda/exposition-photos-de-sabine-fischer/occ/137/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Exposition photos de Sabine Fischer
-DTSTART;VALUE=DATE:20260909
-DTEND;VALUE=DATE:20270105
-DTSTAMP:20261214T050447Z
-UID:expositionphotosdesabinefischer2026090920ruedelarpublique07160lecheylardpaysducheylardfr@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition photos de paysages Ardéchois\, un instant qui invite à ralentir pour admirer la nature qui nous entoure. Des tableaux\, des posters à découvrir de l'artiste Sabine Fischer.\n\nSource vérifiée : https://www.ardeche-guide.com/fete-manifestation/exposition-photos-de-sabine-fischer-7977604/ | Découverte : 2026-12-11T05:58:19+01:00 | Distance approximative depuis Alboussière : 27.6 km
-LAST-MODIFIED:2026-12-13 19:45:50+00:00
-LOCATION:20 rue de La République\, 07160\, Le Cheylard\, Pays du Cheylard\, FR
-URL:https://www.ardeche-guide.com/fete-manifestation/exposition-photos-de-sabine-fischer-7977604/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Exposition Photo - Marc Defortescu
 DTSTART;VALUE=DATE:20260924
 DTEND;VALUE=DATE:20261221
@@ -234,19 +222,6 @@ LAST-MODIFIED:2026-12-13 19:45:50+00:00
 LOCATION:Centre-ville\, 26000 Valence
 STATUS:CONFIRMED
 URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-boite-aux-lettres-du-pere-noel/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fééries d’Hiver – Grande roue
-DTSTART:20261114
-DTEND:20270111
-DTSTAMP:20261214T050447Z
-UID:grande-roue@evenements-alboussiere
-CATEGORIES:Famille et nature
-DESCRIPTION:Du 14 novembre au 10 janvier\, ouverture annoncée à partir de 11h. 5 €\, gratuit moins de 3 ans.
-LAST-MODIFIED:2026-12-13 19:45:50+00:00
-LOCATION:Champ de Mars\, 26000 Valence
-STATUS:CONFIRMED
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-grande-roue/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visite libre de l’Abbatiale de Cruas
