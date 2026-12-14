@@ -1,76 +1,506 @@
 {
-  "generated_at": "2026-12-14T05:04:47.000Z",
+  "generated_at": "2026-12-14T05:11:42.373563+00:00",
   "timezone": "UTC",
   "window_hours": {
-    "local": 24,
-    "france": 24,
-    "international": 24
+    "local": 168,
+    "france": 48,
+    "international": 48
   },
   "counts": {
-    "local": 0,
-    "france": 0,
-    "international": 3
+    "local": 25,
+    "france": 25,
+    "international": 2
   },
   "source_summary": {
-    "note": "Aucune nouveauté locale ou française n’a pu être confirmée avant l’heure de collecte. Le flux ICI est bloqué par robots.txt."
+    "local_feeds_successful": 6,
+    "local_feeds_total": 6,
+    "google_queries_successful": 7,
+    "google_queries_total": 7
   },
   "sources": [
     {
-      "name": "Associated Press",
+      "name": "Le Dauphiné Libéré — Ardèche",
+      "ok": true,
+      "articles_added": 20
+    },
+    {
+      "name": "Le Dauphiné Libéré — Drôme",
+      "ok": true,
+      "articles_added": 16
+    },
+    {
+      "name": "France 3 — Ardèche",
+      "ok": true,
+      "articles_added": 4
+    },
+    {
+      "name": "France 3 — Drôme",
+      "ok": true,
+      "articles_added": 4
+    },
+    {
+      "name": "ici — Drôme-Ardèche",
+      "ok": true,
+      "articles_added": 20
+    },
+    {
+      "name": "Porte de DrômArdèche",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — Ardèche",
+      "ok": true,
+      "articles_added": 52
+    },
+    {
+      "name": "Google News — Drôme",
+      "ok": true,
+      "articles_added": 52
+    },
+    {
+      "name": "Google News — Valence Drôme",
+      "ok": true,
+      "articles_added": 4
+    },
+    {
+      "name": "Google News — Privas Ardèche",
+      "ok": true,
+      "articles_added": 5
+    },
+    {
+      "name": "Google News — Annonay Ardèche",
+      "ok": true,
+      "articles_added": 3
+    },
+    {
+      "name": "Google News — actualité France",
+      "ok": true,
+      "articles_added": 93
+    },
+    {
+      "name": "Google News — actualité internationale",
       "ok": true,
       "articles_added": 2
-    },
-    {
-      "name": "AFP via Orange Professionnels",
-      "ok": true,
-      "articles_added": 1
     }
   ],
-  "source_errors": [
-    "ICI Drôme-Ardèche : accès direct bloqué par robots.txt."
-  ],
+  "source_errors": [],
   "items": [
     {
-      "category": "international",
-      "title": "Le sommet du G20 s’ouvre en Floride sur les tensions commerciales, l’IA et la guerre en Ukraine",
-      "description": "Les dirigeants du G20 se réunissent en Floride. Les discussions portent notamment sur le commerce, la croissance, l’intelligence artificielle et l’Ukraine ; plusieurs dirigeants sont absents et Vladimir Poutine participe à distance.",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d",
-      "published": "2026-12-14",
-      "location": {
-        "name": "Palm Beach, États-Unis",
-        "lat": 26.7056,
-        "lon": -80.0364,
-        "zoom": 8
-      }
+      "category": "local",
+      "title": "Dany Boon, Mathieu Madénian, Élie Semoun, Anne Roumanoff... Découvrez les têtes d'affiche humoristiques 2027",
+      "description": "Dany Boon, Mathieu Madénian, Élie Semoun, Anne Roumanoff... Découvrez les têtes d'affiche humoristiques 2027 Le Dauphiné Libéré",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeHY3ZUdPc25EbWFKc3A4TEhGRndIRkU5VkwxVnFaaG1xVzl6aXdWbmJ2UnRvYzctRzlzZFZGWHcwRXZNSWh6ZDljdWhtNGdSUF9oU2l4ZVRuTGFoMWVxd1VjZjdzbHZkVUZoeEhESFZpX2NNQ2stUXltNjZaaTVUeW5lMllMdlRFTnJsWS1xTk82cGpCaGo2bEpNYVlTNHhPdnEySUFiZ0h3N0tldWFhdzd4eWpBWTBXMFM2VVJfVGc3SEVxbDNaWWNaWHl5ekhQRVNUMGxDVUxlbm9NWmgzRkZoVTk0aW1fRElBaw?oc=5",
+      "published": "2026-12-14T05:05:11+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Drôme - Ardèche. Dany Boon, Mathieu Madénian, Élie Semoun, Anne Roumanoff... Découvrez les têtes d'affiche humoristiques 2027",
+      "description": "Et si vous (vous) offriez une place de spectacle pour Noël ? Humour, théâtre ou encore mentalisme, les idées ne manquent pas parmi les affiches déjà dévoilées dans la Drôme et en Ardèche pour l'année 2027 : Élie Semoun, Anne Roumanoff, Dany Boon... Découvrez le programme !",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/14/dany-boon-mathieu-madenian-elie-semoun-anne-roumanoff-decouvrez-les-tetes-d-affiche-humoristiques-2027",
+      "published": "2026-12-14T05:05:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Tennis - Open Marques Avenue de Bourg-de-Péage. « Des fois, c’est dur à réaliser encore » : un an après son sacre à Shanghai, Valentin Vacherot rêve encore plus grand",
+      "description": "De l’anonymat des Challengers aux sommets du tennis mondial, Valentin Vacherot a vécu une ascension aussi spectaculaire qu’inattendue. Un an après son titre à Shanghai, celui qui représentait la Team France ce week-end à l’Open Marques Avenue de Bourg-de-Péage a confirmé qu’il n‘était pas que de passage parmi les meilleurs. Sans rien perdre de son émerveillement, ni de son appétit.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/sport/2026/12/13/vacherot-vertige-des-sommets-insolence-des-reves",
+      "published": "2026-12-14T05:05:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Guerre en Ukraine, régulation de l'IA, trêve commerciale entre la Chine et les Etats-Unis... Quels seront les sujets abordés lors du G20, qui démarre lundi en Floride",
+      "description": "Guerre en Ukraine, régulation de l'IA, trêve commerciale entre la Chine et les Etats-Unis... Quels seront les sujets abordés lors du G20, qui démarre lundi en Floride franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQcTZYOUxoOWdudFBGWGVESjhYSmNTWC02djNzZGJMQVpJQTJTZy1abUxTQm5kcmtGcUdMclRhQ3lXMjd4emE2RTRQNDFZQjlEVGRqMGtWaHoyZTZGc0dkUFdYekExY3diMy1HZ01tdUQwYWliQWNKYmF6aFl2d0NvNUZLUlp4TEFFSTVPUmV6RU5Ob2IyVFU4Z0NGaWlJaUNBTHB0cHlIVGxUbnJkTmZ2YzdFUG5vU3pibmdwSldhbEJoWTlJbGJRS1ltemF5MHZpV3hEcjdyQnBDYm9HM3Q0eGJ1cW13TUIzZDQxWWxmOUJIeG44dlZXb21oeDVJbF9rTVUxaWV5UzJSZFp3eFhBWDNneEdsZjBjX291WEFGYTcwOE1GVzRENkUwdndIT25GTE84?oc=5",
+      "published": "2026-12-14T05:04:16+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Aubenas. Après 17 ans d'attente, une plateforme destinée aux troubles de l’enfance va voir le jour",
+      "description": "C’est un projet qui s’est fait attendre. Au printemps 2028, le centre médico-psycho-pédagogique et le centre d’action médico-sociale précoce ne feront plus qu’un à Aubenas. Une plateforme enfance qui permettra d’apporter des réponses qui évoluent avec les besoins de chacun.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/sante/2026/12/14/apres-17-ans-d-attente-une-plateforme-destinee-aux-troubles-de-l-enfance-va-voir-le-jour",
+      "published": "2026-12-14T05:02:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Vidéo. $content.TitleNoTags",
+      "description": "Le gouvernement a annoncé, mercredi 9 décembre, l’arrêt du dispositif d’aide MaPrimeRenov’ pour les petits travaux de rénovation énergétique. Les particuliers qui envisageaient de faire installer une pompe à chaleur, par exemple, se trouvent donc privés de ce coup de pouce financier. Pour les artisans chauffagistes, cette annonce laisse place à une grande incertitude. « On risque de ne plus avoir de clients, et on ne sait même pas si les chantiers qui étaient prévus dans les prochains mois vont ",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/videos/fin-du-dispositif-d-aide-maprimerenov-cet-artisan-chauffagiste-est-inquiet-pour-son-activite-3fq8kvf",
+      "published": "2026-12-14T05:01:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "La réouverture du bistrot de pays le Géorand : presque un service public",
+      "description": "Le bistrot de pays \"le Géorand\" au Cros-de-Géorand sur la montagne ardéchoise a rouvert ses portes le 7 décembre dernier. Un bar restaurant, épicerie, gîte et chambres d'hôtes voulu par la municipalité qui a rénové une ancienne boulangerie au coeur du village.",
+      "source": "ici — Drôme-Ardèche",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/cros-de-georand/la-reouverture-du-bistrot-de-pays-le-georand-presque-un-service-public-8572371?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-14T05:00:04+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Le département de l'Ardèche dénonce le désengagement de l'Etat pour les aides à domicile",
+      "description": "Le département de l'Ardèche a budgété un million d'euros en 2027 pour financer l'augmentation des salaires des aides à domicile. Et le département est seul à financer cette augmentation issue d'un accord de branche validé par l'Etat.",
+      "source": "ici — Drôme-Ardèche",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/le-departement-de-l-ardeche-denonce-le-desengagement-de-l-etat-pour-les-aides-a-domicile-7939589?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-14T05:00:04+00:00"
+    },
+    {
+      "category": "france",
+      "title": "L’actualité de l’ONU en bref",
+      "description": "L’actualité de l’ONU en bref Unric",
+      "source": "Unric",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzUXh5dVZ4UXg5VUhUeUFsTUdqZk5vQ2pLTU9wNEV1d3FFaGxMRk16ZVV6eUZNNTJlVm9qOG5pVEhBMV9PMWxTSi1RcnlXVnBFUzQyNzlqSDM5RlluV0U5R004MWlTWXQ1MkNEZA?oc=5",
+      "published": "2026-12-14T04:16:24+00:00"
+    },
+    {
+      "category": "france",
+      "title": "« C’est une guerre très sale »… Ce soldat français combat en Ukraine",
+      "description": "« C’est une guerre très sale »… Ce soldat français combat en Ukraine 20 Minutes",
+      "source": "20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOUozNHdLWks2aXdFM0duMFlsdUNtNUtCZ0VEb3IzZ2pYNDVKMzloeXY3T0N2NUJIN1pZa3d3bDZueEN5REd5b3NmS0NvbkJ5dzRId0FzbUVkR08wWHpIZWx1Z2psazVfb1lVdXVMUEFJVVVncTNEcHNJS3dUVWF0LXBXdFFJQ1hjRkVzZUZiSjhrUmhmUHNvU1pLTThIMEdSalA3WWZqYlBINW1sTmk2aU5CbllELThNWHhWOWJjamF2WTBOT2RIb0xCYw?oc=5",
+      "published": "2026-12-14T04:07:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "CC - Coupe de France #6 - U23 Hommes : Classement général final",
+      "description": "CC - Coupe de France #6 - U23 Hommes : Classement général final DirectVelo",
+      "source": "DirectVelo",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFVWZ2RHc0YyeFI0eVBtYU84UmlZRnZpNk1BbHBEM09pQmRTX3RXNmhvOG0yVmhwVjl0aU1FTTB2YlNzZXN0Vm5vMXZHbEZacDZJenRBTENKQkZIb0x5dWFLUVJGQkZOekl6LTIybFUxVGFYbW9BSTNHSDA1Z08tNEdqRnZoLXMxX24wU0x6SWdleGdmT242ZGV2UXZjLWQwZXc?oc=5",
+      "published": "2026-12-14T04:03:53+00:00"
+    },
+    {
+      "category": "france",
+      "title": "CC - Coupe de France #6 - Élite Hommes : Classement général final",
+      "description": "CC - Coupe de France #6 - Élite Hommes : Classement général final DirectVelo",
+      "source": "DirectVelo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU3Q0SGQ0U3NOd0NhNEdfTURuRWc1M3c1SjZJcXpuR3RDUjFGM25DdDJnSjlNSlhVSzh2dk1mb3VXR1RkUnhWZUllaU44WWdOU3Z6WXBJMFUycGRVTlpIbXRhWkpRRmV5aHFueTYyQlpOUG1FWklrcmlsRHJzV0lFQl9ENFZPSS1PVmNYVjNFMUZYS0xkd3plMXFod3ZuVElfRmc5cQ?oc=5",
+      "published": "2026-12-14T03:55:48+00:00"
+    },
+    {
+      "category": "france",
+      "title": "CC - Coupe de France - Saint-Prouant - U17 Filles : Eva Gras 1ère",
+      "description": "CC - Coupe de France - Saint-Prouant - U17 Filles : Eva Gras 1ère DirectVelo",
+      "source": "DirectVelo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOERXVWttNGc1UkpOdkhFYzJxQm1ON29NZ3llQWcxeWpFMzdqeHc2cFE3N2MxQWJBZVZuZi1OUVRlRTJrZERZeG9zQTByWUpYSklrYjV5VlMwUHNQY2xta1F3MGwyU1BDRnhQVHU0Mjk0aGFkdFNVWWkzWHR5WkpTZkowTE9EU1Z0VDBvZEdDcTF0VHNZTnoxcU5iekpzSl9faThN?oc=5",
+      "published": "2026-12-14T03:41:33+00:00"
     },
     {
       "category": "international",
-      "title": "Trump relance la question d’une normalisation entre l’Arabie saoudite et Israël",
-      "description": "Lors d’une rencontre en Floride avec le ministre saoudien de la Défense, Donald Trump a de nouveau pressé Riyad de rejoindre les accords d’Abraham. La position saoudienne reste liée à une perspective d’État palestinien.",
-      "source": "Associated Press",
-      "url": "https://apnews.com/article/7f1523cf68d6c746cd9815d9b2ac705c",
-      "published": "2026-12-14",
-      "location": {
-        "name": "Palm Beach, États-Unis",
-        "lat": 26.7056,
-        "lon": -80.0364,
-        "zoom": 8
-      }
+      "title": "Le monde en images",
+      "description": "Le monde en images La Presse",
+      "source": "La Presse",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrVVd0bWpWb2ktQ3g4TUhONXlGaThwWnM0aTNjZDhCZ3NreG1OckJORnJUaU1zem5iNHJZdXhFclk5SVZPeUdMX0dpbWl4VGtfNkxIa21pYWMtNXAzNkZxWVRmUTU3ZVN2dTExQXV6LVlQbVEtVkNVOGRtOA?oc=5",
+      "published": "2026-12-14T00:30:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "CC - Coupe de France #6 - U19 Femmes : Classement général final",
+      "description": "CC - Coupe de France #6 - U19 Femmes : Classement général final DirectVelo",
+      "source": "DirectVelo",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdzFqaFhMRkpTa1VLMHNwRlBwZHBwbVVaeFQ1Q2s4RGhUM2MzVDBYNW1mc1pjTmtOS2lsc2ltOGdfOHFGYWxMOGVGYjNranJmRjQzay1KYkFKaHAzYXVVUVdVN3Bzckk0NHJyTGlEU1RsNWNMaXAxUVdvd2FxazI4MXVpemxtM1QxdnQ2SGhNUnJjMXlwMVE2eUFkQm9tZWNCMnc?oc=5",
+      "published": "2026-12-14T00:20:34+00:00"
+    },
+    {
+      "category": "france",
+      "title": "CC - Coupe de France #6 - U19 Hommes : Classement général final",
+      "description": "CC - Coupe de France #6 - U19 Hommes : Classement général final DirectVelo",
+      "source": "DirectVelo",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVENfa2pMRGNZOHZtNXNlRGMyZUNrNllOa2M1bGlwbXBaQ2dtNzFoNE5ydzhUdlVqLWRZanozTm94VHJGWDVTcjlBOHFOcWowQVY1YlNfOTBKMnVOdE9pNUVxc3QtV09EbTBCMnNlZVRWeHZ1SWUxUTRoSjBwZ2ZyQlRCUlMxSWFoMDd5c0hEMHFaRFJXLXdrRDBtdndUZTQxTUE?oc=5",
+      "published": "2026-12-13T23:56:54+00:00"
+    },
+    {
+      "category": "france",
+      "title": "CC - Coupe de France - Saint-Prouant - U17 Garçons : Théo Colin 1er",
+      "description": "CC - Coupe de France - Saint-Prouant - U17 Garçons : Théo Colin 1er DirectVelo",
+      "source": "DirectVelo",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1dqRWFyN201VGhCVG9XS1pWaVhTQk9iZjhid2hCaGNwc1IzOG9Gai1DaGM5eU5vRGtNMlBhSktvbi1XN0VqMC1YRTJvcEs3NDRydHMwVTQwWWpGcXpVcjBpWWNBaG9WcjRHTGR2TExBdjRUbHQtVFdmQXNmM1FIMWpyZFNRN2R1TDhkZXZ6UG1Gbi1lYTlmaF9wZ3lHa2ZCRC1Nb2p3?oc=5",
+      "published": "2026-12-13T23:44:50+00:00"
+    },
+    {
+      "category": "france",
+      "title": "CC - Coupe de France #3 - U17 Filles : Classement général final",
+      "description": "CC - Coupe de France #3 - U17 Filles : Classement général final DirectVelo",
+      "source": "DirectVelo",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMFR6bkkwTUJqSHY5ZG0yaW1vUmZLSW4yMlNTcmZQZEo4MzZpWkZKNlpfeHlTMHZkdE9LalE1OXNMYVdVc0xOdWRPek1WVlFlY2kwWVV1by1qcWhockc2blNGbHl0emRxaXE4Znk3NUNsWXFvaWJTdjFMQjJ5cm83LVdLbXJkMDdhaGFUMUtGQU1Ud2dyN2N3cm5UZGlJTk1YS2c?oc=5",
+      "published": "2026-12-13T23:28:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Saint-Sauveur-de-Cruzières : le film ARDÈCHE fait salle comble avant sa sortie en salles",
+      "description": "Saint-Sauveur-de-Cruzières : le film ARDÈCHE fait salle comble avant sa sortie en salles Cèze Cévennes News",
+      "source": "Cèze Cévennes News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUFhNmMzdWVPTDVIaEhBRXBOdzNYVFhMLXd6cEdmVGNYMU81eHdTTnBKV2lxRE9WZjN3N1VOV2NDSmdMM29sT3JxMkQ2WElFVTNmNHdudW84ZU1YNzc3NTdNUF9hVktFM2ttaHFFM2VJRGJsUm1FMkxweWtYYUVxNkx0QVkzcWVwdTR1RDNzLWY1OG1sN1RpczdFdWt4OHI2S1RpOWRDeDZ4dWFKWFZLVlFtNEJITmRSNlY5V3VNVzVSRFhlZEE?oc=5",
+      "published": "2026-12-13T23:09:33+00:00"
+    },
+    {
+      "category": "france",
+      "title": "La skieuse française Romane Miradoli victime d'une fracture du tibia après une chute lors du Super-G de Beaver Creek",
+      "description": "La skieuse française Romane Miradoli victime d'une fracture du tibia après une chute lors du Super-G de Beaver Creek franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQMGp1YldHenJVWENRRVpvbmRiYzBHazVldS1oTUdXbzJYUWp4Y1ROSDlaX0pnLS0yc3hYR013elpnUTdEdURtaGI0S2tueXdUY0tJbkZqNUlSYTlVR3BVdElhalN0eXRqcEh6TEllZlhBbHlsRnVkcmMtYUFMZm9JNU9VaHQ2S2gwemZuZE5XMzdTRHJNQmJIaF9RSTFGSDhaNWRFb0ZsNThOaUk4WVdGRnM2X0RJTElBeGJvb3czMUpFU01FS1lVSmhBTWR6dVB5Nk8tVXVtNjMtSWp0cUhiY2tUMWlmUW1pVU9uRFRQWDg3ME94WEE2c295THNMdk9iMU1GNmVrUm9aTVlzMmJ3TlctcEJPRThNbUFxYWIxOXZ2T2Nxd0JBTVhn?oc=5",
+      "published": "2026-12-13T22:32:11+00:00"
+    },
+    {
+      "category": "france",
+      "title": "CC - CDF U17 Garçons - Saint-Prouant : Les réactions",
+      "description": "CC - CDF U17 Garçons - Saint-Prouant : Les réactions DirectVelo",
+      "source": "DirectVelo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcmdPeUR0dTZyV0lwb1BhLXNQbTk0WVFjbG9uQkhNVlRnWVl2Q1U2bFFoVmFndlNSbjF6OUx3NWtFQ3ZmNGJiSVNuSmdkTlNsN0tUQVA1SXNENDByc01wMllMbU5ZNEFPTGtNbjNBaTVUYVB5NXZxWW1EZHlsS0kzbjVRTFozMHdiR25jQVFJWHZYcHNF?oc=5",
+      "published": "2026-12-13T22:27:51+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Rugby - Fédérale 1. Saint-Jean-en-Royans évite le piège de Beauvais et conforte sa place de deuxième de sa poule",
+      "description": "Ce dimanche, le Sporting Club Royannais a réalisé une bonne opération en disposant de Beauvais (23-16) sur son terrain d’Ernest-Chuilon dans un match fermé, mais globalement maîtrisé par les coéquipiers de Bastien Reynaud. Avec cette victoire, le SCR assoit sa deuxième place et distance un peu plus un concurrent direct.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/sport/2026/12/13/saint-jean-en-royans-evite-le-piege",
+      "published": "2026-12-13T21:53:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "CC - Coupe de France - Saint-Prouant - J2 : Les photos",
+      "description": "CC - Coupe de France - Saint-Prouant - J2 : Les photos DirectVelo",
+      "source": "DirectVelo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUNha1lDUE16enNVd1FJSkhZa1ZySlYzU3JBRnAwNEs4UV84YjMxcDFfNWJZM2lVczQyaWpMTmNaOVgzSDBlVGJVZVVmcmFib3pjX0JNekZPMDJaTmV4N3ZpQ0xGdU9HTW5DWUlEMkZLamNLS2FOaVZrNUE5OEttLUE4Z0RkWlFmUGJraEZXRmV5R1Ux?oc=5",
+      "published": "2026-12-13T21:22:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Rugby - Fédérale 3. Bis repetita pour Bassin de Crussol, encore vainqueur du match rejoué contre Saint-Marcellin",
+      "description": "Lors de ce match de la 6e journée de Fédérale 3, que les deux équipes ont dû rejouer ce dimanche à la suite d’un malheureux imbroglio, le Bassin de Crussol s’est de nouveau imposé (36-33) face à Saint-Marcellin et occupera la place de dauphin pendant les fêtes.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/sport/2026/12/13/bis-repetita-pour-bassin-de-crussol-encore-vainqueur-du-match-rejoue-contre-saint-marcellin",
+      "published": "2026-12-13T20:56:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Affaire Marion Wagon : \"Je lance un appel au président Macron pour qu'il intervienne dans notre dossier\", demande le père de la jeune fille",
+      "description": "Affaire Marion Wagon : \"Je lance un appel au président Macron pour qu'il intervienne dans notre dossier\", demande le père de la jeune fille franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQUHhHMG1pQ0hHUXI2OXZWa0lld0NYLVRJTzE1aGFQSTBBSGUyd3g5VGluQmhWV3JnMFNqSmxjSmZEZFJpQnRBUkl0cDNtTDdVVTZ6NVVzc0hCRDNrZzVMVVJZanB0cXdDRUxMR0Z5dVBqVmMxWjdtWWJ5bDdWc0RGeWFIaVJKelBVUGZTNGJ0eEdoeTFWajFkcjNZSVQ0eVhfQ1NRU0VWcG1oY0VNUWFkZjJmejNiNlVHdy1xbjl2UkNOd0djMjdpRWhTakw4cTFMaW9mWmhVM0ZGeTBDREpSamRjUmZqc0tQZTlaMjZSUFpIU3BMLWY3aEN1ZE9DY29VdkdJcmZIbWxSVnVNd3liMlN6clRrU25Mc2MzOUJiUjVldklKQlpqcHpn?oc=5",
+      "published": "2026-12-13T20:22:40+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Nyons. Terrasses de Salerand : les opposants au projet immobilier maintiennent la pression",
+      "description": "Plusieurs collectifs et associations contestant le projet immobilier des Terrasses de Salerand ont participé à un point presse samedi après-midi 12 décembre à la Maison des associations Georges-Girard.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/environnement/2026/12/13/terrasses-de-salerand-l-association-de-defense-des-riverains-maintient-la-pression",
+      "published": "2026-12-13T20:06:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Rugby - Nationale 2. Annonay renverse Mâcon et conforte sa troisième place",
+      "description": "Mené pendant une majeure partie de la rencontre ce dimanche à Mâcon, le CS Annonay a trouvé les ressources pour s’imposer (26-27) dans les dernières minutes. Une performance convaincante qui permet aux Ardéchois de conforter leur troisième place en cette fin d’année 2026.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/sport/2026/12/13/annonay-renverse-macon",
+      "published": "2026-12-13T20:02:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton",
+      "description": "Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdkNCczRGMjc0NndnNG1kQWNQNE5BVEszM0t6d2xTN0JsYXhjbDQ3c2MxODVMazd1dG9BMm1OeVQ0RzJ4WlZLOUF1SnJjaS02YkxqVEZCaUFKdlVoaDJ6RnFXRDNBNGJwMHRaeHRycDRURWlKYmw5ZXF0NDFIczlMRDJaNnczUE9zVHV6blczcURORVRYc2RvUWs4YWdEcjd5bXRRMFd1dnhfbEZxel9FYVRzNEFwU3pHLWhuV2pGNW8?oc=5",
+      "published": "2026-12-13T19:47:27+00:00"
+    },
+    {
+      "category": "france",
+      "title": "JT de 20h du Dimanche 13 décembre 2026",
+      "description": "JT de 20h du Dimanche 13 décembre 2026 franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRk05NXB0WG9wb2ZVY1JaVEVnVGZqWUJBU3gxZkFGYjd0aFJ0ZGpVbWY1X0NLOHBDLUVLMDhoMmFiOHJoTkY5SGd1WEptaURzUVN6MVMtbmRDcGpFdzRoVEpXRmFvcklQMkF0T3loU2xxMkxTUDVDNEZPeDFrRmFGZXBaTm1ncnNQcngwdVdteURNSi1UQmN1WkVxWndqV0MwZE9VOTgxbnVmdw?oc=5",
+      "published": "2026-12-13T19:43:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Tennis. Selfies, ambiance, grands joueurs... revivez en images l’Open Marques Avenue de Bourg-de-Péage",
+      "description": "Durant trois jours ce week-end, Team France et Team Monde étaient opposés lors de la 9e édition de l’Open Marques Avenue de Bourg-de-Péage. Plusieurs membres du top 50 mondial, hommes comme femmes, se sont affrontés devant plus d’un millier de spectateurs, lesquels ont pu partager un moment avec les joueurs, entre autographes et autres selfies.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/sport/2026/12/13/selfies-ambiance-grands-joueurs-revivez-en-images-l-open-marques-avenue-de-bourg-de-peage",
+      "published": "2026-12-13T19:38:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée",
+      "description": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQem5Rd0g5VzJmWWpkZU5lUGltS0VHd1dlekJTbTlXT1V4dTlzbC03cmZjY3RTMG9vU19hNERTQzZ3ZkU3MWhEVExZX2VTZGFCSzRZZGVNd0tDbk5Md1ZtNHRDXzRFcDVHRlZGTG1EbnAzajEzeUFqVTlOWUUzUjhZUUZYUmdhRzJkbGJwQkpjUVlhQTdRSlhDbElqZVROeG4yT2xSTGkybVB4YjYwbmVwbENhekw5QkxzcnFDcVFkaWlrekZBaldwSzNWMWFncllyV0xTdzVKV3gwbEJMeUtHd1ZyOXNjOE14c3laM0hJZ1pzZFppRG1ybEtxTkxPWkJiQ1IwS1lDVEhQZGZGTkE?oc=5",
+      "published": "2026-12-13T19:29:14+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Emmanuel Macron de retour à Saint-Martin, neuf ans après l'ouragan Irma qui avait dévasté l'île des Caraïbes",
+      "description": "Emmanuel Macron de retour à Saint-Martin, neuf ans après l'ouragan Irma qui avait dévasté l'île des Caraïbes franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZ21mSmZvVXlBYzM1dUlCWVBSTVBMUHpWTEdORmdDVHd0blFvT1ljVWlwNTAtWkVRY2RuQjA0OEx4b2tubXJCc0hKek5tV2NjR3JJa0gyVHF2ZWxrLW5FcWpQOUlvZWpGWjFhUi1KZzh1X2hxYzFHQXFVUlhnLWdVV0lFbjl1UVM1SlEwaml6Ym1fc3NhcWNoU3hpVjhlQVJ0WlE2X3ZtOWxmN3pwV1BZZF9VLVRIdWpoWkJtRWNoRUZhdkFxczVHVHdHdDYwalg0bjhvWUlDOHlkRVpjYzVEek9JbHY2SXBnSGRPemRVUEFDdkF5TWFDR3FZR1psLW1hWWc?oc=5",
+      "published": "2026-12-13T19:19:58+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Livre – Ardèche – Cet ancien prêtre partage sa foi en l’Homme",
+      "description": "Livre – Ardèche – Cet ancien prêtre partage sa foi en l’Homme Hebdo de l'Ardèche",
+      "source": "Hebdo de l'Ardèche",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDA2bVZfbU54OHU0NVFLT3NadDkzbC1RYi1NclR5UFJTV0RqaE1RUzVKdktxbVM3aHJqcnBFbWxURmMtQTYwRmZLa2p5ODBrZFB4X29tc1BzOGpoVTBCbDdnZFlzSXAyZU92Y1FzaUYwX1JYbHNVbkJnYWlzdndLYjladUVoMUdxVWhEYzRPZw?oc=5",
+      "published": "2026-12-13T19:00:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Drôme. Réforme de MaPrimeRénov’ : « Sans cette aide, on n’aurait pas installé de pompe à chaleur »",
+      "description": "Le budget global de l’aide d’État MaPrimeRénov’ va baisser de 3,2 milliards d’euros en 2026 à 2,1 milliards d’euros en 2027. Les travaux de rénovation énergétique dits “par geste”, c’est-à-dire uniques, ciblés et ponctuels, sont désormais exclus. De quoi provoquer un vent de panique chez les artisans et les particuliers peu aisés.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/economie/2026/12/13/reforme-de-maprimerenov-sans-cette-aide-on-n-aurait-pas-installe-de-pompe-a-chaleur",
+      "published": "2026-12-13T18:51:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Ardèche. Le café associatif La P’tite bulle contraint à la fermeture à Prades",
+      "description": "Après plus de trois ans d’existence, le café associatif La P’tite bulle, fondée par l’association Déambull, doit fermer ses portes à Prades. Le manque de fréquentation a mis à mal l’équilibre financier du lieu à vocation sociale qui accueillait de nombreuses activités, mais aussi de la structure.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/societe/2026/12/13/le-cafe-associatif-la-p-tite-bulle-contraint-a-la-fermeture-a-prades",
+      "published": "2026-12-13T18:48:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Sur le fil, l'équipe de France s'incline contre l'Allemagne mais conserve ses chances de qualification en demi-finale de l'Euro de handball",
+      "description": "Sur le fil, l'équipe de France s'incline contre l'Allemagne mais conserve ses chances de qualification en demi-finale de l'Euro de handball franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOd0FrTWNlZXl4enU4ZzBtR0U2YjlrNENWdEp6T2JsbGJOWk9ya2NQY2p2N2hoWnF5X3AxaVJzaTdfRWE0bDNqZlpZbktrdld1bFV2TC1rUHhwdXZiZFdBRzkyUUlfYUxrUHdxQXAzU0x1dXk3ZkhvY3Y5U1h5b1AtSGJ0dUNlV1lkd0VLZ3hPblR3MWxvRDd0ZnhsSXJsRVdFUGxtZVl5T0pLVFU1NVVwaTJSUnQ0b3oyUnVpNWlLVnlGZVBKNXR0OXZNYlFjS0N5Q3ZnRVozVTBFc19qZVV5WjNxYXlVS1JkblJYSkJpRS0xTkdjM0phRHVMRld0SDBvcUZXcDdNZUlFMW10ODZ0VkUyNF9rRHpKNnpJYnRB?oc=5",
+      "published": "2026-12-13T18:36:35+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Ardèche. Le père Noël débarque à Annonay pour le plaisir des petits... et des grands",
+      "description": "Dimanche 13 décembre, ainsi que le suivant, le père Noël et deux lutines répandent la magie de Noël dans les rues du centre-ville d’Annonay. L’animation est proposée par la fédération de commerçants Annonay +, qui souhaite dynamiser la commune.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/13/le-pere-noel-debarque-a-annonay-pour-le-plaisir-des-petits-et-des-grands",
+      "published": "2026-12-13T18:33:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Rugby. Le SO Chambéry confirme, le RCAV repart de l'avant, le CSBJ battu dans le Nord... Les résultats du week-end",
+      "description": "Les championnats de rugby se poursuivent ce week-end de l'Élite 1 féminine jusqu'à la Fédérale 3, avec des matches en retard. Retrouvez toutes les affiches de nos équipes régionales.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/sport/2026/12/11/un-derby-voiron-vinay-le-csbj-pour-enchainer-la-fete-a-la-maison-pour-le-so-chambery-les-affiches-du-week-end",
+      "published": "2026-12-13T18:28:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Saint-Paul-Trois-Châteaux. La 25e saison du marché aux truffes lancée dans la tradition",
+      "description": "La place de l’Esplan a retrouvé, dimanche 13 décembre, son ambiance joyeuse avec le retour de la 25e saison du marché aux truffes. La tradition a été respectée avec la bénédiction des chiens, de leurs maîtres et du marché, et des discours centrés sur la nécessité de protéger un des joyaux du département.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/societe/2026/12/13/la-25e-saison-du-marche-aux-truffes-a-ete-lancee-dimanche-matin",
+      "published": "2026-12-13T18:28:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Saint-Marcel-d’Ardèche. En 2026, 1 400 interventions pour les pompiers malgré un « certain épuisement »",
+      "description": "Saint-Marcel-d’Ardèche. En 2026, 1 400 interventions pour les pompiers malgré un « certain épuisement » Le Dauphiné Libéré",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMTVDb3U0V0hjUWpkVWZUU2FVUFQwdjRGRkpjeXRrd1Z3Z05Hc1RwbmlOcUZLX0t1ZXJQSm9nbkFucjNHMXRqbXlxd3g1QTY4c2VQeWU5Y1UtS0tsdGdjUWlVRWp4cUNKd0NDVmhPLUNIRU93UEtEbmNtMnIwZEVBUEEtZC1aZGFodWdKX3pHWGpzVVN5TXptVTNHTGJhS0R1amt0djBzWnZCTVNpRzYxd0lBNmlpNXoyTDJBdA?oc=5",
+      "published": "2026-12-13T18:27:42+00:00"
     },
     {
       "category": "international",
-      "title": "En Afghanistan, l’accès des femmes aux soins médicaux reste gravement compromis",
-      "description": "Un reportage de l’AFP décrit les conséquences humaines de la raréfaction des femmes médecins en Afghanistan, notamment pour les patientes qui ne peuvent ou ne souhaitent pas être soignées par un homme.",
-      "source": "AFP via Orange Professionnels",
-      "url": "https://pro.orange.fr/lemag/news?utx_campaign=fil_afp",
-      "published": "2026-12-14T00:30:00+00:00",
-      "location": {
-        "name": "Afghanistan",
-        "lat": 33.939,
-        "lon": 67.71,
-        "zoom": 5
-      }
+      "title": "Synthèse d’actualité – 7 au 13 décembre",
+      "description": "Synthèse d’actualité – 7 au 13 décembre Major Prépa",
+      "source": "Major Prépa",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BQnJGNFpSRDFtcVIyRlEtRFdLandJc1duUkQyQVFLalhuR1BDSXZJY1FDY2hsOHBseVZ3MndIZjVHMmh0ZWtYTE51T3QtdWJFcXFXV2tPdDdYc19PLXNvREZseWJXSXNGLXhmRXJuZFBNYVRidE0zZlk2SHdnYzg?oc=5",
+      "published": "2026-12-13T18:11:01+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Meilleur réseau Free en vue à Romans-sur-Isère dans la Drôme",
+      "description": "Meilleur réseau Free en vue à Romans-sur-Isère dans la Drôme Univers Freebox",
+      "source": "Univers Freebox",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNakxxNjkySGpMSVN4NzBGZGN4SHFnNTB2OVJsUmRMcWF1eENVcjg2LXFPQUtnS2xKbzhqWGtFR0h2aG9BQXV0aXpXT3ZCNm91QVI2aHZBNzVfY1dKRWhLb2hTYnpWdEI4TUNfZHRsSnhjdG15R1JuOTNMUU5VOGpuUzhPYmRnWFMtaEJROWRVdmllYjFvN1lKVS1mVlBmZ0ZNaU1BTkdaM0dGZ9IBrwFBVV95cUxNV1VYalZGamM5ajRFZ1pvYzNaakRIdmxMZWlDVlhKUDBRMmIyWUJLX0s0Wk0xYnZHdG8zWHpnQ1ZHZi1jZHNYTFh1VDhHS0VBMHZXT1lCTzhEU1c2NHBram5WS3pSVVExMHUzd0VfUWpneFlkbkM5anpBMERoNVR4dDRJTUJ4Ukg0czE5c0U3dWVhanAtNDZpTjdibjVXaEdvWU9XSGlxdGRyNUtlWkpn?oc=5",
+      "published": "2026-12-13T18:01:01+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Jusqu'à 17 °C ce lundi en France, mais le temps va se gâter : fortes pluies et possible coup de vent cette semaine",
+      "description": "Jusqu'à 17 °C ce lundi en France, mais le temps va se gâter : fortes pluies et possible coup de vent cette semaine Actu.fr",
+      "source": "Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmhsQ09BdnViWE5Zbmg3bGNjZGFwOHhqaFFrbTlyXzlobmZBUzFzUTBIWkNaWTVEeWlibHNFSkMwQUUxSXZ4M2NxZ1I5OGVaMkNSRlZwQVdCMEMySjdUdDVZMW1wRXdMVUJyZi0zZnNQazNaYmFpQmV0ZWNDbGFTeXZNbkgtRkdtWVpJVXFqdC1IOGdKSngzUV9PUTMxbnlIM3BzTFhyZFhuekp6cGFhMUJFM1E5WHdNeTlqTlFsd3laaTFHXzNWaHdPTHVIOThrUkZZd0d1VHZQYTNHYlc4?oc=5",
+      "published": "2026-12-13T17:48:28+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Patrimoine. Parvis restauré et spectacle son et lumière pour la cathédrale Saint-Apollinaire de Valence",
+      "description": "Le parvis de la cathédrale de Valence, restauré après plusieurs mois de travaux, a été inauguré samedi 12 décembre, en même temps que l’escalier monumental qu’il surmonte. Un lieu pris d’assaut le soir même pour le lancement du nouveau spectacle son et lumière et le trail nocturne de Noël.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/13/parvis-restaure-et-spectacle-son-et-lumiere-pour-la-cathedrale-saint-apollinaire-de-valence",
+      "published": "2026-12-13T17:48:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "VIDEO. L'UBB s'impose en Champions Cup contre les Stormers, première victoire sur la scène européenne cette saison",
+      "description": "VIDEO. L'UBB s'impose en Champions Cup contre les Stormers, première victoire sur la scène européenne cette saison franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNV0IxMXRnVlhmM0lxWHZTTlljdTVGbWpIVWR2TzVVTWxYME5xMlJpektISXN0cDhjUWJPRDhyOVBzUjBrWEpXM0lrWEhqaFRjX0RSQkVYeUFBZU1LRHpCbHRfRFlIVW5VTHpKM0htZ211azN5bmlrZ3RidWE1WWsyYTdZUFFna3FaMFpVUHUxbkRhQ1Z3czRXaEtJYjZNbjVqLXZVM2RxTzg1RnR1ajlfWHNJRGVQYnZORnZTZ3lzRDVVNVhuaHByZ2RRcFBON2xBb3FBdVpRR2ZmM29CRzlhcnR3X1dBMkZVZXI3ZHBhNDUydU50c0dDYUFpbmdZeFljMFB3d1QxbGRDQQ?oc=5",
+      "published": "2026-12-13T17:47:20+00:00"
+    },
+    {
+      "category": "france",
+      "title": "\"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
+      "description": "\"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQ192X0RCdFdoVHgtRHdjYUdUdktpMzBLOFltTzZNaUhQSXpISEduY2o4N1ZZSXUxaUdUMjhRRTVlU1BGei0wRE1fV3MzZjJQd3puYnJRS2lBd1AxM0dVVzBDaGRzazhpWVAxZW1HUVlKLUZBOUs1Zm5WT1hnMzV2dDFnaTB0X3p2bkttR2VhdktGY2lkVk9GUk1MVU9NZU00a0I5U1BMOUN6aURnaW0tZDZtUC1fZXl6MmlibExRend4SzZ6QW5GbG0wSVpySVZQRWpLRHBEVzBpTVF1MkNodHo2WTl6clI1VE53am5weHY4RHNDMC1BaXBnY2p2U2s?oc=5",
+      "published": "2026-12-13T17:47:05+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Macron à Saint-Martin, neuf ans après l'ouragan Irma",
+      "description": "Macron à Saint-Martin, neuf ans après l'ouragan Irma Orange Actualités",
+      "source": "Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmg3dlE5NGMtdWotUmFqVzFmZEhYTXRjcXFnaWdGdHNuQng3QXhNQlF2QUU2WGhjT0ZsRlByREp1TDlJei1GajFTYzdHS1Zmc3lNWkhZeDF6WWdmeXYyaFdHX2w4Q2dRV0w3VFBnZWRMMnE5SlBUNTQyc0JuQWdOXzhaQk9WZnB3U3ZsNkljRHRUTklRc1hocXIybmNkVGw4bEpB?oc=5",
+      "published": "2026-12-13T17:37:41+00:00"
+    },
+    {
+      "category": "france",
+      "title": "\"Je ne m'y attendais pas !\" Avec leur chouette de Bourgogne, mère et fille remportent le prix du plus beau costume régional Miss France",
+      "description": "\"Je ne m'y attendais pas !\" Avec leur chouette de Bourgogne, mère et fille remportent le prix du plus beau costume régional Miss France France 3 Régions",
+      "source": "France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOY0oxMmJCMjVjMXVpbEVGeVBYM0trNGtHbTZMZ3lsY1g1X0tMd2swaERGd2U2VUZjTXA2N1c3eEgzUVJ1bVd2bzh0TU5Rc0FvN2JNZ211LWpnQ3QtTWpDcVl1MF9XM2l6d0UwTnR6SldKb2Fzb2FtOTV4Q25HS3ZNa0NFZlJjM2pNM0ZNaWhyamhzYU52aExpNVl1MElWb0hXYzdueDhUZlFqQ2V3QzBybW9SbWlCdC1lZVFiNzBTcXRZY195SVQ0ZVdSRDJTSFdpd3ZmWVNtOUROc05MR1dEbHNOT2x2WXVheVhoTEQzT0tlTmRPbG5QeEFpaDBDTUFEMk9WVUVLMFNTY2FXSDRIYkcya0VLdkY2a0F5YW4tS2JDemhXNHI1UWxVN3FLM3BvRGVFZGlFbDNuMG1jOTFoRQ?oc=5",
+      "published": "2026-12-13T17:35:19+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Ardèche. Il veut créer un musée du ski ardéchois à Borée",
+      "description": "Rémi Garnier, qui travaille dans le domaine du ski depuis une vingtaine d’années, a pour projet de créer un musée du ski ardéchois à Borée. Il a tenu une première réunion où il est revenu plus en détails sur ses ambitions.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/13/une-premiere-reunion-pour-le-projet-d-un-musee-du-ski-ardechois",
+      "published": "2026-12-13T17:29:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "« Qu'elle est belle l'énergie de la France réelle » : David Lisnard réunit 15 000 personnes à Lyon",
+      "description": "« Qu'elle est belle l'énergie de la France réelle » : David Lisnard réunit 15 000 personnes à Lyon Euronews",
+      "source": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObXQxRmFwT01udzVBVjZZTk5LMU5QTUhPQ0t0cm80U0RCYnBtOEl2cElLVUZwTTkydkxDVUpuOFppU1A4cHVpenVoVkdRd1FDRk5yNzJva1lEZVlnc3paandlR3p3M2txOElybWFSNUI4OTNLMDZ6bklwWWljWjh2RnR6OTBiamxOWk9DYmRhX2pMbWlXdWh0cmRPZlhnX1RwQUs5dEtkU194VHczUlI3X0pmZERCa3RmMXptSWRKVERUa00?oc=5",
+      "published": "2026-12-13T17:25:25+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Commerce. Bourg-lès-Valence : l’heure de la retraite pour la boutique Matricule, après 25 ans d’existence",
+      "description": "Les commerçants reviennent sur une histoire qui remonte aux années 1950.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/13/l-heure-de-la-retraite-pour-la-boutique-matricule-apres-25-ans-d-existence",
+      "published": "2026-12-13T17:04:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Montélimar. Coup de tonnerre : le centre de secours va finalement être réhabilité… mais pas avant 2029",
+      "description": "Après avoir été annoncée pour 2026, la construction d’une nouvelle caserne de pompiers à Montélimar est finalement abandonnée au profit d’une réhabilitation du site actuel, au nord de la ville. Un changement de cap qui rebat les cartes d’un projet vieux de plusieurs années, dont les travaux ne devraient pas débuter avant 2029. On fait le point.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/economie/2026/12/13/coup-de-tonnerre-le-centre-de-secours-va-bien-etre-rehabilite-mais-pas-avant-2029",
+      "published": "2026-12-13T16:45:00+00:00"
     }
   ]
 }
