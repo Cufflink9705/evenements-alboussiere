@@ -1394,4 +1394,15 @@ LAST-MODIFIED:2026-12-13 19:45:50+00:00
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/melies-dans-tous-ses-etats
 END:VEVENT
+BEGIN:VEVENT
+UID:randonee-bas-vivarais-20270131@evenements-alboussiere
+DTSTAMP:20261214T050447Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Randonnée du Bas Vivarais — VTT Enduro
+LOCATION:Ucel, Ardèche, France
+CATEGORIES:VTT
+DESCRIPTION:Épreuve régionale FFC VTT Enduro organisée par l’U.C. Albenassienne. Inscription non renseignée sur la fiche fédérale.\nSource officielle : https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
+URL:https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
+END:VEVENT
 END:VCALENDAR
