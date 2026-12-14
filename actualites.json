@@ -7,19 +7,14 @@
     "international": 24
   },
   "counts": {
-    "local": 6,
-    "france": 11,
+    "local": 0,
+    "france": 0,
     "international": 3
   },
   "source_summary": {
-    "note": "Consultation partielle ; le flux ICI est bloqué par robots.txt."
+    "note": "Aucune nouveauté locale ou française n’a pu être confirmée avant l’heure de collecte. Le flux ICI est bloqué par robots.txt."
   },
   "sources": [
-    {
-      "name": "Le Dauphiné Libéré — Drôme et Ardèche",
-      "ok": true,
-      "articles_added": 6
-    },
     {
       "name": "Associated Press",
       "ok": true,
@@ -29,255 +24,12 @@
       "name": "AFP via Orange Professionnels",
       "ok": true,
       "articles_added": 1
-    },
-    {
-      "name": "franceinfo, TF1 Info, Euronews, Orange Actualités, L’Équipe",
-      "ok": true,
-      "articles_added": 11
     }
   ],
   "source_errors": [
     "ICI Drôme-Ardèche : accès direct bloqué par robots.txt."
   ],
   "items": [
-    {
-      "category": "local",
-      "title": "Drôme. Réforme de MaPrimeRénov’ : « Sans cette aide, on n’aurait pas installé de pompe à chaleur »",
-      "description": "Le budget global de l’aide d’État MaPrimeRénov’ va baisser de 3,2 milliards d’euros en 2026 à 2,1 milliards d’euros en 2027. Les travaux de rénovation énergétique dits “par geste”, c’est-à-dire uniques, ciblés et ponctuels, sont désormais exclus. De quoi provoquer un vent de panique chez les artisans et les particuliers peu aisés.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/economie/2026/12/13/reforme-de-maprimerenov-sans-cette-aide-on-n-aurait-pas-installe-de-pompe-a-chaleur",
-      "published": "2026-12-13T18:51:00+00:00",
-      "location": {
-        "name": "Drôme",
-        "lat": 44.73,
-        "lon": 5.05,
-        "zoom": 8
-      }
-    },
-    {
-      "category": "local",
-      "title": "Ardèche. Le café associatif La P’tite bulle contraint à la fermeture à Prades",
-      "description": "Après plus de trois ans d’existence, le café associatif La P’tite bulle, fondée par l’association Déambull, doit fermer ses portes à Prades. Le manque de fréquentation a mis à mal l’équilibre financier du lieu à vocation sociale qui accueillait de nombreuses activités, mais aussi de la structure.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/societe/2026/12/13/le-cafe-associatif-la-p-tite-bulle-contraint-a-la-fermeture-a-prades",
-      "published": "2026-12-13T18:48:00+00:00",
-      "location": {
-        "name": "Prades, Ardèche",
-        "lat": 44.63,
-        "lon": 4.33,
-        "zoom": 11
-      }
-    },
-    {
-      "category": "local",
-      "title": "Saint-Marcel-d’Ardèche. En 2026, 1 400 interventions pour les pompiers malgré un « certain épuisement »",
-      "description": "Saint-Marcel-d’Ardèche. En 2026, 1 400 interventions pour les pompiers malgré un « certain épuisement » Le Dauphiné Libéré",
-      "source": "Le Dauphiné Libéré",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMTVDb3U0V0hjUWpkVWZUU2FVUFQwdjRGRkpjeXRrd1Z3Z05Hc1RwbmlOcUZLX0t1ZXJQSm9nbkFucjNHMXRqbXlxd3g1QTY4c2VQeWU5Y1UtS0tsdGdjUWlVRWp4cUNKd0NDVmhPLUNIRU93UEtEbmNtMnIwZEVBUEEtZC1aZGFodWdKX3pHWGpzVVN5TXptVTNHTGJhS0R1amt0djBzWnZCTVNpRzYxd0lBNmlpNXoyTDJBdA?oc=5",
-      "published": "2026-12-13T18:27:42+00:00",
-      "location": {
-        "name": "Saint-Marcel-d’Ardèche",
-        "lat": 44.33,
-        "lon": 4.62,
-        "zoom": 11
-      }
-    },
-    {
-      "category": "local",
-      "title": "Patrimoine. Parvis restauré et spectacle son et lumière pour la cathédrale Saint-Apollinaire de Valence",
-      "description": "Le parvis de la cathédrale de Valence, restauré après plusieurs mois de travaux, a été inauguré samedi 12 décembre, en même temps que l’escalier monumental qu’il surmonte. Un lieu pris d’assaut le soir même pour le lancement du nouveau spectacle son et lumière et le trail nocturne de Noël.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/13/parvis-restaure-et-spectacle-son-et-lumiere-pour-la-cathedrale-saint-apollinaire-de-valence",
-      "published": "2026-12-13T17:48:00+00:00",
-      "location": {
-        "name": "Valence",
-        "lat": 44.933,
-        "lon": 4.892,
-        "zoom": 11
-      }
-    },
-    {
-      "category": "local",
-      "title": "Montélimar. Coup de tonnerre : le centre de secours va finalement être réhabilité… mais pas avant 2029",
-      "description": "Après avoir été annoncée pour 2026, la construction d’une nouvelle caserne de pompiers à Montélimar est finalement abandonnée au profit d’une réhabilitation du site actuel, au nord de la ville. Un changement de cap qui rebat les cartes d’un projet vieux de plusieurs années, dont les travaux ne devraient pas débuter avant 2029. On fait le point.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/economie/2026/12/13/coup-de-tonnerre-le-centre-de-secours-va-bien-etre-rehabilite-mais-pas-avant-2029",
-      "published": "2026-12-13T16:45:00+00:00",
-      "location": {
-        "name": "Montélimar",
-        "lat": 44.558,
-        "lon": 4.75,
-        "zoom": 10
-      }
-    },
-    {
-      "category": "local",
-      "title": "Société. Fermetures d’agences du Crédit agricole : des élus drômois mettent la pression",
-      "description": "Depuis près de trois mois, les élus de Bourdeaux, Luc-en-Diois, Taulignan, Montbrun-les-Bains et Montmeyran, dans la Drôme, protestent chacun de leur côté contre la fermeture, totale ou partielle, d’agences bancaires du Crédit agricole. Les voilà désormais unis, avec le soutien de députés et sénateurs, au-delà des clivages politiques.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/economie/2026/12/13/fermetures-d-agences-du-credit-agricole-des-elus-dromois-mettent-la-pression",
-      "published": "2026-12-13T16:15:00+00:00",
-      "location": {
-        "name": "Drôme",
-        "lat": 44.73,
-        "lon": 5.05,
-        "zoom": 8
-      }
-    },
-    {
-      "category": "france",
-      "title": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée",
-      "description": "Explosions dans une usine en Serbie : les équipes de France Télévisions se sont rendues au cœur de la zone dévastée franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQem5Rd0g5VzJmWWpkZU5lUGltS0VHd1dlekJTbTlXT1V4dTlzbC03cmZjY3RTMG9vU19hNERTQzZ3ZkU3MWhEVExZX2VTZGFCSzRZZGVNd0tDbk5Md1ZtNHRDXzRFcDVHRlZGTG1EbnAzajEzeUFqVTlOWUUzUjhZUUZYUmdhRzJkbGJwQkpjUVlhQTdRSlhDbElqZVROeG4yT2xSTGkybVB4YjYwbmVwbENhekw5QkxzcnFDcVFkaWlrekZBaldwSzNWMWFncllyV0xTdzVKV3gwbEJMeUtHd1ZyOXNjOE14c3laM0hJZ1pzZFppRG1ybEtxTkxPWkJiQ1IwS1lDVEhQZGZGTkE?oc=5",
-      "published": "2026-12-13T19:29:14+00:00",
-      "location": {
-        "name": "Serbie",
-        "lat": 44,
-        "lon": 20.9,
-        "zoom": 6
-      }
-    },
-    {
-      "category": "france",
-      "title": "Après quatre victoires en autant de matches, l'équipe de France concède sa première défaite à l'Euro contre l'Allemagne",
-      "description": "Après quatre victoires en autant de matches, l'équipe de France concède sa première défaite à l'Euro contre l'Allemagne L'Équipe",
-      "source": "L'Équipe",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTUdkWEV3WkVNcnN1MlRic3RhX0tPUzBRZGd5Q1BuZW5lbFJ6d3hNV09KT2NYTWhRc3B0X2ZWbmpFZExOUHRUdEV6MG1YMWNMMFdhZ0pwSGwtMjFVd05qdVZubDlHS3lqWG1rTGFlNEx2bFdiMmlMemdaOUtpNHFvR2kweXF0Q29EOVlZenhNQk5QS2d0Y240dnNRamRfZDIxbDctYlZRUVpnWnJQWGRJMnFpRGxwZ3JjNzJRbE1lVzVjeE0?oc=5",
-      "published": "2026-12-13T18:43:55+00:00",
-      "location": {
-        "name": "Allemagne",
-        "lat": 51.16,
-        "lon": 10.45,
-        "zoom": 5
-      }
-    },
-    {
-      "category": "france",
-      "title": "Jusqu'à 17 °C ce lundi en France, mais le temps va se gâter : fortes pluies et possible coup de vent cette semaine",
-      "description": "Jusqu'à 17 °C ce lundi en France, mais le temps va se gâter : fortes pluies et possible coup de vent cette semaine Actu.fr",
-      "source": "Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmhsQ09BdnViWE5Zbmg3bGNjZGFwOHhqaFFrbTlyXzlobmZBUzFzUTBIWkNaWTVEeWlibHNFSkMwQUUxSXZ4M2NxZ1I5OGVaMkNSRlZwQVdCMEMySjdUdDVZMW1wRXdMVUJyZi0zZnNQazNaYmFpQmV0ZWNDbGFTeXZNbkgtRkdtWVpJVXFqdC1IOGdKSngzUV9PUTMxbnlIM3BzTFhyZFhuekp6cGFhMUJFM1E5WHdNeTlqTlFsd3laaTFHXzNWaHdPTHVIOThrUkZZd0d1VHZQYTNHYlc4?oc=5",
-      "published": "2026-12-13T17:48:28+00:00",
-      "location": {
-        "name": "France",
-        "lat": 46.6,
-        "lon": 2.2,
-        "zoom": 5
-      }
-    },
-    {
-      "category": "france",
-      "title": "\"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
-      "description": "\"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQ192X0RCdFdoVHgtRHdjYUdUdktpMzBLOFltTzZNaUhQSXpISEduY2o4N1ZZSXUxaUdUMjhRRTVlU1BGei0wRE1fV3MzZjJQd3puYnJRS2lBd1AxM0dVVzBDaGRzazhpWVAxZW1HUVlKLUZBOUs1Zm5WT1hnMzV2dDFnaTB0X3p2bkttR2VhdktGY2lkVk9GUk1MVU9NZU00a0I5U1BMOUN6aURnaW0tZDZtUC1fZXl6MmlibExRend4SzZ6QW5GbG0wSVpySVZQRWpLRHBEVzBpTVF1MkNodHo2WTl6clI1VE53am5weHY4RHNDMC1BaXBnY2p2U2s?oc=5",
-      "published": "2026-12-13T17:47:05+00:00",
-      "location": {
-        "name": "Lyon",
-        "lat": 45.764,
-        "lon": 4.835,
-        "zoom": 10
-      }
-    },
-    {
-      "category": "france",
-      "title": "Macron à Saint-Martin, neuf ans après l'ouragan Irma",
-      "description": "Macron à Saint-Martin, neuf ans après l'ouragan Irma Orange Actualités",
-      "source": "Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmg3dlE5NGMtdWotUmFqVzFmZEhYTXRjcXFnaWdGdHNuQng3QXhNQlF2QUU2WGhjT0ZsRlByREp1TDlJei1GajFTYzdHS1Zmc3lNWkhZeDF6WWdmeXYyaFdHX2w4Q2dRV0w3VFBnZWRMMnE5SlBUNTQyc0JuQWdOXzhaQk9WZnB3U3ZsNkljRHRUTklRc1hocXIybmNkVGw4bEpB?oc=5",
-      "published": "2026-12-13T17:35:19+00:00",
-      "location": {
-        "name": "Saint-Martin",
-        "lat": 18.07,
-        "lon": -63.05,
-        "zoom": 8
-      }
-    },
-    {
-      "category": "france",
-      "title": "Un Français arrêté en Colombie, soupçonné de coordonner des expéditions de cocaïne vers la Martinique et l'Europe",
-      "description": "Un Français arrêté en Colombie, soupçonné de coordonner des expéditions de cocaïne vers la Martinique et l'Europe franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSXBkeUwwdzBVUV9WV29wWTFGTndQTDcyaEFpU0lwdEwxbFpDTkp6Snh3M2pZNnJLNkprLW1adl9kRlF1RDVuekZ0TEdsWDE0ZDgzU1JCM016V3J3MFlIaHpIdmF5eHJZM2g0Sm9MYUhqdHZ0cHR5ZUtWQmZVZm1lYmhwY3MyaGEtVWlyX2hmcEZ6eXB3VTFoS2xjcW84bEdaTzgyVmFYbkE5ZmVsVDcxREVnSWlUdlh4amlRbGNtWTBxdUMySmNZTXoyVTV5T1FxWVFFaEdkNnRxcFhNQU4yd1R0ZjlqdHhYRUQxcDBkNjRBUnZIYW5UWWpGVVlVU0JndzBuSm84ZVlwcnNGTzBTcw?oc=5",
-      "published": "2026-12-13T16:08:34+00:00",
-      "location": {
-        "name": "Colombie",
-        "lat": 4.57,
-        "lon": -74.3,
-        "zoom": 5
-      }
-    },
-    {
-      "category": "france",
-      "title": "La nuit des Faugni : à la découverte du feu sacré des Abruzzes",
-      "description": "La nuit des Faugni : à la découverte du feu sacré des Abruzzes franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT00xWFk0WlpYZFZNWHZObDlGdVZqX1Jlay1JeWEyUVE1eWw2Q3ZXWnk4blFyTUFhbENLU2hwSGJrbXlpMUZFSjkxTUxBSGplT054elBzVUMtUjFQT21wUFp3X2c5ekRCeDVsd3FRM3pZNmllVGlPdG5ZWlQ5WXN3RFBJX0dVRl9rNHJobHVpbFlCb1hDeEFOWTJvODhnWWVCZXJwS25wbDlydExndnNmTDE4MXRNd1NVQ1RKdElKSFZBY0VzdVlN?oc=5",
-      "published": "2026-12-13T15:09:36+00:00",
-      "location": {
-        "name": "Abruzzes, Italie",
-        "lat": 42.35,
-        "lon": 13.4,
-        "zoom": 7
-      }
-    },
-    {
-      "category": "france",
-      "title": "\"L'intérêt de la coalition entre LFI et Les Écologistes, c'est que chacun apporte ce qu'il est\", souligne Éric Coquerel",
-      "description": "\"L'intérêt de la coalition entre LFI et Les Écologistes, c'est que chacun apporte ce qu'il est\", souligne Éric Coquerel franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcUNDYVdZQXhrRzVHcUVrZ0pfZ2FNYXJOdGtXencyVU9oTXQzekxRTDBOZDlnMllPSk4yMEx2UXEzVnFkeWhVVzZIakliV19CMXFuTHlOcGltZDdDZERoUnd5N1l0X0t2QlNabXJMcEt0TlhxZGk0RmszOGdQajVHRjQzSHlVZlZ4TTlmdFZUTS1ldWhxQTUyN3FLWGgzNWpqbzN3NDJDXzlPRU90WkdwemxSZWViYU1sejRkZWJGdHdyOU91Tm05bHlwVkEzbVVtTGdBNDgyTTgtQmlxZDFEZWg1NmNlWlVxM0k5a3dNdy1mR3hBT2tIQ2doamREakhWclNpWTVRQ0xIS21qUUVScHFDbWJRbVVGeGdmWVJpTWk?oc=5",
-      "published": "2026-12-13T14:20:33+00:00",
-      "location": {
-        "name": "France",
-        "lat": 46.6,
-        "lon": 2.2,
-        "zoom": 5
-      }
-    },
-    {
-      "category": "france",
-      "title": "\"La souffrance humaine n'est pas une arme\" : en Israël, le nouveau chef de la diplomatie promet de changer d'approche",
-      "description": "\"La souffrance humaine n'est pas une arme\" : en Israël, le nouveau chef de la diplomatie promet de changer d'approche franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVktpaVhXX1lhdHRvdW53blg4RHk5Qm1SZnZnQlE2enFCOVFWSndUZDVKM0t6UXF4aTRUaDJUc1lyVmJ2RkZjTDdhZDVuYmtpNWQ5V2o0d3RUbTQxLVhFdmNtOFNrMUV0QzdpbENvdUlsZTVvdVZOUnJ4VGlMTl9MV1pFZWRSTm4zd1ZIVjY2b1YyMVEzb1U5TmdFbFFGSy0zOVJZdWRfY29nSWZ6aS01aVBOeC1NeEcyNEw4NEt4alcwaGV5bzlXZkRhZ1dWM2owc3FRYW1XZ2ViYXZScFRoYzVLMXFQSmQ0X051aVJ2WVpEdzk1WGI4?oc=5",
-      "published": "2026-12-13T14:11:23+00:00",
-      "location": {
-        "name": "Israël",
-        "lat": 31.5,
-        "lon": 34.9,
-        "zoom": 6
-      }
-    },
-    {
-      "category": "france",
-      "title": "Métros, tramways, bus ou RER : en Île-de-France, le prix des transports en commun va (encore) augmenter",
-      "description": "Métros, tramways, bus ou RER : en Île-de-France, le prix des transports en commun va (encore) augmenter TF1 Info",
-      "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRUwtaEJ5NmxDcERnRjNhM0JYcE5xVUhwWXRNTWRGZmRDdW9nb3VWNjJsSTVIdGZXb21SSUJoLTM4VVZCdjRYRHJ0TXJBQUVKVmJaalE2c3ZqZnM1R2RLUHFfenhGaW5WRkkwTjU0eThyd1JVQ29VdVo3MEZaN3haTTRLWVZHRVkxRFFyaWkzMkFjdWtqWHg3b0VIYmFXekptNnR4S0JwaVVzUE9RdDY4a1FzcThWcXpBZTlzUkl6bm9ubDFFd3V3X0h5MklEYV85cGRKaTZ0bUVKelU?oc=5",
-      "published": "2026-12-13T14:07:59+00:00",
-      "location": {
-        "name": "Île-de-France",
-        "lat": 48.85,
-        "lon": 2.35,
-        "zoom": 8
-      }
-    },
-    {
-      "category": "france",
-      "title": "Sans-faute pour la France qui bat aussi l'Ukraine lors de la 2e étape de la Coupe d'Europe des nations",
-      "description": "Sans-faute pour la France qui bat aussi l'Ukraine lors de la 2e étape de la Coupe d'Europe des nations L'Équipe",
-      "source": "L'Équipe",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNkIzYzRrZnd6YXJkLUI3dDVmcVRtZWpUSDdDY3dyRkxoOUpwU0ZWRVU4Ump6dnc0SHF4ZnRmY0tIRnJlbzVmbm1IZEc3ZWY4U1MzZnBSOVlnRHd1ejMzUDNTaXVBcER2SjFwaVpSeWZJeUQzcnNrSndTZGRHNm5mNTV6bE1MUFloRVNnT25JMVY0MGk4Tmt2MDg4empCOUpyQzBGRXpCVk9BOC14S05JQ2REUS1RVXpDd1hoREdBR1BvUXZQMDNEUjZ2YlRGR1p2TzJSRUd0c2hKOU5iTjRIem1EZ0NyckdPWXZGbWo1VWJBanc?oc=5",
-      "published": "2026-12-13T14:02:39+00:00",
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.38,
-        "lon": 31.17,
-        "zoom": 5
-      }
-    },
     {
       "category": "international",
       "title": "Le sommet du G20 s’ouvre en Floride sur les tensions commerciales, l’IA et la guerre en Ukraine",
