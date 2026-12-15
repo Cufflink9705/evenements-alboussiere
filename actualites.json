@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:03:07.453504+00:00",
+  "generated_at": "2026-12-15T07:45:38.738183+00:00",
   "timezone": "UTC",
   "window_hours": {
     "local": 168,
@@ -9,7 +9,7 @@
   "counts": {
     "local": 25,
     "france": 25,
-    "international": 6
+    "international": 8
   },
   "source_summary": {
     "local_feeds_successful": 6,
@@ -56,7 +56,7 @@
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 52
+      "articles_added": 54
     },
     {
       "name": "Google News — Valence Drôme",
@@ -76,16 +76,200 @@
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 93
+      "articles_added": 89
     },
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 6
+      "articles_added": 8
     }
   ],
   "source_errors": [],
   "items": [
+    {
+      "category": "france",
+      "title": "La France insoumise n'a d'\"injonction\" à recevoir de personne sur l'antisémitisme, répond Clémence Guetté à Marine Tondelier",
+      "description": "La France insoumise n'a d'\"injonction\" à recevoir de personne sur l'antisémitisme, répond Clémence Guetté à Marine Tondelier franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPdU9ZM19hRTNlVXc1aEstSlRBWDN1d3ZDYmRGdGtxa05MNlpKWDNWaFduLU9IdUUwc3lrMWFyREtNR3RSYmdPd1pEcC1FNGh6TjFjUEZtTGdsWktSbGxkaHVsakdPWXRNdGYwbllYWTBwV3h6azBpYjNlWU8yZUtaRGkxUVU3TDZNbWtvZmZQRmd5T29RNFk2NzQyR1hFQVJfNHRRWkVGWG1yQ25XaUcwN2Z2azBIcnVjQXVoemhIUFViWkt4bjBGdzNKbV8zaVRDUTU4SmF2aU0yaUNXWG0taUZLNHNLUW13RERab0ZCWDcwQTA1Sm1XTzA3amo1VF9Ea3NZOHhYRWpnT3V1ZDZwU0RQOERPcDU5QmFoRFEwRTVzc0dycEVXcFl3TTAzYm9PV19XeExzQXhaUDdoVWF6czFsLXJuSEhPTThMRkdwQ0ZTTHljam9oLUdwNVBva2c?oc=5",
+      "published": "2026-12-15T07:39:55+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Le réseau mobile 2G s'éteint définitivement mardi sur le territoire français",
+      "description": "Le réseau mobile 2G s'éteint définitivement mardi sur le territoire français franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQanhVVEotM2Q1YnZkVTR1MHE3d1dnQU5QZ3AweHljX09GVVlnZHBnT3pJUDhxVF80ZGJIeklMRy1fNGNsR2NuYVJLQ25YdVlnai1kTWFFRTFIclJaUC1lZWRJLWJTSjg5UGxvZmVUX0J3TWtCUEJqR0gtcnk3a0l5czdrOUswNW5PVnU3VHBxWHNSbXMwZW5sbVJLWm01MjU2Q0pheGNJV2JJeGpCVGtsTmluVElBN2Zjc09VVXlOZFBEdEh6eW9WdXlUV1AxSjJp?oc=5",
+      "published": "2026-12-15T07:32:11+00:00"
+    },
+    {
+      "category": "france",
+      "title": "\"On est au milieu du processus de fabrication\" : près de Bordeaux, dans les coulisses de la conception du futur vaisseau spatial réutilisable franco-allemand",
+      "description": "\"On est au milieu du processus de fabrication\" : près de Bordeaux, dans les coulisses de la conception du futur vaisseau spatial réutilisable franco-allemand franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOWUswb2tpd1NwY0RKYm1QY0tNU05WWXJHYURSOVY0blFFa2JFbXlxbXJyUHprQTFUanRVM3lMa3BldjVhT1BvU0NiXzIzSEp0MkRtNU5hYmFmWnR0S29tbGU4eVgwTGlLdjVjZ2NjMDNVOGdnQ3BYZG1fNnpXMXcwcHY0Q0lyMjJxLWRoZ2xwZklQV1ZfcHJ0a0VpWUg2blJhZ0o0c2JUX3Biektuak1oU3VnY3FJMk1pcFQ4T0d1Tm9WU0tWUERHZFNCdDlUZFVyYmg1c01Qenc0S1B4M0E0MF8yOVdNcllBbXl1SHRkQlZtWW1oSWpFWW5oUUhoU0NodHQyeVI1QXlqQzRnMWVtSkNuVWlkemtBVnFCUDAyTjhDaU84cy0tWXBNSHpnd0dlckJBcElKV1dEeXczX1E?oc=5",
+      "published": "2026-12-15T07:25:36+00:00"
+    },
+    {
+      "category": "france",
+      "title": "L'espérance de vie en bonne santé progresse, mais ne dépasse pas les 77 ans",
+      "description": "L'espérance de vie en bonne santé progresse, mais ne dépasse pas les 77 ans Orange Actualités",
+      "source": "Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX3AtWlZLNXQ3SmFiRDFRZWVENHcwUzluUHhjLTBIdzJXeGhmcW5vZkQ5dTVIbEdNX2NJc2F0cWpOYURKdTY4T3kxY2hjdkt3VlloMDlaUG55dUlObVNiVjNLNmJjMG9JcG9JeGN1aGlZTzhSVUIwT3RUTG5VVG91NENRR1BjX2hPM2o0RVI1c184d295cXJJWXNocXlwcVkwRjBJVUdjTldjOVhLVlVsV2poQ3RYX01wMzlfLTBFM0ptLWhSZjg2eS1feXo3VWNldk9WU2F4WHJkc3dfMjdj?oc=5",
+      "published": "2026-12-15T07:11:08+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Un courant-jet à 300 km/h : vers une tempête en France ce week-end ?",
+      "description": "Un courant-jet à 300 km/h : vers une tempête en France ce week-end ? METEO CONSULT",
+      "source": "METEO CONSULT",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVkcyVkxId2g4TVNFdXRHVFBkREFtU0d0SmhPYUZraU10RDBJaVVZeTQyM0JVQkNYZ01uX2Z2M25lZGhLT0U0WE9ydlBmZFhxNGlwZVdqemNtLXZVSHY0ckNiMXlNRjNJZ3ByWmc3Qy0wRFlNRjBwT2RjMU8yRk9vWUdvWHl4ODd2WklRY3VybTVuRzFNMXRHYkZaNFV6VGhOTEhUbU02Q3YxeFEzVVl2OWRQYlpNVDNYbWk0V0ctYnlKc2E1?oc=5",
+      "published": "2026-12-15T07:10:51+00:00"
+    },
+    {
+      "category": "france",
+      "title": "« Passer de six ans à vingt-quatre mois » : comment Calcore veut accélérer le développement de data centers IA en France",
+      "description": "« Passer de six ans à vingt-quatre mois » : comment Calcore veut accélérer le développement de data centers IA en France Les Echos",
+      "source": "Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZXc2b0x0YjR4N2RLczFfOFlQblcyOFlUOWxJUnJLejk1cW0wZW05eE1tNDgxdzNzWXJXRENSZnZxTzk3bi1YRVJycmpPRGVDbHlzZ3FZOUN1TnFYVWQyVVdvbk9sQ21tSmN4RmVpbmZ5WUduNkVKb243bmptNGpweWZILXJRdWdLTVRPMzliWmVhMFY5U25MQzFmZmMtUkFONHNodDRwVy1VejVtcFg3Y0dPSUpBeXQ5WGljVEZrX0lCTVY4VTRRNmc5R3NReWZpWm9CNml1bTJLR0FYbXZ5X09GY1dnS2pzRDctVHJiSDFCRVU?oc=5",
+      "published": "2026-12-15T07:00:09+00:00"
+    },
+    {
+      "category": "international",
+      "title": "Israël lance une commission d’enquête sur le 7 octobre, tensions diplomatiques au G20, le Brésil pleure le chef autochtone Raoni… Notre récap de l’actualité internationale",
+      "description": "Israël lance une commission d’enquête sur le 7 octobre, tensions diplomatiques au G20, le Brésil pleure le chef autochtone Raoni… Notre récap de l’actualité internationale L'Humanité",
+      "source": "L'Humanité",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOd3RBazlTU0pFNnZBczZhbHQwTmtKczNPUWV4TlhYaElYb2ZWS3BxV25TTVRWVVdLbnA5LUhvMllXVWJ4S1hZZDVVbTZ6YTlTQlQ1Q3U3RVFDTnQ0OGNzSm5oTndfMTA0UXI2RU1aNmg0VEpGd1gxZ1dmYnVMaXFxVWd5ZGUzc3luSWZGLVVFSFVHeGtqMHJ1eWNPRmYyX19PMDkwWXh3Ujd1endoU1dTM1JLTC03WUZEaGVkbWpCZXNvblR6ZlN3Uzk4RVJqaHdKZ0FlRTJRWndCUm52Z0tfS1Q0bWx2SG9RbjRvWU1YRmR3amhWNXpweUFBUXRYRHFaTjBxSk9NT2QweGVxYUpCMkVLRlNzb3NTSDQ3cWRMTzlfeHh1am11M0RwOA?oc=5",
+      "published": "2026-12-15T07:00:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Paris : un homme tire sur sa compagne puis sur des policiers avant de retourner son arme contre lui",
+      "description": "Paris : un homme tire sur sa compagne puis sur des policiers avant de retourner son arme contre lui TF1 Info",
+      "source": "TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdFptNDhCQVRhdkpycVdGQ1N4NU1wMlg4ZFBScUg3eGlMTGt2alZnekJ6a1h3amxBdk4xcXNGZjREdG9WbDNBYWxNeGpPb1g2MTdrVXo2ZkRzS1JEaVFYN3hyYnl1NjdWWGVVY1AxU1FCVUd0ZloxTGEzUjBxNFV1XzVuc0ZzWi1VNy0tZW9wSmdEeng1c0JsSWd1RkU0S2p1S1drdk1mUS14dGlrU3VHMWlRaEpKQTVGX3BnYmtzUF9XekFtR2VFMnR1NzNIR3o1bWNBWjdRdG1CdTFGX3NtWENjOUo1N0dsdUF3ZDVtZ2dJWXUxQ0NkV2RPeGN0XzhZcThFek8tWk14QXN5TDZQV24wSFBGS2FTaWRiTzN3OA?oc=5",
+      "published": "2026-12-15T06:57:11+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Que coûteront les péages de l'A7 en 2027 ? Philippe Nozière, président de 40 millions d'automobilistes",
+      "description": "Après l'annonce polémique et le recul de Vinci concernant la hausse des tarifs autoroutiers l'année prochaine, à quoi s'attendre en 2027 ? Philippe Nozière, président de l'association 40 millions d'automobilistes, est l'invité d'ICI Drôme Ardèche.",
+      "source": "ici — Drôme-Ardèche",
+      "url": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-drome-ardeche/que-couteront-les-peages-de-l-a7-en-2027-philippe-noziere-president-de-40-millions-d-automobilistes-1041292?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-15T06:47:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "La cimenterie Lafarge au Teil émet moins de CO2 mais est toujours dans les 50 sites industriels les plus émetteurs",
+      "description": "Le Réseau Action Climat et France Nature Environnement dévoilent ce mardi 15 décembre leur rapport sur les 50 sites industriels qui émettent le plus de gaz à effet de serre en France en 2025. La cimenterie Lafarge au Teil, seul site de Drôme et d'Ardèche, est 14e.",
+      "source": "ici — Drôme-Ardèche",
+      "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-drome-ardeche/la-cimenterie-lafarge-au-teil-emet-moins-de-co2-mais-est-toujours-dans-les-50-sites-industriels-les-plus-emetteurs-9764361?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-15T06:32:30+00:00"
+    },
+    {
+      "category": "france",
+      "title": "\"Il y a différents points de vue\" : au sommet du G20, l'invitation de Vladimir Poutine par Donald Trump cristallise les tensions avec les Européens",
+      "description": "\"Il y a différents points de vue\" : au sommet du G20, l'invitation de Vladimir Poutine par Donald Trump cristallise les tensions avec les Européens franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPYmlNLUtOZ0lkMTJHeG0xR2Rja0wyOTZXdWpfcTVwUWZmX180NDFYZzNINEtDcUVCQzRudUFlV1ZyWUNZeXdhU3FVZzZSckpBV3hDTnlfdXp3NTZ1UFFtNnJhV0FYamtRSGZqMF9wZkJsRUgyVzdRQzNBR0tVdlp0bGo2VWt0c3NVUEV0STNqc3lybVYtU0RqV2p3OEZxTUJGOENnS3M3X2o5Tms2Ym80QnBCQlc2a0ZJbFdWU2I2Y2d1QWdKaXBuRkRqdHk5YWVzZDFleHdVZ0J2OWFXUW9Hakljalp0VldQMTgtY3l0Zm5pbUk3VlRrajhheU82Ulp0QWVFY0o1QWphS2dMZXZqWm1Lb0tzN0VPRTI4?oc=5",
+      "published": "2026-12-15T06:19:41+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Ardèche – Les escargots de Saint-Fortunat-sur-Eyrieux se préparent pour les fêtes",
+      "description": "Ardèche – Les escargots de Saint-Fortunat-sur-Eyrieux se préparent pour les fêtes Hebdo de l'Ardèche",
+      "source": "Hebdo de l'Ardèche",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX1hSNU5pX2VYdE1sbGlwZzJ6YWZaSDBhQVdEdURPRUhlSUhhaHl6V1YxVXZTN1JyU194S1NWMmFERzJGTjlCWV9hNktXUHlIZU1JUDFSMDM5MjZvT014Z2d6NW9DSGp6U1c4bHJRNURLXzNYWFEyVlI0aE9CS0psc0tOVmhiTWRyNVBxTnRGT2F1WkQ0TkpGdnUtMmR6cGZ2Yy1qUEhKVExSaTlFWkE?oc=5",
+      "published": "2026-12-15T05:45:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "\"Ça ne fait qu'augmenter\" : dans la Drôme, l'inquiétude des automobilistes, face à la hausses des tarifs des péages",
+      "description": "Les automobilistes qui empruntent régulièrement l'A7 dans la Drôme s'inquiètent de la hausse des tarifs des péages autoroutiers, qui doit s'appliquer en février 2027. Vinci semble finalement avoir abandonné son projet de fortes augmentations, mais les désaccords avec l'État se poursuivent.",
+      "source": "ici — Drôme-Ardèche",
+      "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-drome-ardeche/ca-ne-fait-qu-augmenter-dans-la-drome-l-inquietude-des-automobilistes-face-a-la-hausses-des-tarifs-des-peages-1949242?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-15T05:32:30+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Drôme-Ardèche. Amel Bent, Chantal Goya, Bénabar... Découvrez les têtes d’affiche des concerts en 2027",
+      "description": "Et si vous (vous) offriez une place de concert pour Noël ? Les idées ne manquent pas parmi les affiches déjà dévoilées dans la Drôme et en Ardèche pour l’année 2027 : Gilbert Montagné, Christophe Willem, Zazie, Amel Bent… Découvrez le programme !",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/15/amel-bent-chantal-goya-raphael-decouvrez-les-tetes-d-affiche-des-concerts-en-2027",
+      "published": "2026-12-15T05:05:00+00:00"
+    },
+    {
+      "category": "local",
+      "title": "Drôme. Condamnés pour rébellion et jets de pierre sur des policiers lors d’une manifestation",
+      "description": "Les faits s’étaient déroulés pendant la manifestation contre la vie chère du 24 octobre, qui avait été interdite par arrêté préfectoral.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/15/condamnes-pour-rebellion-et-jets-de-pierre-sur-des-policiers-lors-d-une-manifestation",
+      "published": "2026-12-15T05:04:00+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur le calendrier",
+      "description": "Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur le calendrier franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQQmVKSkpzLUU4bW1MbmJuUTI2d2Z2OFdTcERSajluYUpWSzVBajNkZ0hfTzVlZ25OWUtfVWN3bWZ6YUFabEZVeVZobWFuOWtQWkZERHNzQWNFWnN1VHY0LWxXYnFMUC1PdGFkUGc4bGZBeVdELTBZQUlRS082TGhHWWF1NnRTTVJCQkxxOU5PV1A1b0MyNGpyM3JwZDkwRkRVS2ZtOFpKQWJySUhkWWlyRXp6bFJSdkgxUTFuekJfWEF5LXZYYVBaRGtDRGd3Z3lIdnlfazcxV2g3NkJPbF9XcU44aVZHcW85Y1RHdUhlcDFhbV9abEYtTG40c3hmeENDZUJyWEFjbkVSY2dCaGZVT0Z6WUNPZHFiX3Rfa1JzSWhZZw?oc=5",
+      "published": "2026-12-15T05:02:06+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Airbags Takata : les automobilistes lésés seront indemnisés après un accord historique entre Que Choisir Ensemble et Stellantis",
+      "description": "Airbags Takata : les automobilistes lésés seront indemnisés après un accord historique entre Que Choisir Ensemble et Stellantis franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNVVFNUWpvN2xWa0cwY0RxN1A1d2lITVJCSmp1bXZxM0NNdlRJODdhQzl0djNmRVRDVXlhdGxXSm9HaDNQRzkzZ1hiV1QzMkJHMjBCTmNEX3dwWW1WcVhObFl1U1VUWFFjNno3ckxhMy1fT1ZIbmFwaGFyUW5Iekxqd0Rsb3NFdERDQ2FIT3FpZHJYcHpJbUhxaWVJejJyalQtZF9XMWpsQW5fYzdaSlh1WEx0b1JYa3REV0dzaUZKTndYY1NWWERmS21qZFc2WFJVakZDV2lXRDlCY21RSjAtU1V1MEQ2dEYwV1I4S3dseWQ4LWVxMmZrWXp0WHc1T1QtaVVDd2hzcDYyb3RXMWNLOHMyR0Y1c1Z6SW5rMkZ0RE9xNERBR1E?oc=5",
+      "published": "2026-12-15T05:00:03+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Les 50 sites industriels français les plus émetteurs ont diminué leurs émissions de 34% depuis 2019, selon un rapport",
+      "description": "Les 50 sites industriels français les plus émetteurs ont diminué leurs émissions de 34% depuis 2019, selon un rapport franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNbGo4R2hvb2dZYnF3WEQybHpOZ1JRak52ZVR1cWFhQ3lzMGVTVTRIMmlhcHc3TXNDc0twQlNxZVZLUlZiNkdKRV8xT1FlUWYyd0xSNm90SXJUMUJBOGRacFlkUVNWcjQ0R096NXRCQUhLN3EwZnhwYzM4VGphdkJXUGZubmhZdzQtTVhpTXFjSGplVGZ1bDZVM0JDdm9uSHVuVnBCRkh2WjR2Q2lzazVweVpFTXU5aFNsS1RHXzE1TXpCLVYwWU40Qkg1VnlPYWppaEtkQTJGbVRHdlR5WFduS3U4R2pOTmVZNDV3b3VGbFZWMkNNVm85T2tJdlRSdEdpVVZVTVhSN0pzVTlwQ2tiTDhxTQ?oc=5",
+      "published": "2026-12-15T05:00:03+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Marché de Rungis : ce n’est pas (encore) la folie de Noël",
+      "description": "Marché de Rungis : ce n’est pas (encore) la folie de Noël franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Iwa2ZYVmhzVHJzZ1l4NE5KQThzRXBSejcyX2tTbVFDaUVmY0twOFZCMHZTVkFOTnYyQ3VTbUdjSkhQWTMwYTdvV2pNZjg4al9CMV83OGt6ckhFZ1FjdjhJS1RUNGJob1NtOXBKMUo0T29YTVByRWZORmdpbjVudFd6TWRqMV9jVV96RkJlVnZ5ZzhoS2tOOEYwQTBXY05kczFB?oc=5",
+      "published": "2026-12-15T05:00:03+00:00"
+    },
+    {
+      "category": "france",
+      "title": "\"Chaque colis doit être au pied du sapin\" : dans les coulisses du rush des colis de Noël dans le Pas-de-Calais",
+      "description": "\"Chaque colis doit être au pied du sapin\" : dans les coulisses du rush des colis de Noël dans le Pas-de-Calais France 3 Régions",
+      "source": "France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMmhFaDhLeFRadEYxRXdMMUxid2VFeHJndWdhbXFYYU5wTDViUVF4dWNjbnlNSkRwSTZleFo5VkN0VlJaTFFIMWFKY0FmRnFIOTZkeV9FQ0owNDlyOWh3MGZfMEtha2ZQR0ZmbDgyRTFneE9XdkRqNWQ2QWo1RlJzcmtvVzdvUzBBRDhsNXZ5Y001WTZVTTdEN2tYVmlPZURqejBOb1h5NzlRb3JYODhwZU9wTy1UQ3hwRDdEOV9wdXgxQUFodEhoenVzQWlfamlIc1VBb3Z5WXJRX09IejJEa3kwN1E5U2ZKQl81ODAtb2lyVmMwWmJOSDVlRXVUc0RvcXIzbVAyYXhLd0RDaF9oWnNB?oc=5",
+      "published": "2026-12-15T05:00:02+00:00"
+    },
+    {
+      "category": "france",
+      "title": "Jusqu’à −20°C en plaine : la France peut encore subir un tel froid ? 15/12/2026",
+      "description": "Jusqu’à −20°C en plaine : la France peut encore subir un tel froid ? 15/12/2026 Meteo-Paris.com",
+      "source": "Meteo-Paris.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUt4dWYzbmdsaW1VRU5ueWR1V2d0bUJ0THEtM1B2ZUFtYVlTdlExTXJQamtqTVBTV05saGhReXN4TWIyVjNIbWM0djNFYTYxQ1VCSnZ6NDYtSjdvNjVjY3VQaXNfQXcwRXRvOUhwQ0FIbVZKYVduc0VOT2oxWGpQU1FEYW9fYThIdExYM2hHSUtKWUJNeU0wcjd3VUZTMEpTZnlJTm5fSS1HZw?oc=5",
+      "published": "2026-12-15T04:07:08+00:00"
+    },
+    {
+      "category": "international",
+      "title": "Une faille critique dans Windows frappe des dizaines de sites gouvernementaux américains",
+      "description": "Une faille critique dans Windows frappe des dizaines de sites gouvernementaux américains Entrevue.fr",
+      "source": "Entrevue.fr",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVW1hWnJUMy1ZRlJsS2U2RUlwZmdoNGRmRkJicXItaTNLcGFXLThmWTV5QV9PbTU0MVpPSGtVUlVOUWg4eUdKcUgyUkNRN3dONkc4ckRLdXJZUGVTelpnY2hrY281R2lMRUFQR1NFVGJ6eE5lMXhaY2tMaVZNN2JPcjd4SlNFQjFtX2FZX29KaXViUQ?oc=5",
+      "published": "2026-12-15T03:02:00+00:00"
+    },
+    {
+      "category": "international",
+      "title": "Le monde en images",
+      "description": "Le monde en images La Presse",
+      "source": "La Presse",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sbmdWZ2dUS2VIaHgyOVhUVTZrUXdQQklXNmVwQ25Ic0ctT1J1bEZTSWtCZ3h0YTFHYVBZQ3k3OWtqVkI1dHBiSE5EanEySkFIMi03QVlqNjlwZHotb3ZPOTZWd3RZMmljWXlkaGZZSDlVaDFsNnNGeHpacw?oc=5",
+      "published": "2026-12-15T00:15:00+00:00"
+    },
     {
       "category": "france",
       "title": "L’actualité vue par Alex : entre Miss France et campagne présidentielle",
@@ -93,14 +277,6 @@
       "source": "L'Ardennais",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUm5nSTFsbmQ2clpaZmJsWk9ZN3p5QUpFVTNPMmowNG91YW1xNGZvdFhZcXFHS2xkV1R0YV95YXpkaGJTN1BfMWNweFFDaEZVR0ZwcGk3SkpJaElGOGhpVVRrN1lYNmc4cUdzY2w0VEgweE4xMTd2azNxZXpJUEZiWTAyNEpwNWd0cnJPY29mRXI4MEI2TDYyMkotSlRTYXU3ZTVnWHdPWkZvYXVBMmRac3RSS09vOXVQNk5KU3lHNA?oc=5",
       "published": "2026-12-14T22:25:09+00:00"
-    },
-    {
-      "category": "france",
-      "title": "Paris : un homme tire sur sa compagne sans la blesser, avant de retourner l'arme contre lui",
-      "description": "Paris : un homme tire sur sa compagne sans la blesser, avant de retourner l'arme contre lui TF1 Info",
-      "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdFptNDhCQVRhdkpycVdGQ1N4NU1wMlg4ZFBScUg3eGlMTGt2alZnekJ6a1h3amxBdk4xcXNGZjREdG9WbDNBYWxNeGpPb1g2MTdrVXo2ZkRzS1JEaVFYN3hyYnl1NjdWWGVVY1AxU1FCVUd0ZloxTGEzUjBxNFV1XzVuc0ZzWi1VNy0tZW9wSmdEeng1c0JsSWd1RkU0S2p1S1drdk1mUS14dGlrU3VHMWlRaEpKQTVGX3BnYmtzUF9XekFtR2VFMnR1NzNIR3o1bWNBWjdRdG1CdTFGX3NtWENjOUo1N0dsdUF3ZDVtZ2dJWXUxQ0NkV2RPeGN0XzhZcThFek8tWk14QXN5TDZQV24wSFBGS2FTaWRiTzN3OA?oc=5",
-      "published": "2026-12-14T22:06:29+00:00"
     },
     {
       "category": "france",
@@ -167,14 +343,6 @@
       "published": "2026-12-14T20:35:17+00:00"
     },
     {
-      "category": "france",
-      "title": "Nouvelle Nissan Skyline : Les bonnes nouvelles… et les mauvaises",
-      "description": "Nouvelle Nissan Skyline : Les bonnes nouvelles… et les mauvaises 20 Minutes",
-      "source": "20 Minutes",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWlwaWswLVExMHZnOWRYY2t3TWRiVHVsRlI1TWdONHQ1WHBXQXJHcy1PNTNnWDEtTzJ2bTFOMU9QZlFlZ2tJTHZXYzd1TkxWd2Mwdk1JaTVtYUtjS0xhVDA0clNkY3NCemlMZnBJUlN6MzBMTnlOUU5oblc0SGxrMFFvM3hBY3NxOGdIaDB2dXpPTWFCUEpzcWk1WE5rQQ?oc=5",
-      "published": "2026-12-14T20:17:00+00:00"
-    },
-    {
       "category": "local",
       "title": "Loriol-sur-Drôme. Pas encore reconstruite, l’ancienne base d’Intermarché a déjà un repreneur",
       "description": "Les travaux, démarrés en février, ne sont pas terminés. Mais l’ancienne base logistique d’Intermarché, à Loriol-sur-Drôme, a déjà un locataire. Si son identité n’est pas encore publique, cet acteur va utiliser l’intégralité des 50 000 mètres carrés de la plateforme en reconstruction située chemin des Archipuits.",
@@ -189,14 +357,6 @@
       "source": "Le Dauphiné Libéré — Ardèche",
       "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/14/des-decorations-de-noel-volees-dans-ce-village-c-est-deplorable",
       "published": "2026-12-14T20:02:00+00:00"
-    },
-    {
-      "category": "france",
-      "title": "\"Il ne reste plus rien à Barič\" : en Serbie, au plus près du chaos après l'explosion de l'usine d'explosifs",
-      "description": "\"Il ne reste plus rien à Barič\" : en Serbie, au plus près du chaos après l'explosion de l'usine d'explosifs franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNaDR0U29nWHRuWUsyNlJrNGZLTzl3dUIxZHdYdUNtWnZKZGpqRmZZeVhJLXNIZFpuQmdLNWctUC1iU1F4ZnFidnRFZk05Qkdyd1V6ZTlJdFgtdXA2TkNfQjhhYU5FcXVIMXpPVVM1NXFIa1RNSmFxWDhuWTBCWFZhc00tdEZkNE9FcGFPUm1ZNWJNczhHZkRVektJa0l4b0dfUmJDa2QzSEdrY25qSnh3b09wNFdnSWYyeGhqTU5DaUVIYkNnc3AwRkRhdUE5NUF3U3ctVk9TOVhDOXVlSTBlU0tiODNJQUVTQ19INF9zRUMxRm1xMUp5N3BkS1FfZjRTOEF6UlJTbjJqNDNaOGcydGs4WEg2Ny1wcVFRMFBB?oc=5",
-      "published": "2026-12-14T19:56:48+00:00"
     },
     {
       "category": "france",
@@ -255,30 +415,6 @@
       "published": "2026-12-14T19:20:00+00:00"
     },
     {
-      "category": "france",
-      "title": "Le gazole repasse enfin sous la barre des 2 euros",
-      "description": "Le gazole repasse enfin sous la barre des 2 euros franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2tQS0R0WHU4M2R3TS0wVWNwSkYyVzNfZVRfTDZfY0o1Z0ZzYlpkbjlYV09vUzlBWlhqODVIU3N4My00STFPZnJKSnlJTXhLS1hKZEg4U1hGM01JZVRFVG1TVEhoN3o2ellHMnR1eEc5NktlTkMtSFlxSWQzVUVYanl3UGxwcGhmZXU3MmgwZmR3STlTMnVhVXc0UTk4UWJOb281eWVncTJ2ZTFyRFR4ZGxXQnZFdmM?oc=5",
-      "published": "2026-12-14T19:19:41+00:00"
-    },
-    {
-      "category": "france",
-      "title": "Rima Hassan sanctionnée par le Parlement européen pour avoir perturbé une exposition sur le 7-Octobre",
-      "description": "Rima Hassan sanctionnée par le Parlement européen pour avoir perturbé une exposition sur le 7-Octobre franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbThXQ1ljbU1UdHN0ZElKUVlNOGptbk9wa2ZvTGYxYnJiNjVLb0xBZy12QURyV0JiYWFESW9JZThZa0hPbVF1ek9vVWhuMlN2M19YNU16WWtUNUFLVDJrbll4UVJ6ekxFdXhPWHVuZktRek9GM2gxTjM3OUlIZHlaUnpkMFdNeWJCazFRSGJuUmdLME9tS2VVN19GNjlmOG54WkpoRDVhQUJjenhMMFVqbUktOHBFbFJXUC1rTXNxY25DMXhNOWlSSGZjRUJJbHNhNXVLRjNLWkZBRkpRcnJpa2N3MllCWDZDWDJNUmtuTlRzSFhMSzlUajNCZk90T00?oc=5",
-      "published": "2026-12-14T19:12:27+00:00"
-    },
-    {
-      "category": "france",
-      "title": "VIDÉO. Nouveaux gérants à l'Escale et au Prem's, Thouars Foot 79... Ils ont fait l'actualité en Thouarsais et en Airvaudais",
-      "description": "VIDÉO. Nouveaux gérants à l'Escale et au Prem's, Thouars Foot 79... Ils ont fait l'actualité en Thouarsais et en Airvaudais Ouest-France",
-      "source": "Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQVWh3X1ZfN0dfWnNaaXRYdUJvTTdqRGxJVGdBSEVjbWtpMU4xeV9BVnlpWlpHZXlOcDUzaXZsUmdYN1lCSVR1VzBTaEZ3bXhFLV9vSlVYdWpMNFVTcnVKdklpYUFRbHFNeHFnMDJQYWVtMXZSSUt1OFY3S3hXTzlOcUYtdFlZQ2dmbHpHYzU0NnNmYXFPOWFSYTR6QkRDb0UzM01DVkp0Q1FIOV8teXZRWFFFQUVaMG5DTkktaEdWRUVyMl9iaUhjVEFUVzZXb2p0WmYwdzRsblNsRFQ5blZrbDZGMzJxblpSQUFDMTJsdy1POXIydWRJS2VHTnJ6RW1TODlOY3pxUkduZDFGaXBIVEhDMWQwUUdvMmpNR0V2TThvMXZpb2FXWXA5VnZNc0xQN0dqMFoxVGpveWdw?oc=5",
-      "published": "2026-12-14T19:10:00+00:00"
-    },
-    {
       "category": "local",
       "title": "Romans-sur-Isère. Grève à la Mission locale : les salariés attendent une meilleure gouvernance",
       "description": "La plupart des salariés de la Mission locale Drôme des Collines Royans Vercors, basé rue Rémi-Roure, ont fait grève ce lundi 14 décembre pour protester contre, d’après eux, des conditions de travail dégradées et une absence de dialogue.",
@@ -295,22 +431,6 @@
       "published": "2026-12-14T19:04:32+00:00"
     },
     {
-      "category": "france",
-      "title": "Quatorze personnes interpellées dans plusieurs pays, dont la France, mises en cause dans une affaire de proxénétisme en bande organisée d'ampleur internationale",
-      "description": "Quatorze personnes interpellées dans plusieurs pays, dont la France, mises en cause dans une affaire de proxénétisme en bande organisée d'ampleur internationale franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ0NSVm9RVHBsSVJ0NTZjM3kyNDYyOVEzbGRNT2xtUEVpdk9CM05qRXpJREFBdDVveXdqYXNxZmhKQ2w0RWhSNDhWc2s2WU9WOXhwcmdXSmFDU1BURVpseTU3SUdyMnR0cXIyckdYU3R4bHBwUnR1c3RmeGVlcHNoWUpHT1pnam5RUzFzSlNKamg2NWFuVHpDTURmWjJUUEU4MF9FcTZrOGk1RTlWRjdGYXhZYVlnX1pyaDNULTlYMDVQX09ydkhfUHVlSVpWT1plTUpKZGVDc1pma2VwOXlYU19PVXhQaTFtaGZjUnNYZUdpUkM1MmtoalVrRGFMT0VYbjNXdTlzQURneTJYRDlvMDNXMXAzQW96Q1FUelNhRUN0Mm1DNl9KVXNCeldCNGpZMnhRVw?oc=5",
-      "published": "2026-12-14T19:02:39+00:00"
-    },
-    {
-      "category": "france",
-      "title": "Des brigades privées pour sécuriser des logements",
-      "description": "Des brigades privées pour sécuriser des logements franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGRieUZPbVRRdjdBVm5lb0VXTzVtUUQySWY1eG5GSzV2cEpTRkY3cU1sUHM1dDdmdWhxQkF4ckRoQVNCUTlIWmhuTkZleEtVV3dEVDgyY0ZVeDdzcHlkMlJkMjdiZ1RGUVBKUFp2aEk4YzYtNHRwQjMxLWtEc2J3aHU4dlFmZEE1NFVTcnhxQVRmQnlUQnd3VVNzYXNmbFhqTmlkZm94b1FSc20xSXRndjh0cnRTelJI?oc=5",
-      "published": "2026-12-14T19:00:01+00:00"
-    },
-    {
       "category": "local",
       "title": "Romans-sur-Isère. Frein à main capricieux : sa voiture termine au milieu des voies",
       "description": "Vingt minutes de suspense, des automobilistes forcés de slalomer et une voiture posée au milieu des voies comme si de rien n’était.",
@@ -325,14 +445,6 @@
       "source": "L'Auto-Journal",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM24zcVZ3M29QYzEyY1RNTHBxaUFpaHJaTk5Fa2JMcUszbDA1b1JGX1U4alZKTHJJSFpmSlZxb3hIY1FqMDl5dXpKVjhONExMRUd5ZHRxajFDMllxRDgxZjhxZFgxMi04eDhxdGNHMWJzaGxCN2RpVzBLRlFoNG1JLTBIbWlSa2lGQWVQcVptdjd5c3NGLTNxOQ?oc=5",
       "published": "2026-12-14T19:00:00+00:00"
-    },
-    {
-      "category": "france",
-      "title": "\"Ce serait vraiment un outrage à sa mémoire\" : la belle-fille de Ginette Kolinka se dit fermement opposée à la présence du RN à l'hommage national",
-      "description": "\"Ce serait vraiment un outrage à sa mémoire\" : la belle-fille de Ginette Kolinka se dit fermement opposée à la présence du RN à l'hommage national franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNOWVMcFlhbHlQTHlUdW9USS10TUZsTW9wZFZDUm5FbHFTYUU5RGZWT0JWaUJ3NlhfcFgyRTZ2S2lnRnByLVJtN1NsUkc2QUxweEtVNjJXd2QwcU81Vml0VlJ2UTMxNnpJZnFVamdIUjdXOFI0UF90d2hQWkYxOHNVc2YwbjZUVUlyeUhtU0NYU0I1S1ZRYVpJS25od2hsUlR3NXFDRFJkOGpUX1N0LVQ3cFVldGxJY3VLVkFkSTB4STlvb2VhbHJIenJIU0E0S2c3T1ViX19FRndoQmFrT0RLalRCU243TVg0Nl9VblpXMHV1X0xqSWF1bXRJenlnc3ZHVXZQZG1oWUFoWG9OLXE5dXNWMTFFeUgtTnZQeVBWS1ZzMVIzeUVjRVVR?oc=5",
-      "published": "2026-12-14T18:53:11+00:00"
     },
     {
       "category": "local",
@@ -383,14 +495,6 @@
       "published": "2026-12-14T18:45:00+00:00"
     },
     {
-      "category": "france",
-      "title": "INFO RADIO FRANCE. Pillages du 17 octobre à Paris : vaste coup de filet en cours, plusieurs suspects en garde à vue",
-      "description": "INFO RADIO FRANCE. Pillages du 17 octobre à Paris : vaste coup de filet en cours, plusieurs suspects en garde à vue franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTnRZXzlVSWw4SXJCTG1jWEwyV0dkd1lXY2V6RWl2bDdTMWtkbUI2TWg1R3AyTHpyRFNoS2Jfdl90c2ZBNURBdzNXclV5UG5YQkdXM0JvYjREZDNjY1d1Qkotbkw4WXh6SVg0dmpUd0Y3bUxCalZHT0xBMGxvVnpuZ0tQV0xjblJuZXRWVHA2OVZtM0xFSHdzQk1FRF9pR01qMnBkZmVJTFFuMVVBVUxtNHdTdEdiVDNjUTJwSWFaVThfVVlLYnVEYnJkZVR1UXNybzVvd0N2d04xM0ZmOXNrRjR4VWNfc0dfdlAtMk1Sa1FLZExnRDNDNXcxUGEzTGVwQmh2UzVOS3J3MlRKTzRud0w1cw?oc=5",
-      "published": "2026-12-14T18:35:32+00:00"
-    },
-    {
       "category": "local",
       "title": "\"J'ai peur qu'un jour il n'y en ait plus\" : les distributeurs automatiques de billets continuent de disparaître",
       "description": "12% des distributeurs automatiques de billets ont disparu en France entre 2022 et 2025, selon une étude de l'association de consommateurs \"Que Choisir ensemble\". En Ardèche, les habitants s'inquiètent.",
@@ -405,86 +509,6 @@
       "source": "Actu.fr",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSTBXZ1ZWUEpvSGdGVGk2aGt3cGgtaWprUjJVSjJkODBXbFBGeTM1YU15bE52Y1BxSnI4Q1djZmdrSEwwVzhGUjk2N1ZoYkxpRF8yYUpLeW1MYjV1M2dsazk1NXJjMnE5QTRXQktmTklGUTI1R0tkZkVXbG1ZcHAxTC1xRmxIam12MWJ2dWM0TERQaVdudjc4NzR6emZFcDgydGZ3YldJakZVVEpRd0hqX1ZWdkVyb084UmdOZEJmTFVOS2lWM2ZiSHd5UjRidXo5QUk4X3FVUFlabXYtNnpUSV9sM0RjQXNkR19BZG9XLXBRV0lLUW9KX1h3NEF0M1ZsaHN3cGk4WmZiQ1kycDVBTjZVLWxua25ZRFVvZA?oc=5",
       "published": "2026-12-14T18:20:02+00:00"
-    },
-    {
-      "category": "local",
-      "title": "Annonay et Davézieux. Montgolfière : le premier vol privé célébré devant le musée des papeteries",
-      "description": "Depuis 2022, les Amis du musée des papeteries Canson et Montgolfier n’avaient pas commémoré le premier vol privé de montgolfière à Vidalon. Lundi 14 décembre, Bernard Entressangle, pilote des Montgolfières d’Annonay et des mini-montgolfières, a gonflé le ballon avant de l’élever en tenant la nacelle.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/14/montgolfiere-le-premier-vol-prive-celebre-devant-le-musee-des-papeteries",
-      "published": "2026-12-14T18:12:00+00:00"
-    },
-    {
-      "category": "local",
-      "title": "Bourg-lès-Valence. Des cadeaux en circuit court avec une boutique éphémère d’artisans locaux",
-      "description": "À Bourg-lès-Valence, le collectif Les Éphémères propose, du 14 au 17 décembre, une boutique de Noël qui regroupe les produits de huit artisans locaux. L’occasion de trouver des idées cadeaux faits main à l’atelier des Éphémères.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/14/pour-noel-des-artisans-ouvrent-une-boutique-ephemere",
-      "published": "2026-12-14T18:07:00+00:00"
-    },
-    {
-      "category": "france",
-      "title": "Pourquoi le changement des billets en euros n'est pas qu'une question esthétique",
-      "description": "Pourquoi le changement des billets en euros n'est pas qu'une question esthétique franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc21jQ3hoZlBaUm9RUFJiTGlWQTRhOEk3TWc1d192Z0IzVUZQRGlFYXJva1JWU0F5aVJiRTRtdHBTdGkyVnFVT1Z5Q3ZCNTY5aFBNLVZrNVBtVDJTNzhBc1VlQ1B5R19NQUM0N2xRQzZweGM5SDFfTTRrek9qOWFqeGpsYjh3YU5lOHMtR0trSFVBOEdkX1lpMHRVb3pHSmZGa19WS0Vuc0w0aUYxcHlQS3NjanY3Q2FMbENhY1MybzNPbTFHQzFrYnIyM2FCSkVKWk1oNWUtNlRNd2U1ZEpyMXdyTGxBckFvRXRmeUxB?oc=5",
-      "published": "2026-12-14T18:03:49+00:00"
-    },
-    {
-      "category": "local",
-      "title": "Drôme. L'homme de 34 ans disparu a été retrouvé dans les Hautes-Alpes",
-      "description": "Dans le cadre d’une enquête ouverte après la disparition inquiétante d'un homme de 34 ans, les gendarmes de la compagnie de Crest ont lancé un appel à témoins.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/14/disparition-inquietante-d-emerik-piat-34-ans-un-appel-a-temoins-lance",
-      "published": "2026-12-14T17:59:00+00:00"
-    },
-    {
-      "category": "france",
-      "title": "La famille de Ginette Kolinka envisage de ne pas se rendre à l'hommage national si des représentants du RN sont présents, le parti d'extrême droite maintient sa participation",
-      "description": "La famille de Ginette Kolinka envisage de ne pas se rendre à l'hommage national si des représentants du RN sont présents, le parti d'extrême droite maintient sa participation franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVHNWOVdOdGJNZ1ZLcGVzcUNFcDRqdUFNOHhtTWhnWmtoczdSQmM3UUl3U3NHWC13U3E3TTlMT1FVcHhhbEFWcEs3Ymh6SEV0OEVYM1kweVBNX2k0Nm02OGlZdV9mTVBOcEhkbVZrNm82dF9kTm5SblJzUnhaRTVmMlNwTXhSYUFySDF6WWFxUFA1clpMUGNYVGt3TW9zNlVfa2NzdkZ0TUNoYW0zZm9salRYTHdHSDhPcEJDQjJHTkpKNXU2OHc3WGJ2QzVQenA2WkVmSGNhZ3FENGg1ejJkeU1vdFJhZFY1R3RoNW92QmZfQmhKREhxdFhGU2d6SlZYMV9tM3dnQ1BIdk0?oc=5",
-      "published": "2026-12-14T17:43:47+00:00"
-    },
-    {
-      "category": "local",
-      "title": "Une dizaine de gendarmes déployés à Saint-Vallier pour sécuriser un fourgon de transport de fonds accidenté",
-      "description": "Une intervention improbable à Saint-Vallier ce lundi 14 décembre. Vers 14 h, un fourgon de transport de fonds est victime d'un accident sur la RN7. Plus en état de rouler, il a fallu l'intervention d'une dizaine de gendarmes pour le protéger. Une image insolite pour les automobilistes passés par là.",
-      "source": "ici — Drôme-Ardèche",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/saint-vallier/une-dizaine-de-gendarmes-deployes-a-saint-vallier-pour-securiser-un-fourgon-de-transport-de-fond-accidente-8814089?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-14T17:36:59+00:00"
-    },
-    {
-      "category": "local",
-      "title": "Valence. L’Œil des Lynx, deux ans de passion et de ferveur pour ces fans de hockey",
-      "description": "S’il fait froid sur la patinoire, le club de hockey sur glace valentinois des Lynx peut compter sur son groupe de supporter pour réchauffer les tribunes. Celui-ci fêtait son 2e anniversaire lors du match face aux Corsaires de Dunkerque (2-3), le samedi 5 décembre.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/sport/2026/12/14/l-oeil-des-lynx-deux-ans-de-passion-et-de-ferveur-pour-ces-fans-de-hockey",
-      "published": "2026-12-14T17:36:00+00:00"
-    },
-    {
-      "category": "france",
-      "title": "Amitié France-Allemagne : la région Centre-Val de Loire suspend sa coopération avec la Saxe-Anhalt après la vi",
-      "description": "Amitié France-Allemagne : la région Centre-Val de Loire suspend sa coopération avec la Saxe-Anhalt après la vi Boursorama",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQLWhKcFZJN1FHM1kyQ3dCUmduME1nQ21WcFhURTcyV0xucEtZeDZuWTFTYUtMSThiQVIwLTlab3JfVnlRQzdfRXoyM05jdHJVNkhGb2MwQlRnV1lJdTF3cllUclo1UkxJREJudDBpZlhXXzA0STFUV0NrdU9FTXlTT3REc1JxUl9US3c1d1F2RFpmSTQxWGRkU2VMNFNrak5WRV9SVzJ3WVFMZmtQenBpLTVHSEJaVVRyVWdaSm9UM1hQa2I0MVpLMUUyR3JmOG5hQTRMRURUdFNMbUhzVjd6d1ZUQkpuaC1BXy1WRE9kUjE1SEprNXVRRngxR3BkQWI2eUtDZWVNV19BdjVqM3l3S0U1REF5Wm93a0tWdDhtUWp2bUdFWlRHcmFYcFhjVjV5Tk11UVZDYnVqNWfSAcACQVVfeXFMTWJUY0RQMTljcmVPUTNxV0VfSGFvV19tWHJiQlBUWlNkSHJkaEw2RmRJejJ0VkVBMDcwVGtGQzExZWhGaFgwbU1PdXRQQ3YzUUd2LUdiTVVQRGZ0VzlQUjYxdlFKMkZ3enVmLVpxSGtrTWpvTG5ETXdfa0pUUmhEajV3UkZqTHpwVnZKUWJrVTB3UzR4YkhSLVpJc0NYTDhfTFZTajR2TTc4T3ZtMXF5RlZfMndUc3MxZk4yaFBBS2g2dEZuczZxRFpCcjktM0pyQkxhbldpMnJaQzlNMXRxX25EOTdOS2ZJc2NZS3cwa3RzYjBUMzRDY1dnX2RrcVlvSHFMWmZSdkxlZWNWZTNFclM2NWJLYTctall1bk1pYkVhWVRYZmxfNTlydGFqeGhvYU52NDRYUmhBZGNZNFZfSno?oc=5",
-      "published": "2026-12-14T17:33:20+00:00"
-    },
-    {
-      "category": "local",
-      "title": "Basket-ball - Nationale 1. Deux équipes invaincues depuis octobre : un choc au sommet entre Saint-Vallier et Andrézieux-Bouthéon",
-      "description": "Dans le cadre de la 16e journée de Nationale 1, le Saint-Vallier Basket Drôme se déplace sur le parquet du leader Andrézieux-Bouthéon ce mardi (20h). Un duel entre les deux formations en forme du moment, toutes deux sur une belle série de victoires.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/sport/2026/12/14/saint-vallier-le-leader-a-faire-vaciller",
-      "published": "2026-12-14T17:33:00+00:00"
-    },
-    {
-      "category": "france",
-      "title": "La sécurité, une thématique plus que d’actualité dans cette commune de Maine-et-Loire",
-      "description": "La sécurité, une thématique plus que d’actualité dans cette commune de Maine-et-Loire Ouest-France",
-      "source": "Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU3RaVjdvTkk5Wmo3YXNCQktral9zUUpsamM4dHNFNE1FemRGTWhPTU5qQVUwb3p2RXRWWDMySVBxdkNhUldJXzQxeHVFLUZCUTJ0WUE0Q1VyajhQTUtHWS1fb2dEcGVyMlcxbUNFQ29ZMG1OUWhhMVlzV3ptZzJieW5obmJtczUzeVR6UU5aVzFnOUQ3YkpvTUpScHYwQjZ1ZjVOQTFiblExWDVhUzQ5NzZyRWFsTzJ6RGo5X0xGTEhzX2FHNG5jUlRuQ0dTN0swWUYtRzNNbDgxSUJ5amJNbnpkN1JhVzJ2RVhMb2gySmhsZUZodTAzcw?oc=5",
-      "published": "2026-12-14T17:18:25+00:00"
     },
     {
       "category": "international",
@@ -517,14 +541,6 @@
       "source": "Entrevue.fr",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdWxtTVFJTV83bFhfTVVINHlVYWRlUzZnRXdwaXhUSU5rNF9XaGdNOEM3am5vbXE2Y1M1TDB0ZUtSdEEzTzBEVzJiZi1oS2d6c0NkS1pYUXBqRC03LWtMZ3cxY3k3MEtFR2w0U05za3ZCSFUyemxHTXNCMHh0ZmNLdlZja25WTTZXN3RDSnQzemdMUy1JekI5YUpuckVCU2VQdDdSeFZTNk8?oc=5",
       "published": "2026-12-14T01:26:00+00:00"
-    },
-    {
-      "category": "international",
-      "title": "Le monde en images",
-      "description": "Le monde en images La Presse",
-      "source": "La Presse",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrVVd0bWpWb2ktQ3g4TUhONXlGaThwWnM0aTNjZDhCZ3NreG1OckJORnJUaU1zem5iNHJZdXhFclk5SVZPeUdMX0dpbWl4VGtfNkxIa21pYWMtNXAzNkZxWVRmUTU3ZVN2dTExQXV6LVlQbVEtVkNVOGRtOA?oc=5",
-      "published": "2026-12-14T00:30:00+00:00"
     },
     {
       "category": "international",
