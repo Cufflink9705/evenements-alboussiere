@@ -1,83 +1,187 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Actualités récentes de Drôme-Ardèche, France et international.">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <title>Actualités — Événements Alboussière</title>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin=""><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f2f4f7;color:#17202a;font:15px system-ui,-apple-system,sans-serif}header{background:#111827;color:white;padding:24px 16px}.w{max-width:1100px;margin:auto}h1{margin:5px 0;font-size:28px}.sub{font-size:14px;line-height:1.5;color:#d1d5db}.actions,.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.btn,.f{padding:9px 12px;border-radius:10px;border:1px solid #cbd5e1;font-weight:700;text-decoration:none;cursor:pointer}.btn{background:#ffffff18;color:white;border-color:#ffffff50}.btn.primary{background:white;color:#111827}main{padding:18px 14px}.sh{margin:20px 0 12px}.sh h2{margin:0;font-size:21px}.sh p{margin:4px 0;color:#667085;font-size:13px}.grid{display:grid;grid-template-columns:1fr;gap:14px}.card{background:white;border:1px solid #e5e7eb;border-radius:14px;padding:16px;min-width:0}.card-heading{display:flex;align-items:center;gap:8px}.dot{display:inline-block;width:9px;height:9px;min-width:9px;border-radius:50%;background:#dc2626;box-shadow:0 0 0 3px #fee2e2}.tag{display:inline-block;background:#eef2ff;color:#334155;border-radius:999px;padding:4px 8px;font-size:11px;font-weight:800}.mini-map{height:142px;width:100%;margin:12px 0 5px;border-radius:10px;overflow:hidden;background:#e8edf2;border:1px solid #dbe1e8}.mini-map .leaflet-control-attribution{font-size:8px}.map-label{display:flex;align-items:center;gap:6px;color:#667085;font-size:11px;font-weight:700;margin:0 0 9px}.map-pin{display:inline-block;width:8px;height:8px;border-radius:50%;background:#dc2626;box-shadow:0 0 0 3px #fee2e2}.map-missing{display:flex;align-items:center;justify-content:center;color:#667085;font-size:12px}.mini-map{height:138px;width:100%;margin:12px 0 5px;border-radius:10px;overflow:hidden;background:#e8edf2;border:1px solid #dbe1e8}.map-label{font-size:11px;color:#667085;margin:0 0 8px;font-weight:700}.map-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#dc2626;margin-right:5px}.card h3{font-size:17px;line-height:1.32;margin:10px 0 7px}.card p{font-size:14px;line-height:1.5;color:#475467;margin:0 0 10px}.source{font-size:11px;color:#667085;margin:10px 0}.card a{font-size:13px;font-weight:800;color:#2563eb;text-decoration:none}.f{border-radius:999px;background:white;color:#344054}.f.active{background:#172554;color:white}.empty{background:#fff;border:1px dashed #cbd5e1;border-radius:12px;padding:18px;color:#475467;line-height:1.5}.note{font-size:12px;color:#667085;line-height:1.5;margin-top:22px;border-top:1px solid #e5e7eb;padding-top:12px}@media(min-width:650px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:980px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-</style></head>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f4f7;color:#17202a;font:15px system-ui,-apple-system,sans-serif}
+header{background:#111827;color:white;padding:24px 16px}
+.w{max-width:1100px;margin:auto}
+h1{margin:5px 0;font-size:28px}
+.sub{font-size:14px;line-height:1.5;color:#d1d5db}
+.actions,.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.btn,.f{padding:9px 12px;border-radius:10px;border:1px solid #cbd5e1;font-weight:700;text-decoration:none;cursor:pointer}
+.btn{background:#ffffff18;color:white;border-color:#ffffff50}
+.btn.primary{background:white;color:#111827}
+main{padding:18px 14px}
+.sh{margin:20px 0 12px}
+.sh h2{margin:0;font-size:21px}
+.sh p{margin:4px 0;color:#667085;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+.card{background:white;border:1px solid #e5e7eb;border-radius:14px;padding:16px;min-width:0}
+.card-heading{display:flex;align-items:center;gap:8px}
+.tag{display:inline-block;background:#eef2ff;color:#334155;border-radius:999px;padding:4px 8px;font-size:11px;font-weight:800}
+.dept-map{height:142px;width:100%;margin:12px 0 5px;border-radius:10px;background:#f8fafc;border:1px solid #e5e7eb;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.dept-map svg{display:block;width:100%;height:100%;max-width:240px}
+.map-label{display:flex;align-items:center;gap:6px;color:#667085;font-size:11px;font-weight:700;margin:0 0 9px}
+.map-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#dc2626;box-shadow:0 0 0 3px #fee2e2}
+.map-error{font-size:11px;color:#667085}
+.card h3{font-size:17px;line-height:1.32;margin:10px 0 7px}
+.card p{font-size:14px;line-height:1.5;color:#475467;margin:0 0 10px}
+.source{font-size:11px;color:#667085;margin:10px 0}
+.card a{font-size:13px;font-weight:800;color:#2563eb;text-decoration:none}
+.f{border-radius:999px;background:white;color:#344054}
+.f.active{background:#172554;color:white}
+.empty{background:#fff;border:1px dashed #cbd5e1;border-radius:12px;padding:18px;color:#475467;line-height:1.5}
+.note{font-size:12px;color:#667085;line-height:1.5;margin-top:22px;border-top:1px solid #e5e7eb;padding-top:12px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:980px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+</head>
 <body>
-<header><div class="w"><div class="sub">VEILLE D’INFORMATION · ACTUALISATION AUTOMATIQUE</div><h1>Actualités</h1><div class="sub">Drôme-Ardèche, France et international. Actualités récentes avec une mini-carte géographique et un repère rouge pour localiser chaque information.</div><div class="actions"><a class="btn primary" href="index.html">Agenda des événements</a><a class="btn" href="evenements.ics">Calendrier VTT (ICS)</a><a class="btn" href="evenements-web.ics">Agenda complet (ICS)</a><button class="btn" id="refresh" type="button">Rafraîchir</button></div><div class="sub" id="last-update">Chargement de la dernière édition…</div></div></header>
+<header><div class="w">
+<div class="sub">VEILLE D’INFORMATION · ACTUALISATION AUTOMATIQUE</div>
+<h1>Actualités</h1>
+<div class="sub">Drôme-Ardèche, France et international. Les actualités locales affichent la silhouette du département concerné avec un repère rouge.</div>
+<div class="actions">
+<a class="btn primary" href="index.html">Agenda des événements</a>
+<a class="btn" href="evenements.ics">Calendrier VTT (ICS)</a>
+<a class="btn" href="evenements-web.ics">Agenda complet (ICS)</a>
+<button class="btn" id="refresh" type="button">Rafraîchir</button>
+</div>
+<div class="sub" id="last-update">Chargement de la dernière édition…</div>
+</div></header>
 <main class="w">
 <section id="local"><div class="sh"><h2>Drôme-Ardèche et région</h2><p>Informations locales récentes.</p></div><div class="grid" id="local-grid"></div><div class="empty" id="local-empty" hidden></div></section>
-<section id="news"><div class="sh"><h2>France et international</h2><p>Articles publiés au cours des dernières 24 heures.</p></div><div class="filters" role="group" aria-label="Filtrer les actualités"><button class="f active" data-filter="all" type="button">Toutes</button><button class="f" data-filter="france" type="button">France</button><button class="f" data-filter="international" type="button">International</button></div><div class="grid" id="news-grid"></div><div class="empty" id="news-empty" hidden>Aucune nouveauté confirmée dans cette rubrique depuis la dernière édition.</div></section>
-<div class="note">Les articles proviennent de flux RSS publics. La date de publication d’origine est conservée. Les programmes TV, annonces de replay et articles trop anciens sont écartés.</div>
+<section id="news"><div class="sh"><h2>France et international</h2><p>Articles publiés au cours des dernières 24 heures.</p></div>
+<div class="filters" role="group" aria-label="Filtrer les actualités">
+<button class="f active" data-filter="all" type="button">Toutes</button>
+<button class="f" data-filter="france" type="button">France</button>
+<button class="f" data-filter="international" type="button">International</button>
+</div>
+<div class="grid" id="news-grid"></div><div class="empty" id="news-empty" hidden>Aucune nouveauté confirmée dans cette rubrique depuis la dernière édition.</div>
+</section>
+<div class="note">Les articles proviennent de flux RSS publics. La date de publication d’origine est conservée. Les programmes TV, annonces de replay et articles trop anciens sont écartés. Le repère rouge situe le département, pas la commune exacte.</div>
 </main>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const fmt=s=>new Intl.DateTimeFormat("fr-FR",{dateStyle:"medium",timeStyle:"short"}).format(new Date(s));
-let items=[],sourceSummary={},mapObserver=null,maps=[];
-let mapCounter=0;
-function card(x,i){const description=x.description?'<p>'+esc(x.description)+'</p>':'';const l=x.location;const map=l?'<div class="mini-map" id="news-map-'+x.category+'-'+i+'"></div><div class="map-label"><span class="map-dot"></span>'+esc(l.name)+'</div>':'<div class="mini-map">Localisation non précisée</div>';return '<article class="card"><div class="card-heading"><span class="tag">'+esc(({local:"Drôme-Ardèche",france:"France",international:"International"})[x.category]||x.category)+'</span></div>'+map+'<h3>'+esc(x.title)+'</h3>'+description+'<div class="source">'+esc(x.source)+' · '+fmt(x.published)+'</div><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">Lire l’article →</a></article>';}
-function initNewsMaps(list){if(!window.L)return;list.forEach((x,i)=>{const el=document.getElementById('news-map-'+x.category+'-'+i);if(!el||!x.location)return;const m=L.map(el,{zoomControl:false,scrollWheelZoom:false,dragging:false,doubleClickZoom:false,keyboard:false}).setView([x.location.lat,x.location.lon],x.location.zoom||7);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap'}).addTo(m);L.circleMarker([x.location.lat,x.location.lon],{radius:7,color:'#b91c1c',weight:2,fillColor:'#ef4444',fillOpacity:1}).addTo(m);});}
-function initMaps(){
- if(mapObserver){mapObserver.disconnect();mapObserver=null;}
- maps.forEach(m=>{try{m.remove()}catch(e){}});
- maps=[];
- if(!window.L)return;
- const nodes=document.querySelectorAll(".mini-map[data-lat]");
- const create=node=>{
-  if(node.dataset.ready)return;
-  node.dataset.ready="1";
-  const lat=Number(node.dataset.lat),lon=Number(node.dataset.lon),zoom=Number(node.dataset.zoom);
-  const map=L.map(node,{zoomControl:false,scrollWheelZoom:false,dragging:false,doubleClickZoom:false,keyboard:false,boxZoom:false,tap:false,attributionControl:true}).setView([lat,lon],zoom);
-  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(map);
-  L.circleMarker([lat,lon],{radius:7,color:"#b91c1c",weight:2,fillColor:"#ef4444",fillOpacity:1}).addTo(map);
-  maps.push(map);
- };
- if("IntersectionObserver"in window){
-  mapObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){create(entry.target);mapObserver.unobserve(entry.target)}}),{rootMargin:"180px"});
-  nodes.forEach(n=>mapObserver.observe(n));
- }else nodes.forEach(create);
+const fmt=s=>{const d=new Date(s);return Number.isNaN(d.getTime())?"Date inconnue":new Intl.DateTimeFormat("fr-FR",{dateStyle:"medium",timeStyle:"short"}).format(d)};
+let items=[],sourceSummary={};
+const departmentCache=new Map();
+
+// Attribution prudente à partir des communes et départements explicitement cités.
+function departmentFor(x){
+ const t=(String(x.title||"")+" "+String(x.description||"")).toLocaleLowerCase("fr").normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+ const places=[
+  [/genissieux|livron-sur-drome|loriol-sur-drome|peyrus|portes-les-valence|bourg-les-valence|saint-vallier|valence|crest|romans-sur-isere|drome des collines|dans la drome|en drome|drome\b|saint-vallier basket/,"26","Drôme"],
+  [/peaugres|privas|lagorce|lalevade-d ardeche|lalouvesc|annonay|davezieux|ardeche|sud-ardeche|basse ardeche/,"07","Ardèche"],
+  [/hautes-alpes/,"05","Hautes-Alpes"]
+ ];
+ for(const [re,code,name] of places)if(re.test(t))return {code,name};
+ return null;
+}
+function card(x,i){
+ const category=({local:"Drôme-Ardèche",france:"France",international:"International"})[x.category]||x.category;
+ const dept=x.category==="local"?departmentFor(x):null;
+ const map=dept
+  ?'<div class="dept-map" id="dept-'+esc(x.category)+'-'+i+'" data-dept="'+dept.code+'"><span class="map-error">Chargement du département…</span></div><div class="map-label"><span class="map-dot"></span>'+esc(dept.name)+'</div>'
+  :'';
+ const description=x.description?'<p>'+esc(x.description)+'</p>':'';
+ return '<article class="card"><div class="card-heading"><span class="tag">'+esc(category)+'</span></div>'+map+'<h3>'+esc(x.title)+'</h3>'+description+'<div class="source">'+esc(x.source)+' · '+fmt(x.published)+'</div><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">Lire l’article →</a></article>';
+}
+function allPositions(coords,out=[]){
+ if(typeof coords[0]==="number"&&typeof coords[1]==="number")out.push(coords);
+ else if(Array.isArray(coords))coords.forEach(v=>allPositions(v,out));
+ return out;
+}
+function polygonRings(geometry){
+ if(geometry.type==="Polygon")return geometry.coordinates;
+ if(geometry.type==="MultiPolygon")return geometry.coordinates.flat();
+ return [];
+}
+function makeDepartmentSvg(geometry){
+ const rings=polygonRings(geometry);
+ const points=allPositions(geometry.coordinates);
+ if(!points.length)throw new Error("Géométrie vide");
+ const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);
+ const minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);
+ const spanX=maxX-minX||1,spanY=maxY-minY||1;
+ const project=p=>[10+(p[0]-minX)/spanX*220,150-(p[1]-minY)/spanY*140];
+ const paths=rings.map(ring=>ring.map((p,i)=>{const q=project(p);return (i?"L":"M")+q[0].toFixed(2)+" "+q[1].toFixed(2)}).join(" ")+" Z").join(" ");
+ const outer=rings.filter((_,i)=>i===0||true);
+ const outlinePoints=outer.flatMap(r=>r.slice(0,-1));
+ const cx=outlinePoints.reduce((s,p)=>s+project(p)[0],0)/Math.max(1,outlinePoints.length);
+ const cy=outlinePoints.reduce((s,p)=>s+project(p)[1],0)/Math.max(1,outlinePoints.length);
+ return '<svg viewBox="0 0 240 160" role="img" aria-label="Silhouette du département"><path d="'+paths+'" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" fill-rule="evenodd"/><circle cx="'+cx.toFixed(2)+'" cy="'+cy.toFixed(2)+'" r="5.5" fill="#dc2626" stroke="#fff" stroke-width="2"/></svg>';
+}
+async function departmentGeometry(code){
+ if(!departmentCache.has(code)){
+  const promise=fetch("https://geo.api.gouv.fr/departements?code="+encodeURIComponent(code)+"&fields=nom,code&format=geojson&geometry=contour")
+   .then(r=>{if(!r.ok)throw new Error("Service cartographique indisponible");return r.json()})
+   .then(data=>{
+    const feature=data.features?.[0]||data;
+    if(!feature.geometry)throw new Error("Contour départemental introuvable");
+    return {name:feature.properties?.nom||"",geometry:feature.geometry};
+   });
+  departmentCache.set(code,promise);
+ }
+ return departmentCache.get(code);
+}
+async function renderDepartmentShapes(){
+ const nodes=[...document.querySelectorAll(".dept-map[data-dept]")];
+ await Promise.all(nodes.map(async node=>{
+  try{
+   const data=await departmentGeometry(node.dataset.dept);
+   node.innerHTML=makeDepartmentSvg(data.geometry);
+   node.setAttribute("aria-label","Département "+data.name+" avec repère rouge");
+  }catch(e){node.innerHTML='<span class="map-error">Silhouette du département indisponible</span>';}
+ }));
 }
 function render(){
  const local=items.filter(x=>x.category==="local");
  const news=items.filter(x=>x.category!=="local");
- $("#local-grid").innerHTML=local.map(card).join("");initNewsMaps(local);
- const empty=$("#local-empty");
- empty.hidden=local.length>0;
+ $("#local-grid").innerHTML=local.map(card).join("");
+ const localEmpty=$("#local-empty");
+ localEmpty.hidden=local.length>0;
  if(!local.length){
   const successful=Number(sourceSummary.local_feeds_successful||0);
-  empty.textContent=successful>0
-   ?"Aucune nouveauté locale confirmée depuis la dernière édition."
-   :"Les flux locaux Drôme-Ardèche n’ont pas répondu. La collecte est signalée comme incomplète ; les rubriques France et international restent disponibles.";
+  localEmpty.textContent=successful>0?"Aucune nouveauté locale confirmée depuis la dernière édition.":"Les flux locaux Drôme-Ardèche n’ont pas répondu. La collecte est signalée comme incomplète ; les rubriques France et international restent disponibles.";
  }
  const filter=document.querySelector(".f.active")?.dataset.filter||"all";
  const visible=news.filter(x=>filter==="all"||x.category===filter);
- $("#news-grid").innerHTML=visible.map(card).join("");initNewsMaps(visible);
+ $("#news-grid").innerHTML=visible.map(card).join("");
  $("#news-empty").hidden=visible.length>0;
- initMaps();
+ renderDepartmentShapes();
 }
 async function load(){
- const r=await fetch("actualites.json?v="+Date.now(),{cache:"no-store"});
- if(!r.ok)throw new Error("actualites.json indisponible ("+r.status+")");
- const data=await r.json();
+ const response=await fetch("actualites.json?v="+Date.now(),{cache:"no-store"});
+ if(!response.ok)throw new Error("actualites.json indisponible ("+response.status+")");
+ const data=await response.json();
  const cutoff=Date.now()-24*60*60*1000;
  items=(Array.isArray(data.items)?data.items:[]).filter(x=>{
   const t=Date.parse(x.published||"");
   return Number.isFinite(t)&&t>=cutoff&&t<=Date.now()&&x.url&&x.title&&x.description&&x.source;
  });
  sourceSummary=data.source_summary||{};
- $("#last-update").textContent="Dernière collecte : "+fmt(data.generated_at)+" · "+items.length+" actualités récentes · Cartes géographiques avec repère rouge.";
+ $("#last-update").textContent="Dernière collecte : "+fmt(data.generated_at)+" · "+items.length+" actualités récentes · Silhouettes départementales.";
  render();
 }
-document.querySelectorAll(".f").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".f").forEach(x=>x.classList.toggle("active",x===b));render()}));
-$("#refresh").addEventListener("click",()=>load().catch(e=>$("#last-update").textContent="Actualisation impossible : "+e.message));
-load().catch(e=>{$("#last-update").textContent="Actualités indisponibles : "+e.message;$("#local-empty").hidden=false;$("#local-empty").textContent="Impossible de charger les actualités : "+e.message;$("#news-empty").hidden=false});
-</script></body></html>
+document.querySelectorAll(".f").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll(".f").forEach(item=>item.classList.toggle("active",item===button));
+ render();
+}));
+$("#refresh").addEventListener("click",()=>load().catch(error=>$("#last-update").textContent="Actualisation impossible : "+error.message));
+load().catch(error=>{
+ $("#last-update").textContent="Actualités indisponibles : "+error.message;
+ $("#local-empty").hidden=false;
+ $("#local-empty").textContent="Impossible de charger les actualités : "+error.message;
+ $("#news-empty").hidden=false;
+});
+</script>
+</body>
+</html>
