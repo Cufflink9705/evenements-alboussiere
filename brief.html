@@ -77,6 +77,7 @@ const departmentCache=new Map();
 // Attribution prudente à partir des communes et départements explicitement cités.
 function departmentFor(x){
  const t=(String(x.title||"")+" "+String(x.description||"")).toLocaleLowerCase("fr").normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+ if(/hautes-alpes/.test(t))return {code:"05",name:"Hautes-Alpes"};
  const places=[
   [/genissieux|livron-sur-drome|loriol-sur-drome|peyrus|portes-les-valence|bourg-les-valence|saint-vallier|valence|crest|romans-sur-isere|drome des collines|dans la drome|en drome|drome\b|saint-vallier basket/,"26","Drôme"],
   [/peaugres|privas|lagorce|lalevade-d ardeche|lalouvesc|annonay|davezieux|ardeche|sud-ardeche|basse ardeche/,"07","Ardèche"],
