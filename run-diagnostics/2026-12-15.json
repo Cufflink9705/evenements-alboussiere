@@ -1,0 +1,116 @@
+{
+  "run_date": "2026-12-15",
+  "timezone": "Europe/Paris",
+  "run_start": "2026-12-15T05:58:15+01:00",
+  "run_end": "non disponible",
+  "duration": "non disponible",
+  "status": "succès partiel",
+  "phases": [
+    {
+      "event": "RUN_START",
+      "time": "2026-12-15T05:58:15+01:00",
+      "result": "Démarrage"
+    },
+    {
+      "event": "SEARCH_AGENDA_START",
+      "time": "non disponible",
+      "result": "Recherche des agendas autour d'Alboussière"
+    },
+    {
+      "event": "SEARCH_AGENDA_END",
+      "time": "non disponible",
+      "result": "Vallée de la Drôme Tourisme consulté ; 644 résultats annoncés ; vérification exhaustive des autres agendas non disponible"
+    },
+    {
+      "event": "SEARCH_NEWS_START",
+      "time": "non disponible",
+      "result": "Consultation des rubriques locales et médias internationaux"
+    },
+    {
+      "event": "SEARCH_NEWS_END",
+      "time": "non disponible",
+      "result": "Aucun article nouveau et distinct de la dernière édition confirmé"
+    },
+    {
+      "event": "SPECIAL_WATCH_START",
+      "time": "non disponible",
+      "result": "Vérification Rammstein et Canon Français"
+    },
+    {
+      "event": "SPECIAL_WATCH_END",
+      "time": "non disponible",
+      "result": "Rammstein : aucune date officielle ; Canon Français : aucune nouveauté confirmée"
+    },
+    {
+      "event": "PREPARATION_START",
+      "time": "non disponible",
+      "result": "Comparaison des fichiers main, filtrage agenda et fraîcheur des actualités"
+    },
+    {
+      "event": "PREPARATION_END",
+      "time": "non disponible",
+      "result": "117 événements conservés dans l'agenda général ; 3 expirés ; 2 événements VTT après retrait d'une fiche non-VTT ; 0 actualité nouvelle ; nouveauté précédente expirée"
+    }
+  ],
+  "files": {
+    "evenements-web.ics": {
+      "read_sha_initial": "8e00daad494a61326de86223c715973fe63be286",
+      "final_sha": "7e1558c8ba043019779375c7a61732b364d03504",
+      "commit_sha": "81a41062c41b2baaf77d59c022785af7525d5a7a",
+      "verified": true,
+      "events": 117,
+      "expired_removed": 3,
+      "ongoing": 54,
+      "upcoming": 63
+    },
+    "evenements.ics": {
+      "read_sha_initial": "70fd09164e531ce397ee5b036105d3eba01893f8",
+      "final_sha": "3362ac67715254e602f2dc9af77a5c96abe35dcf",
+      "commit_sha": "0d09d69ebcbeafe7b00e978216455fc25002bab6",
+      "verified": true,
+      "events": 2,
+      "removed_non_vtt": 1
+    },
+    "actualites.json": {
+      "read_sha_initial": "39d06b1b037022241fa2c69c2809306e6c93f947",
+      "final_sha": "689d28e185147089700a953b7eea013679f718e6",
+      "commit_sha": "non disponible",
+      "verified_content": true,
+      "previous_items": 56,
+      "new_items": 0
+    },
+    "nouveautes.json": {
+      "read_sha_initial": "d2ea838aed9c6bc2241d77564fdeb9c97d5a7223",
+      "final_sha": "1f48a6f3908427944dae496caf3ede9da56e367d",
+      "commit_sha": "non disponible",
+      "verified_content": true,
+      "expired_items_cleared": 1
+    },
+    "brief.html": {
+      "sha": "dd1ece7fe4875f17c821914209b730bed3224702",
+      "modified": false
+    },
+    "index.html": {
+      "sha": "e1d668ec8a61b767b10e137fb201eae50886c162",
+      "modified": false
+    },
+    "config.json": {
+      "sha": "967fe4609aba217dbc98a0028494b762b7c97c2b",
+      "modified": false
+    }
+  },
+  "errors": [
+    "Blocked by robots.txt — ICI Drôme-Ardèche / flux RSS",
+    "Code Mode exceeded the maximum number of tool calls.",
+    "La première génération des deux fichiers ICS a produit une structure iCalendar invalide ; les deux fichiers ont été corrigés puis relus. Le calendrier VTT a ensuite été corrigé pour retirer une fiche classée à tort en VTT."
+  ],
+  "retries": "Réparation des deux ICS effectuée avec récupération du SHA courant, réécriture séquentielle et relecture.",
+  "pages_check": "Échec d'accès : Internal Error ; URL https://cufflink9705.github.io/evenements-alboussiere/ et /brief.html non accessibles via l'outil.",
+  "checks_not_done": [
+    "Recherche exhaustive des événements dans l'ensemble des communes et des sources demandées",
+    "Distances routières et trajets recalculés",
+    "Vérification détaillée de toutes les URLs d'événements",
+    "Contrôle complet des 20 cartes d'actualités (aucune nouvelle carte publiée)",
+    "Commit SHA exact pour actualites.json et nouveautes.json non disponible dans les retours visibles"
+  ]
+}
