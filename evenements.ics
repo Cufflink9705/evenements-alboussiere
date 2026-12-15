@@ -6,39 +6,6 @@ METHOD:PUBLISH
 X-WR-CALDESC:VTT\, VTTAE et enduro autour d’Alboussière \; actualisé le 14/12/2026.
 X-WR-CALNAME:Agenda VTT autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
-SUMMARY:VBC Christmas Day – journée ride de Noël
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DTSTAMP:2026-12-14 22:02:29+00:00
-UID:vbc-christmas-day-20261220@evenements-alboussiere
-CATEGORIES:VTT
-DESCRIPTION:Journée de ride et animations de Noël au bike park. Le parc reste accessible aux conditions habituelles \; remise annoncée pour les riders déguisés. Tarifs selon forfaits du parc. Horaires détaillés non publiés.
-LAST-MODIFIED:2026-12-14 22:02:29+00:00
-LOCATION:VBC Bike Park\, 310 chemin des Sernes\, 26300 Saint-Vincent-la-Commanderie\, France
-STATUS:CONFIRMED
-URL:https://www.vbcbikepark.com/evenements-vtt-drome
-SUMMARY:Salon Truffe\, Vin & Chocolat - 4ème édition
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270125
-DTSTAMP:2026-12-14 22:02:29+00:00
-UID:salontruffevinchocolat4medition2027012326000valencedrmefrance@evenements-alboussiere
-CATEGORIES:VTT
-DESCRIPTION:Cet événement gourmand a su séduire les amateurs de produits d’exception\, mettant en lumière trois fleurons de notre terroir : la truffe\, le vin et le choco\n\nSource vérifiée : https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/salon-truffe-vin-chocolat-4eme-edition-7402778/ | Découverte : 2026-12-14T06:09:47+01:00 | Distance approximative depuis Alboussière : 17.3 km
-LAST-MODIFIED:2026-12-14 22:02:29+00:00
-LOCATION:26000 Valence\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/salon-truffe-vin-chocolat-4eme-edition-7402778/
-SUMMARY:Randonnée du Bas Vivarais — VTT Enduro
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-DTSTAMP:2026-12-14 22:02:29+00:00
-UID:randonee-bas-vivarais-20270131@evenements-alboussiere
-CATEGORIES:VTT
-DESCRIPTION:Épreuve régionale FFC VTT Enduro organisée par l’U.C. Albenassienne. Inscription non renseignée sur la fiche fédérale.\nSource officielle : https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
-LAST-MODIFIED:2026-12-14 22:02:29+00:00
-LOCATION:Ucel\, Ardèche\, France
-URL:https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
-END:VCALENDAR
-
 BEGIN:VEVENT
 SUMMARY:VBC Christmas Day – journée ride de Noël
 DTSTART;VALUE=DATE:20261220
