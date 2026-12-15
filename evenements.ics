@@ -20,18 +20,6 @@ STATUS:CONFIRMED
 URL:https://www.vbcbikepark.com/evenements-vtt-drome
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Salon Truffe\, Vin & Chocolat - 4ème édition
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270125
-DTSTAMP:20261215T045815Z
-UID:salontruffevinchocolat4medition2027012326000valencedrmefrance@evenements-alboussiere
-CATEGORIES:VTT
-DESCRIPTION:Cet événement gourmand a su séduire les amateurs de produits d’exception\, mettant en lumière trois fleurons de notre terroir : la truffe\, le vin et le choco\n\nSource vérifiée : https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/salon-truffe-vin-chocolat-4eme-edition-7402778/ | Découverte : 2026-12-14T06:09:47+01:00 | Distance approximative depuis Alboussière : 17.3 km
-LAST-MODIFIED:20261215T045815Z
-LOCATION:26000 Valence\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/salon-truffe-vin-chocolat-4eme-edition-7402778/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Randonnée du Bas Vivarais — VTT Enduro
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
