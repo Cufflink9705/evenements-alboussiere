@@ -61,7 +61,8 @@
       "events": 117,
       "expired_removed": 3,
       "ongoing": 54,
-      "upcoming": 63
+      "upcoming": 63,
+      "additional_repair_commit_sha": "81a41062c41b2baaf77d59c022785af7525d5a7a"
     },
     "evenements.ics": {
       "read_sha_initial": "70fd09164e531ce397ee5b036105d3eba01893f8",
@@ -69,12 +70,14 @@
       "commit_sha": "0d09d69ebcbeafe7b00e978216455fc25002bab6",
       "verified": true,
       "events": 2,
-      "removed_non_vtt": 1
+      "removed_non_vtt": 1,
+      "additional_repair_commit_sha": "0ffe861fc7eeaabfdc403e77e1de81ea4341edaf",
+      "final_correction_commit_sha": "0d09d69ebcbeafe7b00e978216455fc25002bab6"
     },
     "actualites.json": {
       "read_sha_initial": "39d06b1b037022241fa2c69c2809306e6c93f947",
       "final_sha": "689d28e185147089700a953b7eea013679f718e6",
-      "commit_sha": "non disponible",
+      "commit_sha": "a9506787cd35d538a07a89deffbc1fb922ae33b5",
       "verified_content": true,
       "previous_items": 56,
       "new_items": 0
@@ -82,7 +85,7 @@
     "nouveautes.json": {
       "read_sha_initial": "d2ea838aed9c6bc2241d77564fdeb9c97d5a7223",
       "final_sha": "1f48a6f3908427944dae496caf3ede9da56e367d",
-      "commit_sha": "non disponible",
+      "commit_sha": "2dc6229fb16c19ccc72ac37739069f20d99ecfa7",
       "verified_content": true,
       "expired_items_cleared": 1
     },
@@ -97,12 +100,17 @@
     "config.json": {
       "sha": "967fe4609aba217dbc98a0028494b762b7c97c2b",
       "modified": false
+    },
+    "run-diagnostics/2026-12-15.json": {
+      "commit_sha": "will_be_returned_by_this_write",
+      "file_sha": "will_be_verified_after_this_write"
     }
   },
   "errors": [
     "Blocked by robots.txt — ICI Drôme-Ardèche / flux RSS",
     "Code Mode exceeded the maximum number of tool calls.",
-    "La première génération des deux fichiers ICS a produit une structure iCalendar invalide ; les deux fichiers ont été corrigés puis relus. Le calendrier VTT a ensuite été corrigé pour retirer une fiche classée à tort en VTT."
+    "La première génération des deux fichiers ICS a produit une structure iCalendar invalide ; les deux fichiers ont été corrigés puis relus. Le calendrier VTT a ensuite été corrigé pour retirer une fiche classée à tort en VTT.",
+    "Plusieurs commits correctifs ont été nécessaires sur les ICS après une erreur de génération initiale ; cela dépasse la limite demandée d'un commit par fichier."
   ],
   "retries": "Réparation des deux ICS effectuée avec récupération du SHA courant, réécriture séquentielle et relecture.",
   "pages_check": "Échec d'accès : Internal Error ; URL https://cufflink9705.github.io/evenements-alboussiere/ et /brief.html non accessibles via l'outil.",
