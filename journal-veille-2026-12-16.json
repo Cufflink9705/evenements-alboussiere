@@ -1,0 +1,256 @@
+{
+  "run": "2026-12-16",
+  "timezone": "Europe/Paris",
+  "start": "2026-12-16T05:56:25+01:00",
+  "end": "2026-12-16T05:58:16+01:00",
+  "duration_seconds": 111,
+  "overall_status": "partial_success",
+  "journal": [
+    {
+      "event": "RUN_START",
+      "time": "2026-12-16T05:56:25+01:00",
+      "result": "Démarrage de l’exécution coordonnée."
+    },
+    {
+      "event": "SEARCH_AGENDA_START",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "result": "Collecte agenda autour d’Alboussière, horizon 60 jours."
+    },
+    {
+      "event": "SEARCH_AGENDA_END",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "result": "Sources vérifiées : Rhône Crussol Tourisme, Valence Romans Tourisme, Ardèche Guide, mairie de Saint-Péray, mairie de Cornas, Ardèche Grand Air, FFC, VBC Bike Park, Le Dauphiné. Trois événements locaux ajoutés."
+    },
+    {
+      "event": "SEARCH_NEWS_START",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "result": "Recherche locale, nationale et internationale."
+    },
+    {
+      "event": "SEARCH_NEWS_END",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "result": "59 articles existants examinés, 54 dans les dernières 24 h à la vérification. Données d’images et crédits absentes."
+    },
+    {
+      "event": "SPECIAL_WATCH_START",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "result": "Contrôle des annonces officielles Rammstein et Canon Français."
+    },
+    {
+      "event": "SPECIAL_WATCH_END",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "result": "Aucune date Rammstein France confirmée. Banquet Drômois officiel à Montélimar du 6 au 9 mai 2027, hors horizon agenda de 60 jours ; aucune nouvelle date dans les autres départements suivis confirmée."
+    },
+    {
+      "event": "PREPARATION_START",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "result": "Préparation en mémoire des deux calendriers et des nouveautés."
+    },
+    {
+      "event": "PREPARATION_END",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "result": "119 événements dans l’agenda complet après ajout ; 2 événements VTT après retrait du salon non VTT ; 3 nouveautés préparées."
+    },
+    {
+      "event": "READ_FILE",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "evenements-web.ics",
+      "sha": "04b77b8b12481f3c0d93530b6189b3bf9b801ba2",
+      "result": "116 événements avant traitement."
+    },
+    {
+      "event": "PREPARE_FILE",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "evenements-web.ics",
+      "result": "Ajout de Chants de Noël, L’as-tu vu ?, Cinéma de Noël ; correction de la catégorie du Salon Truffe, Vin & Chocolat."
+    },
+    {
+      "event": "WRITE_FILE_START",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "evenements-web.ics"
+    },
+    {
+      "event": "WRITE_FILE_SUCCESS",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "evenements-web.ics",
+      "commit_sha": "466a513ea0d0197e3afb8793732a7336fc95101f",
+      "file_sha": "bc8ef0e7dc0c92ae1b0557e9aa7269801a69a29d"
+    },
+    {
+      "event": "VERIFY_FILE_SUCCESS",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "evenements-web.ics",
+      "sha": "bc8ef0e7dc0c92ae1b0557e9aa7269801a69a29d",
+      "result": "Relecture identique au contenu publié."
+    },
+    {
+      "event": "READ_FILE",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "evenements.ics",
+      "sha": "f70a1c81709d53b19b4ffa66906e1ac375ae8011",
+      "result": "3 événements avant traitement."
+    },
+    {
+      "event": "PREPARE_FILE",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "evenements.ics",
+      "result": "Retrait du Salon Truffe, Vin & Chocolat, qui n’est pas un événement VTT ; 2 événements VTT conservés."
+    },
+    {
+      "event": "WRITE_FILE_START",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "evenements.ics"
+    },
+    {
+      "event": "WRITE_FILE_SUCCESS",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "evenements.ics",
+      "commit_sha": "ae0f34cf165d80f766341a5498fbdbb06ab46f66",
+      "file_sha": "25947075ea24f36af23a464f8d2fd467bf04fa3e"
+    },
+    {
+      "event": "VERIFY_FILE_SUCCESS",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "evenements.ics",
+      "sha": "25947075ea24f36af23a464f8d2fd467bf04fa3e",
+      "result": "Relecture de contrôle après une première lecture GitHub périmée ; 2 événements, salon absent."
+    },
+    {
+      "event": "READ_FILE",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "nouveautes.json",
+      "sha": "d9cc1768fde7e12763a3c1245e8f442f2d122f9a",
+      "result": "4 nouveautés préexistantes."
+    },
+    {
+      "event": "PREPARE_FILE",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "nouveautes.json",
+      "result": "Ajout des 3 événements vérifiés ; expiration fixée au 17 décembre 2026 à 05:56 heure de Paris."
+    },
+    {
+      "event": "WRITE_FILE_START",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "nouveautes.json"
+    },
+    {
+      "event": "WRITE_FILE_SUCCESS",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "nouveautes.json",
+      "commit_sha": "5ad68cacbe623706292f2ac3fa54bd0e4bf94d15",
+      "file_sha": "e3caf80a4f5e5422a7a04400ed72dfb65e84c56a"
+    },
+    {
+      "event": "VERIFY_FILE_SUCCESS",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "file": "nouveautes.json",
+      "sha": "e3caf80a4f5e5422a7a04400ed72dfb65e84c56a",
+      "result": "Relecture identique au contenu publié."
+    },
+    {
+      "event": "PAGES_CHECK_START",
+      "time": "within 05:56:25–05:58:16 +01:00",
+      "result": "Contrôle des pages index.html et brief.html."
+    },
+    {
+      "event": "PAGES_CHECK_END",
+      "time": "2026-12-16T05:58:16+01:00",
+      "result": "Non vérifié : ouverture des deux URL GitHub Pages a renvoyé Internal Error ()."
+    },
+    {
+      "event": "RUN_END",
+      "time": "2026-12-16T05:58:16+01:00",
+      "result": "Succès partiel : volet agenda publié et vérifié ; volet actualités non publié faute d’images, d’alts et de crédits vérifiables."
+    }
+  ],
+  "agenda": {
+    "examined_existing": 116,
+    "additional_candidates_examined": 3,
+    "retained_after_update": 119,
+    "added": 3,
+    "modified": 1,
+    "expired_or_deleted": 0,
+    "vtt_calendar_events": 2,
+    "removed_from_vtt_calendar": 1,
+    "missing_dtend_existing": 25,
+    "missing_dtend_starts_passed": 0,
+    "past_dtend_remaining": 0,
+    "new_events": [
+      "Chants de Noël — Saint-Péray — 16/12/2026 11h15–17h00",
+      "L’as-tu vu ? — Guilherand-Granges — 16/12/2026 15h30–16h00",
+      "Cinéma de Noël — Toulaud — 16/12/2026 15h30 — durée non publiée"
+    ],
+    "limitations": [
+      "La durée de Cinéma de Noël n’est pas publiée ; DTEND n’a pas été inventé.",
+      "Aucune nouvelle manifestation VTT confirmée pendant cette collecte.",
+      "Les distances routières n’ont pas été recalculées."
+    ]
+  },
+  "news": {
+    "existing_articles_examined": 59,
+    "fresh_within_24h": 54,
+    "distribution": {
+      "local": 25,
+      "france": 25,
+      "international": 4
+    },
+    "main_sources": [
+      "Le Dauphiné Libéré — Ardèche et Drôme",
+      "Le Dauphiné — éditions Valence/Rhône Crussol, Annonay/Nord Ardèche, Aubenas/Privas",
+      "Rhône Crussol Tourisme",
+      "Valence Romans Tourisme",
+      "Le Monde",
+      "Reuters",
+      "AP",
+      "The Guardian",
+      "France 24",
+      "Euronews"
+    ],
+    "rejected_or_not_published": [
+      "Les cartes brief.html ne disposent pas de données image, alt et crédit ; 20 cartes ne peuvent pas être publiées en respectant la consigne d’images exactes.",
+      "Flux ICI direct non accessible dans la recherche ; le domaine a renvoyé un blocage robots.txt.",
+      "BBC News non accessible dans la recherche ; le domaine a renvoyé un blocage robots.txt."
+    ],
+    "published": 0
+  },
+  "special_watch": {
+    "rammstein_france": "Aucune date officielle confirmée ; Rammstein World indique aucune date prévue.",
+    "canon_francais": "Banquet Drômois à Montélimar du 6 au 9 mai 2027, 79,99 €, dates 7–9 mai annoncées complètes avec liste d’attente ; hors 60 jours. Aucune nouvelle date confirmée dans les autres départements ciblés."
+  },
+  "github": {
+    "modified": [
+      {
+        "path": "evenements-web.ics",
+        "commit_sha": "466a513ea0d0197e3afb8793732a7336fc95101f",
+        "file_sha": "bc8ef0e7dc0c92ae1b0557e9aa7269801a69a29d",
+        "verified": true
+      },
+      {
+        "path": "evenements.ics",
+        "commit_sha": "ae0f34cf165d80f766341a5498fbdbb06ab46f66",
+        "file_sha": "25947075ea24f36af23a464f8d2fd467bf04fa3e",
+        "verified": true
+      },
+      {
+        "path": "nouveautes.json",
+        "commit_sha": "5ad68cacbe623706292f2ac3fa54bd0e4bf94d15",
+        "file_sha": "e3caf80a4f5e5422a7a04400ed72dfb65e84c56a",
+        "verified": true
+      }
+    ],
+    "unchanged": [
+      "index.html",
+      "brief.html",
+      "actualites.json",
+      "config.json"
+    ],
+    "pages_status": "non vérifié"
+  },
+  "errors": [
+    "Recherche web : Blocked by robots.txt. The following domains cannot be accessed (non-retryable error): ici.fr/drome-ardeche, ici.fr/rss/drome-ardeche/a-la-une.xml",
+    "Recherche web : Blocked by robots.txt. The following domains cannot be accessed (non-retryable error): bbc.com/news",
+    "Lecture GitHub de contrôle après première publication de evenements.ics : lecture initialement périmée (SHA e60ee62d1f58adc17f8b686eeab7db1be01c8e90) ; une nouvelle lecture a confirmé le SHA final 25947075ea24f36af23a464f8d2fd467bf04fa3e.",
+    "Pages GitHub : Internal Error () pour https://cufflink9705.github.io/evenements-alboussiere/brief.html et https://cufflink9705.github.io/evenements-alboussiere/index.html"
+  ],
+  "timing_note": "Heures exactes des transitions intermédiaires non disponibles ; leur séquence est conservée. Début et fin horodatés précisément."
+}
