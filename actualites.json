@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:41:49.508Z",
+  "generated_at": "2026-12-16T08:44:16.515129+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -12,339 +12,358 @@
     "international": 8
   },
   "source_summary": {
+    "local_feeds_successful": 7,
+    "local_feeds_total": 7,
+    "google_queries_successful": 15,
+    "google_queries_total": 15,
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "france": 6,
-    "international": 8,
-    "images_with_verified_source_and_credit": 17,
-    "images_not_retrieved": 3
+    "images_with_verified_source_and_credit": 6,
+    "images_not_retrieved": 14
   },
   "sources": [
     {
-      "name": "ICI Drôme-Ardèche",
+      "name": "Le Dauphiné Libéré — Ardèche",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 20
     },
     {
-      "name": "Le Dauphiné Libéré — Drôme et Ardèche",
+      "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 17
     },
     {
-      "name": "Le Monde",
+      "name": "France 3 — Ardèche",
       "ok": true,
-      "articles_added": 7
+      "articles_added": 4
     },
     {
-      "name": "Public Sénat",
+      "name": "France 3 — Drôme",
       "ok": true,
       "articles_added": 1
     },
     {
-      "name": "The Guardian",
+      "name": "ICI — Drôme-Ardèche — À la une",
+      "ok": true,
+      "articles_added": 37
+    },
+    {
+      "name": "ICI — Drôme-Ardèche — Infos",
+      "ok": true,
+      "articles_added": 1
+    },
+    {
+      "name": "Porte de DrômArdèche",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — Ardèche",
+      "ok": true,
+      "articles_added": 67
+    },
+    {
+      "name": "Google News — Drôme",
+      "ok": true,
+      "articles_added": 54
+    },
+    {
+      "name": "Google News — Valence Drôme",
       "ok": true,
       "articles_added": 6
+    },
+    {
+      "name": "Google News — Privas Ardèche",
+      "ok": true,
+      "articles_added": 3
+    },
+    {
+      "name": "Google News — Annonay Ardèche",
+      "ok": true,
+      "articles_added": 8
+    },
+    {
+      "name": "Google News — actualité France",
+      "ok": true,
+      "articles_added": 67
+    },
+    {
+      "name": "Google News — site:lemonde.fr/france",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:publicsenat.fr/actualites",
+      "ok": true,
+      "articles_added": 10
+    },
+    {
+      "name": "Google News — actualité internationale",
+      "ok": true,
+      "articles_added": 8
+    },
+    {
+      "name": "Google News — site:reuters.com/world",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:apnews.com/world-news",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:bbc.com/news/world",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:theguardian.com/world",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:france24.com/en/international",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:euronews.com",
+      "ok": true,
+      "articles_added": 65
     }
   ],
   "source_errors": [],
   "image_errors": [],
   "notes": [
-    "Les six articles locaux sont répartis à parts égales entre la Drôme et l'Ardèche.",
-    "Trois articles n'ont pas de visuel intégré : le fichier photo n'a pas pu être récupéré ou son attribution n'était pas vérifiable.",
-    "Les photos d'archives sont explicitement signalées dans leur légende."
+    "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
+    "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
+    "Les images sans crédit photographique explicite ne sont pas intégrées.",
+    "14 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "department": "07",
-      "department_name": "Ardèche",
-      "title": "Saint-Martin-de-Valamas : une jeune femme de 18 ans victime d’un accident après un malaise au volant",
-      "description": "Un accident impliquant une conductrice de 18 ans s'est produit à Saint-Martin-de-Valamas après un malaise au volant. Les secours sont intervenus sur place.",
-      "source": "ICI Drôme-Ardèche",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/saint-martin-de-valamas/saint-martin-de-valamas-une-jeune-femme-de-18-ans-victime-d-un-accident-apres-un-malaise-au-volant-6829238",
-      "published": "2026-12-15T20:15:49+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/7b5efbf7-57c0-4528-aa1a-7d66fe3bfb75/NW_raw/a-saint-martin-de-valamas-une-voiture-sans-permis-a-fini-sur-le-toit-1766253794.jpg",
-        "alt": "Voiture renversée sur une route de Saint-Martin-de-Valamas, photo d'archive de décembre 2025",
-        "credit": "Le Dauphiné Libéré — photo d’archive, photographe non indiqué",
-        "caption": "Photo d’archive — autre accident routier, décembre 2025."
-      }
-    },
-    {
-      "category": "local",
-      "department": "07",
-      "department_name": "Ardèche",
-      "title": "Le Teil : un réseau de trafic de stupéfiants démantelé, huit suspects arrêtés",
-      "description": "Une opération judiciaire a conduit à l'interpellation simultanée de huit suspects dans une enquête sur un réseau de trafic de stupéfiants en Ardèche.",
-      "source": "ICI Drôme-Ardèche",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/le-teil/ardeche-un-reseau-de-trafic-de-stupefiants-mis-a-mal-par-un-vaste-coup-de-filet-huit-suspects-arretes-simultanement-5193983",
-      "published": "2026-12-15T19:06:07+00:00",
-      "image_note": "Aucun visuel directement attribuable à cet article n'a été récupéré."
-    },
-    {
-      "category": "local",
-      "department": "07",
-      "department_name": "Ardèche",
-      "title": "Lemps : la RD 532 coupée après le renversement d’un camion transportant des troncs",
-      "description": "Un camion chargé de troncs d'arbres s'est renversé sur la RD 532 à Lemps. La circulation a été interrompue pendant l'intervention et la sécurisation de la chaussée.",
-      "source": "ICI Drôme-Ardèche",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/lemps/la-circulation-coupee-sur-la-rd-532-a-lemps-un-camion-transportant-des-troncs-d-arbres-s-est-renverse-3946711",
-      "published": "2026-12-15T18:14:11+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/6855A50A-5EF4-4476-AAD8-B860D8D262FC/NW_raw/deux-camions-grumiers-ont-dans-un-premier-temps-vide-le-chargement-restant-photo-le-dl-isabelle-gonzalez-1732641938.jpg",
-        "alt": "Camion grumier et chargement de bois après un accident en Ardèche, photo d'archive de novembre 2024",
-        "credit": "Photo Le DL / Isabelle Gonzalez",
-        "caption": "Photo d’archive — autre accident de grumier, novembre 2024."
-      }
-    },
-    {
-      "category": "local",
+      "title": "Industrie. Loup d'Intermarché : les cartes et albums imprimés dans une entreprise drômoise dans le plus grand secret",
+      "description": "Depuis peu, les cartes à collectionner du Loup mal-aimé, rendu célèbre grâce au spot publicitaire, sont distribuées à la caisse des magasins Intermarché dans la France entière. Mais avant d’atterrir dans l’album des enfants, elles ont toutes été imprimées chez Graphot, à Saint-Paul-Trois-Châteaux.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/economie/2026/12/16/loup-d-intermarche-les-cartes-et-albums-imprimes-dans-une-entreprise-dromoise-dans-le-plus-grand-secret",
+      "published": "2026-12-16T05:05:00+00:00",
       "department": "26",
       "department_name": "Drôme",
-      "title": "Romans-sur-Isère : fermeture définitive des maternelles Jules-Nadi et Jules-Ferry",
-      "description": "Le conseil municipal a entériné la fermeture des deux écoles maternelles pour la rentrée 2027-2028. Une mobilisation s'est tenue devant l'hôtel de ville.",
-      "source": "Le Dauphiné Libéré",
-      "url": "https://www.ledauphine.com/education/2026/12/15/nos-enfants-vont-perdre-leurs-reperes-fronde-sous-les-fenetres-du-conseil-municipal-suite-a-la-fermeture-de-deux-ecoles",
-      "published": "2026-12-15T20:59:00+01:00",
-      "image_note": "L'article crédite la photographie à Raouf Daoudi, mais le fichier image source n'a pas pu être récupéré."
-    },
-    {
-      "category": "local",
-      "department": "26",
-      "department_name": "Drôme",
-      "title": "Laveyron : départ de feu dans l’usine Saica Paper, vingt pompiers mobilisés",
-      "description": "Un départ de feu dans un pulpeur de l'usine Saica Paper a mobilisé vingt sapeurs-pompiers et six engins. Cinq salariés exposés ont été pris en charge sur place.",
-      "source": "Le Dauphiné Libéré",
-      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/15/depart-de-feu-dans-l-usine-saica-paper-20-sapeurs-pompiers-engages",
-      "published": "2026-12-15T18:46:00+01:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/B5840DB0-7DF3-4C1F-AC8F-47BF48A336CB/FB1200/photo-1748715550.jpg",
-        "alt": "Vue du site industriel Saica Paper à Laveyron, photo d'archive de mai 2025",
-        "credit": "Photo Le DL / Jacques Bruyère",
-        "caption": "Photo d’archive — autre incendie sur le site, mai 2025."
+        "url": "https://cdn-s-www.ledauphine.com/images/D9DEB99A-22F4-4954-8497-233A69DC8FAD/FB1200/photo-1797373271.jpg",
+        "alt": "50 millions de cartes du Loup mal-aimé et 700 000 albums ont été imprimés chez l’imprimeur Graphot. Photo Graphot",
+        "credit": "Graphot",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré 50 millions de cartes du Loup mal-aimé et 700 000 albums ont été imprimés chez l’imprimeur Graphot."
       }
     },
     {
       "category": "local",
+      "title": "Cyclisme. Katarzyna Niewiadoma-Phinney sur l'incident avec Célia Géry : « J’ai eu l’impression que c’était le drame du Tour »",
+      "description": "La huitième étape du Tour de France femmes, le 8 août, avait été émaillée par une polémique entre deux coureuses.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/sport/2026/12/16/katarzyna-niewiadoma-phinney-sur-l-incident-avec-celia-gery-j-ai-eu-l-impression-que-c-etait-le-drame-du-tour",
+      "published": "2026-12-16T05:05:00+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/483FC0F6-00DE-485A-B5A0-40819193F4FC/FB1200/photo-1797343058.jpg",
+        "alt": "Photo Eliot Bernard",
+        "credit": "Eliot Bernard",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré"
+      }
+    },
+    {
+      "category": "local",
+      "title": "Rugby - Top 14. Le XV de France et la Coupe du monde, sa saison avec Clermont : les confessions de Barnabé Massa",
+      "description": "Devenu un élément clé de l’ASM Clermont-Auvergne, Barnabé Massa poursuit son ascension. Le talonneur drômois (une sélection avec les Bleus) évoque ses premiers pas avec le XV de France. Toujours un de ses objectifs, à désormais moins d’un an de la Coupe du monde, tant convoitée, mais difficilement accessible en raison d’une grosse concurrence.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/sport/2026/12/15/massa-cela-ne-sert-a-rien-de-se-faire-des-films",
+      "published": "2026-12-16T05:05:00+00:00",
       "department": "26",
       "department_name": "Drôme",
-      "title": "Vercors : un vidéaste condamné à 4 362 euros pour des survols de drone dans une réserve naturelle",
-      "description": "Le tribunal judiciaire de Grenoble a condamné le vidéaste Mathis Behaegel, alias Tortuga, après des feux allumés et des survols de drone interdits dans la Réserve naturelle des Hauts-Plateaux du Vercors.",
-      "source": "Le Dauphiné Libéré",
-      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/16/un-youtubeur-condamne-a-4-362-euros-d-amende-apres-des-survols-de-drone-dans-une-reserve-naturelle",
-      "published": "2026-12-16T06:01:00+01:00",
-      "image_note": "L'article crédite la photographie à Tristan Bonhoure, mais le fichier image source n'a pas pu être récupéré."
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/44DD656D-9395-4991-9EC8-520730C3059E/FB1200/photo-1797349165.jpg",
+        "alt": "Barnabé Massa espère briller sous le maillot de Clermont pour retrouver l’équipe de France. Photo SIPA/Jules Buon",
+        "credit": "SIPA/Jules Buon",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Barnabé Massa espère briller sous le maillot de Clermont pour retrouver l’équipe de France."
+      }
     },
     {
-      "category": "france",
-      "title": "Négociations salariales : le gouvernement et le patronat saluent une dynamique, les syndicats restent prudents",
-      "description": "Le comité de suivi des salaires recense l'ouverture de discussions dans une large part des branches. Les syndicats soulignent que plusieurs secteurs n'ont pas encore engagé de négociations et demandent des résultats concrets.",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/16/negociations-salariales-jean-pierre-farandou-et-le-patronat-saluent-une-dynamique-les-syndicats-attendent-qu-elle-se-concretise_6822145_3234.html",
-      "published": "2026-12-16T06:15:00+01:00",
-      "updated_at": "2026-12-16T08:16:00+01:00",
-      "update_note": "Mise à jour à 08 h 16 : précisions sur les branches sans négociation et les réserves exprimées par les syndicats.",
+      "category": "local",
+      "title": "Ardèche. « On est sur du 80 % romancé » : l’auteur d'un livre sur un Poilu ardéchois reconnaît une large part de fiction dans le récit",
+      "description": "Le mémorial du Hartmannswillerkopf, en Alsace, dément avoir fourni des lettres à Jonathan Sauzaret pour son livre consacré à l'un de ses aïeux, mort pour la France en 1915. L’auteur ardéchois reconnaît avoir largement romancé son histoire.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/societe/2026/12/16/on-est-sur-du-80-romance-l-auteur-d-un-livre-sur-un-poilu-ardechois-reconnait-une-large-part-de-fiction-dans-le-recit",
+      "published": "2026-12-16T05:03:00+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
       "image": {
-        "url": "https://img.lemde.fr/2026/12/11/0/0/8000/5329/664/0/75/0/a8399cd_upload-1-x3vcb95qdqtz-jmug261211053.jpg",
-        "alt": "Jean-Pierre Farandou, ministre du Travail et des Solidarités, à l'Assemblée nationale, le 11 décembre 2026",
-        "credit": "Julien Muguet pour Le Monde",
-        "caption": ""
+        "url": "https://cdn-s-www.ledauphine.com/images/AA5864DF-9E44-4B31-A459-BD0D9F52593A/FB1200/photo-1797347005.jpg",
+        "alt": "Le livre de Jonathan Sauzaret s’avère être majoritairement fictionnel. Photo Alicia Tournier",
+        "credit": "Alicia Tournier",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Le livre de Jonathan Sauzaret s’avère être majoritairement fictionnel."
+      }
+    },
+    {
+      "category": "local",
+      "title": "Vallée du Rhône. Vacances de Noël : trafic important dès ce week-end sur l’A7",
+      "description": "Le premier week - end des vacances de Noël, du vendredi 18 au dimanche 20 décembre, devrait s’accompagner d’un trafic plus dense sur l’A7 annonce Vinci Autoroutes, notamment aux abords des grandes agglomérations.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/transport/2026/12/16/vacances-de-noel-trafic-important-des-ce-week-end-sur-l-a7",
+      "published": "2026-12-16T05:03:00+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/7DF36CB2-466A-4548-AED8-0F12DE6BDB34/FB1200/photo-1797360936.jpg",
+        "alt": "Le trafic s'annonce important à partir de ce week-end sur l'A7. Photo d'illustration Eliot Bernard",
+        "credit": "d'illustration Eliot Bernard",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Le trafic s'annonce important à partir de ce week-end sur l'A7."
+      }
+    },
+    {
+      "category": "local",
+      "title": "Internet. Trains ou vols en retard, colis perdus : un site gratuit pour récupérer l’argent oublié, créé par un Ardéchois de 17 ans",
+      "description": "Apprenti cuisinier, Roméo Crouzet, 17 ans, a conçu seul Récup’, un site gratuit pour faire valoir ses droits et réclamer l’argent que des organismes vous doit. Le jeune originaire de Rochemaure explique comment.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/economie/2026/12/16/trains-ou-vols-en-retard-colis-perdus-un-site-gratuit-pour-recuperer-l-argent-oublie-cree-par-un-ardechois-de-17-ans",
+      "published": "2026-12-16T05:01:00+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/4FA28663-F9BE-4482-8FC3-83B8A5D10164/FB1200/photo-1797354463.jpg",
+        "alt": "Roméo Crouzet, 17 ans, a créé Récup’, un site pour récupérer l’argent perdu par les citoyens. Photo Apolline Mace",
+        "credit": "Apolline Mace",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Roméo Crouzet, 17 ans, a créé Récup’, un site pour récupérer l’argent perdu par les citoyens."
       }
     },
     {
       "category": "france",
-      "title": "Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme",
-      "description": "Le Sénat a adopté le projet de loi de cohésion républicaine contre le racisme et l'antisémitisme. Plusieurs dispositions initialement envisagées ont été écartées; son examen à l'Assemblée est attendu à la mi-janvier.",
-      "source": "Public Sénat",
-      "url": "https://www.publicsenat.fr/actualites/parlementaire/le-senat-adopte-a-lunanimite-le-projet-de-loi-pour-renforcer-la-lutte-contre-le-racisme-et-lantisemitisme",
-      "published": "2026-12-16T00:31:00+01:00",
-      "image": {
-        "url": "https://www.boursedirect.fr/media/articles/afp/projet-de-loi-antisemitisme-les-contours-s-esquissent-apres-les-consultations/la-ministre-deleguee-chargee-de-la-lutte-contre-les-discriminations-autore-b.jpg",
-        "alt": "Aurore Bergé lors d'une réunion parlementaire consacrée à la lutte contre l'antisémitisme, photo d'archive d'avril 2026",
-        "credit": "AFP — photo d’archive",
-        "caption": "Photo d’archive, avril 2026."
-      }
+      "title": "France/PMI-Le secteur privé se contracte à son rythme le plus rapide depuis mai",
+      "description": "France/PMI-Le secteur privé se contracte à son rythme le plus rapide depuis mai Boursorama",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMVV3UC1wS2xMS1RYZER4YlBvWlN1eGY5MnlCb1dkTmZfUGhIYVhHS0ZTVldFZVFNbTBuRDZlWHdhQmlGSUN3WTlYX2FaOWRRSDN6VHpfQmNLbUFqTkRJNjEzWk9qcmlUZlpXdGhxWXRGMUp5TlVFNUpfUzRPNnB0RzVXN1Yyd2toQ3NyTTg2S0JiOE9FYm5wNkR4OTlybDJNd0puejhqdHRudUp6WEpUaTZ1T1FQUnpsM3VEdVB4UWI3cWtuQTdBcDl5ckY0bXB3S05CZWszTzNOS2NHS0dHZXBEWGVXeU15NElabVVR0gHzAUFVX3lxTE94a1ByNGRKNzVvV3dsZmtvTXRNZVctc2xLUXcwdldDdHNvU0NhUTFDVjA0b1lCZzZjcEJGQmQzbUFza1dZNDVfWkRubGQ3S1Q1Qi1XbkJTVW1KbmFYWEFnTjdDUW5TSUFwMGgyTXJSRF9RdzdocVhsZHdkVEZUbTctaFRrYmRTSldqekVxWXRiRjl3OEZMVmh5UnE2Ni1kNXBWdE1fRU56N1lWNHNrY29qVDBIcTI0YjN2Ny1tWEpnWlk1SW44dng4NHVfTm1BbVNWa0kxSmwtVExjUjJIOWt4LWtoSXRNdXNyOGRLbGpEMnAwdw?oc=5",
+      "published": "2026-12-16T08:29:56+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Papillomavirus : l’Académie de médecine plaide pour une vaccination obligatoire des 11-14 ans",
-      "description": "L'Académie nationale de médecine estime que la seule recommandation ne suffit pas pour protéger les jeunes contre les cancers liés aux papillomavirus humains. Elle plaide pour une obligation vaccinale chez les 11-14 ans.",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/sante/article/2026/12/16/papillomavirus-humains-l-academie-de-medecine-plaide-pour-la-vaccination-obligatoire-chez-les-jeunes-de-11-a-14-ans_6821995_1651302.html",
-      "published": "2026-12-16T02:22:00+01:00",
-      "updated_at": "2026-12-16T03:18:00+01:00",
-      "image": {
-        "url": "https://img.lemde.fr/2026/12/16/0/0/8256/5504/110/73/60/0/a8abc02_upload-1-yfrl37ekr5dj-afp-20231009-33xn334-v1-highres-francehealthvaccinationhpvpapillomaviruseducati.jpg",
-        "alt": "Illustration d'une campagne de vaccination contre les papillomavirus humains",
-        "credit": "AFP — photo d’archive, octobre 2023",
-        "caption": ""
-      }
+      "title": "Le RN présent à l'hommage national à Ginette Kolinka, antisémitisme, présidentielle... Le \"8h30 franceinfo\" de Haïm Korsia",
+      "description": "Le RN présent à l'hommage national à Ginette Kolinka, antisémitisme, présidentielle... Le \"8h30 franceinfo\" de Haïm Korsia Franceinfo",
+      "source": "Franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMmhQVnVrQ3BYQ055djU4SmZaQndzaF8xSzktSERJb1AwZ0s1XzA3ZWlwYzFSUUE2MEswYWZwdmxxX0JBalh2ZzBwclR5d2J1Y3VIYmN1cl9CVUp4MEUzaUFiTWJNNkswMDVSdTl5TjNPTGYxdjJGS2w2cVNZVlg0QWdoNWVLNGJBcDF0TEVKQVpaOWx6VnhjU3FjZHNjbk05blN4S1BBb0xYNGk2V2gwdFo0c1lla2ZlZWVVRWRaUDJhdHFvaGdUVExIQVYyLUJFN1Fpd0hxSFlHU3ItUGk2ODBrU2k5NXVsWi1XWkRJQ3oyNUF4bWhyWmVBR2lwWWdMVlRlZGc5dkI4U2Q0Mlc2MUdxRzc?oc=5",
+      "published": "2026-12-16T08:29:36+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Nantes Université condamne l’agression de sa présidente Carine Bernault",
-      "description": "Nantes Université a condamné l'agression de sa présidente par un individu masqué. L'établissement indique que Carine Bernault a porté plainte contre X.",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/16/l-universite-de-nantes-condamne-l-agression-de-sa-presidente-carine-bernault-par-un-individu-masque_6821962_3224.html",
-      "published": "2026-12-16T01:23:00+01:00",
-      "updated_at": "2026-12-16T03:22:00+01:00",
-      "image": {
-        "url": "https://medecine.univ-nantes.fr/medias/photo/carine-bernault-clack-david-gallard-09_1745841077628-JPG?ID_FICHE=1836715",
-        "alt": "Carine Bernault, présidente de Nantes Université",
-        "credit": "Clack / David Gallard / Nantes Université",
-        "caption": ""
-      }
+      "title": "EN DIRECT - Hommage national à Ginette Kolinka : \"Aucune polémique ne doit gêner cet hommage\", estime Aurore Bergé sur LCI",
+      "description": "EN DIRECT - Hommage national à Ginette Kolinka : \"Aucune polémique ne doit gêner cet hommage\", estime Aurore Bergé sur LCI TF1 Info",
+      "source": "TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPMms1dmJ4V0RFYUhLN01RV3VreWFJVTd1TjF2M2FFNTBpTGZOa2J3ZnVSZ3ducVJ3QlN6MXoyOWlmUWhFdVI0OGZIdERmRDAxME1Iay1acEdySUlLbVpDS1NmY2tOUmhOZDZLY0lUdjk2a2VBLUxLTHFPd0NkMTdxb0xabFBjRk4xZktoOTNIM29JQ2NHcFVWaldETDFrQnNyWWJDekxrS2daQ09VaEhWblNRTmRLYTVGYXMwVDNuVE9jQzlma25aTVpfQk1KS3RKeXotQXExTFNYSnlfenJ5T2tuRGRjaGFyUVE0VHRrSkFzR2JVVlBhN2VmQnhKUzVqM3ZrM09ub0lPa2xDS2hTT0ZwaUhmWmNsSl9jYjk1bTlUMFJxcTJiUUhtMklZY2sxOHo3OXhOUi1ZUlJUUnQ3ZWtFU3ZPM0h6dE45cndSUm1IdFNVcnVsWQ?oc=5",
+      "published": "2026-12-16T08:17:40+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Grenoble met fin à son jumelage avec la ville israélienne de Rehovot",
-      "description": "Le conseil municipal de Grenoble a voté la fin du jumelage avec Rehovot, en invoquant le silence de la ville israélienne sur la situation à Gaza. La décision a suscité des réactions contrastées.",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/16/grenoble-met-fin-a-son-jumelage-avec-la-ville-israelienne-de-rehovot-en-raison-de-son-silence-sur-gaza_6822132_823448.html",
-      "published": "2026-12-16T05:21:00+01:00",
-      "updated_at": "2026-12-16T08:07:00+01:00",
-      "image": {
-        "url": "https://img.lemde.fr/2026/12/16/0/0/5712/3808/110/73/60/0/8aec0c6_upload-1-fm01hfvvar7r-afp-20260327-a4yz9nu-v1-highres-francepoliticselectionmunicipal2026.jpg",
-        "alt": "Laurence Ruffin, maire de Grenoble, à l'hôtel de ville le 27 mars 2026",
-        "credit": "Maxime Gruss / AFP",
-        "caption": "Photo d’archive, mars 2026."
-      }
+      "title": "Budget : le président du Sénat dénonce une \"rupture de confiance\" avec le gouvernement, \"ce budget ne nous convient pas\"",
+      "description": "Budget : le président du Sénat dénonce une \"rupture de confiance\" avec le gouvernement, \"ce budget ne nous convient pas\" Franceinfo",
+      "source": "Franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORGJvSG1VaDd4aElsNEQzeTFkYzFQNkdyRndESGdFRkVqTURWMm0wUnRBcGNfVVRIS2RUaFpwdHdfbzBqWWlPaURCMjNWeTVMY3dEcU1TbVBDUC1CTnU5OElwZGhMYzhHWTFORGlnRTkwNWdqay1pOE44MTJlb043cTVkdllEWm92NXRQZ1d5M0lLYUpKNzhybjdQZFZlR3JWTkp2NDc5V2NrQk92bUJZOEN0dFlxdzJiMnV2VXk1SlZ2MnBmUU56cmVLX19SMWJKRDAwU3NvajBxSk9ONmRiQW5hWVpfWGdwSmF2bjI0Z084QThUWkY5Y1RCSUI?oc=5",
+      "published": "2026-12-16T07:57:18+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "La loi sur le logement revient à l’Assemblée nationale après un premier échec",
-      "description": "Le projet de loi revient devant les députés après l'échec d'une première version en commission mixte paritaire. Il vise à accélérer la construction, remettre des logements sur le marché et élargir les avantages fiscaux pour les particuliers qui louent.",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/16/la-loi-sur-le-logement-revient-a-l-assemblee-nationale-apres-un-premier-echec-parlementaire_6822061_3224.html",
-      "published": "2026-12-16T04:14:00+01:00",
-      "updated_at": "2026-12-16T05:07:00+01:00",
-      "image": {
-        "url": "https://img.lemde.fr/2026/12/15/0/0/5170/3446/110/73/60/0/cd0e5bc_ftp-1-xe85poyoqja0-afp-e2kr8gv.jpg",
-        "alt": "Vincent Jeanbrun, ministre du Logement, à l'Assemblée nationale le 15 décembre 2026",
-        "credit": "Thomas Samson / AFP",
-        "caption": ""
-      }
+      "title": "Peut-on vraiment donner n'importe quel prénom à son enfant ? Les règles et anecdotes surprenantes en France.",
+      "description": "Peut-on vraiment donner n'importe quel prénom à son enfant ? Les règles et anecdotes surprenantes en France. TF1+",
+      "source": "TF1+",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaExGWUhaNkRsYUNQcWF5ZVFpanZiVFdSOW5rXzFBdzNZcFlicmFpRFJUM0hsZC1TR3VGRGhfN0o0M2hWZXJxRVVUbjVMejdQT3B4WVJQcHAteldJMDVGN1ZxeHV4dnI4WUFVV2pRRm05R3l5a0FtS2pRb05EMHkxaEZkR2tJYkpRZmhjN3RGbFdINmdHRWFxQkJCYXdQb1ZSQ19waHBIZ0F4eFJtT2N6SDhfVW1mZGpjLVdqQkg2WlBpUVItR25nak9OaENHTjlzdldNaVZ5R2VCejVZZllPTmJJU3FObWNXN1dvQXZEQUw2MHFzNm1LQ3ZaU3dXR3p6a2lQMmUxMmlLb3ZS?oc=5",
+      "published": "2026-12-16T07:35:11+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Grenoble, le gang des Colombiens",
+      "description": "Grenoble, le gang des Colombiens Franceinfo",
+      "source": "Franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTkxkazN6MC1zeWJISmxLX3ZGaTV1VG9MWGNISXVFVHA3WDNQTFlZN0Q4SVp0LS0za1RfMWhhaHB6T3JfbUE4NDhNV0E2MUJ6aTBSRllxQUV6WHZIdTZ2dTJsMzJKdmFXQkVaUmlOMnRORWlrQTg5bldZdW16YkdLNmdIM05pckZERlozeVpSb0s3N2NRU1lXdDdEWU9TTTFF?oc=5",
+      "published": "2026-12-16T07:00:01+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Au G20 de Miami, Donald Trump affiche sa proximité avec Vladimir Poutine",
-      "description": "À la clôture du sommet, Donald Trump a accusé Volodymyr Zelensky de faire obstacle à la paix et a affiché une proximité avec Moscou. Les Européens ont exprimé leur désaccord avec l'orientation américaine.",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/16/au-g20-de-miami-donald-trump-fait-etalage-de-sa-proximite-avec-vladimir-poutine_6822135_3210.html",
-      "published": "2026-12-16T05:31:00+01:00",
-      "updated_at": "2026-12-16T08:55:00+01:00",
-      "update_note": "Mise à jour à 08 h 55 : ajout du compte rendu des déclarations de clôture du sommet et des réactions européennes.",
-      "image": {
-        "url": "https://img.lemde.fr/2026/12/14/0/0/5616/3744/664/0/75/0/365f9a5_ftp-1-t1rilmbg1l2r-2dea5a1875254e1c97bb9a4ba8716674-1-bbd23ac51cab4ecc90db2389e5b24e05.jpg",
-        "alt": "Sergueï Lavrov et Donald Trump avant le dîner des dirigeants du G20 à Mar-a-Lago, le 14 décembre 2026",
-        "credit": "Julia Demaree Nikhinson / AP",
-        "caption": ""
-      }
+      "title": "Valkenburg: le plus grand marché de Noël souterrain d’Europe",
+      "description": "Valkenburg: le plus grand marché de Noël souterrain d’Europe Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTGVZb2FqTGs3NGtuNzIyNll1X3c1Y2VxZldyMjhkZ3l1UEhUNHd0ajh3YjBuVUpxTWMxamRCMWJIZVJQUjJKRFNsY3NyMndmNURZN2o3Nlc3UGg5cFJEbXZIdmZEWE9EUXRIaGpFZDM2V3NzcEEwXzMyOVBZMFpITjYxcFJrZGVKeG5FNWdDY192bGZlYjFnaA?oc=5",
+      "published": "2026-12-16T08:28:38+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Narendra Modi tente de redorer son image avec une tournée diplomatique",
-      "description": "Le premier ministre indien achève une tournée de huit jours dans quatre pays. Il cherche à renouer avec des partenaires occidentaux et à consolider plusieurs accords commerciaux, notamment avec le Canada et l'Union européenne.",
-      "source": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/16/en-tournee-diplomatique-le-premier-ministre-indien-narendra-modi-tente-de-redorer-son-image_6822149_3210.html",
-      "published": "2026-12-16T07:00:00+01:00",
-      "updated_at": "2026-12-16T07:52:00+01:00",
-      "image": {
-        "url": "https://img.lemde.fr/2026/12/12/0/0/5403/3602/664/0/75/0/d87765b_ftp-1-mploynrbicng-2026-12-12t215221z-56909613-rc2j6pa6ljvn-rtrmadp-3-canada-india.JPG",
-        "alt": "Narendra Modi et Mark Carney à Ottawa, le 12 décembre 2026",
-        "credit": "Keito Newman / Reuters",
-        "caption": ""
-      }
+      "title": "Scandale Nvidia : l'action chute avant une nouvelle audition au Congrès",
+      "description": "Scandale Nvidia : l'action chute avant une nouvelle audition au Congrès Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ3o0Vzd5T0RMQzdDVVVETEZkMi1hVnd6N2NzVlNSaHJZN0J2UE5YTzZRWVU2S0VTNVFZQ2VsWGRudF9sbFppbDFOaWhXTWV0eEZsS0xHaW5qci1GTUJBcFo0TDROUXdZdjNlTkFPb3A3Z1J4UG1PWS1UcFJpX2JUdTNLZkRUTWhpQ05iQWI4b3p3ZkJpVUhvd3k0UXBvZ3plSmNPVkJn?oc=5",
+      "published": "2026-12-16T08:07:50+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "États-Unis : l’agence environnementale prévoit de fermer une vaste archive publique",
-      "description": "L'Agence américaine de protection de l'environnement prévoit de retirer le 31 décembre un fonds de plus de 116 000 documents. Des chercheurs et associations demandent son maintien et des équipes tentent d'en sauvegarder une copie.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
-      "published": "2026-12-15T11:00:00-05:00",
-      "updated_at": "2026-12-15T14:01:00-05:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/b25df0ea5a5ee053549ecada13ef64fd06ff1c35/0_0_3000_2000/master/3000.jpg?crop=none&dpr=1&s=none&width=480",
-        "alt": "Capture d'écran de l'archive publique de l'agence américaine de protection de l'environnement",
-        "credit": "Illustration : Guardian Design",
-        "caption": ""
-      }
+      "title": "Vidéo. Rome inaugure une patinoire spectaculaire sur Colle Oppio face au Colisée",
+      "description": "Vidéo. Rome inaugure une patinoire spectaculaire sur Colle Oppio face au Colisée Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWtFejlVbm1fcmVudnZncXJUX3hwc3BDSm92TVZNTGZ3NmQwaVRtNkprNzBseGdHTnRuWldjTEdwVkJ1dlZCZVY1TE5KTkl5Z2pWTnA2TjYzY0dpRy1Ma2ZhblJfZ080VEVwTFkyYU5IOWdWeEcyZ1U3aDB1akdtN1BsZWozR0llbXVUbmtpZl85UzZwSWxTWlk0NERxdHdLUEY0S2dnekVEcUN5ZC1DOFF4ZWM?oc=5",
+      "published": "2026-12-16T08:04:49+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Europe : les espaces naturels protégés sont de plus en plus exposés aux incendies",
-      "description": "Une analyse souligne que les incendies touchent une part croissante des espaces naturels protégés en Europe. Le dessèchement des sols et la transformation des paysages aggravent le risque, tandis que les chercheurs défendent la restauration d'écosystèmes plus résilients.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
-      "published": "2026-12-16T00:00:00-05:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/27430c77a52d1347d83499699ed07165f32f7b83/0_100_3000_1800/master/3000.jpg?crop=none&dpr=1&s=none&width=465",
-        "alt": "Un pompier progresse devant un feu de forêt à Evros, en Grèce, en août 2023",
-        "credit": "Ayhan Mehmet / Anadolu via Getty Images",
-        "caption": "Photo d’archive, août 2023."
-      }
+      "title": "Vidéo. Kyiv: une frappe russe détruit un arrêt de bus et fait jusqu'à 20 blessés",
+      "description": "Vidéo. Kyiv: une frappe russe détruit un arrêt de bus et fait jusqu'à 20 blessés Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnZZbWg3TzVJLU94dzZKdkprUlFFNGpPSUFlOFlsMFBZQVVyNjdneHZFYTZqR0I0bzViUXhQMWtvU01FT3kyaXFfeWlPczFEeHl1VldXQjVsbzNXSHpQYnVfRVB0U0dtX1V5WEdXNjVXSGtwTllBb0V0dmt6STc3a1c5S0RyN0Z1b1pxdm9acEkzQ3JpN2thNDFkUUZPdlhWSjY5akxxVzVldUZIWTV3N0N3?oc=5",
+      "published": "2026-12-16T07:28:41+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Une étude sur le poisson-zèbre alerte sur les effets de la chaleur sur la fertilité",
-      "description": "Des chercheurs observent que les vagues de chaleur peuvent perturber le système reproducteur des poissons-zèbres mâles. L'étude éclaire des mécanismes biologiques liés au stress thermique, sans constituer une preuve directe d'un effet identique chez l'humain.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-      "published": "2026-12-16T00:00:00-05:00",
-      "updated_at": "2026-12-16T00:02:00-05:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/12eefc1b638ac407d88b9a0b4182d4eea893da29/163_0_3296_2637/master/3296.jpg?crop=none&dpr=1&s=none&width=465",
-        "alt": "Deux poissons-zèbres rayés nagent parmi des plantes aquatiques",
-        "credit": "blickwinkel / Alamy",
-        "caption": ""
-      }
+      "title": "« Neutralité » bien orientée de Trump dans la guerre en Ukraine, frictions au G20, libération de prisonniers à Cuba… Notre récap de l’actualité internationale",
+      "description": "« Neutralité » bien orientée de Trump dans la guerre en Ukraine, frictions au G20, libération de prisonniers à Cuba… Notre récap de l’actualité internationale L'Humanité",
+      "source": "L'Humanité",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPX2VvaWs5d2lQTzhwRkdRZ2pha21fWHN3RzJPSmNyV1p0X3hjbUhEUmlwQ3VkRVo5WHFMbnd0eDBkTVZEWEFvSHg0TjNxSVRyNU5HblQ2YUdENkFTVzBDb1pFREg5SkFVQ0doRlpvYmRUdnZiaWRMSUJLSnV4N2hVM3ItVGJhQ0w2VmhBaDgtQUoyaHNZUU9DeXVyZ0tQcWt1dktUNVdLMzdKNkw4V05xT1ZuVzB1SjY3b2RUa2UtTjNhVmxvY1luN1d4aHlQYlpZWS1NMG9vamtRMzZaZVlaN2ZhTkQ5S3p3THBtd0ZtbzNCdUZWdXd0aDRNUGdYakRnbFM3VUV1Q0g5a1oxall3RDJYTGZPbWNJQTBQLXpZRXU?oc=5",
+      "published": "2026-12-16T07:16:34+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Bien-être animal : les appels à abandonner l’étourdissement des porcs au CO₂ se renforcent",
-      "description": "Au Royaume-Uni, la proportion de porcs étourdis au dioxyde de carbone avant l'abattage a augmenté, malgré les alertes scientifiques sur la souffrance animale. Des chercheurs et associations demandent l'adoption de méthodes alternatives.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa",
-      "published": "2026-12-16T01:00:00-05:00",
-      "updated_at": "2026-12-16T01:02:00-05:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/7d9299f716d112f7c682c7c09b5cb1c89c3af3d8/0_0_3267_2615/master/3267.jpg?crop=none&dpr=1&s=none&width=465",
-        "alt": "Un jeune cochon pose ses pattes avant sur un muret",
-        "credit": "AFP",
-        "caption": ""
-      }
+      "title": "L’Europe dans son miroir",
+      "description": "L’Europe dans son miroir Europe 1",
+      "source": "Europe 1",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVnVfMkpKMkwtNDNxcHVTS1Uyb1VmTmJVVnRJQnVCUFZNTDRORExNQmRWb2I1bk9UdXVJS05oWS13M2xxRmJzOUQwUEFZbmpYeG1PemZhM2lBZWhpRWo2bXRhaXpxYVRvdDJUYXNBQld0ZW9LRmt0UDgzbVRUdDZNWUtQOUtzTUNlalJXWUxn?oc=5",
+      "published": "2026-12-16T07:16:01+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "L’Europe lance les premières étapes d’un programme autonome de vols habités",
-      "description": "Les États membres de l'Agence spatiale européenne ont approuvé un financement initial de 260 millions d'euros pour développer des capacités européennes de vol habité. Le programme pourrait représenter un investissement d'environ 10 milliards d'euros sur une décennie.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
-      "published": "2026-12-15T13:24:00-05:00",
-      "updated_at": "2026-12-15T13:31:00-05:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/4d50cdba45d5ca41483609e0996d995bdda7eb5a/333_0_3333_2667/master/3333.jpg?crop=none&dpr=1&s=none&width=465",
-        "alt": "L'astronaute Sophie Adenot à bord de la Station spatiale internationale",
-        "credit": "Jack Hathaway / Nasa / UPI / Shutterstock",
-        "caption": ""
-      }
+      "title": "Accord commercial UE-Inde, la 'mère de tous les deals', pour 2 milliards de personnes",
+      "description": "Accord commercial UE-Inde, la 'mère de tous les deals', pour 2 milliards de personnes Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcG03OGdjT2s5ZzA3Y3J4djFTNXk4TmtDNjJfZXk2dDFpelBJaDlwdTdHSWdzNms3YUdDYUJ4d0RxRFVjTUVRSExhNjVVYzNnV0t1TmdkNW5lNS13OGJEeFNkQ1ZURFJVMHBFd3JhMDg4Mkw3UFpsdkxqQno1MGg2T210X08zb0hSeWVZakplelF0LXp2MGRXTTRreHlJdzJWdDNVN01mazlaZjdOeEtTdU5neVZfWFE?oc=5",
+      "published": "2026-12-16T07:05:14+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "La Russie et l’Ukraine engagent un nouvel échange de prisonniers",
-      "description": "Un échange de prisonniers entre la Russie et l'Ukraine a commencé, avec une médiation américaine. Il constitue un résultat concret des discussions récentes, sans régler les divergences persistantes sur les conditions d'un cessez-le-feu.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
-      "published": "2026-12-15T08:29:00-05:00",
-      "updated_at": "2026-12-15T08:55:00-05:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/c11a559419734af29cbffcd53ecb34ff08435a6f/298_27_2642_2115/master/2642.jpg?crop=none&dpr=1&s=none&width=465",
-        "alt": "D'anciens prisonniers de guerre ukrainiens assis dans un bus après un échange",
-        "credit": "Coordination Headquarters for the Treatment of Prisoners of War / AFP / Getty Images",
-        "caption": ""
-      }
+      "title": "Contrôle des loyers en Europe : qui fixe les hausses et comment ?",
+      "description": "Contrôle des loyers en Europe : qui fixe les hausses et comment ? Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEhacnNxc0JXX1JqeC1UdE5kZTl0QjMweV9JbW1KU2RyeHh0VlR0aU1vQ1ZsbWdvV0lNS2tveENfeWh0Z3QzVWl3TDdfMS1KRWdsXzdiUEo0V2N5QnFpTUlqV0xvNWR5TldYdUo1NGlqM3ZiUmVMZEpjaERWLVpNVktmb1U0V2FuSGFyeUlvS1ZlZ0R4WklGb3F6RjQ?oc=5",
+      "published": "2026-12-16T06:34:16+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     }
   ]
 }
