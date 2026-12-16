@@ -11,14 +11,14 @@ BEGIN:VEVENT
 SUMMARY:VBC Christmas Day – journée ride de Noël
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:2026-12-16 08:44:57+00:00
+DTSTAMP:2026-12-16 15:51:30+00:00
 UID:vbc-christmas-day-20261220@evenements-alboussiere
 CATEGORIES:VTT
 DESCRIPTION:Journée de ride et animations de Noël au bike park. Le parc 
  reste accessible aux conditions habituelles \; remise annoncée pour les r
  iders déguisés. Tarifs selon forfaits du parc. Horaires détaillés non 
  publiés.
-LAST-MODIFIED:2026-12-16 08:44:57+00:00
+LAST-MODIFIED:2026-12-16 15:51:30+00:00
 LOCATION:VBC Bike Park\, 310 chemin des Sernes\, 26300 Saint-Vincent-la-Co
  mmanderie\, France
 STATUS:CONFIRMED
@@ -28,14 +28,14 @@ BEGIN:VEVENT
 SUMMARY:Randonnée du Bas Vivarais — VTT Enduro
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:2026-12-16 08:44:57+00:00
+DTSTAMP:2026-12-16 15:51:30+00:00
 UID:randonee-bas-vivarais-20270131@evenements-alboussiere
 CATEGORIES:VTT
 DESCRIPTION:Épreuve régionale FFC VTT Enduro organisée par l’U.C. Alb
  enassienne. Inscription non renseignée sur la fiche fédérale.\nSource o
  fficielle : https://competitions.ffc.fr/calendrier/competition/2027/C41070
  05029/
-LAST-MODIFIED:2026-12-16 08:44:57+00:00
+LAST-MODIFIED:2026-12-16 15:51:30+00:00
 LOCATION:Ucel\, Ardèche\, France
 URL:https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
 END:VEVENT
