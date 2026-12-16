@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:44:16.515129+00:00",
+  "generated_at": "2026-12-16T08:46:36.502205+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -26,7 +26,7 @@
     {
       "name": "Le Dauphiné Libéré — Ardèche",
       "ok": true,
-      "articles_added": 20
+      "articles_added": 17
     },
     {
       "name": "Le Dauphiné Libéré — Drôme",
@@ -46,7 +46,7 @@
     {
       "name": "ICI — Drôme-Ardèche — À la une",
       "ok": true,
-      "articles_added": 37
+      "articles_added": 40
     },
     {
       "name": "ICI — Drôme-Ardèche — Infos",
@@ -61,12 +61,12 @@
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 67
+      "articles_added": 66
     },
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 54
+      "articles_added": 52
     },
     {
       "name": "Google News — Valence Drôme",
@@ -86,7 +86,7 @@
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 67
+      "articles_added": 61
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -101,7 +101,7 @@
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 6
     },
     {
       "name": "Google News — site:reuters.com/world",
@@ -131,7 +131,7 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 65
+      "articles_added": 59
     }
   ],
   "source_errors": [],
@@ -259,6 +259,15 @@
     },
     {
       "category": "france",
+      "title": "France : la contraction de l'activité dans le secteur privé accélère",
+      "description": "France : la contraction de l'activité dans le secteur privé accélère Boursorama",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR19jamg3bnpWcmJjWm1HZENtQUlybnJLUmtGN2RDZDJuQUFzMXFSdmNiQnRTbFk5V1FRZjNnT196REloeVdYelFxbUtYaFMxdnhac05YdWctRHUzeGhIWVdoR2kxM2JVRVg5dTk3UnJsQ0FvbmI4VVhjTjhMNzhmU1dBRFZVRVBuMDdON3g4NjJpVUtueTREWWl5OEdtWVpkSkg3NFd0R0liZGtRb1poOWU3M2VtRHJYOWdOVHZOaDhMdEtIQkRvM2VKWXJCbmRlM2pwNjY3QTlvQVRk0gHiAUFVX3lxTFBXM2IzZlFocUlSR0FpVlA4QTlIY09GM3hrSllsdE5aZHNHM1ZVMUJteUtyVFlBbXRTdDZiTlFQS1J4X1ZDRHR6dEd6V3Y3WllJemxyOU5hencxdEFCbEFLNmt6TWphem1JQkdQR2RicE9VY2x4RjB6OFdGdkdZUEVyTTdzZkhrU1VacWROZmpqdWxZZnVSOHFldjZISzhXaFk4TlRvZk5MMnlOUUNoREI4R256VE54enZsYjdzYURSV1Y0d2FxdktVS2o4aDFDYkRNcEczRDhWaFFlRkdyU00tS1E?oc=5",
+      "published": "2026-12-16T08:28:00+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
       "title": "EN DIRECT - Hommage national à Ginette Kolinka : \"Aucune polémique ne doit gêner cet hommage\", estime Aurore Bergé sur LCI",
       "description": "EN DIRECT - Hommage national à Ginette Kolinka : \"Aucune polémique ne doit gêner cet hommage\", estime Aurore Bergé sur LCI TF1 Info",
       "source": "TF1 Info",
@@ -282,15 +291,6 @@
       "source": "TF1+",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaExGWUhaNkRsYUNQcWF5ZVFpanZiVFdSOW5rXzFBdzNZcFlicmFpRFJUM0hsZC1TR3VGRGhfN0o0M2hWZXJxRVVUbjVMejdQT3B4WVJQcHAteldJMDVGN1ZxeHV4dnI4WUFVV2pRRm05R3l5a0FtS2pRb05EMHkxaEZkR2tJYkpRZmhjN3RGbFdINmdHRWFxQkJCYXdQb1ZSQ19waHBIZ0F4eFJtT2N6SDhfVW1mZGpjLVdqQkg2WlBpUVItR25nak9OaENHTjlzdldNaVZ5R2VCejVZZllPTmJJU3FObWNXN1dvQXZEQUw2MHFzNm1LQ3ZaU3dXR3p6a2lQMmUxMmlLb3ZS?oc=5",
       "published": "2026-12-16T07:35:11+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Grenoble, le gang des Colombiens",
-      "description": "Grenoble, le gang des Colombiens Franceinfo",
-      "source": "Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTkxkazN6MC1zeWJISmxLX3ZGaTV1VG9MWGNISXVFVHA3WDNQTFlZN0Q4SVp0LS0za1RfMWhhaHB6T3JfbUE4NDhNV0E2MUJ6aTBSRllxQUV6WHZIdTZ2dTJsMzJKdmFXQkVaUmlOMnRORWlrQTg5bldZdW16YkdLNmdIM05pckZERlozeVpSb0s3N2NRU1lXdDdEWU9TTTFF?oc=5",
-      "published": "2026-12-16T07:00:01+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
