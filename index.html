@@ -34,6 +34,18 @@ footer{max-width:900px;margin:auto;padding:0 14px 30px;color:var(--muted);font-s
 .mapwrap{margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#eef2f5;position:relative;z-index:0}.map{height:210px;width:100%;position:relative;z-index:0}.maplink{display:block;padding:9px 12px;background:white;color:var(--accent);font-size:13px;font-weight:800;text-decoration:none;border-top:1px solid var(--line)}.travel{display:flex;align-items:center;gap:8px;margin-top:9px;padding:10px 12px;border-radius:10px;background:#f0fdf4;color:#166534;font-weight:800}.travel small{font-weight:500;color:#4b5563}
 .special-watch{margin:0 0 16px;background:#dc2626;color:#fff;border-radius:14px;padding:14px 15px;box-shadow:0 3px 12px #0003}.new-watch{margin:0 0 16px;background:#f59e0b;color:#111827;border-radius:14px;padding:14px 15px;box-shadow:0 3px 12px #0002}.new-watch h2{font-size:18px;margin:0 0 10px}.new-grid{display:grid;gap:8px}.new-item{background:#fff;color:#111827;border-radius:10px;padding:11px 12px}.new-item b{display:block;font-size:15px;margin-bottom:4px}.new-meta{font-size:13px;line-height:1.45}.new-link{display:inline-block;margin-top:6px;color:#92400e;font-weight:800;text-decoration:none}.special-watch h2{font-size:17px;margin:0 0 10px}.watch-grid{display:grid;gap:8px}.watch-item{background:#fff;color:#111827;border-radius:10px;padding:10px 12px}.watch-item b{display:block;font-size:15px;margin-bottom:4px}.watch-meta{font-size:13px;line-height:1.45}.watch-price{font-weight:800;color:#b91c1c}.watch-link{display:inline-block;margin-top:6px;color:#b91c1c;font-weight:800;text-decoration:none}
 </style>
+<style>
+.manual-add{margin:0 0 16px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px}
+.manual-add h2{font-size:18px;margin:0 0 12px}
+.manual-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.manual-grid .wide{grid-column:1/-1}
+.manual-grid label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin:0 0 4px}
+.manual-grid input,.manual-grid textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;font:inherit;font-size:15px;background:#fff;color:var(--text)}
+.manual-grid textarea{min-height:75px;resize:vertical}
+.manual-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.manual-submit{background:#2563eb;color:#fff}.manual-cancel{background:#eef2f7;color:#344054}
+@media(max-width:420px){.manual-grid{grid-template-columns:1fr}.manual-grid .wide{grid-column:auto}}
+</style>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <style>
 .mapwrap{margin-top:12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#e5e7eb}
@@ -53,13 +65,28 @@ main{position:relative;z-index:1}.leaflet-container,.leaflet-pane,.leaflet-contr
   <div class="eyebrow">AGENDA LOCAL • ALBOUSSIÈRE</div>
   <h1 class="title">Événements des 60 prochains jours</h1>
   <div class="sub" id="subtitle">Agenda actualisé le 14 novembre 2026· Chargement du calendrier…</div>
-  <div class="actions">
+  <div class="actions"><button class="btn secondary" type="button" id="open-manual-event">＋ Ajouter un événement</button>
    <a class="btn primary" href="evenements.ics">📅 Calendrier iPhone — VTT</a>
    <a class="btn secondary" href="./brief.html" aria-label="Actualité">Actualité</a>
   </div>
  </div>
 </header>
 <main class="wrap">
+ <section id="manual-event" class="manual-add" hidden>
+ <h2>Ajouter un événement au calendrier</h2>
+ <form id="manual-event-form">
+  <div class="manual-grid">
+   <div class="wide"><label for="manual-title">Nom de l'événement *</label><input id="manual-title" required maxlength="120" placeholder="Ex. Sortie VTT"></div>
+   <div><label for="manual-date">Date *</label><input id="manual-date" type="date" required></div>
+   <div><label for="manual-time">Heure de début</label><input id="manual-time" type="time" value="09:00"></div>
+   <div><label for="manual-end-time">Heure de fin</label><input id="manual-end-time" type="time" value="11:00"></div>
+   <div><label for="manual-location">Lieu</label><input id="manual-location" placeholder="Commune ou adresse"></div>
+   <div class="wide"><label for="manual-description">Description (facultatif)</label><textarea id="manual-description" placeholder="Informations complémentaires"></textarea></div>
+  </div>
+  <div class="manual-actions"><button class="btn manual-submit" type="submit">Créer dans Calendrier</button><button class="btn manual-cancel" type="button" id="cancel-manual-event">Annuler</button></div>
+  <small class="calendar-help">Un fichier calendrier sera préparé. Ouvre-le sur l'iPhone puis choisis « Ajouter » dans Calendrier.</small>
+ </form>
+</section>
  <section id="special-watch" class="special-watch" hidden></section>
  <section id="new-watch" class="new-watch" hidden></section>
  <div class="toolbar">
@@ -171,6 +198,27 @@ function render(){
  loadMaps(filtered);
 }
 async function loadSpecialWatch(){try{const r=await fetch('surveillance.json?'+Date.now(),{cache:'no-store'});if(!r.ok)return;const data=await r.json(),results=Array.isArray(data.results)?data.results:[],box=document.getElementById('special-watch');if(!results.length){box.hidden=true;box.innerHTML='';return}box.hidden=false;box.innerHTML='<h2>🚨 Surveillance spéciale</h2><div class="watch-grid">'+results.map(x=>'<div class="watch-item"><b>'+esc(x.title||'Résultat')+'</b><div class="watch-meta">'+(x.date?esc(x.date)+' • ':'')+(x.location?'📍 '+esc(x.location):'')+(x.price?' • <span class="watch-price">💶 '+esc(x.price)+'</span>':'')+'</div>'+(x.url?'<a class="watch-link" href="'+esc(x.url)+'" target="_blank" rel="noopener">Voir l’annonce →</a>':'')+'</div>').join('')+'</div>'}catch(e){}}
+
+const manualBox=document.getElementById('manual-event');
+document.getElementById('open-manual-event').addEventListener('click',()=>{manualBox.hidden=!manualBox.hidden;if(!manualBox.hidden){const d=document.getElementById('manual-date');if(!d.value)d.value=new Date().toLocaleDateString('en-CA');document.getElementById('manual-title').focus()}});
+document.getElementById('cancel-manual-event').addEventListener('click',()=>{manualBox.hidden=true});
+document.getElementById('manual-event-form').addEventListener('submit',ev=>{
+ ev.preventDefault();
+ const title=document.getElementById('manual-title').value.trim();
+ const date=document.getElementById('manual-date').value;
+ const startTime=document.getElementById('manual-time').value||'09:00';
+ const endTime=document.getElementById('manual-end-time').value||'';
+ if(!title||!date)return;
+ const [y,m,d]=date.split('-').map(Number),[hh,mm]=startTime.split(':').map(Number);
+ const start=new Date(y,m-1,d,hh,mm,0);
+ let end=null;
+ if(endTime){const [eh,em]=endTime.split(':').map(Number);end=new Date(y,m-1,d,eh,em,0);if(end<=start)end.setDate(end.getDate()+1)}
+ else end=new Date(start.getTime()+2*60*60*1000);
+ const event={summary:title,start,end,location:document.getElementById('manual-location').value.trim(),description:document.getElementById('manual-description').value.trim(),uid:'manual-'+Date.now()+'@evenements-alboussiere'};
+ const link=document.createElement('a');link.href=calendarUrl(event);link.download=calendarFilename(event);link.target='_blank';document.body.appendChild(link);link.click();link.remove();
+ manualBox.hidden=true;
+});
+
 loadSpecialWatch();loadNewWatch();document.getElementById('search').addEventListener('input',render);document.getElementById('category').addEventListener('change',render);init();
 </script>
 </body>
