@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T01:57:03+01:00",
-  "publishedAt": "2026-12-16T01:57:03+01:00",
-  "expiresAt": "2026-12-17T01:57:03+01:00",
+  "generatedAt": "2026-12-16T05:56:25+01:00",
+  "publishedAt": "2026-12-16T05:56:25+01:00",
+  "expiresAt": "2026-12-17T05:56:25+01:00",
   "items": [
     {
       "title": "Exposition : \"Un Noël presque parfait\"",
@@ -34,6 +34,30 @@
       "category": "Culture et loisir",
       "description": "Rangez vos bottes de cheval, à la Ferme Intégrale on ne parle pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remis au goût du jour cette méthode",
       "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite-de-la-ferme-integrale-6395122/"
+    },
+    {
+      "title": "Chants de Noël",
+      "date": "16/12/2026 à 11h15",
+      "location": "Médiathèque Rhône Crussol, Saint-Péray",
+      "category": "Culture et loisir",
+      "description": "Chants interprétés par les élèves de l’école de musique. Gratuit.",
+      "url": "https://www.st-peray.com/evenement/chants-de-noel/"
+    },
+    {
+      "title": "L’as-tu vu ? – projection jeune public",
+      "date": "16/12/2026 à 15h30",
+      "location": "Ludo-médiathèque, Guilherand-Granges",
+      "category": "Famille et nature",
+      "description": "Film d’animation pour les 4-6 ans. Gratuit.",
+      "url": "https://www.ardeche.fr/agenda/7617430-las-tu-vu"
+    },
+    {
+      "title": "Cinéma de Noël – projection jeune public",
+      "date": "16/12/2026 à 15h30",
+      "location": "Médiathèque, Toulaud",
+      "category": "Famille et nature",
+      "description": "Projection spéciale Noël dès 4 ans. Gratuit. Durée non publiée.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/cinema-de-noel-8080174/"
     }
   ]
 }
