@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:53:23.307499+00:00",
+  "generated_at": "2026-12-17T05:05:44.491642+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -19,8 +19,8 @@
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 6,
-    "images_not_retrieved": 14
+    "images_with_verified_source_and_credit": 5,
+    "images_not_retrieved": 15
   },
   "sources": [
     {
@@ -31,12 +31,12 @@
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 15
+      "articles_added": 17
     },
     {
       "name": "France 3 — Ardèche",
       "ok": true,
-      "articles_added": 5
+      "articles_added": 6
     },
     {
       "name": "France 3 — Drôme",
@@ -61,7 +61,7 @@
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 65
+      "articles_added": 66
     },
     {
       "name": "Google News — Drôme",
@@ -71,22 +71,22 @@
     {
       "name": "Google News — Valence Drôme",
       "ok": true,
-      "articles_added": 7
+      "articles_added": 5
     },
     {
       "name": "Google News — Privas Ardèche",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 4
     },
     {
       "name": "Google News — Annonay Ardèche",
       "ok": true,
-      "articles_added": 6
+      "articles_added": 7
     },
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 71
+      "articles_added": 72
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -101,7 +101,7 @@
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 4
     },
     {
       "name": "Google News — site:reuters.com/world",
@@ -131,7 +131,7 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 73
+      "articles_added": 50
     }
   ],
   "source_errors": [],
@@ -140,229 +140,224 @@
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "14 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "15 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "Loisirs. À Romans-sur-Isère, une patinoire synthétique est ouverte",
-      "description": "La patinoire des Halles romanaises, sous la Canopée de la place Jean-Jaurès de Romans-sur-Isère, a ouvert ses portes ce mercredi 16 décembre.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/16/a-romans-sur-isere-une-patinoire-synthetique-est-ouverte",
-      "published": "2026-12-16T15:40:00+00:00",
+      "title": "Voici 6 idées sorties à Valence du 18 au 20 décembre 2026, du cabaret à plumes à l'escape game géant, pour que la pluie ne gagne pas ce week-end",
+      "description": "Voici 6 idées sorties à Valence du 18 au 20 décembre 2026, du cabaret à plumes à l'escape game géant, pour que la pluie ne gagne pas ce week-end jds.fr",
+      "source": "jds.fr",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZllkNkNWb0lUYmU5UzdsWmR5XzRkckUxVHB2c0pBbGNTWXM0Y2xRcG1hTDJZc3RjcWtiM1VrVVduSm92T19wTDhhWDRZeFlrT2F6RjI4cHRpaDdxTmtRcjZiRDBVUXFNdzR2ajlFRGZBUjVxbnYyNFZwdnk4Wlo2aDdRYjQ4X3lBUkMzZU9YS0RqbGdWY0FJS3NOQmdHOGZNdUlrdjROdmpSdWZES1AwQml3OUlNZkJUY0NrVg?oc=5",
+      "published": "2026-12-17T05:01:32+00:00",
       "department": "26",
       "department_name": "Drôme",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/CE6BCEC0-A0CF-48E7-B5BB-CD2CE3E85EB7/FB1200/photo-1797435548.jpg",
-        "alt": "La patinoire est ouverte jusqu’au 27 décembre. Photo Lucas Oriol",
-        "credit": "Lucas Oriol",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré La patinoire est ouverte jusqu’au 27 décembre."
-      }
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "local",
-      "title": "Drôme et Ardèche. Un épisode cévenol attendu dès jeudi matin : jusqu’à 100 mm de pluie en 24 heures",
-      "description": "Pas de neige, mais de la pluie.",
+      "title": "Ardèche. À Béziers, Olivier Amrane « tombe » sur Robert Ménard et lui apporte son soutien",
+      "description": "De passage dans l’Hérault, le président du Département de l’Ardèche, Olivier Amrane (LR), n’a pas résisté à l’idée de s’offrir une petite séquence vidéo sur ses réseaux sociaux.",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/environnement/2026/12/16/un-episode-cevenol-attendu-des-jeudi-matin-jusqu-a-100-mm-de-pluie-en-24-heures",
-      "published": "2026-12-16T15:27:00+00:00",
+      "url": "https://www.ledauphine.com/politique/2026/12/17/a-beziers-olivier-amrane-tombe-sur-robert-menard-et-lui-apporte-son-soutien",
+      "published": "2026-12-17T05:03:00+00:00",
       "department": "07",
       "department_name": "Ardèche",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/A927F6EA-D4B3-4CE1-A8B9-68B6438E6056/FB1200/photo-1797434795.jpg",
-        "alt": "Capture d'écran Météo-France",
-        "credit": "1797434795.jpg\" >",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Capture d'écran Météo-France"
+        "url": "https://cdn-s-www.ledauphine.com/images/8D0FF9CB-33A3-4F81-8838-B3D11E678986/FB1200/photo-1797433448.jpg",
+        "alt": "Dans une vidéo publié sur Instagram et Facebook, le président du Département de l’Ardèche affiche son soutien à Robert Ménard après sa condamnation. Archives photo Laure Fumas",
+        "credit": "Laure Fumas",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Dans une vidéo publié sur Instagram et Facebook, le président du Département de l’Ardèche affiche son soutien à Robert Ménard après sa condamnation. Archives"
       }
     },
     {
       "category": "local",
-      "title": "Drôme. Valence : une mobilisation devant le lycée Amblard pour défendre la filière bijouterie-joaillerie",
-      "description": "Le temps des mobilisations devant les établissements scolaires reprend, ce jeudi 17 décembre, à Valence.",
+      "title": "Drôme. La télévision polonaise s'intéresse à ces expatriés qui font vivre le Noël polonais en France",
+      "description": "Samedi 12 décembre, la gérante de l’épicerie polonaise d’Eymeux, Joanna Losicka, a reçu la visite de journalistes de TVP 1, chaîne de télévision publique polonaise. Ils ont fait le déplacement dans la Drôme pour réaliser un reportage consacré aux traditions de Noël des Polonais installés en France.",
       "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/education/2026/12/16/valence-une-mobilisation-devant-le-lycee-amblard-pour-defendre-la-filiere-bijouterie-joaillerie",
-      "published": "2026-12-16T14:27:00+00:00",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/16/la-television-polonaise-filme-le-noel-de-polonais-en-france",
+      "published": "2026-12-17T05:01:00+00:00",
       "department": "26",
       "department_name": "Drôme",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/6EEB8822-ABA3-490F-93E7-6EE65D0ADB1B/FB1200/photo-1797431100.jpg",
-        "alt": "Le lycée professionnel Amblard comporte une filière reconnue dans la bijouterie-joaillerie. Archives photo A.B.",
-        "credit": "A.B.",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Le lycée professionnel Amblard comporte une filière reconnue dans la bijouterie-joaillerie. Archives"
+        "url": "https://cdn-s-www.ledauphine.com/images/1AF12080-FFA0-48A1-A04B-7C19B5E5D2F6/FB1200/photo-1797447344.jpg",
+        "alt": "Entre chants traditionnels et spécialités culinaires, Joanna (à gauche sur la photo) a partagé la magie d’un Noël polonais à Eymeux sous les caméras de la télévision de son pays. Photo Amandine Bacconnier",
+        "credit": ") a partagé la magie d’un Noël polonais à Eymeux sous les caméras de la télévision de son pays. Photo Amandine Bacconnier",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Entre chants traditionnels et spécialités culinaires, Joanna (à gauche sur la"
       }
     },
     {
       "category": "local",
-      "title": "Val de Ligne. Le plan local d’urbanisme intercommunal approuvé",
-      "description": "Jeudi 10 décembre, le conseil communautaire Val de Ligne a approuvé le plan local d’urbanisme intercommunal (Plui), après quatre années de travail, un coût de 175 000 €, avec 150 000 € de dotation et un versement pour dix ans de 2 €/habitants par communes.",
+      "title": "Rugby - Nationale 2. Saison blanche, serial marqueur : qui est Arnaud Sola, l'un des joueurs cadres d'Aubenas-Vals ?",
+      "description": "Victime d’une opération de l’épaule le privant de terminer la saison dernière, Arnaud Sola effectue un début d’exercice tonitruant en étant meilleur marqueur d’essais (sept au total) de sa poule de Nationale 2. Le centre du RC Aubenas-Vals revient sur son évolution au sein du club ardéchois ainsi que sur son rôle dans un effectif actuellement leader du championnat.",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/politique/2026/12/16/le-plan-local-d-urbanisme-intercommunal-approuve",
-      "published": "2026-12-16T15:20:00+00:00",
+      "url": "https://www.ledauphine.com/sport/2026/12/16/le-retour-en-force-de-sola",
+      "published": "2026-12-16T20:35:00+00:00",
       "department": "07",
       "department_name": "Ardèche",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/F5236CF4-03A3-4C48-9E8B-E367F4516FD5/FB1200/photo-1797434460.jpg",
-        "alt": ". Photo Bureau d'Etude Alpicite",
-        "credit": "Bureau d'Etude Alpicite",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré ."
+        "url": "https://cdn-s-www.ledauphine.com/images/481405FC-14CA-428E-84D1-D2836A4B9573/FB1200/photo-1797458058.jpg",
+        "alt": "Arnaud Sola a inscrit sept essais cette saison avec le RCAV. Photo Albert Lictevout",
+        "credit": "Albert Lictevout",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Arnaud Sola a inscrit sept essais cette saison avec le RCAV."
       }
     },
     {
       "category": "local",
-      "title": "Beaumont-lès-Valence. Qui sera élue Miss Élégance Rhône-Alpes ?",
-      "description": "Samedi 19 décembre, le temps d’une soirée, Beaumont-lès-Valence sera la capitale de Rhône-Alpes de l’élégance.",
+      "title": "Santé. Où en est le pôle santé de Livron-sur-Drôme ?",
+      "description": "Quand pourra-t-on consulter un médecin généraliste au pôle médical de la Madeleine ?",
       "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/16/qui-sera-elue-miss-elegance-rhone-alpes",
-      "published": "2026-12-16T14:22:00+00:00",
+      "url": "https://www.ledauphine.com/politique/2026/12/17/ou-en-est-le-pole-sante-de-livron-sur-drome",
+      "published": "2026-12-17T05:01:00+00:00",
       "department": "26",
       "department_name": "Drôme",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/45309B3F-7A43-4906-8D40-B170DBC1C01C/FB1200/photo-1797430849.jpg",
-        "alt": "La Beaumontoise Maëlys Papa, candidate au titre de Miss élégance Rhône Alpes. Photo CDF Beaumont",
-        "credit": "CDF Beaumont",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré La Beaumontoise Maëlys Papa, candidate au titre de Miss élégance Rhône Alpes."
+        "url": "https://cdn-s-www.ledauphine.com/images/7DFE6D01-4BAB-4CF8-BE17-048663FD1ABE/FB1200/photo-1797432183.jpg",
+        "alt": "Le Dauphiné Libéré Le Dauphiné Libéré",
+        "credit": "1797432183.jpg\" >",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré"
       }
     },
     {
       "category": "local",
-      "title": "Lachapelle-sous-Aubenas. Pompiers : Nicolas Maneval prend le commandement de la caserne",
-      "description": "Il y avait beaucoup de monde, le 12 décembre, dans la salle polyvalente à l’occasion de la Sainte-Barbe, patronne des pompiers, et de la prise de commandement de la caserne de Lachapelle par l’adjudant-chef Nicolas Maneval.",
+      "title": "Annonay. Les petites mains du père Noël se trouvent aussi aux Restos du cœur",
+      "description": "Mercredi 16 décembre, c’était Noël avant l’heure aux Restos du cœur d'Annonay, avec jeux, goûter et cadeaux. Plus de 40 ans après l’appel de Coluche, force est de constater que l’action de cette institution de la solidarité est toujours aussi essentielle dans une société où la précarité est malheureusement une constante.",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/environnement/2026/12/16/pompiers-nicolas-maneval-prend-le-commandement-de-la-caserne",
-      "published": "2026-12-16T15:18:00+00:00",
+      "url": "https://www.ledauphine.com/social/2026/12/16/les-petites-mains-du-pere-noel-se-trouvent-aussi-aux-restos-du-coeur",
+      "published": "2026-12-16T20:22:00+00:00",
       "department": "07",
       "department_name": "Ardèche",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/C8CA7AE9-37D5-4429-ABE0-154D396FF004/FB1200/photo-1797434311.jpg",
-        "alt": "La tribune avec les officiels entourant l’adjudant-chef Nicolas Maneval qui a peis le commandement du CIS. Photo Jean-Paul Blanchard",
-        "credit": "Jean-Paul Blanchard",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré La tribune avec les officiels entourant l’adjudant-chef Nicolas Maneval qui a peis le commandement du CIS."
+        "url": "https://cdn-s-www.ledauphine.com/images/B540B9EB-FAFB-414F-B10E-61D45F8EE851/FB1200/photo-1797452715.jpg",
+        "alt": "Chantal, Ghislaine, Valérie, Aline… font partie des nombreuses femmes bénévoles aux Restos du cœur à Annonay. Photo Etienne Gentil",
+        "credit": "Etienne Gentil Deux Josiane ne sont jamais de trop pour donner un coup de main aux Restos du cœur à Annonay.Photo Etienne Gentil Maeline et Anouar apportent leur jeunesse et leur s",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Chantal, Ghislaine, Valérie, Aline… font partie des nombreuses femmes bénévoles aux Restos du cœur à Annonay."
       }
     },
     {
       "category": "france",
-      "title": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France",
-      "description": "Marine Le Pen se dit prête à mener sa campagne présidentielle \"avec un boulet au pied\" pour \"sauver\" la France Franceinfo",
-      "source": "Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNUEhuSmdtX1JOeW44RG9hdXFkVWZkYUE3UWJ3NzFfWkRITHQzQXNmSktaanRLZm9kcFpldHJtNFR1eEI5UUpfbGpmZkFiZHJVb3FsMF9aZWZTanppMmc2blNhcHZrWnhsekw5MjhzQkhwOUNnX2N6ZFBjRmJWSzVqSExOMVBuMzhJYktPM1pndTdKakE0MnY3OVZOb2o2S1lleUpXNTgycWM2eTBOTG5CelBlVUV1emNMT1AyUnM5bHh6dmFUcjBKZUU0ZUNxQS1PdmFoMFJSbkIzdVJJckxTYzR2Y29heEJ0RGozZGRyRFlpdGRNMGlSVGt4a19ZQ1c0RWplbXNrdlhEOWVheElneVF1NWppaTRqazRUc1lRS1g3eC04VnhOQzVfMDNKYl9rOEtZSWlWZUVqSUVSWmhV?oc=5",
-      "published": "2026-12-16T15:39:48+00:00",
+      "title": "Le sommet sur le budget européen décalé au 21 janvier",
+      "description": "Le sommet sur le budget européen décalé au 21 janvier Orange Actualités",
+      "source": "Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbE1aZnBCRjFZQmJiT29tMEVCQWFFMGpQUmwzZnlXbW5Pejl1b1BkbUdpMkNRRmdxb24xQXRGQTdxZFk1dDZSWWtpdmU4UE94bWJpVHFPY3I5Zkx3N3NEaDVGbndVMzE2VWcycmFETi1Yb0RDS2RhSS1TOU5TNVpjZ0xyaDJsTmVtcHdpTDBWZktpdjFRTU1EVFNTM2MyRkRNcmxIaUJjMEw?oc=5",
+      "published": "2026-12-17T00:31:04+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Cyclisme: Paul Seixas au départ du Tour de France 2027",
-      "description": "Cyclisme: Paul Seixas au départ du Tour de France 2027 Boursorama",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcDN3ZkIxQkozSE0yS1R5Y2Z5M3l6N2twUEFnTUM2a0FManBncXJKR2tCTERNRGpicVBuYnZFXzZVQ0pfSkZFNTJ4YV8xakwyd2NteFFuM05IbjZETF9CUGNYU2ZpZ1ZFMHM0UHlJMlJlNk5LNXJvNFY1Zno2bmhiV210MkZiUXhpQjZlQVRyWU1oaldzVlFCNzV3NmFwNGltcUh2LXlmdWJnRVpwVEJvMkVaSi1xeEZ5TkpNVFhXRm9UemFEa3Qwc1FtUmNFQ0dTd3NvdExfeW4zdmc5ZWfSAeMBQVVfeXFMTzlUT2tidlplRnVJUnJFenJKb3didlhwM2ViYzJrbFlXV0stdWZLRjljUHgxYzlvNmYzUTNUMG5yUWxOZ3hBUnk3dUlHZHFiQnIxSGR6a3RfYTlKMWtURGlVZHdGLWJTRE80Nmo3Q183S0hDdHFKVkVKTXdFdXZ0MVpSSGc0ZVZhSzNBZjBGaWwxRURBQ3U0ZXFTaG9fWnZmQ0hnQWh5amxHcnk5b1VmclQwby1nRWVJMFpZSWU5VkN2SWE1b2I4TTBfbkM1b1RzSjNXMEdPRDFIcE1fYjNFYUJpQVE?oc=5",
-      "published": "2026-12-16T15:38:24+00:00",
+      "title": "Gap bat Chamonix et se qualifie à son tour pour les demi-finales de la Coupe de France",
+      "description": "Gap bat Chamonix et se qualifie à son tour pour les demi-finales de la Coupe de France L'Équipe",
+      "source": "L'Équipe",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMnFRaWt0ZGw5eW9ZeTFwU3pORXVaUEowVjZsc0d6MlZRYndCanpMdXlhdGc1dUtkYUdOLWpNTDRaV25JN0kxdjI0OVFYcERIUjZyV1Y5ZGZlYmdPdG55UC1zYmVyQmswLXkyYk1sX0E5VjFyZHBjc01HdFlZUDY5bVhaT3Rjc3NkNndSeFFaMk4yeHFreDZyYVJYTlVBZHlTRExsVVl4QjRadkp3TW8wdnA5NkJLQ3p2MXNQWnlMXzNEUU5QaE5CVjh1WU1mMzVCU2dIWlMyVVd2MWxXaVE?oc=5",
+      "published": "2026-12-16T23:01:35+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Immobilier : les logements neufs trouvent de moins en moins d'acheteurs",
-      "description": "Immobilier : les logements neufs trouvent de moins en moins d'acheteurs Franceinfo",
-      "source": "Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ2RKekhTZzlGd2c5U08wOGg1eThxRXlwTzJrNUtqYjQxOVZUVWFoOHB3S3h3R29XdV9DZWxnMlJQczkxLWNwUTd1ZFVFNXlKRTdVSU4yR21oTmliUmxQVXpCRWdGU2Zibi1lc0VUeE5uYTJXUEhxS1pWUm1nT1JzXzNtNmRIOThHNk55WXo4V3FmMkM0bHIwRUZUYVZPVi1IQklfd3duX3FNTUtjMjZYNDZoX1BsZVpraElqb28yZm5CZFUxQmtN?oc=5",
-      "published": "2026-12-16T15:38:08+00:00",
+      "title": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine",
+      "description": "Emmanuel Macron appelle tous les pays qui le peuvent à fournir des intercepteurs de missiles à l'Ukraine franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSEtFYldSb0xUTEFqUzI4OUhjUVd0TEZlSXl6VUV4Y3RuaThyWEVSdVIyaFB3Nkpxd1YwNjM0T2s4eExqbzIxbnNsZmFlQXQ5aDJDV0ZVNUhDU0lWazNDUzVMZDlNaUZDUmk5UExieExvSEhSakdSWlhILVg0M2lhYlc5QlhXcldCMjdONkx4cTM0bDdKVmRSSGhqYm5MYVZCS1phdFdTV2lZTExuM3pDeTlIb0lBZTJvXzVVN3EwLWhCeEtWdXJrLXFjUE5Xb2Z5Z0JQQk9VZ2dJTDNXdlE2MXZHTDNKUU9GZU5xS0ZMRTc2WUE2ZGJiMV9VdFZyNU0xcjhVd0x6UkF3bEY1Wkhz?oc=5",
+      "published": "2026-12-16T22:32:46+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "« Bal des faux culs » : Sébastien Lecornu répond aux sénateurs LR et aux centristes qui ont quitté l’hémicycle furieux",
-      "description": "« Bal des faux culs » : Sébastien Lecornu répond aux sénateurs LR et aux centristes qui ont quitté l’hémicycle furieux Public Sénat",
-      "source": "Public Sénat",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQldydDhzS1ZvWldhMUFUWlNzSnRrQTY0bXZKSFhtUUFsSFJMcFNGOGhiVnVlVmhSLWhGRzRpLU5zZFhmdXBWMl9hRzdYb20yQlc0bExrMEo0WWE4SGYtMW9ZS3FJdldWUzF5blplejBNOUxWVV9MckI2RWUwbllzdzBQRzJSLW10SzlRVjJiT3lVejB2R0V0WS1Jam1GQldHNGJRazN2NldUR3cxdVZHb2ZqeWtRMTdlYVRrX3NIQlNjMVVlZUtnMzVBVU9ZeERRWlJUMGNEamV5blFITWNLUHl1bWM3WEMxLXpKOWUycEI?oc=5",
-      "published": "2026-12-16T15:34:10+00:00",
+      "title": "Hauts-de-France : une adolescente de 13 ans est morte à son domicile après un état grippal, une enquête ouverte",
+      "description": "Hauts-de-France : une adolescente de 13 ans est morte à son domicile après un état grippal, une enquête ouverte Ouest-France",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQmlsa2hJNENBNVZoNC1vUkREbWdid2dlWXJvb0UtU1BkTU5yYTVMUmpUSVZZTEdZelA0UVhuVVdOS2RYS1VFUk16Wi1EOE9vQTg3cmZTVTVrc1hGVnJrTnNSOUJUUXdXd1htTGN4UkVRSFZURVhVeTVnU3F6SW1mNUhIcG0zc1J5YjdlNDJ3eGp0T09WU0g4VE1yQWh4cldhTXJBNkJwQ0R0clZCQ3pIby1CUzFNcVhqd05wb1ZkUjdiUzN4NHpQYi1IME9KY2Rsenpfb3RSYmV0Q0p2REt1NEtocXhMYjV6R25Wei1JcG82eXVxWDY5SGI0VlRsdlhzT3JVaW9OQjdmMkMyLTdHd3FNWnY?oc=5",
+      "published": "2026-12-16T22:08:42+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Hommage du Sénat à Ginette Kolinka: « Son témoignage nous oblige à nous souvenir, à demeurer vigilant et à ne jamais en aucune circonstance détourner le regard », déclare Gérard Larcher",
-      "description": "Hommage du Sénat à Ginette Kolinka: « Son témoignage nous oblige à nous souvenir, à demeurer vigilant et à ne jamais en aucune circonstance détourner le regard », déclare Gérard Larcher Public Sénat",
-      "source": "Public Sénat",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOM2ZoM0sxTzBXN2E2bnJ0ZjE1OGlqQ1pJM21RM0toZ2FveXlsWVY2dFVFMmw5WHp0WHZMRk9qczZiYUloenhkbmt1ZW5wM0N0MWVEQjhKRW5XOWRSLTlhdG1ZY1Z6dC1BMHRoOHd0MU82ZTU3VkVUZkFYanc0SjVEbmxLejg4VnVBRXNWT1d6aG5KeUtLNlZKaVhzNzFoYURkcnJVSGZqLXkzV0pWbzVHeVhpSTYtY2doNEgtQ2VBNjN2UWRmeS1RNFZyQUxRS1p0N3JhcEtXWS1CTC04THBtdHhnQ1k1OFNQczE5YWNKQkFjS2l5ZnBQTVZrOUhhLXkyazJTdkViYnA1ZlNkcHRDakdpbE9XZDd0S0toRUJIZUg3NmozTTBMc1IzTFJBMFRjR0VBc3JUNmpHN28?oc=5",
-      "published": "2026-12-16T15:19:03+00:00",
+      "title": "\"Le diable se cache dans les détails\" : au cœur des palaces, des hôtels qui visent l'excellence",
+      "description": "\"Le diable se cache dans les détails\" : au cœur des palaces, des hôtels qui visent l'excellence franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeFBkZEM0eWNQNFBYZml6d05OdHloOFF3SW9HTG1nQnVVVTN3V2lhVGdZOElNblR3bTd2RTRIcGtyc2J0MzhZWHMxOGhXUkVwdWR3X0c4Y2dOOVRHMWtQYjZDc2JPdWhkRjNVcTBrTS1SR0JGUWFUVWlrYklZblc0SFpmcEc2RU1XWVFWQUhtMFBnR251MDZScG1Ed1dmNWNUQ3VuLVZYdmJXeU5mV0ZtV21IdnRsNGMwTjMyNUFEQ2lvT1ZzenR5dWN1ZUdfQUljcU4tX0xqZ0IwNlV1UEhnWA?oc=5",
+      "published": "2026-12-16T22:01:48+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Budget 2027: « Le Sénat n’est pas le paillasson du gouvernement ! », s’agace Jean-François Husson",
-      "description": "Budget 2027: « Le Sénat n’est pas le paillasson du gouvernement ! », s’agace Jean-François Husson Public Sénat",
-      "source": "Public Sénat",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLVJwcW5sLUlReFJoMVFRLVl5SHFHNDMwajhGX2U2a004TkxZZmM1LWFoc0ZzLWMxSmxIbF9sZ3NKVGN6cVM3LS0tREtheVJ3T05ISGhvdEVuLXRHRmJ3TEZWak1oaHZob3B6bDlMWU9lRHB3akNWbmdNbmlVekpRcUJoOGZoQjB2TVJXMHFVOTNsSFRHTmZ2akwtTVJVWUlXRVo1YWxIcGlnMk8zRGpXbDFMVWp4U2k2bFNfbTRMRHJwN2xzRmJmbkVOczhObm5D?oc=5",
-      "published": "2026-12-16T15:02:29+00:00",
+      "title": "En Chine, les marques de luxe françaises en perte de vitesse",
+      "description": "En Chine, les marques de luxe françaises en perte de vitesse franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnRDRzllN2M0RkFaSGZlOFlHZW1qYjdxOWd3RGZjZVNiOUxzLXFpLUNsSzR4WWFnVklQSGhVeThBd2FxNmRvbG44NnNvQ0hnVnFvektmMWNodU1VbGNOQzdPZHBWR0VLMXZwbFdXakpaT3ZZRDFUdEo5eW14aS1BRVJuOU1DX0FjdTUwQk02VkRqdkMwWkllWEIzRk16dURPQUpPd1VrZUtjQktMakJv?oc=5",
+      "published": "2026-12-16T21:49:28+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Vidéo. Modi à Bruxelles pour signer un accord de libre-échange UE-Inde",
-      "description": "Vidéo. Modi à Bruxelles pour signer un accord de libre-échange UE-Inde Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjdoaVFsTm5WNGdWSGxBNHdWNWdISHlmbXFWSllCSmF6MEVqWS1acGJlODR6Mmo5NTVKV2tFUTBIZnMtTU12OFQtcUppTWdGa3NvUkx0dmE3M3R4N1czN09wMmlyTVhRVnViT0k5RlVTWmZGMnJSWjdMOGVlZkJfR1FhbHNHSktxS2lmZlUwUEFpaThWS2NoMEFrUF9wVkhuemhPLVpPTWllRTk1MVJxRjF2QjltQkpDN3Zv?oc=5",
-      "published": "2026-12-16T14:52:31+00:00",
+      "title": "Le monde en images",
+      "description": "Le monde en images La Presse",
+      "source": "La Presse",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JdEpLWjFXaVEyNjlaeUpEZzJOeWdZcFhveTN6dEtIN1dNWG9MNHlqRUwwM2VHU0FfU1R1WFhjTFBvU0tZZjNzLXNjd0ZrcG1YclBIMTVvc0VleDFnWUlhNDBUVjdwYk1NMnJXQ3RVcG1ZbTU5ZHRMUFYtUQ?oc=5",
+      "published": "2026-12-17T00:30:00+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Malgré la polémique Trump, VW approuve l'usine Audi en Géorgie",
-      "description": "Malgré la polémique Trump, VW approuve l'usine Audi en Géorgie Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWUhDQlRwZTdPQThWWkk0bXBvZk9nTmF3d3c5Vi1YWGRjX0ZyV3QyUHlydkllQnRWYWlHMEw2VjBkU3FWTVg3VHlRcTV5OV9qay1EbXJsTG9POU1EZHUxZzlwUGxJQ3BSTDh2QUtaeHhBeVJTLUFBaHRURXlBTWVBZ1FDYmdKTjVqTlhfOWRPNzhjWmFlZUVuOUJYYw?oc=5",
-      "published": "2026-12-16T14:34:45+00:00",
+      "title": "Vidéo. Banksy confirme une nouvelle fresque sur la façade d’un magasin au pays de Galles",
+      "description": "Vidéo. Banksy confirme une nouvelle fresque sur la façade d’un magasin au pays de Galles Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdGxVOG9XTmM3d2t5YkhWQ3djT2k1MVBEbHJBTzZYYXdMYlRCRzhrZ3ZiR3VDS1U1dDJITkhST1BJNUc5TE1JZlc0N29tTDBxc2pmcXBiY3o5X3hZVWRxTUZkeVFOUlk2VTQxb3RCWVRNbzYzMmpNbUlrclVrREhENlcwdFpINE1qbnF1S28zZHBxWklIZjJBdmNhcGh6UHJDbFBHSncyWl9oYzhkS2M3N3lSU295XzlOZFJWckN3?oc=5",
+      "published": "2026-12-16T21:32:25+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Volkswagen valide l’usine Audi en Géorgie, États-Unis, malgré la polémique autour de Trump",
-      "description": "Volkswagen valide l’usine Audi en Géorgie, États-Unis, malgré la polémique autour de Trump Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSW05ODRxSElrVkp4VWFma0ZGRDZ2U1FmM1ZPM2haUDNndS1qMnZuLTR0a0xTY2czSUhXTHNBVmQyaUFSSlJHaVVNTW5fZXpRVF96TnRFTlVpN3ZsOXU1NmtpSmZ2MTlubnVxTVNQdGhZQjlHeDNNWG14LU5nb0U3bWRIYU9qTEE3bDBXd1hVZXpiUHdQM1JMaU12SmRuUlZIUDNfTC1ZTmlqbmpsV1pSNE1wdnNEUW9LOTBqSFctcjRFek9JcjJQcmtEdlA1VW13X1RSN1VKeEphaDVjTXhBWGFnNE5ZaE9zT0JRdThLbFY0VTdIZHpDY0R4ZlJqNDlxNEY3N1FIVjFnVkdpcW85OE9fckZUN3E3?oc=5",
-      "published": "2026-12-16T14:34:45+00:00",
+      "title": "Le réalisateur russe exilé Andrey Zvyagintsev obtient la citoyenneté moldave",
+      "description": "Le réalisateur russe exilé Andrey Zvyagintsev obtient la citoyenneté moldave Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZlR4VVV6dVFQSXpkQ0ZqdzlYbVJOMk4tZDlmZUtmOE1oMTlWc0tTWmtwRjNMSmx3WHBpd1RPUnJBRjFNc0sxdVRYQ2pRbkV5RmRtcjhyNVRqcUFoZ1pwRkJuNFNmbFhGa3hMaHZoRHR6RENMMjhhYU9EVVU1SVFJdHJ3dFFhbjl0Zk9Ld1dScURLeFdWd3h5Q0JRYnpMODE0cHhGWTVVaVZDUnAtelg5Qw?oc=5",
+      "published": "2026-12-16T20:56:07+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "À la découverte de l'art rupestre antique d'Asie centrale",
-      "description": "À la découverte de l'art rupestre antique d'Asie centrale Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTJRVjE0RmRsWGZCYmtPUEZoZGtGbFhkcExteDB6NXFQVW8wVU1jTzZ6RFczOU5wTHpuMkczb0pDY0VPR2pvR1lLV1dIeGM4VWRmcDRiSzVubHZLSHJwT014OW9CdGNEcTA1S212eGozN0tnTW5sZW1xdDZGc0xPcmxvbEdrS05ueWJiRnVhS25WTFpsZVA5dk03X1hxS19jOERmTFU0NWRybFU0NWw0?oc=5",
-      "published": "2026-12-16T14:00:57+00:00",
+      "title": "L'UE et l'Inde signent un accord commercial majeur",
+      "description": "L'UE et l'Inde signent un accord commercial majeur Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbDNId1BqbnJFaW5KMS1Ob3hxUGE5NHdUQ3cwSFZic1ZudzdFTGM0Y0xRZUpIdW1DU1FFVUZvRHVQaFJpOTJCaG5vaXdxck1IbWh0WGNmaG9aY3BpUlNrZXJpd3FyMmlwcEVNLTVQSElaWEt4aW13YV9TMVBDbWRFNjdfbHF2blRHSVhr?oc=5",
+      "published": "2026-12-16T19:58:07+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Vidéo. À la découverte de l'art rupestre antique d'Asie centrale",
-      "description": "Vidéo. À la découverte de l'art rupestre antique d'Asie centrale Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa0xrVEZOdkN2OVE2UVhBVm50WGxlc1gyeUpvQlZKUUc4N0hWbEdGNjhiWnFNTEJvYkVRa0YxcXFpMHI1cEpETlhRZEhLNGJMM2Q3SnY5eWxOd21yRTJNOEpiR1BBNW82VjVQeXE4bG9XejRXZkdUTUVGMk9kQWNXVmFBUDlCNVktRm9CMUJoY2dMWXl6dlkteEttUDZwcnlLeU5XS1ZNc05ZR05aSHJEMW10a1IwYXc?oc=5",
-      "published": "2026-12-16T14:00:57+00:00",
+      "title": "Vidéo. Serbie : les secours fouillent les maisons dévastées quatre jours après la catastrophe industrielle",
+      "description": "Vidéo. Serbie : les secours fouillent les maisons dévastées quatre jours après la catastrophe industrielle Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQnU3TlhfbFVHenNraldLQ3MxVjhlSFQxeEpTelpEeURxUW9GLWNwdEVYWWNKX2M2bUlVdTI2NzBZbEJOVkY1NHpnOUpQd01jWWxFRXFmaGN6LW9OYl9paDFYb3AxOHFBRU5qNHpjejlQLTFrTXZwV3ZlRjFvQjhscGFPYjJ2Mzl5UW5pbDhpTHdiQkZNUGNZMUNZRndZQzc2ZE14N2ktaFAzUC1yX3ZqY1FMVWI0U3VNMlJFR3NBakthMkQzQ3kwOQ?oc=5",
+      "published": "2026-12-16T19:10:43+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Qatar dévoile et préserve les secrets de son passé archéologique",
-      "description": "Qatar dévoile et préserve les secrets de son passé archéologique Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVpvdzBZV3dDRUJTeWZqclBnSzJhQU56cXFibkVQZlgzeFhNZEhqdmktZVB1WTllaXJGMFEtdC1YdlJFd21ZdFpiV1lxcmFyUThleGVEdXNyTG54UThPSG14cFF5WWhPUjUtUl9oV19ibEhzdUZzMmNvYkU2YjF6ZTc1Y2JwZDdWdnNGdDI0YkVtYU1WXzF3QXVER1ZKUFY2?oc=5",
-      "published": "2026-12-16T14:00:47+00:00",
+      "title": "La Finlande se dote d'un nouveau système anti-drones à sa frontière avec la Russie",
+      "description": "La Finlande se dote d'un nouveau système anti-drones à sa frontière avec la Russie Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0RONXMtZW41LXRySVVvS08zSEZaZEQzM0lwcUVsSlhQbmFKano3YmdxM085OXQ2ZHJaU0lYSDVrd00zQm9Fb09ZQTVobFdid1FyTk9KX3dQcFRNTmJWdGtoZXRwcmhrMU9LeXlseXhQWVE4cGJCeGpkM0czOU1EcTJHLU5vaTlYSjM2Q1pBOEdVaW1xSFcwdVdYaWVhX0kzS05OMEpUaTVYb3dVZXRISnh2Z2cwWXM?oc=5",
+      "published": "2026-12-16T19:04:21+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Vidéo. Qatar dévoile et préserve les secrets de son passé archéologique",
-      "description": "Vidéo. Qatar dévoile et préserve les secrets de son passé archéologique Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa2lXR2YzQ1VJMEJjZ1Ztc1otamlNVUhQbmQ2ZjhDZVhMZ1JqUGI3d1lTTjBnT0FmRzlueW1YN0d4OG9fR3I5NnFCQ1Vpc1F0M3BsbnlQWFJqSkprZ2VXMV96RUI2UTg3RF9PeHdVckRKUzRxbzl5cGUyS3lmZUhXcy1zRjIxMTFfRGo3NFpWNGViblZ3YjVoVHBtazNGeU5BWnVPOTk3T0U?oc=5",
-      "published": "2026-12-16T14:00:47+00:00",
+      "title": "Stellantis chute de 9 % en Bourse après reports de paiements aux fournisseurs",
+      "description": "Stellantis chute de 9 % en Bourse après reports de paiements aux fournisseurs Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcmJyYVh1Q1JneDFRSFZnUndOVXpFakZheVZLUmpmQUVfWFRYbHFURHdxaV9VdkhITXNsNzlkLVp0QXEzS3Bha1VqRVEtVDlWNnZvemVKOURvWllYYmg3NTlvX1NXdThBVnVwcWQ0NzNTRkZnNG1UU0dWUlF3ZzQxZnE0WTBrVVhzTlRuZVpXeERnRkJXaFZQcThWaXlsMU96eXpTQ1J6OTVzSW8xX2p3?oc=5",
+      "published": "2026-12-16T18:28:22+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Vidéo. Indonésie : à quatre ans, elle joue et dort avec un python de 100 kg",
-      "description": "Vidéo. Indonésie : à quatre ans, elle joue et dort avec un python de 100 kg Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYk1xdlZHckpHcEdCM2ttdmU4OE9IOUxtTmJrUDI5Y3BnR1Y1elNoNFJIQkdHNW1RdFlzRmw0SGVoWlVJR3pJNnloUmdzN3VxTGZYeXY4eTBZbzh0MnZEYmdqTGlQM3JablFoMEo4aXdJWTVXUF9Uc1hMOEQ0eFB4blVGUF9xZWlKSjBocXBrWVFjaEVSNjdnQlJvT0YyNGhncWVVTTU3cWgxZw?oc=5",
-      "published": "2026-12-16T14:00:16+00:00",
+      "title": "341 journalistes sont emprisonnés dans le monde, la moitié pour sécurité d'État",
+      "description": "341 journalistes sont emprisonnés dans le monde, la moitié pour sécurité d'État Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnZsbUVrZ3dkcGpuTEEwbzJMUEQ5dUdtc1RmWUd4eUFWbE01M0FfX3Uzc2s2WE12MjZveWpDTFZlbDBTUVliblBXLWNuSWhnODdiMjVQNkhwNWpHRmF3bDNVaUthOG41c3lKY1hiUTdYSG0zSGI2dTNWOWl1bkFQU212eC1yQXkwblQ0SGtnWnk4NHZJN3FYSjlRTGdlQ3pSZnhFaVpzUEZOMkZUd0pQWWh3?oc=5",
+      "published": "2026-12-16T18:16:29+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     }
   ]
