@@ -1,0 +1,266 @@
+{
+  "run_id": "2026-12-17",
+  "started_at": "2026-12-17T06:01:56+01:00",
+  "ended_at": "2026-12-17T06:03:34+01:00",
+  "timezone": "Europe/Paris",
+  "status": "success",
+  "phases": [
+    "recherche",
+    "préparation",
+    "publication",
+    "vérification"
+  ],
+  "events": {
+    "examined": 114,
+    "retained": 106,
+    "added": 2,
+    "modified": 0,
+    "expired_or_removed": 4,
+    "duplicates_removed": 2,
+    "generic_agenda_pages_removed": 4,
+    "vtt_published": 2,
+    "vtt_added": 0
+  },
+  "news": {
+    "examined": 20,
+    "published": 0,
+    "reason": "Aucun nouvel article vérifié depuis l’édition précédente; les 20 cartes existantes étaient encore dans la fenêtre de 24 heures à l’heure du contrôle. Fichier non modifié."
+  },
+  "special_watch": {
+    "rammstein": "Aucune nouveauté confirmée.",
+    "canon_francais": "Modification confirmée : ajout du 6 mai 2027 au banquet de Montélimar; dates et disponibilités actualisées."
+  },
+  "unchanged_files": [
+    "brief.html",
+    "actualites.json",
+    "index.html",
+    "config.json",
+    "veille.json",
+    "README.md"
+  ],
+  "published": [
+    {
+      "path": "evenements-web.ics",
+      "commit_sha": "fed2a47f8c1ccebeca2c611f0fb720c089d2cb69",
+      "file_sha": "f2d7bcc50d144ef1636658739e375d720da5620c"
+    },
+    {
+      "path": "evenements.ics",
+      "commit_sha": "5a1e383c03b91431a7a6ab14f02d364102065e8b",
+      "file_sha": "6a76108d240da074c01367676c8063577b6b5327"
+    },
+    {
+      "path": "surveillance.json",
+      "commit_sha": "da33f74675d42b43df4b7079ca05861e6123a25f",
+      "file_sha": "c8c1e56aaef8610fbef06166af3e6e6cafee9e66"
+    },
+    {
+      "path": "nouveautes.json",
+      "commit_sha": "7adf96a420b78bd7b6682fa4a0eca70c831dad4e",
+      "file_sha": "558bb1a23f9a022e7ed81ca6c4182575e0c1955f"
+    }
+  ],
+  "failures": [],
+  "web_sources": [
+    "https://www.ardeche.com/alboussiere/soiree-jeux-549895.html",
+    "https://www.vbcbikepark.com/evenements-vtt-drome",
+    "https://velo.ffc.fr/calendrier/?_discipline=vtt",
+    "https://twende.fr/courses/gravel-vtt/ardeche",
+    "https://www.ledauphine.com/archives/2026/16-12"
+  ],
+  "special_sources": [
+    "https://lecanonfrancais.fr/banquets/montelimar/",
+    "https://lecanonfrancais.fr/banquets/roanne/",
+    "https://www.rammsteinworld.com/live/dates"
+  ],
+  "limitations": [
+    "Les pages ICI demandées n’ont pas pu être ouvertes par l’outil de recherche (robots.txt).",
+    "Aucune actualité locale nouvelle vérifiée publiée depuis la dernière édition; aucune carte recyclée.",
+    "La couverture complète de toutes les communes et des réseaux sociaux d’organisateurs n’est pas garantie par la recherche web ponctuelle."
+  ],
+  "log": [
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "RUN_START",
+      "result": "Démarrage de l’exécution coordonnée",
+      "started_at": "2026-12-17T06:01:56+01:00"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "SEARCH_AGENDA_START",
+      "result": "Recherche agenda lancée"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "SEARCH_AGENDA_END",
+      "result": "Recherche terminée",
+      "verified_new_event_dates": 2,
+      "verified_vtt_events": 2,
+      "search_limit": "Plusieurs sources locales et VTT consultées; certaines pages ICI bloquées par robots.txt; aucune collecte exhaustive des communes garantie."
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "SEARCH_NEWS_START",
+      "result": "Recherche actualités lancée"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "SEARCH_NEWS_END",
+      "result": "Aucun article nouveau vérifié depuis l’édition précédente; les 20 cartes existantes restent dans la fenêtre glissante de 24 h à l’heure de contrôle.",
+      "fresh_new_articles": 0,
+      "previous_cards": 20
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "SPECIAL_WATCH_START",
+      "result": "Veille spéciale lancée"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "SPECIAL_WATCH_END",
+      "result": "Rammstein: aucune date française officielle confirmée. Canon Français: changement confirmé pour Montélimar, ouverture d’une date supplémentaire le 6 mai 2027.",
+      "rammstein": "aucune nouveauté confirmée",
+      "canon": "modification confirmée"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "PREPARATION_START",
+      "result": "Préparation des fichiers en mémoire"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "READ_FILE",
+      "result": "Fichier lu depuis main",
+      "file": "evenements-web.ics",
+      "sha": "7aeda2971b952ad6d849235ac0d7f3c891d745db"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "READ_FILE",
+      "result": "Fichier lu depuis main",
+      "file": "evenements.ics",
+      "sha": "ad8cc5a32714ff72ac77bcea7e4ab36b06c5ab4d"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "READ_FILE",
+      "result": "Fichier lu depuis main",
+      "file": "surveillance.json",
+      "sha": "7590ca1e29aa0bf6b33d57347d555117c3259c64"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "READ_FILE",
+      "result": "Fichier lu depuis main",
+      "file": "nouveautes.json",
+      "sha": "e9cd4e5910d465388635922da080795ca7bb1427"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "PREPARATION_END",
+      "result": "Fichiers préparés et contrôlés en mémoire",
+      "web_events_before": 114,
+      "web_events_after": 106,
+      "web_expired_removed": 4,
+      "web_duplicates_removed": 2,
+      "web_generic_pages_removed": 4,
+      "vtt_events_before": 2,
+      "vtt_events_after": 2,
+      "new_events_added": 2,
+      "news_cards_published": 0,
+      "date_check": "Aucun DTEND passé ou égal à maintenant ne doit rester; contrôle effectué sur les blocs préparés."
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "WRITE_FILE_START",
+      "result": "Publication séquentielle du fichier",
+      "file": "evenements-web.ics"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "WRITE_FILE_SUCCESS",
+      "result": "Commit GitHub confirmé",
+      "file": "evenements-web.ics",
+      "commit_sha": "fed2a47f8c1ccebeca2c611f0fb720c089d2cb69",
+      "content_sha": "f2d7bcc50d144ef1636658739e375d720da5620c"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "VERIFY_FILE_SUCCESS",
+      "result": "Contenu relu depuis main conforme",
+      "file": "evenements-web.ics",
+      "commit_sha": "fed2a47f8c1ccebeca2c611f0fb720c089d2cb69",
+      "file_sha": "f2d7bcc50d144ef1636658739e375d720da5620c",
+      "content_match": true
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "WRITE_FILE_START",
+      "result": "Publication séquentielle du fichier",
+      "file": "evenements.ics"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "WRITE_FILE_SUCCESS",
+      "result": "Commit GitHub confirmé",
+      "file": "evenements.ics",
+      "commit_sha": "5a1e383c03b91431a7a6ab14f02d364102065e8b",
+      "content_sha": "6a76108d240da074c01367676c8063577b6b5327"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "VERIFY_FILE_SUCCESS",
+      "result": "Contenu relu depuis main conforme",
+      "file": "evenements.ics",
+      "commit_sha": "5a1e383c03b91431a7a6ab14f02d364102065e8b",
+      "file_sha": "6a76108d240da074c01367676c8063577b6b5327",
+      "content_match": true
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "WRITE_FILE_START",
+      "result": "Publication séquentielle du fichier",
+      "file": "surveillance.json"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "WRITE_FILE_SUCCESS",
+      "result": "Commit GitHub confirmé",
+      "file": "surveillance.json",
+      "commit_sha": "da33f74675d42b43df4b7079ca05861e6123a25f",
+      "content_sha": "c8c1e56aaef8610fbef06166af3e6e6cafee9e66"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "VERIFY_FILE_SUCCESS",
+      "result": "Contenu relu depuis main conforme",
+      "file": "surveillance.json",
+      "commit_sha": "da33f74675d42b43df4b7079ca05861e6123a25f",
+      "file_sha": "c8c1e56aaef8610fbef06166af3e6e6cafee9e66",
+      "content_match": true
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "WRITE_FILE_START",
+      "result": "Publication séquentielle du fichier",
+      "file": "nouveautes.json"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "WRITE_FILE_SUCCESS",
+      "result": "Commit GitHub confirmé",
+      "file": "nouveautes.json",
+      "commit_sha": "7adf96a420b78bd7b6682fa4a0eca70c831dad4e",
+      "content_sha": "558bb1a23f9a022e7ed81ca6c4182575e0c1955f"
+    },
+    {
+      "at": "2026-12-17T06:03:34+01:00",
+      "step": "VERIFY_FILE_SUCCESS",
+      "result": "Contenu relu depuis main conforme",
+      "file": "nouveautes.json",
+      "commit_sha": "7adf96a420b78bd7b6682fa4a0eca70c831dad4e",
+      "file_sha": "558bb1a23f9a022e7ed81ca6c4182575e0c1955f",
+      "content_match": true
+    }
+  ]
+}
