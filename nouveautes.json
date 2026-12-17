@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-16T16:51:30+01:00",
-  "publishedAt": "2026-12-16T16:51:30+01:00",
-  "expiresAt": "2026-12-17T16:51:30+01:00",
-  "items": []
+  "generatedAt": "2026-12-17T06:03:34+01:00",
+  "publishedAt": "2026-12-17T06:03:34+01:00",
+  "expiresAt": "2026-12-18T05:03:34.204Z",
+  "items": [
+    {
+      "title": "Soirée jeux de société",
+      "date": "Vendredi 8 janvier 2027, 18h–21h",
+      "location": "La Tribu, 145 rue de la Mairie, 07440 Alboussière, France",
+      "price": "Gratuit",
+      "description": "Nouvelle date ajoutée à l’agenda. Jeux de société pour tous les niveaux.",
+      "url": "https://www.ardeche.com/alboussiere/soiree-jeux-549895.html"
+    },
+    {
+      "title": "Soirée jeux de société",
+      "date": "Vendredi 5 février 2027, 18h–21h",
+      "location": "La Tribu, 145 rue de la Mairie, 07440 Alboussière, France",
+      "price": "Gratuit",
+      "description": "Nouvelle date ajoutée à l’agenda. Jeux de société pour tous les niveaux.",
+      "url": "https://www.ardeche.com/alboussiere/soiree-jeux-549895.html"
+    }
+  ]
 }
