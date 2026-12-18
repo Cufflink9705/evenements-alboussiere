@@ -1,0 +1,133 @@
+{
+  "run_start": "2026-12-18T06:04:44+01:00",
+  "timezone": "Europe/Paris",
+  "phases": [
+    {
+      "event": "RUN_START",
+      "time": "2026-12-18T06:04:44+01:00",
+      "result": "Démarrage du contrôle coordonné."
+    },
+    {
+      "event": "SEARCH_AGENDA_START",
+      "time": "2026-12-18T06:04:44+01:00",
+      "result": "Recherche web agenda local et Rhône Crussol."
+    },
+    {
+      "event": "SEARCH_AGENDA_END",
+      "time": "2026-12-18T06:06:00+01:00",
+      "result": "Agenda Rhône Crussol consulté; page affichant 36 résultats, dont plusieurs dates du 18 et 19 décembre. Recherche VTT spécialisée non exhaustive."
+    },
+    {
+      "event": "SEARCH_NEWS_START",
+      "time": "2026-12-18T06:06:00+01:00",
+      "result": "Recherches actualités locales, nationales et internationales."
+    },
+    {
+      "event": "SEARCH_NEWS_END",
+      "time": "2026-12-18T06:08:00+01:00",
+      "result": "Sources trouvées: Le Dauphiné, Assemblée nationale, LCP, Le Monde, Reuters relayé. Corpus fiable insuffisant pour remplacer les 20 cartes avec contrôles complets."
+    },
+    {
+      "event": "SPECIAL_WATCH_START",
+      "time": "2026-12-18T06:08:00+01:00",
+      "result": "Contrôle Rammstein et Canon Français."
+    },
+    {
+      "event": "SPECIAL_WATCH_END",
+      "time": "2026-12-18T06:08:00+01:00",
+      "result": "Rammstein: aucune nouveauté confirmée. Canon Français: aucune nouvelle annonce confirmée dans les départements suivis; Montélimar et Riorges déjà connus et inchangés."
+    },
+    {
+      "event": "PREPARATION_START",
+      "time": "2026-12-18T06:08:00+01:00",
+      "result": "Comparaison des fichiers main et filtrage de fraîcheur des calendriers."
+    },
+    {
+      "event": "READ_FILE",
+      "time": "2026-12-18T06:08:00+01:00",
+      "file": "evenements-web.ics",
+      "result": "SHA lu avant préparation: c0c036b4562e56a035f8e46ed8fee158dc4687e4."
+    },
+    {
+      "event": "READ_FILE",
+      "time": "2026-12-18T06:08:00+01:00",
+      "file": "evenements.ics",
+      "result": "SHA lu avant préparation: 7e3e82ff0947eeb070a146aa363033a36a4bfc33."
+    },
+    {
+      "event": "PREPARE_FILE",
+      "time": "2026-12-18T06:08:00+01:00",
+      "file": "evenements-web.ics",
+      "result": "109 événements examinés; 100 retenus; 9 expirés supprimés; 0 hors fenêtre."
+    },
+    {
+      "event": "PREPARE_FILE",
+      "time": "2026-12-18T06:08:00+01:00",
+      "file": "evenements.ics",
+      "result": "2 événements VTT retenus."
+    },
+    {
+      "event": "PREPARATION_END",
+      "time": "2026-12-18T06:08:00+01:00",
+      "result": "Calendriers préparés; actualités non préparées faute de 20 cartes fraîches fiables et contrôlées."
+    },
+    {
+      "event": "WRITE_FILE_SUCCESS",
+      "time": "2026-12-18T06:08:00+01:00",
+      "file": "evenements-web.ics",
+      "commit_sha": "5e85145a8695a0d467b38eb69fe7d6a1e0343510",
+      "file_sha": "347c14433aa5321550c308fb6086500217f4a0a3",
+      "verified": true
+    },
+    {
+      "event": "WRITE_FILE_SUCCESS",
+      "time": "2026-12-18T06:08:00+01:00",
+      "file": "evenements.ics",
+      "commit_sha": "91adbdcf3b13df412ede11379f7aea0d26b19f3a",
+      "file_sha": "f3d3547e4b1cdcb61d0d771d69a5908f7d2d3808",
+      "verified": true
+    },
+    {
+      "event": "VERIFY_FILE_SUCCESS",
+      "time": "2026-12-18T06:08:00+01:00",
+      "file": "evenements-web.ics",
+      "result": "Relu depuis main; 100 VEVENT; aucune date de fin passée selon le contrôle du parseur."
+    },
+    {
+      "event": "VERIFY_FILE_SUCCESS",
+      "time": "2026-12-18T06:08:00+01:00",
+      "file": "evenements.ics",
+      "result": "Relu depuis main; 2 VEVENT."
+    },
+    {
+      "event": "PAGES_CHECK_START",
+      "time": "2026-12-18T06:08:00+01:00",
+      "result": "Tentative de vérification du site publiée."
+    },
+    {
+      "event": "PAGES_CHECK_END",
+      "time": "2026-12-18T06:08:00+01:00",
+      "result": "Non vérifié: l'ouverture web du site a retourné Internal Error."
+    },
+    {
+      "event": "RUN_END",
+      "time": "2026-12-18T06:08:00+01:00",
+      "result": "Succès partiel; actualités et déploiement non vérifiés."
+    }
+  ],
+  "search_sources": [
+    "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/",
+    "https://www.ledauphine.com/departement/ardeche",
+    "https://www.ledauphine.com/drome",
+    "https://www.assemblee-nationale.fr/dyn/seance-publique",
+    "https://www.lemonde.fr/economie/article/2026/12/18/en-france-l-immobilier-neuf-mis-a-terre-par-la-hausse-des-taux-d-interet-l-ancien-resiste_6822763_3234.html",
+    "https://www.reuters.com/business/media-telecom/france-braces-potential-unrest-ahead-december-19-protests-2026-12-17/",
+    "https://www.livenation.fr/rammstein-tickets-adp13086",
+    "https://lecanonfrancais.fr/banquets/"
+  ],
+  "limitations": [
+    "Le Dauphiné et ICI: plusieurs rubriques non directement récupérables par la recherche; ici.fr a retourné une restriction robots.txt.",
+    "Aucun corpus vérifié de 20 cartes nouvelles avec timestamps, URL directe, image et crédit exact n'a pu être préparé; actualites.json et brief.html non modifiés.",
+    "Le site GitHub Pages n'a pas pu être vérifié via l'accès web disponible."
+  ]
+}
