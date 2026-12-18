@@ -3,8 +3,7 @@ VERSION:2.0
 PRODID:-//Cufflink9705//Agenda Alboussiere//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALDESC:VTT\, VTTAE et enduro autour d’Alboussière \; actualisé l
- e 17/12/2026.
+X-WR-CALDESC:VTT\, VTTAE et enduro autour d’Alboussière \; actualisé le 17/12/2026.
 X-WR-CALNAME:Agenda VTT autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
@@ -14,29 +13,20 @@ DTEND;VALUE=DATE:20261221
 DTSTAMP:2026-12-17 11:29:19+00:00
 UID:vbc-christmas-day-20261220@evenements-alboussiere
 CATEGORIES:VTT
-DESCRIPTION:Journée de ride et animations de Noël au bike park. Le parc 
- reste accessible aux conditions habituelles \; remise annoncée pour les r
- iders déguisés. Tarifs selon forfaits du parc. Horaires détaillés non 
- publiés.
-LAST-MODIFIED:2026-12-17 11:29:19+00:00
-LOCATION:VBC Bike Park\, 310 chemin des Sernes\, 26300 Saint-Vincent-la-Co
- mmanderie\, France
+DESCRIPTION:Journée de ride et animations de Noël au bike park. Le parc reste accessible aux conditions habituelles \; remise annoncée pour les riders déguisés. Tarifs selon forfaits du parc. Horaires détaillés non publiés.
+LAST-MODIFIED:20261218T050444Z
+LOCATION:VBC Bike Park\, 310 chemin des Sernes\, 26300 Saint-Vincent-la-Commanderie\, France
 STATUS:CONFIRMED
 URL:https://www.vbcbikepark.com/evenements-vtt-drome
-END:VEVENT
-BEGIN:VEVENT
+END:VEVENTBEGIN:VEVENT
 SUMMARY:Randonnée du Bas Vivarais — VTT Enduro
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 DTSTAMP:2026-12-17 11:29:19+00:00
 UID:randonee-bas-vivarais-20270131@evenements-alboussiere
 CATEGORIES:VTT
-DESCRIPTION:Épreuve régionale FFC VTT Enduro organisée par l’U.C. Alb
- enassienne. Inscription non renseignée sur la fiche fédérale.\nSource o
- fficielle : https://competitions.ffc.fr/calendrier/competition/2027/C41070
- 05029/
-LAST-MODIFIED:2026-12-17 11:29:19+00:00
+DESCRIPTION:Épreuve régionale FFC VTT Enduro organisée par l’U.C. Albenassienne. Inscription non renseignée sur la fiche fédérale.\nSource officielle : https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
+LAST-MODIFIED:20261218T050444Z
 LOCATION:Ucel\, Ardèche\, France
 URL:https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
-END:VEVENT
-END:VCALENDAR
+END:VEVENTEND:VCALENDAR
