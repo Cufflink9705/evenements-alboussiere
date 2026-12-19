@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:31:00.461808+00:00",
+  "generated_at": "2026-12-19T06:02:44+01:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -7,368 +7,43 @@
     "international": 24
   },
   "counts": {
-    "local": 6,
-    "france": 6,
-    "international": 8
+    "local": 0,
+    "france": 0,
+    "international": 0
   },
   "source_summary": {
-    "local_feeds_successful": 7,
-    "local_feeds_total": 7,
-    "google_queries_successful": 12,
-    "google_queries_total": 15,
-    "articles_selected": 20,
-    "local_drome": 3,
-    "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 5,
-    "images_not_retrieved": 15
+    "articles_examined": null,
+    "articles_published": 0,
+    "local_drome": 0,
+    "local_ardeche": 0,
+    "france": 0,
+    "international": 0,
+    "images_with_verified_source_and_credit": 0,
+    "images_not_retrieved": 0
   },
   "sources": [
     {
-      "name": "Le Dauphiné Libéré — Ardèche",
+      "name": "Le Dauphiné Libéré — Ardèche, Drôme et éditions locales",
       "ok": true,
-      "articles_added": 17
+      "articles_added": 0
     },
     {
-      "name": "Le Dauphiné Libéré — Drôme",
-      "ok": true,
-      "articles_added": 16
-    },
-    {
-      "name": "France 3 — Ardèche",
-      "ok": true,
-      "articles_added": 6
-    },
-    {
-      "name": "France 3 — Drôme",
-      "ok": true,
-      "articles_added": 2
-    },
-    {
-      "name": "ICI — Drôme-Ardèche — À la une",
-      "ok": true,
-      "articles_added": 40
-    },
-    {
-      "name": "ICI — Drôme-Ardèche — Infos",
-      "ok": true,
-      "articles_added": 2
-    },
-    {
-      "name": "Porte de DrômArdèche",
-      "ok": true,
-      "articles_added": 1
-    },
-    {
-      "name": "Google News — Ardèche",
+      "name": "ICI Drôme-Ardèche — site et flux RSS",
       "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Ard%C3%A8che&hl=fr&gl=FR&ceid=FR%3Afr"
+      "error": "Accès direct bloqué par robots.txt lors de la recherche web; aucun article original avec horodatage vérifiable récupéré."
     },
     {
-      "name": "Google News — Drôme",
-      "ok": true,
-      "articles_added": 75
-    },
-    {
-      "name": "Google News — Valence Drôme",
-      "ok": true,
-      "articles_added": 5
-    },
-    {
-      "name": "Google News — Privas Ardèche",
-      "ok": true,
-      "articles_added": 6
-    },
-    {
-      "name": "Google News — Annonay Ardèche",
-      "ok": true,
-      "articles_added": 9
-    },
-    {
-      "name": "Google News — actualité France",
-      "ok": true,
-      "articles_added": 72
-    },
-    {
-      "name": "Google News — site:lemonde.fr/france",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Alemonde.fr%2Ffrance&hl=fr&gl=FR&ceid=FR%3Afr"
-    },
-    {
-      "name": "Google News — site:publicsenat.fr/actualites",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Apublicsenat.fr%2Factualites&hl=fr&gl=FR&ceid=FR%3Afr"
-    },
-    {
-      "name": "Google News — actualité internationale",
-      "ok": true,
-      "articles_added": 7
-    },
-    {
-      "name": "Google News — site:reuters.com/world",
+      "name": "Reuters / AP / BBC / France 24 / Euronews / The Guardian",
       "ok": true,
       "articles_added": 0
-    },
-    {
-      "name": "Google News — site:apnews.com/world-news",
-      "ok": true,
-      "articles_added": 0
-    },
-    {
-      "name": "Google News — site:bbc.com/news/world",
-      "ok": true,
-      "articles_added": 0
-    },
-    {
-      "name": "Google News — site:theguardian.com/world",
-      "ok": true,
-      "articles_added": 0
-    },
-    {
-      "name": "Google News — site:france24.com/en/international",
-      "ok": true,
-      "articles_added": 0
-    },
-    {
-      "name": "Google News — site:euronews.com",
-      "ok": true,
-      "articles_added": 62
     }
   ],
   "source_errors": [
-    "Google News — Ardèche: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Ard%C3%A8che&hl=fr&gl=FR&ceid=FR%3Afr",
-    "Google News — site:lemonde.fr/france: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Alemonde.fr%2Ffrance&hl=fr&gl=FR&ceid=FR%3Afr",
-    "Google News — site:publicsenat.fr/actualites: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Apublicsenat.fr%2Factualites&hl=fr&gl=FR&ceid=FR%3Afr"
-  ],
-  "image_errors": [
-    "Le Dauphiné Libéré — Ardèche — https://www.ledauphine.com/defense-guerre-conflit/2026/12/17/fierte-et-responsabilite-simon-van-wonterghem-intronise-major-du-psig-de-ruoms — ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-    "Le Revenu — https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRE5vWjlPVml2MzhjbWFBU3p2RWNjWG9rZWRyM0ZtUUZTbnVlY1FUVkl6TW9XTENKWnN2SFZ6b2dGcDdkMjctZGxScURmb3h4aFJrQTB0aUtEWTNVSkNyc0FzUDlOX3d4V19KQTRzLVc0Qi1HZi1FOTF2NDc2NXJTSWFQTi1CQnRXajRITnh6aTZHV2t1V1lEVG1oM3g4c1RaWG1GWDNUTllLNkE4SEJkUmRwY2g5aUZxZFkwbDdGYWZBcG1jalFQa3pUc3BmU3RuOEdZbloxZEo5TkpHZzNBdU1WcHlRTlFtNVE?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRE5vWjlPVml2MzhjbWFBU3p2RWNjWG9rZWRyM0ZtUUZTbnVlY1FUVkl6TW9XTENKWnN2SFZ6b2dGcDdkMjctZGxScURmb3h4aFJrQTB0aUtEWTNVSkNyc0FzUDlOX3d4V19KQTRzLVc0Qi1HZi1FOTF2NDc2NXJTSWFQTi1CQnRXajRITnh6aTZHV2t1V1lEVG1oM3g4c1RaWG1GWDNUTllLNkE4SEJkUmRwY2g5aUZxZFkwbDdGYWZBcG1jalFQa3pUc3BmU3RuOEdZbloxZEo5TkpHZzNBdU1WcHlRTlFtNVE?oc=5",
-    "TF1 Info — https://news.google.com/rss/articles/CBMi6gFBVV95cUxPblRmNGM4SDlicWQwdlhZdVF2VWhVbWpMTDRRVy1rbGtoR3V1ZDZYSmdsR0NPUHY1SE1kY1dLZk1OLWdIczVfSy1pU0tEUmlYc09fTUVWUnNUeUFnb1VRNDFZS2ZTNkprY1ROTUEzZFBkZ3RMMFZFak5yWVpvLWViZ0Jic0l5U01WSEFQcHd2S092NHlzMVJ0ejlVamt3SjNQSW9OckEwR1V1bTVwTkdia1BUSXNJUHlITzVXRDdvT2E5MWhnQWNJZnhDbkFFWWt0akR5Y1M5SlNhYlY3ZTZMdzhoZ0xldl83QXc?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMi6gFBVV95cUxPblRmNGM4SDlicWQwdlhZdVF2VWhVbWpMTDRRVy1rbGtoR3V1ZDZYSmdsR0NPUHY1SE1kY1dLZk1OLWdIczVfSy1pU0tEUmlYc09fTUVWUnNUeUFnb1VRNDFZS2ZTNkprY1ROTUEzZFBkZ3RMMFZFak5yWVpvLWViZ0Jic0l5U01WSEFQcHd2S092NHlzMVJ0ejlVamt3SjNQSW9OckEwR1V1bTVwTkdia1BUSXNJUHlITzVXRDdvT2E5MWhnQWNJZnhDbkFFWWt0akR5Y1M5SlNhYlY3ZTZMdzhoZ0xldl83QXc?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "Franceinfo — https://news.google.com/rss/articles/CBMigAJBVV95cUxQOUM5Rks4VnpZeVNDMFZfVFNuMVRtNHFENDRUYjdwNmxTUFNPSmpJN2JsVEJVeTdiRlpVeWkwXzNxRUx3TjBDZ0h3SzNzU2xsN2tTVm1QY282enpxYUFjMUUyUDI5OXNpT0hQTmo3YXpMaGd4b000ZGZIM1V2V2dFbWxmTjVOZlh2U2VXNm54Sm9LSlB3bWRXWjZFdHNnV3dpNWVkSllIZUw4NGQ5NzJyT01aTkFVWlFRQXZMTG9hNkl6bi1seC1YVVpJRWM4ZTlFLUZyNW90ZDAzQ3cxNndqS3lGbnlucmUtT25kWEZpMTduRVl3WDZiQUZnWF8yT3RQ?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMigAJBVV95cUxQOUM5Rks4VnpZeVNDMFZfVFNuMVRtNHFENDRUYjdwNmxTUFNPSmpJN2JsVEJVeTdiRlpVeWkwXzNxRUx3TjBDZ0h3SzNzU2xsN2tTVm1QY282enpxYUFjMUUyUDI5OXNpT0hQTmo3YXpMaGd4b000ZGZIM1V2V2dFbWxmTjVOZlh2U2VXNm54Sm9LSlB3bWRXWjZFdHNnV3dpNWVkSllIZUw4NGQ5NzJyT01aTkFVWlFRQXZMTG9hNkl6bi1seC1YVVpJRWM4ZTlFLUZyNW90ZDAzQ3cxNndqS3lGbnlucmUtT25kWEZpMTduRVl3WDZiQUZnWF8yT3RQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "Euronews.com — https://news.google.com/rss/articles/CBMiywFBVV95cUxPdVhMVWd5X1lpV3ZtWUptTU1yNW9KbWhHenVSVURPTHhuQzhwYU9zTGg3NjFvOHlfVGloaGRrMi0zUXhlVFdvY19MaU1lcFdtbklIWHJxUVctVkVrSEVhdW5xM2VrUVFKVUJ6b29iOV9Cb2pFN2FQVjRVOEpVMW95OUh6czVnZ3RSYVFIZ1Y3WEprdzduY2VSNmliZ3F1ekJVYjVnVjB0TzdjSjRhQ1BxNUZlUmY4ZjNqS1AtZVZVQm9zVlZqSW01QUNVNA?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMiywFBVV95cUxPdVhMVWd5X1lpV3ZtWUptTU1yNW9KbWhHenVSVURPTHhuQzhwYU9zTGg3NjFvOHlfVGloaGRrMi0zUXhlVFdvY19MaU1lcFdtbklIWHJxUVctVkVrSEVhdW5xM2VrUVFKVUJ6b29iOV9Cb2pFN2FQVjRVOEpVMW95OUh6czVnZ3RSYVFIZ1Y3WEprdzduY2VSNmliZ3F1ekJVYjVnVjB0TzdjSjRhQ1BxNUZlUmY4ZjNqS1AtZVZVQm9zVlZqSW01QUNVNA?oc=5&hl=en-US&gl=US&ceid=US:en"
+    "ici.fr: domaine/flux RSS inaccessible via la recherche web (robots.txt)."
   ],
   "notes": [
-    "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
-    "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
-    "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "15 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "Aucune carte n'a été publiée: les articles locaux récents repérés ne fournissaient pas tous un horodatage précis du jour ni un ensemble image/alt/crédit vérifiable; les articles internationaux consultés ne satisfaisaient pas tous le contrôle de fraîcheur et d'attribution.",
+    "État vide volontaire afin de ne pas recycler les 20 cartes du 17 décembre 2026 ni publier des liens de redirection ou des crédits incertains."
   ],
-  "items": [
-    {
-      "category": "local",
-      "title": "Une septuagénaire ligotée et cambriolée à Montmeyran",
-      "description": "Une habitante de Montmeyran, dans la Drôme, a été ligotée à son domicile par trois personnes venues la cambrioler, mardi 15 décembre au soir. La septuagénaire n'a réussi à se libérer que le lendemain matin.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/montmeyran/une-septuagenaire-ligotee-et-cambriolee-a-montmeyran-2294480?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-17T11:15:38+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image": {
-        "url": "https://www.ici.fr/pikapi/images/8242758c-09ac-47cf-94b3-64f126fb8a26/1200x630?webp=false",
-        "alt": "illustration agrandir l'image",
-        "credit": "Radio France - Victor Vasseur",
-        "caption": "La gendarmerie de Crest est en charge de l'enquête, après la séquestration et le cambriolage d'une septuagénaire de Montmeyran, dans la Drôme."
-      }
-    },
-    {
-      "category": "local",
-      "title": "Ardèche. « Fierté et responsabilité » : Simon van Wonterghem intronisé major du Psig de Ruoms",
-      "description": "Arrivé dans la région depuis le 1er août 2026, Simon van Wonterghem est devenu le nouveau major du Peloton de sécurité et d’intervention de la gendarmerie (Psig) de Ruoms (Ardèche). Âgé de 39 ans, il prend cette nouvelle mission avec beaucoup de sérieux.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/17/fierte-et-responsabilite-simon-van-wonterghem-intronise-major-du-psig-de-ruoms",
-      "published": "2026-12-17T09:29:00+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image_note": "Visuel non récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "\"La p'tite vicieuse, nique ton maire\" : ce club d'escalade est sommé de changer les noms de ses voies jugées racistes et sexistes",
-      "description": "La préfecture de la Drôme a mis en demeure un club d'escalade de changer les noms de certaines de ses voies d'escalade. Elles sont jugées raciste, grossière ou discriminatoire.",
-      "source": "France 3 — Drôme",
-      "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/la-p-tite-vicieuse-nique-ton-maire-ce-club-d-escalade-est-somme-de-changer-les-noms-de-ses-voies-jugees-racistes-et-sexistes-3467627.html",
-      "published": "2026-12-17T10:00:10+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image": {
-        "url": "https://france3-regions.franceinfo.fr/image/-Zz5CmTO9TVJTJmu6Wk80-VH4xM/930x620/regions/2024/10/28/080-hl-gbire-1808290-671f41acc639c977045407.jpg",
-        "alt": "Un grimpeur escalade une falaise près du lac d'Annecy, en Haute-Savoie. ( Photo d'illustration)",
-        "credit": "d'illustration)",
-        "caption": "Un grimpeur escalade une falaise près du lac d'Annecy, en Haute-Savoie. ( • •"
-      }
-    },
-    {
-      "category": "local",
-      "title": "Auvergne-Rhône-Alpes. « L’exécutif régional se vante de ne pas augmenter les impôts, mais il augmente les factures »",
-      "description": "Le groupe d’opposition écologiste à la Région Auvergne-Rhône-Alpes a tenu une conférence de presse, à la veille de deux jours d’assemblée plénière dédiés au budget 2027.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/politique/2026/12/16/auvergne-rhone-alpes-pour-les-ecologiste-l-executif-regional-se-vante-de-ne-pas-augmenter-les-impots-mais-il-augmente-les-factures",
-      "published": "2026-12-17T08:35:00+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/C70606C8-2434-4FA0-AD27-CD5609AA18DE/FB1200/photo-1797446912.jpg",
-        "alt": "Maxime Meyer, Nathacha Muracciole, Catherine Bony et Véronique Vermorel se sont élevés contre les choix de l’exécutif de Fabrice Pannekoucke qui, selon eux, ne serait guère à l’écoute des vrais besoins des habitants du territoire. Photo Ève",
-        "credit": "Ève Moulinier",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Maxime Meyer, Nathacha Muracciole, Catherine Bony et Véronique Vermorel se sont élevés contre les choix de l’exécutif de Fabrice Pannekoucke qui, selon eux, ne serait guère à l’écoute des vrais besoins des habitants du territoire."
-      }
-    },
-    {
-      "category": "local",
-      "title": "Nyons. Lancer de scourtins, moulin miniature, dégustation... La fête de l'olive piquée est de retour",
-      "description": "À Nyons, l’olive piquée sera une nouvelle fois à l’honneur à l’occasion d’une journée consacrée aux traditions oléicoles et aux produits du terroir ce samedi 19 décembre. Au programme : un marché de terroir, un moulin miniature artisanal, des animations…",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/environnement/2026/12/17/l-olive-de-nyons-a-l-honneur-pour-une-journee-gourmande-et-festive",
-      "published": "2026-12-17T09:39:00+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/2D1F2449-9231-4E77-AEDB-F3E88578C830/FB1200/photo-1797499925.jpg",
-        "alt": "La tanche, ce trésor nyonsais. Photo M.G.",
-        "credit": "M.G.",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré La tanche, ce trésor nyonsais."
-      }
-    },
-    {
-      "category": "local",
-      "title": "Auvergne-Rhône-Alpes. Pour le RN, « à la Région de Wauquiez et Pannekoucke, c’est aussi le bal des faux culs »",
-      "description": "Avant le début de l’assemblée plénière d’Auvergne-Rhône-Alpes, le groupe d’opposition du RN/UDR a tenu une conférence de presse pour annoncer la couleur de ses futures positions pendant cette session budgétaire.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/politique/2026/12/16/auvergne-rhone-alpes-pour-le-rn-a-la-region-de-wauquiez-et-pannekoucke-c-est-aussi-le-bal-des-faux-culs",
-      "published": "2026-12-17T08:30:00+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/E729FE37-2D9A-43E6-8DF7-D04EE5ED7176/FB1200/photo-1797444339.jpg",
-        "alt": "Michel Lucas, Céline Porquet et Michèle Morel sont des élus du groupe d’opposition RN/UDR à la Région Auvergne-Rhône-Alpes. Photo Ève Moulinier",
-        "credit": "Ève Moulinier",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Michel Lucas, Céline Porquet et Michèle Morel sont des élus du groupe d’opposition RN/UDR à la Région Auvergne-Rhône-Alpes."
-      }
-    },
-    {
-      "category": "france",
-      "title": "Premier stress test du système financier français : les fonds monétaires, maillon à surveiller",
-      "description": "Premier stress test du système financier français : les fonds monétaires, maillon à surveiller Le Revenu",
-      "source": "Le Revenu",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRE5vWjlPVml2MzhjbWFBU3p2RWNjWG9rZWRyM0ZtUUZTbnVlY1FUVkl6TW9XTENKWnN2SFZ6b2dGcDdkMjctZGxScURmb3h4aFJrQTB0aUtEWTNVSkNyc0FzUDlOX3d4V19KQTRzLVc0Qi1HZi1FOTF2NDc2NXJTSWFQTi1CQnRXajRITnh6aTZHV2t1V1lEVG1oM3g4c1RaWG1GWDNUTllLNkE4SEJkUmRwY2g5aUZxZFkwbDdGYWZBcG1jalFQa3pUc3BmU3RuOEdZbloxZEo5TkpHZzNBdU1WcHlRTlFtNVE?oc=5",
-      "published": "2026-12-17T11:03:00+00:00",
-      "image_note": "Visuel non récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Jusqu'à 125 euros par an : à partir de mai 2027, les automobilistes français devront payer une vignette pour circuler en Belgique",
-      "description": "Jusqu'à 125 euros par an : à partir de mai 2027, les automobilistes français devront payer une vignette pour circuler en Belgique TF1 Info",
-      "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPblRmNGM4SDlicWQwdlhZdVF2VWhVbWpMTDRRVy1rbGtoR3V1ZDZYSmdsR0NPUHY1SE1kY1dLZk1OLWdIczVfSy1pU0tEUmlYc09fTUVWUnNUeUFnb1VRNDFZS2ZTNkprY1ROTUEzZFBkZ3RMMFZFak5yWVpvLWViZ0Jic0l5U01WSEFQcHd2S092NHlzMVJ0ejlVamt3SjNQSW9OckEwR1V1bTVwTkdia1BUSXNJUHlITzVXRDdvT2E5MWhnQWNJZnhDbkFFWWt0akR5Y1M5SlNhYlY3ZTZMdzhoZ0xldl83QXc?oc=5",
-      "published": "2026-12-17T10:40:27+00:00",
-      "image_note": "Visuel non récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Avec la Côte d'Opale et les pavés au programme, le Tour de France femmes 2028 débutera dans les Hauts-de-France",
-      "description": "Avec la Côte d'Opale et les pavés au programme, le Tour de France femmes 2028 débutera dans les Hauts-de-France Franceinfo",
-      "source": "Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOUM5Rks4VnpZeVNDMFZfVFNuMVRtNHFENDRUYjdwNmxTUFNPSmpJN2JsVEJVeTdiRlpVeWkwXzNxRUx3TjBDZ0h3SzNzU2xsN2tTVm1QY282enpxYUFjMUUyUDI5OXNpT0hQTmo3YXpMaGd4b000ZGZIM1V2V2dFbWxmTjVOZlh2U2VXNm54Sm9LSlB3bWRXWjZFdHNnV3dpNWVkSllIZUw4NGQ5NzJyT01aTkFVWlFRQXZMTG9hNkl6bi1seC1YVVpJRWM4ZTlFLUZyNW90ZDAzQ3cxNndqS3lGbnlucmUtT25kWEZpMTduRVl3WDZiQUZnWF8yT3RQ?oc=5",
-      "published": "2026-12-17T10:01:38+00:00",
-      "image_note": "Visuel non récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Des pavés au programme : les Hauts-de-France accueilleront le Grand Départ du Tour de France Femmes 2028",
-      "description": "Des pavés au programme : les Hauts-de-France accueilleront le Grand Départ du Tour de France Femmes 2028 L'Équipe",
-      "source": "L'Équipe",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPa1lWNnREb2QzR1FsNGkxNTZTeng0bnJ0NE84RTFRUHJtWHdoT2ZvNjhOeER1MXBFbkcyZ3RVYlhIR3VQcC1GZTdGMUFXbUZNU2l1SG4zNHRQR05aNmhXVHlOa1g2c2M3ZTRiYXVaVTZFT21hTEJzNkJoeWJMVEhhQzI0NEJ2R0hjVjFrbWJzTEM1MHVoYlZ3cTJucE9ZSWJXbEJyVXpKZURHSjAwNk41U2hoc04wOExYa29MbzV4UFdPdUpfN0pxTUlDaUROVFhUeDdJdzdRdnZtT0g5YjdqSVpGZl9wSDBCZzZ1VXVPSmJLNHJseVE?oc=5",
-      "published": "2026-12-17T10:00:00+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Cyclisme: Le Tour de France Femmes 2028 s'élancera des Hauts-de-France",
-      "description": "Cyclisme: Le Tour de France Femmes 2028 s'élancera des Hauts-de-France Boursorama",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUnVHa296WTMzcng3d0ZPVndTRUd6cHhYNlhUd2s2N1RGNk1yb3EyMWpJU01wU3ltWGVhbzdhaEFtamFlM0N6WDlPa1BNVlV6ZnN2WjgyWXF1c3hQV2hzNVFpV09TS2IzZm03MkY0aVJsdU5PZHRUUGlSZE9XYVUtOEs0VXN1eFdFS1FDNkMyaHFRYWlMMlBwZ0xoaVdBRU9DLUVhTkRLQ1FCcnlsb1lEcGFyUloxb0c4NmpzV250Z3RkYjFCLTNmQUdhcTkxVVp6dkMzRUxFUEFuMHFsLWRfNlVQSjVfTDVxeEs1UUlzSnFNZkXSAfgBQVVfeXFMTVMtZzNrN1NDM3p0YWNiYmFXWXFxdDdLNTVYRHRkNFF3OWFUNlpYcXhKT3NrRVpoOGZWT0hTbWRldjhkY1A1aXloQnVPR0ZGLU5mZ1JmXzg5M3JGdDZUaDFfU0NfQ3g3eFcwemJ5T3ltUjJzTUFHMkZCRi0zVXJjcHVtT2R4UWtpZkxRcjQ0YmJRVkVqblRlaTlhaFdKVnlFYWM1RGdRTHVUU0F0dGN5al9aejB2LVJBVjJQdDQ0am9YWnlRSlBzOGtnYVhXUUU2N3d4RG5NUjhRbnYyY0lkQnpKcXRZUXo4eDExa2J3cnN3UlJ5dDRSZno?oc=5",
-      "published": "2026-12-17T09:53:21+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Les principaux disparus en France en 2026",
-      "description": "Les principaux disparus en France en 2026 Orange Actualités",
-      "source": "Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOURlZC1zTWVCNTRUTVVUR3hRQ0ExUDVnM2ljdGh4MENKSUhzQUJuS2cwd1Izd2VpUlBBZ1RMODBmZ0RDRU91OWRxNzBZQTBvdXJlTWN3RDhGR043MnlDck54MjYxcFhhX2ZhaDBHN2dQNUNwZFJOUmdwQ2VOU0t6ZGFNZ1duNGxVLUNOcWdjNWZTN0hkT3c?oc=5",
-      "published": "2026-12-17T09:44:58+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Le Desert Rock Resort en Arabie saoudite sacré plus bel hôtel du monde 2026 par le Prix Versailles",
-      "description": "Le Desert Rock Resort en Arabie saoudite sacré plus bel hôtel du monde 2026 par le Prix Versailles Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM1d5U2dzNGd6MHhJQUs0TzdXRThHdTI1a1VJaDN6U2FsdExPbEUtUVBkbDFHV1BkeUhvQlVpNzlGeVZYRDktV214cEVxY2dTTkZnSFVJUUhhbTV6Nk5YU3RjYUM2bGFBc21uSzk3Skt1TXBhS01qem12SjFiYVJvU1lzUWFsR1ljOTZ3MEdoanFCaXQxazdzYjZXbXBveHhQMWFUNHU1eklleGxfS28xSnZTcmhIS2ZQdXoxaXFEdHQySG8?oc=5",
-      "published": "2026-12-17T11:14:23+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Vidéo. L’info du jour | 17 décembre 2026 - Mi-journée",
-      "description": "Vidéo. L’info du jour | 17 décembre 2026 - Mi-journée Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMm8tUGp1UkhOQlVCdEVGWWl0RU41cDgteDRYQ2RNc09rMHZuNnpxcWkzQzJBWXZmSEdTWk84aElvR0J3V3Qyb0czR0JVSTEwa3FRaGdXQ2k3RThOaFVKbzNwOU5wTnF5aEloT3NGQWVURGlRb1VYa1pwTmtIdjc2S0NmZnBEdjMzR1E?oc=5",
-      "published": "2026-12-17T11:00:53+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Samsung plus que triple son investissement dans les puces au Texas, à 123,6 milliards €",
-      "description": "Samsung plus que triple son investissement dans les puces au Texas, à 123,6 milliards € Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNVIxdnZOYWtRODFPclpxclVlUUNXZHF2VXdsLUc0d2lWVFJBaUJhbnREZEtJWl91aDNBc2E4RzNHcHhNVk1PbnFjMkJSV0doMVZDamhkRFAxNUFDb1ZrUzBZU3k5eFRkT0R2UFlzMWdHbUw3YjNtTlVLUFlDd1FjRGxvOTBNckhnNUxvbVl3LTVVZEo3RENVVW42bkJ5Y2hEWkc0c1huR0psOUdJeF9XYWNIbkpIaU1Ta3c?oc=5",
-      "published": "2026-12-17T10:23:48+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "L’Alliance Évangélique Mondiale lance une campagne internationale de chants de Noël - ACTUALITÉ CHRÉTIENNE -",
-      "description": "L’Alliance Évangélique Mondiale lance une campagne internationale de chants de Noël - ACTUALITÉ CHRÉTIENNE - Journal Chrétien",
-      "source": "Journal Chrétien",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbzN0WEQ0VEJsemhJOG10RVFHQTM2dmNwaEZMS1ZiOWtwbXRlc1V6eDJ5NjQxY1dwa2lHaF9XUzgxSXI4MVRRZkZBR2lzZlJ5VWFhVDdpZndZNGJWNkdWcTRaeGdJNkJuV3BiM2h3ZmJybnRpMTAya3pIdGdNRW5ZWDgzZmtiZHVCUTBFSkVLNnlZcXdGTlhnd3RMckxhUE1iTXNNcThZdE5FZDBJbk5SSGpQaDIxOUt4TDVfdU9lQTZIS2ZvOENabENDTmZ2RFpDR2s5WHdsZ3EyWGw4WENEVmp2QTNyU05oZnRRdVQ2Vk4?oc=5",
-      "published": "2026-12-17T10:12:10+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Israël tue quatre Casques bleus népalais de l’ONU en Syrie dans une frappe qualifiée d'\"accidentelle\"",
-      "description": "Israël tue quatre Casques bleus népalais de l’ONU en Syrie dans une frappe qualifiée d'\"accidentelle\" Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNXpwbG5VVzVBZWdoaVhlM0dnWmZlMEV3eEp5cnJtaWcyYXY5b2dpMTNydmNldlMzXzBhR2FjcHRfSXBKdENnRkxUX3dJRmt4ZzZlV0FTbVl5U0U5TE1ONTZ6WXhHWkxxeVlrNnA3YndaRXpNb3F1ZGtpMzZkRW1iNFpBX1FtV3luZXBrTU4zcmo2bzU5WXBKMjQ1V0FOLXQtSnlFOHlkc3AxY2FkWXVrSTcwTGxRNnMtRF8wWFVFNGQ1LWM?oc=5",
-      "published": "2026-12-17T10:11:10+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Vidéo. Israël tue quatre Casques bleus népalais de l’ONU en Syrie dans une frappe qualifiée d'\"accidentelle\"",
-      "description": "Vidéo. Israël tue quatre Casques bleus népalais de l’ONU en Syrie dans une frappe qualifiée d'\"accidentelle\" Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdVhMVWd5X1lpV3ZtWUptTU1yNW9KbWhHenVSVURPTHhuQzhwYU9zTGg3NjFvOHlfVGloaGRrMi0zUXhlVFdvY19MaU1lcFdtbklIWHJxUVctVkVrSEVhdW5xM2VrUVFKVUJ6b29iOV9Cb2pFN2FQVjRVOEpVMW95OUh6czVnZ3RSYVFIZ1Y3WEprdzduY2VSNmliZ3F1ekJVYjVnVjB0TzdjSjRhQ1BxNUZlUmY4ZjNqS1AtZVZVQm9zVlZqSW01QUNVNA?oc=5",
-      "published": "2026-12-17T10:11:10+00:00",
-      "image_note": "Visuel non récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Vidéo. Sanghai : un chien de six mètres de haut prend vie sous les feutres de Mr Doodle",
-      "description": "Vidéo. Sanghai : un chien de six mètres de haut prend vie sous les feutres de Mr Doodle Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmdrb05ObWFxcm8zTTBiVkVZMktZUzZZcVgtRUQ4OWZDRzIzNjczVFFiZzFlRWhOdHNIS19qbnR1bHFjaUVkdGlINDBlTllSVVV1Yzl1TWo0TjI1bUVUaFZHX3VxWmc5azdabElLb3JieHNsTmttdGpsUWxpN2wxM1JudWhDS2dGaHJKSGdJeEdiRjRtYmNjMFlIUTduOWloNXF5NjBrbXQ?oc=5",
-      "published": "2026-12-17T09:44:14+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Frappes meurtrières russes sur Zaporijjia et Kharkiv, attaque ukrainienne sur Riazan",
-      "description": "Frappes meurtrières russes sur Zaporijjia et Kharkiv, attaque ukrainienne sur Riazan Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZnJSTFlQaDZEZXR3NkdYR0UwQXlCckNMMUdReW5fUUt4bTFma0hHZ0M1SThFdlNYLU1yc0JDbmNrbVlKV3ByVDJqWnNJMXpJNmNRZ3phVU1ienJrcHYxQTd6bXRIRld3WkxvMjdpTGRUMG9COU5DR3JVVUEyZW80dUZaT28zOVhsc0E4LWZETTgtNGlNUlVtNzJDR09HMXRESVRtbk03Mm9MLV9LSWJLcGQtb0lRb181Mnc?oc=5",
-      "published": "2026-12-17T09:37:37+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    }
-  ]
+  "items": []
 }

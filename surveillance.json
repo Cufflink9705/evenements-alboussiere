@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-17T06:03:34+01:00",
+  "updated_at": "2026-12-19T06:02:44+01:00",
   "results": [
     {
       "title": "Banquet Drômois – Le Canon Français",
-      "date": "6 au 9 mai 2027 : jeudi 6 mai 12h–17h (places disponibles) ; vendredi 7 mai 19h–23h55, samedi 8 mai 12h–17h et dimanche 9 mai 12h–17h (complets, liste d’attente)",
+      "date": "6 au 9 mai 2027 : jeudi 6 mai 12h–17h (places disponibles) ; vendredi 7 mai 19h–23h55 et samedi 8 mai 12h–17h (complets, liste d’attente) ; dimanche 9 mai 12h–17h (places disponibles)",
       "location": "Palais des Congrès de Montélimar – Charles Aznavour, avenue du 14 Juillet 1789, 26200 Montélimar, Drôme, France",
       "price": "79,99 €",
       "url": "https://lecanonfrancais.fr/banquets/montelimar/",
-      "source": "Site officiel consulté le 17 décembre 2026",
-      "checked_at": "2026-12-17T06:03:34+01:00",
-      "description": "Changement confirmé : une date supplémentaire le jeudi 6 mai 2027 est désormais ouverte à la réservation. Les 7, 8 et 9 mai sont indiqués complets avec liste d’attente."
+      "source": "Site officiel consulté le 19 décembre 2026",
+      "checked_at": "2026-12-19T06:02:44+01:00",
+      "description": "Changement confirmé : le dimanche 9 mai 2027 est désormais indiqué avec des places disponibles, alors qu'il était précédemment complet avec liste d'attente. Le jeudi 6 mai est également disponible; les 7 et 8 mai restent complets."
     },
     {
       "title": "Banquet Roannais – Le Canon Français",
@@ -17,18 +17,18 @@
       "location": "Le Scarabée, rue du Marclet, 42153 Riorges, Loire, France",
       "price": "79,99 €",
       "url": "https://lecanonfrancais.fr/banquets/roanne/",
-      "source": "Site officiel consulté le 17 décembre 2026",
-      "checked_at": "2026-12-17T06:03:34+01:00",
-      "description": "Date officielle confirmée ; places disponibles au moment de la consultation."
+      "source": "Site officiel consulté le 19 décembre 2026",
+      "checked_at": "2026-12-19T06:02:44+01:00",
+      "description": "Date confirmée; places disponibles au moment de la consultation."
     },
     {
       "title": "Rammstein – aucune nouvelle date française officielle confirmée",
-      "date": "Vérification du 17 décembre 2026",
+      "date": "Vérification du 19 décembre 2026",
       "location": "France",
       "url": "https://www.rammsteinworld.com/live/dates",
-      "source": "Calendrier des concerts Rammstein World consulté le 17 décembre 2026; boutique officielle vérifiée",
-      "checked_at": "2026-12-17T06:03:34+01:00",
-      "description": "Aucune date n’est programmée pour le moment ; le calendrier indique que le groupe est en pause jusqu’à nouvel ordre. Aucune annonce officielle nouvelle pour la France. Till Lindemann solo et tribute/covers exclus."
+      "source": "Recherche ciblée et calendrier public Rammstein World; aucune annonce officielle française nouvelle identifiée dans les résultats accessibles",
+      "checked_at": "2026-12-19T06:02:44+01:00",
+      "description": "Aucune nouveauté confirmée. Aucune date prévue affichée par le calendrier public consulté; confirmation directe sur le site officiel du groupe non disponible dans cette recherche."
     }
   ],
   "agenda_checked_at": "2026-12-17T12:29:19+01:00",
