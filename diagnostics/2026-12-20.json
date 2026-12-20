@@ -1,0 +1,105 @@
+{
+  "run_id": "2026-12-20",
+  "timezone": "Europe/Paris",
+  "status": "succès partiel",
+  "started_at": "2026-12-20T06:02:30+01:00",
+  "finished_at": "non disponible",
+  "duration": "non disponible",
+  "phases": {
+    "A_recherche": {
+      "agenda": "Terminé. Fichier précédent lu : 90 événements. Agenda officiel Rhône Crussol consulté (37 résultats) et page mairie Saint-Péray consultée. Six nouvelles occurrences confirmées dans les 60 jours.",
+      "news": "Terminé. Le Dauphiné, Reuters, AP, France 24 et autres résultats internationaux consultés. Aucun lot de 20 cartes ne satisfaisait tous les critères ; les sujets locaux datés du 19 décembre sans heure ont été exclus de la fenêtre stricte.",
+      "special": "Terminé. Rammstein : aucune date française annoncée sur le site officiel consulté et le calendrier public. Canon Français : page officielle Montélimar actualisée."
+    },
+    "B_preparation": {
+      "agenda": {
+        "previous_events": 90,
+        "retained_existing": 84,
+        "removed_expired_or_started_without_end": 6,
+        "new_occurrences": 6,
+        "final_events": 90,
+        "vtt_events": 2,
+        "past_dtend_after_filter": 0,
+        "started_without_end_after_filter": 0
+      },
+      "news": {
+        "articles_examined": "non disponible",
+        "published": 0,
+        "local_drome": 0,
+        "local_ardeche": 0,
+        "france": 0,
+        "international": 0,
+        "reason": "Images/URL média et métadonnées complètes insuffisantes ; aucun ancien article recyclé."
+      },
+      "files_prepared": [
+        "evenements-web.ics",
+        "evenements.ics",
+        "nouveautes.json",
+        "surveillance.json",
+        "actualites.json"
+      ]
+    },
+    "C_publication": {
+      "branch": "main",
+      "commit": "5cb5243fe88bd3aa068b467ea5d93db66fd6c702",
+      "files": [
+        {
+          "path": "evenements-web.ics",
+          "commit": "5cb5243fe88bd3aa068b467ea5d93db66fd6c702",
+          "sha": "722bcc82e88e2668e8b5a8ccae12a0c2619b09c6",
+          "verified": true
+        },
+        {
+          "path": "evenements.ics",
+          "commit": "5cb5243fe88bd3aa068b467ea5d93db66fd6c702",
+          "sha": "47d9c846992ae01a32c395bfb954e47d2ecef462",
+          "verified": true
+        },
+        {
+          "path": "nouveautes.json",
+          "commit": "5cb5243fe88bd3aa068b467ea5d93db66fd6c702",
+          "sha": "a447da9d07ffc0b45b9f844ab0fd7763a40e24e0",
+          "verified": true
+        },
+        {
+          "path": "surveillance.json",
+          "commit": "5cb5243fe88bd3aa068b467ea5d93db66fd6c702",
+          "sha": "879393e25ba8f6ad45dfe259718127d9bf57c11d",
+          "verified": true
+        },
+        {
+          "path": "actualites.json",
+          "commit": "5cb5243fe88bd3aa068b467ea5d93db66fd6c702",
+          "sha": "f50b7c93bada4773ff8fc6690134022473c120c0",
+          "verified": true
+        }
+      ],
+      "unchanged": [
+        "brief.html",
+        "index.html",
+        ".github/workflows/pages.yml",
+        "README.md"
+      ]
+    }
+  },
+  "pages": {
+    "checked": true,
+    "result": "Non vérifié : l’URL GitHub Pages a renvoyé Internal Error et aucun workflow push n’a été déclenché pour le commit, les cinq chemins modifiés étant exclus par paths-ignore."
+  },
+  "errors": [
+    {
+      "stage": "news_search",
+      "message": "Blocked by robots.txt (non-retryable error): ici.fr/drome-ardeche."
+    },
+    {
+      "stage": "pages_http_check",
+      "message": "Internal Error () — URL https://cufflink9705.github.io/evenements-alboussiere/ is not accessible via this tool."
+    }
+  ],
+  "retries": "Aucun conflit SHA ; aucune reprise de publication nécessaire.",
+  "checks_not_performed": [
+    "Contrôle des 20 cartes impossible car aucun article publié.",
+    "Déploiement GitHub Pages non confirmé.",
+    "Contrôle complet du HTML brief.html non nécessaire car inchangé."
+  ]
+}
