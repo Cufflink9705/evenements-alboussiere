@@ -3,33 +3,32 @@ VERSION:2.0
 PRODID:-//Cufflink9705//Agenda Alboussiere//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALDESC:VTT\, VTTAE et enduro autour d’Alboussière \; actualisé le 19/12/2026 à 06:05:55 (Europe/Paris).
+X-WR-CALDESC:VTT\, VTTAE et enduro autour d’Alboussière \; actualisé le 20/12/2026 à 06:02:30 (Europe/Paris).
 X-WR-CALNAME:Agenda VTT autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
 SUMMARY:VBC Christmas Day – journée ride de Noël
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261219T050555Z
+DTSTAMP:20261220T050230Z
 UID:vbc-christmas-day-20261220@evenements-alboussiere
 CATEGORIES:VTT
 DESCRIPTION:Journée de ride et animations de Noël au bike park. Le parc reste accessible aux conditions habituelles \; remise annoncée pour les riders déguisés. Tarifs selon forfaits du parc. Horaires détaillés non publiés.
-LAST-MODIFIED:20261219T050555Z
+LAST-MODIFIED:20261220T050230Z
 LOCATION:VBC Bike Park\, 310 chemin des Sernes\, 26300 Saint-Vincent-la-Commanderie\, France
 STATUS:CONFIRMED
 URL:https://www.vbcbikepark.com/evenements-vtt-drome
 END:VEVENT
-BEGIN:VEVENT
+,BEGIN:VEVENT
 SUMMARY:Randonnée du Bas Vivarais — VTT Enduro
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261219T050555Z
+DTSTAMP:20261220T050230Z
 UID:randonee-bas-vivarais-20270131@evenements-alboussiere
 CATEGORIES:VTT
 DESCRIPTION:Épreuve régionale FFC VTT Enduro organisée par l’U.C. Albenassienne. Inscription non renseignée sur la fiche fédérale.\nSource officielle : https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
-LAST-MODIFIED:20261219T050555Z
+LAST-MODIFIED:20261220T050230Z
 LOCATION:Ucel\, Ardèche\, France
 URL:https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
 END:VEVENT
-END:VCALENDAR
 END:VCALENDAR

@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-19T06:02:44+01:00",
+  "updated_at": "2026-12-20T06:02:30+01:00",
   "results": [
     {
       "title": "Banquet Drômois – Le Canon Français",
-      "date": "6 au 9 mai 2027 : jeudi 6 mai 12h–17h (places disponibles) ; vendredi 7 mai 19h–23h55 et samedi 8 mai 12h–17h (complets, liste d’attente) ; dimanche 9 mai 12h–17h (places disponibles)",
+      "date": "6 au 9 mai 2027 : jeudi 6 mai 12h–17h disponible ; vendredi 7 mai 19h–23h55, samedi 8 mai 12h–17h et dimanche 9 mai 12h–17h complets (liste d’attente)",
       "location": "Palais des Congrès de Montélimar – Charles Aznavour, avenue du 14 Juillet 1789, 26200 Montélimar, Drôme, France",
       "price": "79,99 €",
       "url": "https://lecanonfrancais.fr/banquets/montelimar/",
-      "source": "Site officiel consulté le 19 décembre 2026",
-      "checked_at": "2026-12-19T06:02:44+01:00",
-      "description": "Changement confirmé : le dimanche 9 mai 2027 est désormais indiqué avec des places disponibles, alors qu'il était précédemment complet avec liste d'attente. Le jeudi 6 mai est également disponible; les 7 et 8 mai restent complets."
+      "source": "Site officiel consulté le 20 décembre 2026",
+      "checked_at": "2026-12-20T06:02:30+01:00",
+      "description": "Mise à jour vérifiée : la page officielle indique désormais que les dates des 7, 8 et 9 mai sont complètes ; le jeudi 6 mai reste disponible."
     },
     {
       "title": "Banquet Roannais – Le Canon Français",

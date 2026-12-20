@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:02:44+01:00",
+  "generated_at": "2026-12-20T06:02:30+01:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -19,31 +19,33 @@
     "france": 0,
     "international": 0,
     "images_with_verified_source_and_credit": 0,
-    "images_not_retrieved": 0
+    "images_not_retrieved": null
   },
   "sources": [
     {
       "name": "Le Dauphiné Libéré — Ardèche, Drôme et éditions locales",
       "ok": true,
-      "articles_added": 0
+      "articles_added": 0,
+      "note": "Éditions locales consultées ; les éléments repérés sont datés du 19 décembre sans heure de publication exploitable, donc exclus de la fenêtre stricte de 24 h."
     },
     {
-      "name": "ICI Drôme-Ardèche — site et flux RSS",
+      "name": "ICI Drôme-Ardèche — site, RSS et Bluesky",
       "ok": false,
-      "error": "Accès direct bloqué par robots.txt lors de la recherche web; aucun article original avec horodatage vérifiable récupéré."
+      "articles_added": 0,
+      "error": "Blocked by robots.txt (non-retryable error) pour ici.fr/drome-ardeche ; aucun article original vérifiable récupéré."
     },
     {
       "name": "Reuters / AP / BBC / France 24 / Euronews / The Guardian",
       "ok": true,
-      "articles_added": 0
+      "articles_added": 0,
+      "note": "Articles récents examinés, notamment les manifestations françaises du 19 décembre ; pas assez de sujets avec média complet et métadonnées vérifiables pour publier un lot conforme."
     }
   ],
   "source_errors": [
-    "ici.fr: domaine/flux RSS inaccessible via la recherche web (robots.txt)."
+    "Blocked by robots.txt: ici.fr/drome-ardeche"
   ],
   "notes": [
-    "Aucune carte n'a été publiée: les articles locaux récents repérés ne fournissaient pas tous un horodatage précis du jour ni un ensemble image/alt/crédit vérifiable; les articles internationaux consultés ne satisfaisaient pas tous le contrôle de fraîcheur et d'attribution.",
-    "État vide volontaire afin de ne pas recycler les 20 cartes du 17 décembre 2026 ni publier des liens de redirection ou des crédits incertains."
+    "Aucune carte publiée. Les sujets identifiés n'atteignent pas le seuil de fiabilité et de métadonnées exigé pour un lot éditorial conforme ; aucune ancienne actualité n'a été recyclée."
   ],
   "items": []
 }

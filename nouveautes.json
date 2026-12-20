@@ -1,71 +1,55 @@
 {
-  "generatedAt": "2026-12-19T06:02:44+01:00",
-  "publishedAt": "2026-12-19T06:02:44+01:00",
-  "expiresAt": "2026-12-20T05:02:44.648Z",
+  "generatedAt": "2026-12-20T06:02:30+01:00",
+  "publishedAt": "2026-12-20T06:02:30+01:00",
+  "expiresAt": "2026-12-21T05:02:30.000Z",
   "items": [
     {
-      "title": "Concert – Bertrand Belin",
-      "date": "15/01/2027",
-      "location": "Espace Montgolfier, Davézieux, Ardèche, France",
-      "category": "Culture et loisir",
-      "description": "Concert annoncé dans la programmation officielle En Scènes 2026/2027. Horaire et tarif non précisés.",
-      "url": "https://www.ardechegrandair.com/agenda/saison-en-scenes/"
+      "title": "Cinévacances – projection jeune public",
+      "date": "22/12/2026 à 16h00",
+      "location": "Médiathèque, 47 rue de la République, Saint-Péray",
+      "category": "Famille et nature",
+      "description": "Projection d’un film jeune public à partir de 6 ans. Gratuit. Mardi 22 décembre 2026 à 16h. Informations sur le film auprès de la médiathèque.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/cinevacances-5067978/"
     },
     {
-      "title": "Théâtre – Marius de Marcel Pagnol (séance du 20 janvier)",
-      "date": "20/01/2027",
-      "location": "Théâtre des Cordeliers, Annonay, Ardèche, France",
-      "category": "Culture et loisir",
-      "description": "Représentation annoncée dans la programmation officielle En Scènes 2026/2027. Horaire et tarif non précisés.",
-      "url": "https://www.ardechegrandair.com/agenda/saison-en-scenes/"
+      "title": "Atelier bougies spécial table de Noël – Miellerie A Tire d’Aile",
+      "date": "23/12/2026 à 14h00",
+      "location": "Miellerie A Tire d’Aile, 40 allée des Coquelicots, Champis",
+      "category": "Famille et nature",
+      "description": "Atelier familial de fabrication d’une bougie en cire d’abeille, visite et dégustation. À partir de 4 ans. Adulte 10 €, enfant 8 €. Sur réservation. Début à 14h.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/les-secrets-de-la-ferme-atelier-bougies-special-table-de-noel-6024564/"
     },
     {
-      "title": "Théâtre – Marius de Marcel Pagnol (séance du 21 janvier)",
-      "date": "21/01/2027",
-      "location": "Théâtre des Cordeliers, Annonay, Ardèche, France",
-      "category": "Culture et loisir",
-      "description": "Deuxième représentation annoncée dans la programmation officielle En Scènes 2026/2027. Horaire et tarif non précisés.",
-      "url": "https://www.ardechegrandair.com/agenda/saison-en-scenes/"
+      "title": "Cinévacances – projection jeune public",
+      "date": "29/12/2026 à 16h00",
+      "location": "Médiathèque, 47 rue de la République, Saint-Péray",
+      "category": "Famille et nature",
+      "description": "Projection d’un film jeune public à partir de 6 ans. Gratuit. Mardi 29 décembre 2026 à 16h. Informations sur le film auprès de la médiathèque.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/cinevacances-5067978/"
     },
     {
-      "title": "Music-hall – Colette",
-      "date": "27/01/2027",
-      "location": "Théâtre des Cordeliers, Annonay, Ardèche, France",
+      "title": "Show d’impro – Ça pétille ! avec Les Artscène",
+      "date": "09/01/2027 à 18h00",
+      "location": "Maison des Vins & du Tourisme, 2 rue de la République, Saint-Péray",
       "category": "Culture et loisir",
-      "description": "Spectacle annoncé dans la programmation officielle En Scènes 2026/2027. Horaire et tarif non précisés.",
-      "url": "https://www.ardechegrandair.com/agenda/saison-en-scenes/"
+      "description": "Spectacle d’improvisation. Samedi 9 janvier 2027 à partir de 18h. Adulte 5 €, gratuit pour les moins de 12 ans. Réservation conseillée.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/show-d-impro-ca-petille-avec-les-artscene-7968799/"
     },
     {
-      "title": "Concert – A49 BPM",
-      "date": "29/01/2027 à 20:30",
-      "location": "Mistral Palace, 12 rue Pasteur, 26000 Valence, Drôme, France",
+      "title": "Après-midi dansante – Comité Municipal des Fêtes",
+      "date": "10/01/2027 à 14h00",
+      "location": "Salle Agora, 222 avenue Georges Clémenceau, Guilherand-Granges",
       "category": "Culture et loisir",
-      "description": "Concert rap et hip-hop. Vendredi 29 janvier 2027 à 20h30. Tarif plein 8 €, réduit 6 €. Fin non publiée.",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/concert-a49-bpm-8086502/"
+      "description": "Après-midi dansante organisée par le Comité Municipal des Fêtes et animée par l’orchestre Tenue Deux Soirée. Dimanche 10 janvier 2027 à partir de 14h. Tarif unique 13 €, goûter offert.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/apres-midi-dansante-5950850/"
     },
     {
-      "title": "Concert – Dark Energy",
-      "date": "30/01/2027 à 21:30",
-      "location": "Mistral Palace, 12 rue Pasteur, 26000 Valence, Drôme, France",
+      "title": "Salon Détente & Bien-être",
+      "date": "15/01/2027 au 18/01/2027",
+      "location": "Salle Agora, 222 avenue Georges Clemenceau, Guilherand-Granges",
       "category": "Culture et loisir",
-      "description": "Soirée acid techno / acidcore proposée par Intergalactic. Samedi 30 janvier 2027, 21h30–04h. Tarif plein 12 €, réduit 10 €.",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/concert-dark-energy-8086507/"
-    },
-    {
-      "title": "Ciné-concert – La Dixième symphonie (Festival Viva Cinéma)",
-      "date": "27/01/2027 à 20:00",
-      "location": "Lux Scène Nationale, 36 boulevard Général de Gaulle, 26000 Valence, Drôme, France",
-      "category": "Culture et loisir",
-      "description": "Film d’Abel Gance accompagné au piano par Benjamin Moussay et à la trompette par Airelle Besson. Mercredi 27 janvier 2027 à 20h. Fin et tarif non précisés.",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/cine-concert-la-dixieme-symphonie-festival-viva-cinema-7906161/"
-    },
-    {
-      "title": "Festival – Jazz sur le Grill #12",
-      "date": "27/01/2027",
-      "location": "Différents lieux, Valence, Drôme, France",
-      "category": "Culture et loisir",
-      "description": "Festival itinérant de jazz du 27 janvier au 7 février 2027, avec sept propositions dans la Drôme et l’Ardèche. Réservation annoncée.",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/jazz-sur-le-grill-12-8060604/"
+      "description": "Du 15 au 17 janvier 2027. Vendredi 14h–19h, samedi 10h–19h, dimanche 10h–18h30. Adulte : 3 € (1 jour), 5 € (2 jours), 7 € (3 jours). Gratuit moins de 12 ans. Exposants, conférences et ateliers.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/detail/salon-detente-bien-etre-6371104/"
     }
   ]
 }
