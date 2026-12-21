@@ -1,19 +1,17 @@
 {
   "status": "partial",
-  "scan_at": "2026-12-19T06:06:26+01:00",
+  "scan_at": "2026-12-21T05:58:09+01:00",
   "timezone": "Europe/Paris",
   "window_days": 60,
   "center": "Alboussière (07440), Ardèche, France",
   "agenda": {
-    "previous_events_examined": 100,
-    "retained": 90,
-    "added": 8,
-    "modified": 2,
-    "expired_removed": 6,
-    "past_without_end_removed": 1,
-    "out_of_window_removed": 5,
-    "duplicates_removed": 6,
-    "vtt_published": 2
+    "previous_events_examined": 90,
+    "retained": 96,
+    "added": 17,
+    "modified": 0,
+    "expired_or_out_of_window_removed": 11,
+    "vtt_published": 1,
+    "duplicates_removed": 0
   },
   "news": {
     "articles_examined": null,
@@ -22,229 +20,51 @@
     "local_ardeche": 0,
     "france": 0,
     "international": 0,
-    "reason": "Aucun sujet ne satisfaisait tous les contrôles de fraîcheur, lien direct, horodatage, image et crédit exact. Le nombre d'articles examinés n'est pas disponible."
+    "reason": "Six sujets locaux datés du 21 décembre non vérifiés ; les sujets nationaux/internationaux n'avaient pas tous images et crédits exacts. Aucun article recyclé."
   },
   "special_watch": {
-    "rammstein": "Aucune nouveauté confirmée; recherche ciblée et calendrier public consulté, vérification directe officielle non disponible.",
-    "canon_francais": "Changement confirmé: dimanche 9 mai 2027 à Montélimar de nouveau disponible; 79,99 €. Roanne 28 août 2027 reste disponible."
-  },
-  "publication": {
-    "commit_sha": "ae89e84fe3999661028c09c880807c090d2e7b3d",
-    "files": {
-      "evenements-web.ics": "04ef1dcdd5abd447390f3e935dcc190577c64ec1",
-      "evenements.ics": "64bc4df8ec2cda9904f1453904d0619ef52c9949",
-      "actualites.json": "8dd7897122bfdef64a67489b58ef098b50f1fcb4",
-      "nouveautes.json": "9f49919239107a3fbe0166e8419a2bc84ce5a195",
-      "surveillance.json": "6761ba0b5d37d2aebd1928628f7e00eb3fc736cd",
-      "config.json": "f9db9e60780e8b1495c9d96dd0a423f6a1770ca3"
-    },
-    "all_reloaded": true
-  },
-  "pages": {
-    "status": "non vérifié",
-    "latest_workflow_run": 50280923764,
-    "conclusion": "failure",
-    "note": "Aucun nouveau workflow déclenché par les fichiers modifiés; le site a retourné Internal Error lors de l'ouverture web."
+    "rammstein": "Aucune nouveauté confirmée.",
+    "canon_francais": "Aucune nouveauté confirmée depuis la dernière édition ; état officiel confirmé : 6 mai disponible, 7–9 mai complets à Montélimar ; Roanne 28 août disponible."
   },
   "diagnostics": [
     {
       "event": "RUN_START",
-      "time": "2026-12-19T05:58:57+01:00",
-      "result": "Démarrage de l'exécution coordonnée."
-    },
-    {
-      "event": "SEARCH_AGENDA_START",
-      "time": "2026-12-19T05:58:57+01:00",
-      "result": "Recherche événements autour d'Alboussière, horizon 60 jours."
+      "time": "2026-12-21T05:58:09+01:00",
+      "result": "Démarrage."
     },
     {
       "event": "SEARCH_AGENDA_END",
-      "time": "non disponible",
-      "result": "8 nouveaux événements vérifiés dans les agendas Rhône Crussol, Valence-Romans Tourisme et Ardèche Grand Air; 100 fiches existantes comparées. Vérifications ponctuelles supplémentaires des événements pluri-journaliers en cours."
-    },
-    {
-      "event": "SEARCH_NEWS_START",
-      "time": "non disponible",
-      "result": "Recherche locale, France et international, contrôle des liens, horodatages et images."
+      "time": "2026-12-21T05:58:09+01:00",
+      "result": "90 événements précédents comparés ; 17 nouveaux événements datés confirmés ; calendriers VTT spécialisés consultés."
     },
     {
       "event": "SEARCH_NEWS_END",
-      "time": "non disponible",
-      "result": "Aucun sujet retenu avec tous les champs obligatoires vérifiables; 0 carte publiée pour éviter de recycler des articles anciens ou des crédits incertains."
-    },
-    {
-      "event": "SPECIAL_WATCH_START",
-      "time": "non disponible",
-      "result": "Vérification Rammstein France et Canon Français."
+      "time": "2026-12-21T05:58:09+01:00",
+      "result": "0 article publié ; pages locales datées du 20 décembre exclues ; ICI/RSS bloqués par robots.txt ; métadonnées images/crédits insuffisantes."
     },
     {
       "event": "SPECIAL_WATCH_END",
-      "time": "non disponible",
-      "result": "Rammstein: aucune nouveauté confirmée dans les résultats accessibles. Canon Français: le 9 mai 2027 à Montélimar est désormais ouvert à la réservation; 79,99 €."
-    },
-    {
-      "event": "PREPARATION_START",
-      "time": "2026-12-19T06:01:21+01:00",
-      "result": "Lecture des données main, filtrage DTEND strict, dédoublonnage et préparation des fichiers."
-    },
-    {
-      "event": "READ_FILE",
-      "time": "2026-12-19T06:01:21+01:00",
-      "file": "evenements-web.ics",
-      "sha_before": "347c14433aa5321550c308fb6086500217f4a0a3",
-      "result": "100 événements examinés."
-    },
-    {
-      "event": "READ_FILE",
-      "time": "2026-12-19T06:01:21+01:00",
-      "file": "evenements.ics",
-      "sha_before": "f3d3547e4b1cdcb61d0d771d69a5908f7d2d3808",
-      "result": "2 événements VTT examinés."
-    },
-    {
-      "event": "READ_FILE",
-      "time": "2026-12-19T06:01:21+01:00",
-      "file": "actualites.json",
-      "sha_before": "5f857f1dc2f535dfb76aec74614c4e34fbd88067",
-      "result": "Ancienne édition de 20 cartes, devenue trop ancienne pour la fenêtre de fraîcheur."
-    },
-    {
-      "event": "READ_FILE",
-      "time": "2026-12-19T06:01:21+01:00",
-      "file": "nouveautes.json",
-      "sha_before": "becbef080f1709f91d73171cd3cf7b9ed544c1ff",
-      "result": "Ancienne tuile expirée."
-    },
-    {
-      "event": "READ_FILE",
-      "time": "2026-12-19T06:01:21+01:00",
-      "file": "surveillance.json",
-      "sha_before": "7f0da81d2ea4c896b77e4d8934e6706900544dd9",
-      "result": "Ancien état Canon Français et Rammstein."
-    },
-    {
-      "event": "READ_FILE",
-      "time": "2026-12-19T06:01:21+01:00",
-      "file": "config.json",
-      "sha_before": "706e7838fc7b545f1aa180cb6a6d7c994e555998",
-      "result": "Configuration agenda existante."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "2026-12-19T06:05:55+01:00",
-      "file": "evenements-web.ics",
-      "result": "90 événements retenus; 8 ajoutés; 2 modifiés (horaires du marché de Saint-Agrève et de La Roche-de-Glun); 6 doublons supprimés; 6 expirés supprimés; 1 événement passé sans DTEND supprimé; 5 périodes hors horizon supprimées faute de confirmation récente."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "2026-12-19T06:05:55+01:00",
-      "file": "evenements.ics",
-      "result": "2 événements VTT conservés; aucun nouvel événement VTT vérifié; DTSTAMP actualisé."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "2026-12-19T06:05:55+01:00",
-      "file": "actualites.json",
-      "result": "0 article publié; état vide explicite existant dans brief.html."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "2026-12-19T06:05:55+01:00",
-      "file": "nouveautes.json",
-      "result": "8 événements ajoutés dans la tuile NOUVEAUTÉ, expiration 24 heures."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "2026-12-19T06:05:55+01:00",
-      "file": "surveillance.json",
-      "result": "Disponibilité du dimanche 9 mai à Montélimar actualisée; Rammstein sans nouveauté confirmée."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "2026-12-19T06:05:55+01:00",
-      "file": "config.json",
-      "result": "Dernière révision et résumé de veille actualisés."
+      "time": "2026-12-21T05:58:09+01:00",
+      "result": "Rammstein : aucune nouveauté confirmée. Canon Français : état de billetterie officielle vérifié."
     },
     {
       "event": "PREPARATION_END",
-      "time": "2026-12-19T06:05:55+01:00",
-      "result": "Contrôle final: aucun DTEND passé ou égal à maintenant; aucun événement sans fin dont le début est passé; 90 événements et 2 événements VTT."
-    },
-    {
-      "event": "WRITE_FILE_START",
-      "time": "2026-12-19T06:05:55+01:00",
-      "file": "publication groupée",
-      "result": "Commit atomique multi-fichiers préparé sur main; SHA des fichiers récupérés avant publication."
-    },
-    {
-      "event": "WRITE_FILE_SUCCESS",
-      "time": "2026-12-19T06:05:55+01:00",
-      "file": "publication groupée",
-      "commit_sha": "ae89e84fe3999661028c09c880807c090d2e7b3d",
-      "result": "Commit final groupé publié; corrections de contrôle intégrées avant vérification."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "evenements-web.ics",
-      "sha": "04ef1dcdd5abd447390f3e935dcc190577c64ec1",
-      "result": "Relu depuis main; SHA et contenu vérifiés."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "evenements.ics",
-      "sha": "64bc4df8ec2cda9904f1453904d0619ef52c9949",
-      "result": "Relu depuis main; SHA et contenu vérifiés."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "actualites.json",
-      "sha": "8dd7897122bfdef64a67489b58ef098b50f1fcb4",
-      "result": "Relu depuis main; SHA et contenu vérifiés."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "nouveautes.json",
-      "sha": "9f49919239107a3fbe0166e8419a2bc84ce5a195",
-      "result": "Relu depuis main; SHA et contenu vérifiés."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "surveillance.json",
-      "sha": "6761ba0b5d37d2aebd1928628f7e00eb3fc736cd",
-      "result": "Relu depuis main; SHA et contenu vérifiés."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "config.json",
-      "sha": "f9db9e60780e8b1495c9d96dd0a423f6a1770ca3",
-      "result": "Relu depuis main; SHA et contenu vérifiés."
-    },
-    {
-      "event": "PAGES_CHECK_START",
-      "time": "non disponible",
-      "result": "Contrôle du workflow et du site publié."
+      "time": "2026-12-21T05:58:09+01:00",
+      "result": "96 événements finaux ; 11 anciens événements expirés/hors fenêtre supprimés ; 1 VTT."
     },
     {
       "event": "PAGES_CHECK_END",
-      "time": "2026-12-19T06:06:26+01:00",
-      "result": "Aucun nouveau workflow déclenché car les fichiers modifiés sont exclus par paths-ignore. Dernier workflow connu #750 (50280923764) en échec au step « Collecter et actualiser les événements »; accès web au site retournant Internal Error. Déploiement actuel non vérifié."
-    },
-    {
-      "event": "RUN_END",
-      "time": "2026-12-19T06:06:26+01:00",
-      "result": "Succès partiel; agenda et veilles spéciales publiés, actualités vides par prudence, GitHub Pages non vérifié."
+      "time": "non disponible",
+      "result": "Déploiement non vérifié ; les fichiers de données sont exclus des déclencheurs push par paths-ignore."
     }
   ],
+  "errors": [
+    "Blocked by robots.txt: ici.fr/drome-ardeche",
+    "Blocked by robots.txt: ici.fr/rss/drome-ardeche/a-la-une.xml"
+  ],
   "limitations": [
-    "Accès ICI et RSS ICI bloqué par robots.txt.",
     "Nombre d'articles examinés non disponible.",
-    "Pas de déploiement GitHub Pages vérifié.",
-    "La recherche d'agenda n'a pas couvert exhaustivement toutes les communes et associations."
+    "Pas de six sujets locaux datés du 21 décembre avec métadonnées complètes.",
+    "Certaines fiches agenda ne publient pas d'heure ou de lieu précis."
   ]
 }

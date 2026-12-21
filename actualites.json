@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:02:30+01:00",
+  "generated_at": "2026-12-21T05:58:09+01:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -26,26 +26,27 @@
       "name": "Le Dauphiné Libéré — Ardèche, Drôme et éditions locales",
       "ok": true,
       "articles_added": 0,
-      "note": "Éditions locales consultées ; les éléments repérés sont datés du 19 décembre sans heure de publication exploitable, donc exclus de la fenêtre stricte de 24 h."
+      "note": "Pages locales consultées ; les articles repérés étaient datés du 20 décembre sans heure exploitable, exclus de la fenêtre stricte du 21 décembre."
     },
     {
-      "name": "ICI Drôme-Ardèche — site, RSS et Bluesky",
+      "name": "ICI Drôme-Ardèche — site et RSS",
       "ok": false,
       "articles_added": 0,
-      "error": "Blocked by robots.txt (non-retryable error) pour ici.fr/drome-ardeche ; aucun article original vérifiable récupéré."
+      "error": "Blocked by robots.txt (non-retryable error) pour ici.fr/drome-ardeche et ici.fr/rss/drome-ardeche/a-la-une.xml."
     },
     {
-      "name": "Reuters / AP / BBC / France 24 / Euronews / The Guardian",
+      "name": "Reuters / AP / BBC / France 24 / Euronews / The Guardian / Le Monde",
       "ok": true,
       "articles_added": 0,
-      "note": "Articles récents examinés, notamment les manifestations françaises du 19 décembre ; pas assez de sujets avec média complet et métadonnées vérifiables pour publier un lot conforme."
+      "note": "Sujets récents examinés ; images et crédits exacts incomplets, et six sujets locaux du jour non confirmés."
     }
   ],
   "source_errors": [
-    "Blocked by robots.txt: ici.fr/drome-ardeche"
+    "Blocked by robots.txt: ici.fr/drome-ardeche",
+    "Blocked by robots.txt: ici.fr/rss/drome-ardeche/a-la-une.xml"
   ],
   "notes": [
-    "Aucune carte publiée. Les sujets identifiés n'atteignent pas le seuil de fiabilité et de métadonnées exigé pour un lot éditorial conforme ; aucune ancienne actualité n'a été recyclée."
+    "Aucune carte publiée : pas six actualités locales datées du jour ni 14 sujets complémentaires avec liens directs, images, alt et crédits tous vérifiés. Aucune actualité ancienne recyclée."
   ],
   "items": []
 }

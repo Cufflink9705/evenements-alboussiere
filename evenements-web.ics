@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Cufflink9705//Agenda Alboussiere//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALDESC:Événements publics autour d’Alboussière \; horizon 60 jours \; calendrier actualisé le 20/12/2026 à 06:02:30 (Europe/Paris).
+X-WR-CALDESC:Événements publics autour d’Alboussière ; horizon 60 jours ; calendrier actualisé le 21/12/2026 à 05:58:09 (Europe/Paris).
 X-WR-CALNAME:Agenda événements autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
@@ -31,18 +31,6 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:RDB – Radio des Boutières\, 20 rue de la République\, 07160 Le Cheylard\, France
 STATUS:CONFIRMED
 URL:https://www.ardeche-hautes-vallees.fr/agenda/exposition-photos-de-sabine-fischer/occ/137/
-END:VEVENT
-,BEGIN:VEVENT
-SUMMARY:Exposition Photo - Marc Defortescu
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T050230Z
-UID:expositionphotomarcdefortescu202609241placeduchteau07210saintvincentdebarrscciardchemridio@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Exposition atypique et originale de photos\n\nSource vérifiée : https://www.ardeche-guide.com/fete-manifestation/exposition-photo-marc-defortescu-8008683/ | Découverte : 2026-12-11T05:58:19+01:00 | Distance approximative depuis Alboussière : 40.7 km
-LAST-MODIFIED:20261220T050230Z
-LOCATION:1 place du château\, 07210\, Saint-Vincent-de-Barrès\, CCI Ardèche Méridionale\, FR
-URL:https://www.ardeche-guide.com/fete-manifestation/exposition-photo-marc-defortescu-8008683/
 END:VEVENT
 ,BEGIN:VEVENT
 SUMMARY:Exposition « Là où elle pose\, quand l’intime s’habille avec style »
@@ -80,19 +68,6 @@ DESCRIPTION:Venez découvrir à votre rythme\, la majestueuse abbatiale de Cruas
 LAST-MODIFIED:20261220T050230Z
 LOCATION:07350\, Cruas\, Sur les bords du Rhône\, FR
 URL:https://www.ardeche-guide.com/fete-manifestation/visite-libre-de-labbatiale-de-cruas-6828533/
-END:VEVENT
-,BEGIN:VEVENT
-SUMMARY:Exposition – Les Johannot\, des papetiers de talent
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T050230Z
-UID:johannot-davezieux-20261114@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Histoire du papier et de la famille Johannot. Ouvert mercredi et dimanche 14h30–18h. Distance estimée : ≈35 km.
-LAST-MODIFIED:20261220T050230Z
-LOCATION:700 rue de Vidalon\, 07430 Davézieux\, France
-STATUS:CONFIRMED
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-semaine/
 END:VEVENT
 ,BEGIN:VEVENT
 SUMMARY:Exposition « POUET POUET\, Images de cirque »
@@ -133,19 +108,6 @@ LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/feeries-d-hiver-grande-roue-8050563/
 END:VEVENT
 ,BEGIN:VEVENT
-SUMMARY:Exposition « Les cycles du vivant »
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T050230Z
-UID:expo-cycles-vivant-cliousclat-20261116@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Du 16 novembre au 20 décembre 2026. L’agenda touristique indique 10h–18h30 \; jours d’ouverture à confirmer.
-LAST-MODIFIED:20261220T050230Z
-LOCATION:18 venelle de la Motte\, 26270 Cliousclat\, France
-STATUS:CONFIRMED
-URL:https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagenda/
-END:VEVENT
-,BEGIN:VEVENT
 SUMMARY:Exposition Paper Art : Le papier raconte... Une histoire de soie
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20270103
@@ -180,19 +142,6 @@ DESCRIPTION:Valence se transforme en un véritable écrin de lumière et de magi
 LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/feeries-d-hiver-illuminations-8050569/
-END:VEVENT
-,BEGIN:VEVENT
-SUMMARY:Fééries d’Hiver – Concerts Soft Rock
-DTSTART:20261127T183000
-DTEND:20261220T203000
-DTSTAMP:20261220T050230Z
-UID:soft-rock@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Sessions annoncées les 27 novembre et 19 décembre\, 18h30–20h30. Accès libre.
-LAST-MODIFIED:20261220T050230Z
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-STATUS:CONFIRMED
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-concert-soft-rock/
 END:VEVENT
 ,BEGIN:VEVENT
 SUMMARY:Exposition « Traditions des fêtes de fin d’année »
@@ -231,18 +180,6 @@ DESCRIPTION:Sous les lumières scintillantes des boulevards\, découvrez le marc
 LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/feeries-d-hiver-village-de-noel-7402764/
-END:VEVENT
-,BEGIN:VEVENT
-SUMMARY:Marché de Noël : May Wook\, l'atelier de Jika\, Lotty Création & Chez Melano
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T050230Z
-UID:marchdenolmaywooklatelierdejikalottycrationchezmelano202611303avenueclaudeexpilly07600vals@evenements-alboussiere
-CATEGORIES:Vie locale
-DESCRIPTION:À la salle Volane\, découvrez un marché de Noël artisanal réunissant quatre créatrices et artisans ardéchois ! Cuir\, céramique\, bijoux et accessoires faits main : faites le plein d'idées cadeaux originaux et locaux !\n\nSource vérifiée : https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-may-wook-latelier-de-jika-lotty-creation-chez-melano-7987215/ | Découverte : 2026-12-11T05:58:19+01:00 | Distance approximative depuis Alboussière : 49.1 km
-LAST-MODIFIED:20261220T050230Z
-LOCATION:3 avenue Claude Expilly\, 07600\, Vals-les-Bains\, Plus beaux détours de France\, FR
-URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-may-wook-latelier-de-jika-lotty-creation-chez-melano-7987215/
 END:VEVENT
 ,BEGIN:VEVENT
 SUMMARY:Exposition
@@ -479,83 +416,6 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Grotte Chauvet 2 – Ardèche\, 4941 route de Bourg-Saint-Andéol\, 07150 Vallon-Pont-d’Arc\, Ardèche\, France
 STATUS:CONFIRMED
 URL:https://www.cevennes-ardeche.com/evenement/les-soirees-de-chauvet-pendant-les-vacances-de-noel-6935090/
-END:VEVENT
-,BEGIN:VEVENT
-SUMMARY:Marché de Noël d’Annonay
-DTSTART:20261219
-DTEND:20261221
-DTSTAMP:20261220T050230Z
-UID:marche-noel-annonay@evenements-alboussiere
-CATEGORIES:Vie locale
-DESCRIPTION:Marché en salle. Sam. 10h-19h\, dim. 10h-18h. Entrée gratuite \; programme détaillé à confirmer. Environ 33 km à vol d’oiseau.
-LAST-MODIFIED:20261220T050230Z
-LOCATION:Salle des fêtes\, 5 rue Joséphine-Baker\, 07100 Annonay
-STATUS:CONFIRMED
-URL:https://villagedenoel.fr/evenement/marche-de-noel-annonay
-END:VEVENT
-,BEGIN:VEVENT
-SUMMARY:Marché de Noël de Cornas
-DTSTART:20261219
-DTEND:20261221
-DTSTAMP:20261220T050230Z
-UID:marche-noel-cornas@evenements-alboussiere
-CATEGORIES:Vie locale
-DESCRIPTION:Deuxième édition du marché de Noël\, créateurs\, artisanat et produits locaux. Entrée libre \; horaires détaillés non publiés. Environ 10 km à vol d’oiseau.
-LAST-MODIFIED:20261220T050230Z
-LOCATION:Salle des fêtes\, place de la Salle des Fêtes\, 07130 Cornas
-STATUS:CONFIRMED
-URL:https://www.ardeche-guide.com/fete-manifestation/marche-de-noel-7379693/
-END:VEVENT
-,BEGIN:VEVENT
-SUMMARY:VBC Christmas Day – journée ride de Noël
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-DTSTAMP:20261220T050230Z
-UID:vbc-christmas-day-20261220@evenements-alboussiere
-CATEGORIES:VTT
-DESCRIPTION:Journée de ride et animations de Noël au bike park. Le parc reste accessible aux conditions habituelles \; remise annoncée pour les riders déguisés. Tarifs selon forfaits du parc. Horaires détaillés non publiés.
-LAST-MODIFIED:20261220T050230Z
-LOCATION:VBC Bike Park\, 310 chemin des Sernes\, 26300 Saint-Vincent-la-Commanderie\, France
-STATUS:CONFIRMED
-URL:https://www.vbcbikepark.com/evenements-vtt-drome
-END:VEVENT
-,BEGIN:VEVENT
-SUMMARY:Marché de Noël de Tournon-sur-Rhône
-DTSTART:20261220T100000
-DTEND:20261220T190000
-DTSTAMP:20261220T050230Z
-UID:marche-noel-tournon-20261220@evenements-alboussiere
-CATEGORIES:Vie locale
-DESCRIPTION:Deuxième date annoncée du marché de Noël\, animations musicales et stands en centre-ville. Horaires de fin à confirmer. Distance estimée : ≈16 km.
-LAST-MODIFIED:20261220T050230Z
-LOCATION:Place Carnot\, 07300 Tournon-sur-Rhône\, France
-STATUS:CONFIRMED
-URL:https://www.drome-cestmanature.com/fiches/marches-de-noel-tournon-sur-rhone/
-END:VEVENT
-,BEGIN:VEVENT
-SUMMARY:Balade « Pas à pas l’hiver » aux Estables
-DTSTART:20261220T140000
-DTSTAMP:20261220T050230Z
-UID:pas-a-pas-20@evenements-alboussiere
-CATEGORIES:Famille et nature
-DESCRIPTION:Balade hivernale guidée dimanche 20 décembre à 14h. Tarif et équipement à confirmer \; vérifier la météo.
-LAST-MODIFIED:20261220T050230Z
-LOCATION:Les Estables\, 43150
-STATUS:CONFIRMED
-URL:https://www.lesestables.fr/agenda/
-END:VEVENT
-,BEGIN:VEVENT
-SUMMARY:Concert – DJ Vélo de Bryan Funky au marché de Noël
-DTSTART:20261220T140000
-DTEND:20261220T190000
-DTSTAMP:20261220T050230Z
-UID:dj-velo-tournon-20261220@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Deuxième animation musicale du marché de Noël\, gratuite. Distance estimée : ≈16 km.
-LAST-MODIFIED:20261220T050230Z
-LOCATION:Place de la Résistance\, 07300 Tournon-sur-Rhône\, France
-STATUS:CONFIRMED
-URL:https://www.drome-cestmanature.com/fiches/dj-velo-de-bryan-funky-au-marche-de-noel-tournon/
 END:VEVENT
 ,BEGIN:VEVENT
 SUMMARY:Glissades givrées – activité neige aux Estables
@@ -1105,5 +965,181 @@ DESCRIPTION:Saison 26/27 • Bruno Angelini signe la musique de ce ciné-concert
 LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/melies-dans-tous-ses-etats
+END:VEVENT
+BEGIN:VEVENT
+UID:un-brin-lecture-20270102@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Un brin de lecture
+DTSTART;VALUE=DATE:20270102
+LOCATION:Saint-Sylvestre\, Ardèche\, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Événement annoncé le 2 janvier 2027 \; horaire et lieu précis non publiés.
+URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
+END:VEVENT
+,BEGIN:VEVENT
+UID:racontines-20270106@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Racontines
+DTSTART;VALUE=DATE:20270106
+LOCATION:Guilherand-Granges\, Ardèche\, France
+CATEGORIES:Famille et nature
+DESCRIPTION:Animation annoncée le 6 janvier 2027 \; horaire et lieu précis non publiés.
+URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
+END:VEVENT
+,BEGIN:VEVENT
+UID:patati-patata-20270106@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Patati et patata…
+DTSTART;VALUE=DATE:20270106
+LOCATION:Toulaud\, Ardèche\, France
+CATEGORIES:Famille et nature
+DESCRIPTION:Animation annoncée le 6 janvier 2027 \; horaire et lieu précis non publiés.
+URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
+END:VEVENT
+,BEGIN:VEVENT
+UID:concert-alain-hiver-20270106@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Concert d’Alain Hiver
+DTSTART:20270106T200000
+LOCATION:Association culturelle Le Temple\, 30 route de la Bâtie de Crussol\, 07440 Champis\, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Concert « À Travers Chants »\, chansons guitare des années 1970. Tarif unique 12 €. Fin non publiée.
+URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/concert-d-alain-hiver-8100094/
+END:VEVENT
+,BEGIN:VEVENT
+UID:saint-vincent-20270110@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:La Confrérie du Saint-Péray fête la Saint-Vincent
+DTSTART:20270110T103000
+DTEND:20270110T180000
+LOCATION:Place de l’église et CEP du Prieuré\, Saint-Péray\, Ardèche\, France
+CATEGORIES:Vie locale
+DESCRIPTION:Messe à 10h30\, verre offert à 11h30\, chapitre à 13h. Accès libre \; repas vigneron sur réservation 35 €.
+URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/la-confrerie-du-saint-peray-fete-la-saint-vincent-7138990/
+END:VEVENT
+,BEGIN:VEVENT
+UID:voeux-population-20270112@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Vœux à la population
+DTSTART:20270112T190000
+DTEND:20270112T213000
+LOCATION:CEP du Prieuré\, Saint-Péray\, Ardèche\, France
+CATEGORIES:Vie locale
+DESCRIPTION:Cérémonie des vœux de la municipalité\, annoncée par la mairie de Saint-Péray.
+URL:https://www.st-peray.com/agenda/
+END:VEVENT
+,BEGIN:VEVENT
+UID:cine-club-champis-20270112@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Ciné Club
+DTSTART;VALUE=DATE:20270112
+LOCATION:Champis\, Ardèche\, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Séance annoncée le 12 janvier 2027 \; horaire et lieu précis non publiés.
+URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
+END:VEVENT
+,BEGIN:VEVENT
+UID:cartes-ign-20270119@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Découvrir les cartes IGN
+DTSTART:20270119T090000
+DTEND:20270119T110000
+LOCATION:Ludo-médiathèque Rhône Crussol\, 90 rue Christophe Colomb\, 07500 Guilherand-Granges\, France
+CATEGORIES:Famille et nature
+DESCRIPTION:Atelier gratuit de découverte des applications de cartes IGN.
+URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/decouvrir-les-cartes-ign-8096412/
+END:VEVENT
+,BEGIN:VEVENT
+UID:projection-cinema-champis-20270119@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Projection cinéma
+DTSTART;VALUE=DATE:20270119
+LOCATION:Champis\, Ardèche\, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Projection annoncée le 19 janvier 2027 \; horaire et lieu précis non publiés.
+URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
+END:VEVENT
+,BEGIN:VEVENT
+UID:belote-voisines-20270122@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:La Belote des Voisines
+DTSTART:20270122T190000
+DTEND:20270123T000000
+LOCATION:Domaine de la Combe\, 235 route de Rousset\, 07130 Toulaud\, France
+CATEGORIES:Vie locale
+DESCRIPTION:Concours de belote \; début des parties à 19h30. Tarif 16 € par équipe. Inscription obligatoire.
+URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/la-belote-des-voisines-8099483/
+END:VEVENT
+,BEGIN:VEVENT
+UID:concert-caritatif-valence-20270122@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Concert caritatif – association 123 Soleil
+DTSTART:20270122T190000
+LOCATION:Auditorium Maison de la Musique et de la Danse\, 32 avenue Georges Clemenceau\, 26000 Valence\, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Ouverture des portes à 19h\, début de la soirée à 19h30. Bénéfices destinés aux interventions artistiques à l’hôpital. Fin et tarif non publiés.
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/concert-caritatif-8092847/
+END:VEVENT
+,BEGIN:VEVENT
+UID:match-impro-20270123@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Match d’impro : Les Artscène vs La Libjdo
+DTSTART;VALUE=DATE:20270123
+LOCATION:Guilherand-Granges\, Ardèche\, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Match d’improvisation annoncé le 23 janvier 2027 \; horaire et lieu précis non publiés.
+URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
+END:VEVENT
+,BEGIN:VEVENT
+UID:decompte-prix-litteraire-20270123@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Décompte des voix du Prix Littéraire Rhône Crussol
+DTSTART;VALUE=DATE:20270123
+LOCATION:Guilherand-Granges\, Ardèche\, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Décompte annoncé le 23 janvier 2027 \; horaire et lieu précis non publiés.
+URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
+END:VEVENT
+,BEGIN:VEVENT
+UID:temple-saint-ruf-20270124@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Visite guidée : Les mystères du temple Saint-Ruf
+DTSTART:20270124T143000
+LOCATION:Rendez-vous Maison des Têtes\, 57 Grande Rue\, 26000 Valence\, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Visite guidée du patrimoine. Plein tarif 6 €\, réduit 4 €\, gratuit moins de 18 ans. Réservation obligatoire.
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/visite-guidee-les-mysteres-du-temple-saint-ruf-8079810/
+END:VEVENT
+,BEGIN:VEVENT
+UID:expo-etoiles-20270125@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Exposition « Je regarde les étoiles »
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+LOCATION:Comédie de Valence\, 1 place Charles Huguenel\, 26000 Valence\, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Exposition du 25 au 28 janvier 2027\, de 13h30 à 18h. Accès libre.
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/exposition-je-regarde-les-etoiles-8077361/
+END:VEVENT
+,BEGIN:VEVENT
+UID:romans-amour-20270202@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Romans d’Amour Festival – édition 2027
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270214
+LOCATION:Centre-ville\, 26100 Romans-sur-Isère\, Drôme\, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Festival du 2 au 13 février 2027\, sept événements annoncés autour de l’amour\, du cinéma\, de conférences\, débats\, concerts et lectures.
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-d-amour-festival-edition-2027-8090353/
+END:VEVENT
+,BEGIN:VEVENT
+UID:visite-centre-historique-20270206@evenements-alboussiere
+DTSTAMP:20261221T045809Z
+SUMMARY:Visite guidée : Le centre historique de Valence
+DTSTART:20270206T143000
+LOCATION:Rendez-vous Maison des Têtes\, 57 Grande Rue\, 26000 Valence\, France
+CATEGORIES:Culture et loisir
+DESCRIPTION:Visite guidée du centre historique. Plein tarif 6 €\, réduit 4 €\, gratuit moins de 18 ans. Réservation obligatoire.
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/visite-guidee-le-centre-historique-de-valence-8079806/
 END:VEVENT
 END:VCALENDAR

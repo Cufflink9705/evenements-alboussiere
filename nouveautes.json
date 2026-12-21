@@ -1,55 +1,143 @@
 {
-  "generatedAt": "2026-12-20T06:02:30+01:00",
-  "publishedAt": "2026-12-20T06:02:30+01:00",
-  "expiresAt": "2026-12-21T05:02:30.000Z",
+  "generatedAt": "2026-12-21T05:58:09+01:00",
+  "publishedAt": "2026-12-21T05:58:09+01:00",
+  "expiresAt": "2026-12-22T04:58:09.000Z",
   "items": [
     {
-      "title": "Cinévacances – projection jeune public",
-      "date": "22/12/2026 à 16h00",
-      "location": "Médiathèque, 47 rue de la République, Saint-Péray",
-      "category": "Famille et nature",
-      "description": "Projection d’un film jeune public à partir de 6 ans. Gratuit. Mardi 22 décembre 2026 à 16h. Informations sur le film auprès de la médiathèque.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/cinevacances-5067978/"
-    },
-    {
-      "title": "Atelier bougies spécial table de Noël – Miellerie A Tire d’Aile",
-      "date": "23/12/2026 à 14h00",
-      "location": "Miellerie A Tire d’Aile, 40 allée des Coquelicots, Champis",
-      "category": "Famille et nature",
-      "description": "Atelier familial de fabrication d’une bougie en cire d’abeille, visite et dégustation. À partir de 4 ans. Adulte 10 €, enfant 8 €. Sur réservation. Début à 14h.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/les-secrets-de-la-ferme-atelier-bougies-special-table-de-noel-6024564/"
-    },
-    {
-      "title": "Cinévacances – projection jeune public",
-      "date": "29/12/2026 à 16h00",
-      "location": "Médiathèque, 47 rue de la République, Saint-Péray",
-      "category": "Famille et nature",
-      "description": "Projection d’un film jeune public à partir de 6 ans. Gratuit. Mardi 29 décembre 2026 à 16h. Informations sur le film auprès de la médiathèque.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/cinevacances-5067978/"
-    },
-    {
-      "title": "Show d’impro – Ça pétille ! avec Les Artscène",
-      "date": "09/01/2027 à 18h00",
-      "location": "Maison des Vins & du Tourisme, 2 rue de la République, Saint-Péray",
+      "title": "Un brin de lecture",
+      "date": "02/01/2027",
+      "location": "Saint-Sylvestre, Ardèche, France",
       "category": "Culture et loisir",
-      "description": "Spectacle d’improvisation. Samedi 9 janvier 2027 à partir de 18h. Adulte 5 €, gratuit pour les moins de 12 ans. Réservation conseillée.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/show-d-impro-ca-petille-avec-les-artscene-7968799/"
+      "description": "Événement annoncé le 2 janvier 2027 ; horaire et lieu précis non publiés.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
     },
     {
-      "title": "Après-midi dansante – Comité Municipal des Fêtes",
-      "date": "10/01/2027 à 14h00",
-      "location": "Salle Agora, 222 avenue Georges Clémenceau, Guilherand-Granges",
-      "category": "Culture et loisir",
-      "description": "Après-midi dansante organisée par le Comité Municipal des Fêtes et animée par l’orchestre Tenue Deux Soirée. Dimanche 10 janvier 2027 à partir de 14h. Tarif unique 13 €, goûter offert.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/apres-midi-dansante-5950850/"
+      "title": "Racontines",
+      "date": "06/01/2027",
+      "location": "Guilherand-Granges, Ardèche, France",
+      "category": "Famille et nature",
+      "description": "Animation annoncée le 6 janvier 2027 ; horaire et lieu précis non publiés.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
     },
     {
-      "title": "Salon Détente & Bien-être",
-      "date": "15/01/2027 au 18/01/2027",
-      "location": "Salle Agora, 222 avenue Georges Clemenceau, Guilherand-Granges",
+      "title": "Patati et patata…",
+      "date": "06/01/2027",
+      "location": "Toulaud, Ardèche, France",
+      "category": "Famille et nature",
+      "description": "Animation annoncée le 6 janvier 2027 ; horaire et lieu précis non publiés.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
+    },
+    {
+      "title": "Concert d’Alain Hiver",
+      "date": "06/01/2027 à 20h00",
+      "location": "Association culturelle Le Temple, 30 route de la Bâtie de Crussol, 07440 Champis, France",
       "category": "Culture et loisir",
-      "description": "Du 15 au 17 janvier 2027. Vendredi 14h–19h, samedi 10h–19h, dimanche 10h–18h30. Adulte : 3 € (1 jour), 5 € (2 jours), 7 € (3 jours). Gratuit moins de 12 ans. Exposants, conférences et ateliers.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/detail/salon-detente-bien-etre-6371104/"
+      "description": "Concert « À Travers Chants », chansons guitare des années 1970. Tarif unique 12 €. Fin non publiée.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/concert-d-alain-hiver-8100094/"
+    },
+    {
+      "title": "La Confrérie du Saint-Péray fête la Saint-Vincent",
+      "date": "10/01/2027 à 10h30",
+      "location": "Place de l’église et CEP du Prieuré, Saint-Péray, Ardèche, France",
+      "category": "Vie locale",
+      "description": "Messe à 10h30, verre offert à 11h30, chapitre à 13h. Accès libre ; repas vigneron sur réservation 35 €.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/la-confrerie-du-saint-peray-fete-la-saint-vincent-7138990/"
+    },
+    {
+      "title": "Vœux à la population",
+      "date": "12/01/2027 à 19h00",
+      "location": "CEP du Prieuré, Saint-Péray, Ardèche, France",
+      "category": "Vie locale",
+      "description": "Cérémonie des vœux de la municipalité, annoncée par la mairie de Saint-Péray.",
+      "url": "https://www.st-peray.com/agenda/"
+    },
+    {
+      "title": "Ciné Club",
+      "date": "12/01/2027",
+      "location": "Champis, Ardèche, France",
+      "category": "Culture et loisir",
+      "description": "Séance annoncée le 12 janvier 2027 ; horaire et lieu précis non publiés.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
+    },
+    {
+      "title": "Découvrir les cartes IGN",
+      "date": "19/01/2027 à 09h00",
+      "location": "Ludo-médiathèque Rhône Crussol, 90 rue Christophe Colomb, 07500 Guilherand-Granges, France",
+      "category": "Famille et nature",
+      "description": "Atelier gratuit de découverte des applications de cartes IGN.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/decouvrir-les-cartes-ign-8096412/"
+    },
+    {
+      "title": "Projection cinéma",
+      "date": "19/01/2027",
+      "location": "Champis, Ardèche, France",
+      "category": "Culture et loisir",
+      "description": "Projection annoncée le 19 janvier 2027 ; horaire et lieu précis non publiés.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
+    },
+    {
+      "title": "La Belote des Voisines",
+      "date": "22/01/2027 à 19h00",
+      "location": "Domaine de la Combe, 235 route de Rousset, 07130 Toulaud, France",
+      "category": "Vie locale",
+      "description": "Concours de belote ; début des parties à 19h30. Tarif 16 € par équipe. Inscription obligatoire.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/la-belote-des-voisines-8099483/"
+    },
+    {
+      "title": "Concert caritatif – association 123 Soleil",
+      "date": "22/01/2027 à 19h00",
+      "location": "Auditorium Maison de la Musique et de la Danse, 32 avenue Georges Clemenceau, 26000 Valence, France",
+      "category": "Culture et loisir",
+      "description": "Ouverture des portes à 19h, début de la soirée à 19h30. Bénéfices destinés aux interventions artistiques à l’hôpital. Fin et tarif non publiés.",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/concert-caritatif-8092847/"
+    },
+    {
+      "title": "Match d’impro : Les Artscène vs La Libjdo",
+      "date": "23/01/2027",
+      "location": "Guilherand-Granges, Ardèche, France",
+      "category": "Culture et loisir",
+      "description": "Match d’improvisation annoncé le 23 janvier 2027 ; horaire et lieu précis non publiés.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
+    },
+    {
+      "title": "Décompte des voix du Prix Littéraire Rhône Crussol",
+      "date": "23/01/2027",
+      "location": "Guilherand-Granges, Ardèche, France",
+      "category": "Culture et loisir",
+      "description": "Décompte annoncé le 23 janvier 2027 ; horaire et lieu précis non publiés.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
+    },
+    {
+      "title": "Visite guidée : Les mystères du temple Saint-Ruf",
+      "date": "24/01/2027 à 14h30",
+      "location": "Rendez-vous Maison des Têtes, 57 Grande Rue, 26000 Valence, France",
+      "category": "Culture et loisir",
+      "description": "Visite guidée du patrimoine. Plein tarif 6 €, réduit 4 €, gratuit moins de 18 ans. Réservation obligatoire.",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/visite-guidee-les-mysteres-du-temple-saint-ruf-8079810/"
+    },
+    {
+      "title": "Exposition « Je regarde les étoiles »",
+      "date": "25/01/2027",
+      "location": "Comédie de Valence, 1 place Charles Huguenel, 26000 Valence, France",
+      "category": "Culture et loisir",
+      "description": "Exposition du 25 au 28 janvier 2027, de 13h30 à 18h. Accès libre.",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/exposition-je-regarde-les-etoiles-8077361/"
+    },
+    {
+      "title": "Romans d’Amour Festival – édition 2027",
+      "date": "02/02/2027",
+      "location": "Centre-ville, 26100 Romans-sur-Isère, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Festival du 2 au 13 février 2027, sept événements annoncés autour de l’amour, du cinéma, de conférences, débats, concerts et lectures.",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-d-amour-festival-edition-2027-8090353/"
+    },
+    {
+      "title": "Visite guidée : Le centre historique de Valence",
+      "date": "06/02/2027 à 14h30",
+      "location": "Rendez-vous Maison des Têtes, 57 Grande Rue, 26000 Valence, France",
+      "category": "Culture et loisir",
+      "description": "Visite guidée du centre historique. Plein tarif 6 €, réduit 4 €, gratuit moins de 18 ans. Réservation obligatoire.",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/visite-guidee-le-centre-historique-de-valence-8079806/"
     }
   ]
 }
