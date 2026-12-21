@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:58:09+01:00",
+  "generated_at": "2026-12-21T12:44:58.702855+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -7,46 +7,356 @@
     "international": 24
   },
   "counts": {
-    "local": 0,
-    "france": 0,
-    "international": 0
+    "local": 6,
+    "france": 6,
+    "international": 8
   },
   "source_summary": {
-    "articles_examined": null,
-    "articles_published": 0,
-    "local_drome": 0,
-    "local_ardeche": 0,
-    "france": 0,
-    "international": 0,
-    "images_with_verified_source_and_credit": 0,
-    "images_not_retrieved": null
+    "local_feeds_successful": 7,
+    "local_feeds_total": 7,
+    "google_queries_successful": 13,
+    "google_queries_total": 15,
+    "articles_selected": 20,
+    "local_drome": 3,
+    "local_ardeche": 3,
+    "images_with_verified_source_and_credit": 4,
+    "images_not_retrieved": 16
   },
   "sources": [
     {
-      "name": "Le Dauphiné Libéré — Ardèche, Drôme et éditions locales",
+      "name": "Le Dauphiné Libéré — Ardèche",
       "ok": true,
-      "articles_added": 0,
-      "note": "Pages locales consultées ; les articles repérés étaient datés du 20 décembre sans heure exploitable, exclus de la fenêtre stricte du 21 décembre."
+      "articles_added": 20
     },
     {
-      "name": "ICI Drôme-Ardèche — site et RSS",
+      "name": "Le Dauphiné Libéré — Drôme",
+      "ok": true,
+      "articles_added": 17
+    },
+    {
+      "name": "France 3 — Ardèche",
+      "ok": true,
+      "articles_added": 6
+    },
+    {
+      "name": "France 3 — Drôme",
+      "ok": true,
+      "articles_added": 2
+    },
+    {
+      "name": "ICI — Drôme-Ardèche — À la une",
+      "ok": true,
+      "articles_added": 36
+    },
+    {
+      "name": "ICI — Drôme-Ardèche — Infos",
+      "ok": true,
+      "articles_added": 2
+    },
+    {
+      "name": "Porte de DrômArdèche",
+      "ok": true,
+      "articles_added": 2
+    },
+    {
+      "name": "Google News — Ardèche",
+      "ok": true,
+      "articles_added": 65
+    },
+    {
+      "name": "Google News — Drôme",
+      "ok": true,
+      "articles_added": 67
+    },
+    {
+      "name": "Google News — Valence Drôme",
       "ok": false,
-      "articles_added": 0,
-      "error": "Blocked by robots.txt (non-retryable error) pour ici.fr/drome-ardeche et ici.fr/rss/drome-ardeche/a-la-une.xml."
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Valence+Dr%C3%B4me&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
-      "name": "Reuters / AP / BBC / France 24 / Euronews / The Guardian / Le Monde",
+      "name": "Google News — Privas Ardèche",
       "ok": true,
-      "articles_added": 0,
-      "note": "Sujets récents examinés ; images et crédits exacts incomplets, et six sujets locaux du jour non confirmés."
+      "articles_added": 3
+    },
+    {
+      "name": "Google News — Annonay Ardèche",
+      "ok": true,
+      "articles_added": 3
+    },
+    {
+      "name": "Google News — actualité France",
+      "ok": true,
+      "articles_added": 78
+    },
+    {
+      "name": "Google News — site:lemonde.fr/france",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:publicsenat.fr/actualites",
+      "ok": true,
+      "articles_added": 1
+    },
+    {
+      "name": "Google News — actualité internationale",
+      "ok": false,
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=actualit%C3%A9+internationale&hl=fr&gl=FR&ceid=FR%3Afr"
+    },
+    {
+      "name": "Google News — site:reuters.com/world",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:apnews.com/world-news",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:bbc.com/news/world",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:theguardian.com/world",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:france24.com/en/international",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "Google News — site:euronews.com",
+      "ok": true,
+      "articles_added": 77
     }
   ],
   "source_errors": [
-    "Blocked by robots.txt: ici.fr/drome-ardeche",
-    "Blocked by robots.txt: ici.fr/rss/drome-ardeche/a-la-une.xml"
+    "Google News — Valence Drôme: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Valence+Dr%C3%B4me&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — actualité internationale: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=actualit%C3%A9+internationale&hl=fr&gl=FR&ceid=FR%3Afr"
   ],
+  "image_errors": [],
   "notes": [
-    "Aucune carte publiée : pas six actualités locales datées du jour ni 14 sujets complémentaires avec liens directs, images, alt et crédits tous vérifiés. Aucune actualité ancienne recyclée."
+    "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
+    "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
+    "Les images sans crédit photographique explicite ne sont pas intégrées.",
+    "16 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
-  "items": []
+  "items": [
+    {
+      "category": "local",
+      "title": "Montélimar. Échecs : les jeunes Montiliens brillent lors du Circuit jeunes Drôme",
+      "description": "Montélimar. Échecs : les jeunes Montiliens brillent lors du Circuit jeunes Drôme Le Dauphiné Libéré",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRF9wcWhjTHN4S0psZzNjdGtkRTNEX0ZXRV9na3NaMzJXNzI1TnJFX01CQkduU1lYUjJpSmE5R21LckJ1dDNNc0RvemtXQVlqYUNTdVY4S2FCYWhzWWNVLVA0S1NvMWtiWkFjc044UTFjVmtMMFdzS1huT09fdzRlQ0pwWjVJVWhOVXBsWnZjQXR5UlZpSHItOXJlMGg1dktKM2ZrMi1UQTlvRk9sZHV2SXhn?oc=5",
+      "published": "2026-12-21T12:40:25+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "local",
+      "title": "Insolite – La maison valentinoise où Noël se partage",
+      "description": "Insolite – La maison valentinoise où Noël se partage Hebdo de l'Ardèche",
+      "source": "Hebdo de l'Ardèche",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MVGM4M2FqTC1rZncwaXNzSE5UeS1YVDZmOEQzTmUzV2dWVm9sdnRPS0dZcWJDZm80QWliUkgtdkluWjktNTBXV1lTbFgxazNYT1RfaExSakN3M3hhT2V0cUlZeUl2QzFpenNTaQ?oc=5",
+      "published": "2026-12-21T11:00:00+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "local",
+      "title": "Drôme. Voies d’escalade aux noms obscènes : l’agrément de l’association Silex retiré par la préfecture",
+      "description": "Par un arrêté du 18 décembre, Marie-Aimée Gaspari, préfète de la Drôme, a décidé de retirer l’agrément de l’association club d’escalade Silex basée à Pont-de-Barret, apprend Le Dauphiné libéré.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/sport/2026/12/21/voies-d-escalade-aux-noms-obscenes-l-agrement-de-l-association-silex-retire-par-la-prefecture",
+      "published": "2026-12-21T12:35:00+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/573E8D94-4830-4079-9165-7E8C1A3D52E0/FB1200/photo-1797856535.jpg",
+        "alt": "Photo archives",
+        "credit": "archives",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré"
+      }
+    },
+    {
+      "category": "local",
+      "title": "Pétanque. « L’équipe de France a donné une très belle image » : le président de la Fédération dresse le bilan des Mondiaux",
+      "description": "Battue en finale des championnats du monde par Madagascar (13-9) après avoir mené 9-5, l’équipe de France est revenue de Thaïlande fin novembre, avec une médaille d’argent en triplette et une de bronze en tir de précision. Michel Le Bot, président de la Fédération française de pétanque et jeu provençal revient sur cette compétition et sur une sélection de joueurs qui avait fait beaucoup parler en amont du tournoi.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/sport/2026/12/21/l-equipe-de-france-a-donne-une-tres-belle-image-le-president-de-la-federation-dresse-le-bilan-des-mondiaux",
+      "published": "2026-12-21T09:05:00+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/BB0E46FA-57E6-4C34-BDD3-3B6EC7F7B5B2/FB1200/photo-1797803039.jpg",
+        "alt": "Christophe Sarrio lors des Masters de pétanque. Photo archives Fabrice Hébrard.",
+        "credit": "archives Fabrice Hébrard.",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Christophe Sarrio lors des Masters de pétanque."
+      }
+    },
+    {
+      "category": "local",
+      "title": "Télévision. Le magicien drômois Dani Lary derrière Santa et l’incroyable talent de Kader Bueno",
+      "description": "Derrière Popcorn salé chanté au piano dans les airs par Santa, il y a le célèbre magicien romanais Dani Lary. Le maître de l’illusion est encore à la baguette pour un autre show tout aussi époustouflant ce mercredi 23 décembre à la télé. Confidences à la veille de la finale d’ “Incroyable talent”.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/societe/2026/12/21/le-magicien-dromois-dani-lary-derriere-santa-et-l-incroyable-talent-de-kader-bueno",
+      "published": "2026-12-21T11:35:00+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/83CB8EB3-FDBF-47EA-BF80-BA4FD52A4802/FB1200/photo-1797851391.jpg",
+        "alt": "Dani Lary et son impressionnant numéro de piano volant. Photo Loïc Pongan",
+        "credit": "Loïc Pongan",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Dani Lary et son impressionnant numéro de piano volant."
+      }
+    },
+    {
+      "category": "local",
+      "title": "Le réalisateur Patrice Leconte replonge dans ses souvenirs : \"à Annonay, on a été très heureux de tourner\"",
+      "description": "Pour ces fêtes de fin d'année, ICI Drôme Ardèche a demandé à des personnalités de raconter leur lien particulier avec la Drôme ou l'Ardèche ou les deux. Le célèbre réalisateur des Bronzés, Patrice Leconte, se souvient d'un tournage à Annonay où les gens ont été \"absolument parfaits\".",
+      "source": "ICI — Drôme-Ardèche — À la une",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/annonay/le-realisateur-patrice-leconte-replonge-dans-ses-souvenirs-a-annonay-on-a-ete-tres-heureux-de-tourner-1985435?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-21T06:29:04+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image": {
+        "url": "https://www.ici.fr/pikapi/images/bdbb158b-cb0a-4beb-b48d-fa85dabb00dc/1200x630?webp=false",
+        "alt": "illustration agrandir l'image",
+        "credit": "Maxppp - Claudio Onorati / Ansa",
+        "caption": "Patrice Leconte avec Johnny Hallyday et Jean Rochefort qu'il a réunis dans \"L'homme du train\""
+      }
+    },
+    {
+      "category": "france",
+      "title": "Bien vieillir en France : le classement des villes où l'on vit le mieux et en meilleure santé",
+      "description": "Bien vieillir en France : le classement des villes où l'on vit le mieux et en meilleure santé TF1 Info",
+      "source": "TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSnE1YUpGUlVLcmhSbVJ3b3pwcDRJUnhfRDFTVXZrajliN1hzUGEzbXNTTTFUcWZVNlV6VGFMcUREWVRoMXNpaDFUdHI3Y3FWWTh6VTJ1UThZSklqeG9adlJvblczNzRydWw5czAyNDhWODdNTTRqNVFBZWFtY0RCOTVVaUJ3M3Azd05jSFpVcThjWG1JY3lSQUdDQXpZc3JIN01yNjJ0WjhTQzYtRnlDeWNRWmc2dWhGVzBXSEFMcnhaV3FlQnNMZzIzT1dTc3VBX2NMN1JR?oc=5",
+      "published": "2026-12-21T12:10:21+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Pourquoi la France produit-elle si peu de gambas malgré leur succès à Noël ?",
+      "description": "Pourquoi la France produit-elle si peu de gambas malgré leur succès à Noël ? Orange Actualités",
+      "source": "Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZGZvbXVwVGpKVXI4VUR3WWVSelNaMGxNOWFRY1U5UEpicXZhWkV4MWZWak85WVlIa2R5Yk5TVUNKQU5mRkxUbF9ybUcwVFBVXzUtX05odnZmWnhrVk8xdHhDcG9SSXc0bjNYT01tUWZQZXdlV2RsVnhjU2d2czJJWEQxOVJOWFNQX2NOSnNGZWF5UzNQRDdIY1pzdDU0WmdEMWR2QkdOVExqNkVVZEtxNklhZjVyaFEyN093MDg0dE11NTdxNVdKZk5LdzBvYlpDZkM4T1paRFV2dlRoODh3?oc=5",
+      "published": "2026-12-21T12:09:17+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "L'Amérique en surchauffe, la France à l'arrêt : le scénario de Gilles Moëc (AXA) pour 2027",
+      "description": "L'Amérique en surchauffe, la France à l'arrêt : le scénario de Gilles Moëc (AXA) pour 2027 Boursorama",
+      "source": "Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSnZQMTZDMWROTkJJR3MtSWt6b2JPa0NYUFlEXzU2VU1LOUp5QjRoYmI4UkhnSExpdnhiT3ZiSGZWc0p0NzlROFlBRXNKZy0td1lMdjJIa3ZxYU8wOWhrZmJMTVlaOUdLVTdMQWU0TkswejdhTmJ0R1gxbU50aFdOeElJd2tmc2Y3S1J4R0dwQVYtMFlRNnRQWmhnR0docFBCVkRFeHNkUzhORHdDZmx5Wnl5aUpKSk9HMHJjU2hpV0ZPdGs3TEFfa0xUVGF2UG5QRTE2cTRfdExzSElVMFJ1d2hpeHhJQS1LZDYtcXB2WFVZY1pLSnfSAfsBQVVfeXFMT2MtZ3BvV21SVWtDWWFKNnUzX2p5bFpZaGMybjFabFd0dEdTeENEdFhRdjFnc1QyX1VleUxnUUc1dzlGVjNRLWl4RXFSMmk3QjFXTVdDRWtzbm5OMUY4ZHN2SFJtYjl4OTZYX05MTEVsS2F3b0c4ODVHbVNzanN6Z3BLMmpnc3BkcjdJMGRyUlZ0N1ZBNzEtdDZUcU9qbVB3YUVibEFLUWk2ZGtJa0VyMzFBZnNMdS1BR3VBb25wLVpHSkk5YzVoQ3VYTTVOTDJMVjV5YUFxX1Etd1FqOXk1RFBCdlptSkZuM0hNSmx3NFZlTldHcmozZmZjTVU?oc=5",
+      "published": "2026-12-21T11:44:00+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Avec ce sketch, le « SNL » France a été plus politique que prévu pour sa première",
+      "description": "Avec ce sketch, le « SNL » France a été plus politique que prévu pour sa première Yahoo Actualités",
+      "source": "Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWkVoSVhoTnNNLW9mOHRkdGFyazlqSE05LXpUUzRoU28wU2hXeEtfLW9EQnFTWWF6bEhJZnFkZDhNTUd1elUyeXVFdDhvNDFmMTRaTVZLSTdvbkEyWF9XcnJrdC1xX0Qxc09DV1RkalgxdnBwOC1PbWJGNURnT3diaGRGc0xYTDcxYlE?oc=5",
+      "published": "2026-12-21T11:39:59+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "\"David Lisnard, c’est bizarre qu’il ait pas été élu Miss France\" s'interroge Julien Odoul",
+      "description": "\"David Lisnard, c’est bizarre qu’il ait pas été élu Miss France\" s'interroge Julien Odoul franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTVhST0cyVklKd052bDYxUTdsajlYZlJ0bzhMV0RCZmxvY09kdGZKMlVTZ3dXVjdUbzlyUTBJc0RjTEdRMnBoX0ZGZTJvVjd2R0FvNTZUZ1FEMGs3c1lMai16VjRlaHR5aGhVQVAwa2E1SV9UY2FOS1pwdGVoTHA2NlZPUmZ3NG1iTDJpNk4xbHgzSFplN2pacHJHR2lwRVU3RUQ1b1FIOGt2cHMzMGp2S1cyWmpoRDhXeXlsYVN2ZnJJalRXcDNtSk1hV2dpMjJL?oc=5",
+      "published": "2026-12-21T11:32:52+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Franc Pacifique : pourquoi la France tient à préserver cette monnaie face à l’euro",
+      "description": "Franc Pacifique : pourquoi la France tient à préserver cette monnaie face à l’euro Le Revenu",
+      "source": "Le Revenu",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa0JGVC1PZHpZb2JZeWxvYklLVjV3akRhN0xCam11c1BsUXB3bHF3UUVFbEVBaVhlYlVkNXYxdVhadHlzU0d0WXNHdFpja0ZMTlFLN2pWX0hwX2QxWmVsa21WS1U1N05oNzNnOUNBaTFFbHhUMlRxYUVUV1NsX3NkY01lenRCbEhxOVlFOXlWLUpIb2tYNFVqREl3cTZQLWV2NWUyN2NhdG9VdDdjcm9PZXI3cy03RUxETTl4T1AwbzNMQXQ4ZVZwOWQyaWZqeGc?oc=5",
+      "published": "2026-12-21T11:30:00+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "Portugal : à Cascais, des centaines de Pères Noël motards apportent l'esprit de Noël",
+      "description": "Portugal : à Cascais, des centaines de Pères Noël motards apportent l'esprit de Noël Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3E3M1N5N1ZadVpyR2ZLTElMbmZUQWFPa2drRGNKR09zNzNpY29EdnhaOVJlZGQwUWQ5RDRVTHZpZWViZjFBOHAzbGhpYlc3ZGlJRE04aG9yZm5raGtQZnFIdGM4TmJuUEZ4Z3NkcUU0VkZSYmF3ZGFEX3hIZlRaVWdRcUNuZW1DNDFwdXdWakoxbFhTVHJVOW5MTlg0UDdYanR2c2ozMXVKUQ?oc=5",
+      "published": "2026-12-21T12:26:33+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "Les Italiens réduisent de 500 millions les cadeaux de Noël, pas les vacances",
+      "description": "Les Italiens réduisent de 500 millions les cadeaux de Noël, pas les vacances Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0h2UkMzOFEta2tDVmw5THI4a0lmbTh2d3B6bnFOdWxjUlJROEVHdjVtblpsNncxTjNob3hLQjJURWdqaG93RjBnbmdBSXNMU2pMb2I4RFFScmpyOXFfVDlQcjBiYWpjOWJvYXFKU0NLQ2VkOFRBNlJZdW9jdnVxZ0pGXzYzN1BIOWRod3VPRlpRdkc5cEl2Q3pTTEJPV3VhTkNmdTdvOHIwNWo1YWpF?oc=5",
+      "published": "2026-12-21T12:11:42+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "Vidéo. La tempête Diane frappe une partie de l'Espagne avec des vents violents et de fortes vagues",
+      "description": "Vidéo. La tempête Diane frappe une partie de l'Espagne avec des vents violents et de fortes vagues Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1JxZVVGdE5VdnNpS0JiSEZ0TFlHTGVaZFJFQ3NPaWZiZEtyU3FpUmxoWmRwQ2Z1U2tMckdkTEd3blZzNmtnbXhTYV90NW5JMUJxVjd2ek9RWUNrZzJGUWw3OVo5VDJuNEs0V2NuSVJEODd3cWV6NDlzTEhPek52c19DUHVFbEY2Mk13b1BDelBZdDdhWFFQeVVBUGZONGd0VUdWRHQwRmhQZm11RmMxQzJDN2ZfOUpQYzByVEZGeGZNMzFhaU8xaHNlNA?oc=5",
+      "published": "2026-12-21T12:00:09+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "L'actrice américaine Sigourney Weaver va devenir citoyenne britannique avant Noël",
+      "description": "L'actrice américaine Sigourney Weaver va devenir citoyenne britannique avant Noël Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlgtM1E4Y2ZKVzRkZmVLazRGRWNDYTEzN0FpcVVEcUVqdWVXTGdCazBuZkJGUjYyaVY4bkhTdXptc3RHY01ERUhCSE82NEdGZjdtM2k2cG9QZGhjWk1mMTc0bjRvNHlybGE4ZURBUWpPS0Z1UGJYQTQyM3N5RGpsRVlTZUUtLThNUmtDSlFHbXJPWmJ3dzBuYmlDVF9zRUZDa3ZwN1VVNU52U3ZFVEpKeGhJdWtVQQ?oc=5",
+      "published": "2026-12-21T11:27:27+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "Aman va ouvrir son troisième resort italien dans un palais du XIXe siècle à Rome",
+      "description": "Aman va ouvrir son troisième resort italien dans un palais du XIXe siècle à Rome Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDF4bzJwajR1OG5rMnNQOXFaUm50S0lIemdWUmNYdGVGQnhuYWhNRzFPb2k2bjZObnZBZ0JlSmxPeENMRjFiV252cnJkbVNmcVVMTVVYbXVsSlN4ZGhOc2RBUDVBTjdpeW0xdHRmNXpGd1hUSUlzM2xueGtNUEcxUXFja3FJbkZhblRuMk04UG9Oc3AwX1ZqYWQ0c09SV2xweUkxZmxDUXA3aFhjVHFWaE9PRWZBQQ?oc=5",
+      "published": "2026-12-21T11:17:14+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "Vidéo. Noël au palais présidentiel de Chypre : chants, cadeaux et joie pour petits et grands",
+      "description": "Vidéo. Noël au palais présidentiel de Chypre : chants, cadeaux et joie pour petits et grands Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYXBWSkZVd1l4YjFwbzlYWGRZVkh1UXM4X0RRbWkzYW9zb3d1Ym1wdGloODE2SE1RMGRaZkMwTXpFTnJCZDVSTVFmcmh0b1Q0b21kMkxuaUUta2hMNHFjVklyM0daZmV5VU1KMU1QaEFwRVgxcVNyOXViVHY4bWk4VzNEdHhNamxxMFZDS19VRWN6UjJFQnBPY3pNNy1zMWRLNER3TnIwREdJOEQ2SXFUdFpfbEV1alQzWEE2N1I1UVc?oc=5",
+      "published": "2026-12-21T11:04:35+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "Noël au palais présidentiel de Chypre : chants, cadeaux et joie pour petits et grands",
+      "description": "Noël au palais présidentiel de Chypre : chants, cadeaux et joie pour petits et grands Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFgzRVAtMEhwYWZObTNIQXFQODhnbEFCeENiMU9GbUZCMDl4UWNqc1VOOExVYWdfd3BxWnJVU09rRnBzaHFLQTYwUWY1V3NoWEdRSWJvS1JqN0REeXJaeS03NjE1QkJaeGNiNGR0QWV4M1lpckFPaDNWOUdmaGloNFhZT3IwcGJsQ2g0ajBJOHRpR3ZZVnh4SEwyRW1KSWRzSkljQUdmMnZ6VTh2Y3hhQzhjY2hrTEU5?oc=5",
+      "published": "2026-12-21T11:04:35+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "Vidéo. L’info du jour | 21 décembre 2026 - Mi-journée",
+      "description": "Vidéo. L’info du jour | 21 décembre 2026 - Mi-journée Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeFNzUEhianh6dzNRRnlsNk9qZTFVWDRLSXZKV2hfQ281d3N4WVl5akFiZHBPVzJFcFRUM245MXh2WHpxQzE0QUlMRDN5a2cwckZZODZNZm5DZktTb3FnYnVFamFkMm9zU1R2VExJbmRZcGVZY2xtVWpzZlp0d2p6c0lXeHlWZ0QtQVE?oc=5",
+      "published": "2026-12-21T11:00:53+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    }
+  ]
 }

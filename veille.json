@@ -1,268 +1,182 @@
 {
-  "status": "partial",
-  "scan_at": "2026-12-21T05:58:09+01:00",
+  "status": "ok",
+  "scan_at": "2026-12-21T13:43:09+01:00",
   "timezone": "Europe/Paris",
+  "schedule": "06:00 local Europe/Paris",
   "window_days": 60,
   "center": "Alboussière (07440), Ardèche, France",
-  "agenda": {
-    "previous_events_examined": 90,
-    "retained": 96,
-    "added": 17,
-    "modified": 0,
-    "expired_or_out_of_window_removed": 11,
-    "vtt_published": 1,
-    "duplicates_removed": 0,
-    "calendar_parser_check": {
-      "result": "corrected_and_reloaded",
-      "invalid_comma_before_begin_vevent": 0,
-      "events": 96,
-      "expired_dtend": 0,
-      "missing_end_past": 0
-    }
-  },
-  "news": {
-    "articles_examined": null,
-    "published": 0,
-    "local_drome": 0,
-    "local_ardeche": 0,
-    "france": 0,
-    "international": 0,
-    "reason": "Six sujets locaux datés du 21 décembre non vérifiés ; les sujets nationaux/internationaux n'avaient pas tous images et crédits exacts. Aucun article recyclé."
-  },
-  "special_watch": {
-    "rammstein": "Aucune nouveauté confirmée.",
-    "canon_francais": "Aucune nouveauté confirmée depuis la dernière édition ; état officiel confirmé : 6 mai disponible, 7–9 mai complets à Montélimar ; Roanne 28 août disponible."
-  },
-  "diagnostics": [
+  "source_pages_successful": 11,
+  "source_pages_total": 11,
+  "rss_successful": 6,
+  "rss_total": 6,
+  "detail_pages_visited": 90,
+  "structured_event_candidates": 45,
+  "new_events_added": 7,
+  "expired_or_out_of_window_removed": 0,
+  "active_events_published": 103,
+  "vtt_events_published": 2,
+  "sources": [
     {
-      "event": "RUN_START",
-      "time": "2026-12-21T05:58:09+01:00",
-      "result": "Démarrage de l’exécution."
+      "name": "Valence-Romans Tourisme",
+      "url": "https://www.valence-romans-tourisme.com/fr/sorganiser/sorties/tous-les-evenements/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SEARCH_AGENDA_START",
-      "time": "non disponible",
-      "result": "Recherche des événements sur les 60 prochains jours autour d’Alboussière."
+      "name": "Théâtre de Privas",
+      "url": "https://www.theatredeprivas.com/saison",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SEARCH_AGENDA_END",
-      "time": "non disponible",
-      "result": "Agendas Rhône Crussol, Valence-Romans Tourisme, mairie de Saint-Péray, Ardèche.fr, FFC et calendriers VTT consultés ; 90 événements précédents comparés ; 17 nouvelles fiches retenues."
+      "name": "Ardèche Guide – Agenda",
+      "url": "https://www.ardeche-guide.com/agenda/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SEARCH_NEWS_START",
-      "time": "non disponible",
-      "result": "Recherche locale, France et international."
+      "name": "Ardèche Guide – Temps forts",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-top-evenement/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SEARCH_NEWS_END",
-      "time": "non disponible",
-      "result": "0 article publié ; pages locales repérées datées du 20 décembre sans heure exploitable ; ICI et RSS bloqués par robots.txt ; images/crédits complets non vérifiés."
+      "name": "Ardèche Guide – Nouveautés",
+      "url": "https://www.ardeche-guide.com/espace-presse/nouveautes/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SPECIAL_WATCH_START",
-      "time": "non disponible",
-      "result": "Vérification Rammstein France et Canon Français."
+      "name": "Ardèche Grand Air – Temps forts",
+      "url": "https://www.ardechegrandair.com/agenda/les-grands-evenements-de-lannee/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SPECIAL_WATCH_END",
-      "time": "non disponible",
-      "result": "Rammstein : aucune nouveauté confirmée. Canon Français : 6 mai disponible ; 7, 8 et 9 mai complets ; Roanne 28 août disponible."
+      "name": "Ardèche Grand Air – Agenda de la semaine",
+      "url": "https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-semaine/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "READ_FILE",
-      "time": "non disponible",
-      "file": "evenements-web.ics",
-      "result": "Fichier récupéré depuis main avant préparation/publication."
+      "name": "Ardèche Hautes Vallées",
+      "url": "https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "READ_FILE",
-      "time": "non disponible",
-      "file": "evenements.ics",
-      "result": "Fichier récupéré depuis main avant préparation/publication."
+      "name": "Vallée de la Drôme Tourisme",
+      "url": "https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagenda/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "READ_FILE",
-      "time": "non disponible",
-      "file": "actualites.json",
-      "result": "Fichier récupéré depuis main avant préparation/publication."
+      "name": "Sport-Nature VTT",
+      "url": "https://www.sport-nature.net/agenda-vtt/auvergne-rhone-alpes/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "READ_FILE",
-      "time": "non disponible",
-      "file": "nouveautes.json",
-      "result": "Fichier récupéré depuis main avant préparation/publication."
-    },
-    {
-      "event": "READ_FILE",
-      "time": "non disponible",
-      "file": "surveillance.json",
-      "result": "Fichier récupéré depuis main avant préparation/publication."
-    },
-    {
-      "event": "READ_FILE",
-      "time": "non disponible",
-      "file": "veille.json",
-      "result": "Fichier récupéré depuis main avant préparation/publication."
-    },
-    {
-      "event": "PREPARATION_START",
-      "time": "non disponible",
-      "result": "Filtrage DTEND, suppression des expirés, dédoublonnage et préparation des fichiers."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "non disponible",
-      "file": "evenements-web.ics",
-      "result": "96 événements après filtrage ; 17 ajoutés ; 11 supprimés ; DTEND contrôlés."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "non disponible",
-      "file": "evenements.ics",
-      "result": "1 événement VTT conservé ; VBC Christmas Day supprimé comme terminé."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "non disponible",
-      "file": "actualites.json",
-      "result": "État vide actualisé ; 0 carte ; nombre examiné non disponible."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "non disponible",
-      "file": "nouveautes.json",
-      "result": "17 nouveautés avec expiration 24 heures."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "non disponible",
-      "file": "surveillance.json",
-      "result": "Veilles Rammstein et Canon Français actualisées."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "non disponible",
-      "file": "veille.json",
-      "result": "Journal de diagnostic complété."
-    },
-    {
-      "event": "PREPARATION_END",
-      "time": "non disponible",
-      "result": "96 événements au calendrier général, 1 événement VTT ; 0 DTEND expiré ; 0 événement sans fin dont le début est passé."
-    },
-    {
-      "event": "WRITE_FILE_START",
-      "time": "non disponible",
-      "file": "publication groupée",
-      "result": "Commit multi-fichiers préparé sur main."
-    },
-    {
-      "event": "WRITE_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "publication groupée",
-      "commit_sha": "a40a17ccbb38f10aeefd26c1cfe9e0ac045e6673",
-      "result": "Six fichiers publiés dans un commit atomique."
-    },
-    {
-      "event": "WRITE_FILE_START",
-      "time": "non disponible",
-      "file": "evenements-web.ics",
-      "result": "Correction des virgules parasites devant BEGIN:VEVENT."
-    },
-    {
-      "event": "WRITE_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "evenements-web.ics",
-      "commit_sha": "650ceb1f9a99deb8589faff54f419ec630511631",
-      "result": "Séparateurs iCalendar corrigés."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "evenements-web.ics",
-      "sha": "bc796bbacb3807a59b6b8666468d6e53c352be00",
-      "result": "Relu depuis main ; 96 événements ; aucun séparateur ,BEGIN:VEVENT ; aucun DTEND expiré."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "evenements.ics",
-      "sha": "d4f060786b8dca67a225dac1937dbba9340cee7b",
-      "result": "Relu depuis main ; contenu vérifié."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "actualites.json",
-      "sha": "3ffad4e8b6fc7739315bd739b5e9e894152c07cb",
-      "result": "Relu depuis main ; contenu vérifié."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "nouveautes.json",
-      "sha": "b11902f03f214d5d2d3d7fdf03f1bebf19249334",
-      "result": "Relu depuis main ; contenu vérifié."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "non disponible",
-      "file": "surveillance.json",
-      "sha": "1db15b3f95f2bd1c9789f88304a7d05f80266586",
-      "result": "Relu depuis main ; contenu vérifié."
-    },
-    {
-      "event": "PAGES_CHECK_START",
-      "time": "non disponible",
-      "result": "Contrôle des workflows et du site public."
-    },
-    {
-      "event": "PAGES_CHECK_END",
-      "time": "non disponible",
-      "result": "Aucun nouveau workflow déclenché, fichiers de données exclus par paths-ignore ; ouverture du site a retourné Internal Error ; déploiement non vérifié."
-    },
-    {
-      "event": "RUN_END",
-      "time": "non disponible",
-      "result": "Succès partiel : agenda et veilles publiés ; actualités vides par prudence ; Pages non vérifié."
+      "name": "Pays de Lamastre Tourisme",
+      "url": "https://www.pays-lamastre-tourisme.com/fr/agenda/",
+      "status": "ok",
+      "events": 0
     }
   ],
-  "errors": [
-    "Blocked by robots.txt: ici.fr/drome-ardeche",
-    "Blocked by robots.txt: ici.fr/rss/drome-ardeche/a-la-une.xml",
-    "Ancienne exécution GitHub Actions #755 : ValueError: Content line could not be parsed into parts: ',BEGIN:VEVENT': ,BEGIN ; corrigé dans evenements-web.ics."
-  ],
-  "limitations": [
-    "Nombre d'articles examinés non disponible.",
-    "Pas de six sujets locaux datés du 21 décembre avec métadonnées complètes.",
-    "Certaines fiches agenda ne publient pas d'heure ou de lieu précis."
-  ],
-  "publication": {
-    "status": "published_and_reloaded",
-    "primary_commit": "a40a17ccbb38f10aeefd26c1cfe9e0ac045e6673",
-    "calendar_repair_commit": "650ceb1f9a99deb8589faff54f419ec630511631",
-    "files": {
-      "evenements-web.ics": "bc796bbacb3807a59b6b8666468d6e53c352be00",
-      "evenements.ics": "d4f060786b8dca67a225dac1937dbba9340cee7b",
-      "actualites.json": "3ffad4e8b6fc7739315bd739b5e9e894152c07cb",
-      "nouveautes.json": "b11902f03f214d5d2d3d7fdf03f1bebf19249334",
-      "surveillance.json": "1db15b3f95f2bd1c9789f88304a7d05f80266586"
+  "rss_queries": [
+    {
+      "name": "Google Actualités : agenda événement Ardèche Drôme décembre 2026 janvier 2027",
+      "status": "ok",
+      "items": 49,
+      "selected": 5
     },
-    "all_reloaded": true,
-    "journal_file": "veille.json ; SHA du fichier journal non embarqué dans son propre contenu pour éviter une auto-référence."
-  },
-  "workflow_error": {
-    "run_id": 50614284493,
-    "job_id": 156177457147,
-    "step": "Collecter et actualiser les événements",
-    "message": "ValueError: Content line could not be parsed into parts: ',BEGIN:VEVENT': ,BEGIN",
-    "traceback": "icalendar.parser.py:326 validate_token(name) -> ValueError(name); refresh_calendar.py line 842 main(); line 727 read_existing_events(days); line 563 Calendar.from_ical(WEB_ICS.read_bytes()).",
-    "fix": "Suppression des virgules parasites devant BEGIN:VEVENT dans evenements-web.ics ; fichier relu et contrôlé."
-  },
-  "pages": {
-    "status": "non vérifié",
-    "note": "Le commit de données ne déclenche pas Pages car les fichiers sont dans paths-ignore ; le site public a retourné Internal Error lors de l'ouverture. Aucun nouveau workflow de déploiement n'a été observé."
-  },
-  "run_end": "non disponible"
+    {
+      "name": "Google Actualités : concert spectacle exposition Valence Privas Annonay janvier 2027",
+      "status": "ok",
+      "items": 0,
+      "selected": 0
+    },
+    {
+      "name": "Google Actualités : randonnée VTT Ardèche Drôme 2027",
+      "status": "ok",
+      "items": 0,
+      "selected": 0
+    },
+    {
+      "name": "Google Actualités : brocante bourse vide grenier Ardèche Drôme janvier 2027",
+      "status": "ok",
+      "items": 0,
+      "selected": 0
+    },
+    {
+      "name": "Google Actualités : événement famille enfants Ardèche Drôme vacances hiver 2027",
+      "status": "ok",
+      "items": 12,
+      "selected": 5
+    },
+    {
+      "name": "Google Actualités : compétition sportive Ardèche Drôme janvier février 2027",
+      "status": "ok",
+      "items": 0,
+      "selected": 0
+    }
+  ],
+  "new_events": [
+    {
+      "title": "Noël à Valsoyo",
+      "date": "15/12/2026",
+      "location": "26120 Upie, Drôme, France",
+      "category": "VTT",
+      "description": "Cette année, on vous ouvre les portes de «La Fabrique à Jouets», notre spectacle original de Noël, imaginé et cousu main à Valsoyo ! Des lutins surexcités, des jouets q",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/upie-2971372/noel-a-valsoyo-8050597/"
+    },
+    {
+      "title": "Spectacle : Panique au Pôle Nord",
+      "date": "16/12/2026",
+      "location": "26320 Saint-Marcel-Lès-Valence, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Soyez acteur d'un spectacle participatif mêlant cirque humour et féer",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/saint-marcel-les-valence-2978568/spectacle-panique-au-pole-nord-8092127/"
+    },
+    {
+      "title": "La Patinoire de Romans - Les Halles Romanaises",
+      "date": "18/12/2026",
+      "location": "26100 Romans-Sur-Isère, Drôme, France",
+      "category": "Famille et nature",
+      "description": "La patinoire synthétique des Halles Romanaises, sous la Canopée de la place Jean-Jaurès de Romans a ouvert ses portes pour permettre aux enfants de découvrir les joies de la glis",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-isere-2983011/la-patinoire-de-romans-les-halles-romanaises-8099983/"
+    },
+    {
+      "title": "Exposition : peinture, sculpture et dessins",
+      "date": "21/12/2026",
+      "location": "26750 Génissieux, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
+    },
+    {
+      "title": "Visite de la ferme Intégrale",
+      "date": "21/12/2026",
+      "location": "26730 La Baume-D’Hostun, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Rangez vos bottes de cheval, à la Ferme Intégrale on ne parle pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remis au goût du jour cette méthode",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite-de-la-ferme-integrale-6395122/"
+    },
+    {
+      "title": "Marché du lundi - Place Danton",
+      "date": "21/12/2026",
+      "location": "26000 Valence, Drôme, France",
+      "category": "Vie locale",
+      "description": "Marché alimenta",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/marche-du-lundi-place-danton-6646678/"
+    },
+    {
+      "title": "Exposition de crèches et peintures de Michel Cornu",
+      "date": "21/12/2026",
+      "location": "26750 Saint-Paul-Lès-Romans, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "La Paroisse St Jacques en Pays de Romans vous invite à découvrir son exposition de crèches au cœur de l'église de Saint Paul les Romans à l'occasion des fêtes",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/saint-paul-les-romans-2977645/exposition-de-creches-et-peintures-de-michel-cornu-8078791/"
+    }
+  ]
 }

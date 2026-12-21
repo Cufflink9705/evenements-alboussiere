@@ -1,143 +1,63 @@
 {
-  "generatedAt": "2026-12-21T05:58:09+01:00",
-  "publishedAt": "2026-12-21T05:58:09+01:00",
-  "expiresAt": "2026-12-22T04:58:09.000Z",
+  "generatedAt": "2026-12-21T13:43:09+01:00",
+  "publishedAt": "2026-12-21T13:43:09+01:00",
+  "expiresAt": "2026-12-22T13:43:09+01:00",
   "items": [
     {
-      "title": "Un brin de lecture",
-      "date": "02/01/2027",
-      "location": "Saint-Sylvestre, Ardèche, France",
-      "category": "Culture et loisir",
-      "description": "Événement annoncé le 2 janvier 2027 ; horaire et lieu précis non publiés.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
+      "title": "Noël à Valsoyo",
+      "date": "15/12/2026",
+      "location": "26120 Upie, Drôme, France",
+      "category": "VTT",
+      "description": "Cette année, on vous ouvre les portes de «La Fabrique à Jouets», notre spectacle original de Noël, imaginé et cousu main à Valsoyo ! Des lutins surexcités, des jouets q",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/upie-2971372/noel-a-valsoyo-8050597/"
     },
     {
-      "title": "Racontines",
-      "date": "06/01/2027",
-      "location": "Guilherand-Granges, Ardèche, France",
+      "title": "Spectacle : Panique au Pôle Nord",
+      "date": "16/12/2026",
+      "location": "26320 Saint-Marcel-Lès-Valence, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Soyez acteur d'un spectacle participatif mêlant cirque humour et féer",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/saint-marcel-les-valence-2978568/spectacle-panique-au-pole-nord-8092127/"
+    },
+    {
+      "title": "La Patinoire de Romans - Les Halles Romanaises",
+      "date": "18/12/2026",
+      "location": "26100 Romans-Sur-Isère, Drôme, France",
       "category": "Famille et nature",
-      "description": "Animation annoncée le 6 janvier 2027 ; horaire et lieu précis non publiés.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
+      "description": "La patinoire synthétique des Halles Romanaises, sous la Canopée de la place Jean-Jaurès de Romans a ouvert ses portes pour permettre aux enfants de découvrir les joies de la glis",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-isere-2983011/la-patinoire-de-romans-les-halles-romanaises-8099983/"
     },
     {
-      "title": "Patati et patata…",
-      "date": "06/01/2027",
-      "location": "Toulaud, Ardèche, France",
-      "category": "Famille et nature",
-      "description": "Animation annoncée le 6 janvier 2027 ; horaire et lieu précis non publiés.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
-    },
-    {
-      "title": "Concert d’Alain Hiver",
-      "date": "06/01/2027 à 20h00",
-      "location": "Association culturelle Le Temple, 30 route de la Bâtie de Crussol, 07440 Champis, France",
+      "title": "Exposition : peinture, sculpture et dessins",
+      "date": "21/12/2026",
+      "location": "26750 Génissieux, Drôme, France",
       "category": "Culture et loisir",
-      "description": "Concert « À Travers Chants », chansons guitare des années 1970. Tarif unique 12 €. Fin non publiée.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/concert-d-alain-hiver-8100094/"
+      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
     },
     {
-      "title": "La Confrérie du Saint-Péray fête la Saint-Vincent",
-      "date": "10/01/2027 à 10h30",
-      "location": "Place de l’église et CEP du Prieuré, Saint-Péray, Ardèche, France",
+      "title": "Visite de la ferme Intégrale",
+      "date": "21/12/2026",
+      "location": "26730 La Baume-D’Hostun, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Rangez vos bottes de cheval, à la Ferme Intégrale on ne parle pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remis au goût du jour cette méthode",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite-de-la-ferme-integrale-6395122/"
+    },
+    {
+      "title": "Marché du lundi - Place Danton",
+      "date": "21/12/2026",
+      "location": "26000 Valence, Drôme, France",
       "category": "Vie locale",
-      "description": "Messe à 10h30, verre offert à 11h30, chapitre à 13h. Accès libre ; repas vigneron sur réservation 35 €.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/la-confrerie-du-saint-peray-fete-la-saint-vincent-7138990/"
+      "description": "Marché alimenta",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/marche-du-lundi-place-danton-6646678/"
     },
     {
-      "title": "Vœux à la population",
-      "date": "12/01/2027 à 19h00",
-      "location": "CEP du Prieuré, Saint-Péray, Ardèche, France",
-      "category": "Vie locale",
-      "description": "Cérémonie des vœux de la municipalité, annoncée par la mairie de Saint-Péray.",
-      "url": "https://www.st-peray.com/agenda/"
-    },
-    {
-      "title": "Ciné Club",
-      "date": "12/01/2027",
-      "location": "Champis, Ardèche, France",
+      "title": "Exposition de crèches et peintures de Michel Cornu",
+      "date": "21/12/2026",
+      "location": "26750 Saint-Paul-Lès-Romans, Drôme, France",
       "category": "Culture et loisir",
-      "description": "Séance annoncée le 12 janvier 2027 ; horaire et lieu précis non publiés.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
-    },
-    {
-      "title": "Découvrir les cartes IGN",
-      "date": "19/01/2027 à 09h00",
-      "location": "Ludo-médiathèque Rhône Crussol, 90 rue Christophe Colomb, 07500 Guilherand-Granges, France",
-      "category": "Famille et nature",
-      "description": "Atelier gratuit de découverte des applications de cartes IGN.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/decouvrir-les-cartes-ign-8096412/"
-    },
-    {
-      "title": "Projection cinéma",
-      "date": "19/01/2027",
-      "location": "Champis, Ardèche, France",
-      "category": "Culture et loisir",
-      "description": "Projection annoncée le 19 janvier 2027 ; horaire et lieu précis non publiés.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
-    },
-    {
-      "title": "La Belote des Voisines",
-      "date": "22/01/2027 à 19h00",
-      "location": "Domaine de la Combe, 235 route de Rousset, 07130 Toulaud, France",
-      "category": "Vie locale",
-      "description": "Concours de belote ; début des parties à 19h30. Tarif 16 € par équipe. Inscription obligatoire.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/la-belote-des-voisines-8099483/"
-    },
-    {
-      "title": "Concert caritatif – association 123 Soleil",
-      "date": "22/01/2027 à 19h00",
-      "location": "Auditorium Maison de la Musique et de la Danse, 32 avenue Georges Clemenceau, 26000 Valence, France",
-      "category": "Culture et loisir",
-      "description": "Ouverture des portes à 19h, début de la soirée à 19h30. Bénéfices destinés aux interventions artistiques à l’hôpital. Fin et tarif non publiés.",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/concert-caritatif-8092847/"
-    },
-    {
-      "title": "Match d’impro : Les Artscène vs La Libjdo",
-      "date": "23/01/2027",
-      "location": "Guilherand-Granges, Ardèche, France",
-      "category": "Culture et loisir",
-      "description": "Match d’improvisation annoncé le 23 janvier 2027 ; horaire et lieu précis non publiés.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
-    },
-    {
-      "title": "Décompte des voix du Prix Littéraire Rhône Crussol",
-      "date": "23/01/2027",
-      "location": "Guilherand-Granges, Ardèche, France",
-      "category": "Culture et loisir",
-      "description": "Décompte annoncé le 23 janvier 2027 ; horaire et lieu précis non publiés.",
-      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/"
-    },
-    {
-      "title": "Visite guidée : Les mystères du temple Saint-Ruf",
-      "date": "24/01/2027 à 14h30",
-      "location": "Rendez-vous Maison des Têtes, 57 Grande Rue, 26000 Valence, France",
-      "category": "Culture et loisir",
-      "description": "Visite guidée du patrimoine. Plein tarif 6 €, réduit 4 €, gratuit moins de 18 ans. Réservation obligatoire.",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/visite-guidee-les-mysteres-du-temple-saint-ruf-8079810/"
-    },
-    {
-      "title": "Exposition « Je regarde les étoiles »",
-      "date": "25/01/2027",
-      "location": "Comédie de Valence, 1 place Charles Huguenel, 26000 Valence, France",
-      "category": "Culture et loisir",
-      "description": "Exposition du 25 au 28 janvier 2027, de 13h30 à 18h. Accès libre.",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/exposition-je-regarde-les-etoiles-8077361/"
-    },
-    {
-      "title": "Romans d’Amour Festival – édition 2027",
-      "date": "02/02/2027",
-      "location": "Centre-ville, 26100 Romans-sur-Isère, Drôme, France",
-      "category": "Culture et loisir",
-      "description": "Festival du 2 au 13 février 2027, sept événements annoncés autour de l’amour, du cinéma, de conférences, débats, concerts et lectures.",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-d-amour-festival-edition-2027-8090353/"
-    },
-    {
-      "title": "Visite guidée : Le centre historique de Valence",
-      "date": "06/02/2027 à 14h30",
-      "location": "Rendez-vous Maison des Têtes, 57 Grande Rue, 26000 Valence, France",
-      "category": "Culture et loisir",
-      "description": "Visite guidée du centre historique. Plein tarif 6 €, réduit 4 €, gratuit moins de 18 ans. Réservation obligatoire.",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/visite-guidee-le-centre-historique-de-valence-8079806/"
+      "description": "La Paroisse St Jacques en Pays de Romans vous invite à découvrir son exposition de crèches au cœur de l'église de Saint Paul les Romans à l'occasion des fêtes",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/saint-paul-les-romans-2977645/exposition-de-creches-et-peintures-de-michel-cornu-8078791/"
     }
   ]
 }

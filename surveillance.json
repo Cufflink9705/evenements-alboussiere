@@ -30,5 +30,7 @@
       "checked_at": "2026-12-21T05:58:09+01:00",
       "description": "Aucune nouveauté confirmée. Live Nation ne présente aucun événement et le calendrier public indique qu'aucune date n'est prévue."
     }
-  ]
+  ],
+  "agenda_checked_at": "2026-12-21T13:43:09+01:00",
+  "agenda_sources_ok": 17
 }
