@@ -37,37 +37,201 @@
     {
       "event": "RUN_START",
       "time": "2026-12-21T05:58:09+01:00",
-      "result": "Démarrage."
+      "result": "Démarrage de l’exécution."
+    },
+    {
+      "event": "SEARCH_AGENDA_START",
+      "time": "non disponible",
+      "result": "Recherche des événements sur les 60 prochains jours autour d’Alboussière."
     },
     {
       "event": "SEARCH_AGENDA_END",
-      "time": "2026-12-21T05:58:09+01:00",
-      "result": "90 événements précédents comparés ; 17 nouveaux événements datés confirmés ; calendriers VTT spécialisés consultés."
+      "time": "non disponible",
+      "result": "Agendas Rhône Crussol, Valence-Romans Tourisme, mairie de Saint-Péray, Ardèche.fr, FFC et calendriers VTT consultés ; 90 événements précédents comparés ; 17 nouvelles fiches retenues."
+    },
+    {
+      "event": "SEARCH_NEWS_START",
+      "time": "non disponible",
+      "result": "Recherche locale, France et international."
     },
     {
       "event": "SEARCH_NEWS_END",
-      "time": "2026-12-21T05:58:09+01:00",
-      "result": "0 article publié ; pages locales datées du 20 décembre exclues ; ICI/RSS bloqués par robots.txt ; métadonnées images/crédits insuffisantes."
+      "time": "non disponible",
+      "result": "0 article publié ; pages locales repérées datées du 20 décembre sans heure exploitable ; ICI et RSS bloqués par robots.txt ; images/crédits complets non vérifiés."
+    },
+    {
+      "event": "SPECIAL_WATCH_START",
+      "time": "non disponible",
+      "result": "Vérification Rammstein France et Canon Français."
     },
     {
       "event": "SPECIAL_WATCH_END",
-      "time": "2026-12-21T05:58:09+01:00",
-      "result": "Rammstein : aucune nouveauté confirmée. Canon Français : état de billetterie officielle vérifié."
+      "time": "non disponible",
+      "result": "Rammstein : aucune nouveauté confirmée. Canon Français : 6 mai disponible ; 7, 8 et 9 mai complets ; Roanne 28 août disponible."
+    },
+    {
+      "event": "READ_FILE",
+      "time": "non disponible",
+      "file": "evenements-web.ics",
+      "result": "Fichier récupéré depuis main avant préparation/publication."
+    },
+    {
+      "event": "READ_FILE",
+      "time": "non disponible",
+      "file": "evenements.ics",
+      "result": "Fichier récupéré depuis main avant préparation/publication."
+    },
+    {
+      "event": "READ_FILE",
+      "time": "non disponible",
+      "file": "actualites.json",
+      "result": "Fichier récupéré depuis main avant préparation/publication."
+    },
+    {
+      "event": "READ_FILE",
+      "time": "non disponible",
+      "file": "nouveautes.json",
+      "result": "Fichier récupéré depuis main avant préparation/publication."
+    },
+    {
+      "event": "READ_FILE",
+      "time": "non disponible",
+      "file": "surveillance.json",
+      "result": "Fichier récupéré depuis main avant préparation/publication."
+    },
+    {
+      "event": "READ_FILE",
+      "time": "non disponible",
+      "file": "veille.json",
+      "result": "Fichier récupéré depuis main avant préparation/publication."
+    },
+    {
+      "event": "PREPARATION_START",
+      "time": "non disponible",
+      "result": "Filtrage DTEND, suppression des expirés, dédoublonnage et préparation des fichiers."
+    },
+    {
+      "event": "PREPARE_FILE",
+      "time": "non disponible",
+      "file": "evenements-web.ics",
+      "result": "96 événements après filtrage ; 17 ajoutés ; 11 supprimés ; DTEND contrôlés."
+    },
+    {
+      "event": "PREPARE_FILE",
+      "time": "non disponible",
+      "file": "evenements.ics",
+      "result": "1 événement VTT conservé ; VBC Christmas Day supprimé comme terminé."
+    },
+    {
+      "event": "PREPARE_FILE",
+      "time": "non disponible",
+      "file": "actualites.json",
+      "result": "État vide actualisé ; 0 carte ; nombre examiné non disponible."
+    },
+    {
+      "event": "PREPARE_FILE",
+      "time": "non disponible",
+      "file": "nouveautes.json",
+      "result": "17 nouveautés avec expiration 24 heures."
+    },
+    {
+      "event": "PREPARE_FILE",
+      "time": "non disponible",
+      "file": "surveillance.json",
+      "result": "Veilles Rammstein et Canon Français actualisées."
+    },
+    {
+      "event": "PREPARE_FILE",
+      "time": "non disponible",
+      "file": "veille.json",
+      "result": "Journal de diagnostic complété."
     },
     {
       "event": "PREPARATION_END",
-      "time": "2026-12-21T05:58:09+01:00",
-      "result": "96 événements finaux ; 11 anciens événements expirés/hors fenêtre supprimés ; 1 VTT."
+      "time": "non disponible",
+      "result": "96 événements au calendrier général, 1 événement VTT ; 0 DTEND expiré ; 0 événement sans fin dont le début est passé."
+    },
+    {
+      "event": "WRITE_FILE_START",
+      "time": "non disponible",
+      "file": "publication groupée",
+      "result": "Commit multi-fichiers préparé sur main."
+    },
+    {
+      "event": "WRITE_FILE_SUCCESS",
+      "time": "non disponible",
+      "file": "publication groupée",
+      "commit_sha": "a40a17ccbb38f10aeefd26c1cfe9e0ac045e6673",
+      "result": "Six fichiers publiés dans un commit atomique."
+    },
+    {
+      "event": "WRITE_FILE_START",
+      "time": "non disponible",
+      "file": "evenements-web.ics",
+      "result": "Correction des virgules parasites devant BEGIN:VEVENT."
+    },
+    {
+      "event": "WRITE_FILE_SUCCESS",
+      "time": "non disponible",
+      "file": "evenements-web.ics",
+      "commit_sha": "650ceb1f9a99deb8589faff54f419ec630511631",
+      "result": "Séparateurs iCalendar corrigés."
+    },
+    {
+      "event": "VERIFY_FILE_SUCCESS",
+      "time": "non disponible",
+      "file": "evenements-web.ics",
+      "sha": "bc796bbacb3807a59b6b8666468d6e53c352be00",
+      "result": "Relu depuis main ; 96 événements ; aucun séparateur ,BEGIN:VEVENT ; aucun DTEND expiré."
+    },
+    {
+      "event": "VERIFY_FILE_SUCCESS",
+      "time": "non disponible",
+      "file": "evenements.ics",
+      "sha": "d4f060786b8dca67a225dac1937dbba9340cee7b",
+      "result": "Relu depuis main ; contenu vérifié."
+    },
+    {
+      "event": "VERIFY_FILE_SUCCESS",
+      "time": "non disponible",
+      "file": "actualites.json",
+      "sha": "3ffad4e8b6fc7739315bd739b5e9e894152c07cb",
+      "result": "Relu depuis main ; contenu vérifié."
+    },
+    {
+      "event": "VERIFY_FILE_SUCCESS",
+      "time": "non disponible",
+      "file": "nouveautes.json",
+      "sha": "b11902f03f214d5d2d3d7fdf03f1bebf19249334",
+      "result": "Relu depuis main ; contenu vérifié."
+    },
+    {
+      "event": "VERIFY_FILE_SUCCESS",
+      "time": "non disponible",
+      "file": "surveillance.json",
+      "sha": "1db15b3f95f2bd1c9789f88304a7d05f80266586",
+      "result": "Relu depuis main ; contenu vérifié."
+    },
+    {
+      "event": "PAGES_CHECK_START",
+      "time": "non disponible",
+      "result": "Contrôle des workflows et du site public."
     },
     {
       "event": "PAGES_CHECK_END",
       "time": "non disponible",
-      "result": "Déploiement non vérifié ; les fichiers de données sont exclus des déclencheurs push par paths-ignore."
+      "result": "Aucun nouveau workflow déclenché, fichiers de données exclus par paths-ignore ; ouverture du site a retourné Internal Error ; déploiement non vérifié."
+    },
+    {
+      "event": "RUN_END",
+      "time": "non disponible",
+      "result": "Succès partiel : agenda et veilles publiés ; actualités vides par prudence ; Pages non vérifié."
     }
   ],
   "errors": [
     "Blocked by robots.txt: ici.fr/drome-ardeche",
-    "Blocked by robots.txt: ici.fr/rss/drome-ardeche/a-la-une.xml"
+    "Blocked by robots.txt: ici.fr/rss/drome-ardeche/a-la-une.xml",
+    "Ancienne exécution GitHub Actions #755 : ValueError: Content line could not be parsed into parts: ',BEGIN:VEVENT': ,BEGIN ; corrigé dans evenements-web.ics."
   ],
   "limitations": [
     "Nombre d'articles examinés non disponible.",
@@ -84,7 +248,7 @@
       "actualites.json": "3ffad4e8b6fc7739315bd739b5e9e894152c07cb",
       "nouveautes.json": "b11902f03f214d5d2d3d7fdf03f1bebf19249334",
       "surveillance.json": "1db15b3f95f2bd1c9789f88304a7d05f80266586",
-      "veille.json": "pending_recheck"
+      "veille.json": "pending_final_sha"
     },
     "all_reloaded": true
   },
