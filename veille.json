@@ -11,7 +11,14 @@
     "modified": 0,
     "expired_or_out_of_window_removed": 11,
     "vtt_published": 1,
-    "duplicates_removed": 0
+    "duplicates_removed": 0,
+    "calendar_parser_check": {
+      "result": "corrected_and_reloaded",
+      "invalid_comma_before_begin_vevent": 0,
+      "events": 96,
+      "expired_dtend": 0,
+      "missing_end_past": 0
+    }
   },
   "news": {
     "articles_examined": null,
@@ -66,5 +73,32 @@
     "Nombre d'articles examinés non disponible.",
     "Pas de six sujets locaux datés du 21 décembre avec métadonnées complètes.",
     "Certaines fiches agenda ne publient pas d'heure ou de lieu précis."
-  ]
+  ],
+  "publication": {
+    "status": "published_and_reloaded",
+    "primary_commit": "a40a17ccbb38f10aeefd26c1cfe9e0ac045e6673",
+    "calendar_repair_commit": "650ceb1f9a99deb8589faff54f419ec630511631",
+    "files": {
+      "evenements-web.ics": "bc796bbacb3807a59b6b8666468d6e53c352be00",
+      "evenements.ics": "d4f060786b8dca67a225dac1937dbba9340cee7b",
+      "actualites.json": "3ffad4e8b6fc7739315bd739b5e9e894152c07cb",
+      "nouveautes.json": "b11902f03f214d5d2d3d7fdf03f1bebf19249334",
+      "surveillance.json": "1db15b3f95f2bd1c9789f88304a7d05f80266586",
+      "veille.json": "pending_recheck"
+    },
+    "all_reloaded": true
+  },
+  "workflow_error": {
+    "run_id": 50614284493,
+    "job_id": 156177457147,
+    "step": "Collecter et actualiser les événements",
+    "message": "ValueError: Content line could not be parsed into parts: ',BEGIN:VEVENT': ,BEGIN",
+    "traceback": "icalendar.parser.py:326 validate_token(name) -> ValueError(name); refresh_calendar.py line 842 main(); line 727 read_existing_events(days); line 563 Calendar.from_ical(WEB_ICS.read_bytes()).",
+    "fix": "Suppression des virgules parasites devant BEGIN:VEVENT dans evenements-web.ics ; fichier relu et contrôlé."
+  },
+  "pages": {
+    "status": "non vérifié",
+    "note": "Le commit de données ne déclenche pas Pages car les fichiers sont dans paths-ignore ; le site public a retourné Internal Error lors de l'ouverture. Aucun nouveau workflow de déploiement n'a été observé."
+  },
+  "run_end": "non disponible"
 }
