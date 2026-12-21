@@ -247,10 +247,10 @@
       "evenements.ics": "d4f060786b8dca67a225dac1937dbba9340cee7b",
       "actualites.json": "3ffad4e8b6fc7739315bd739b5e9e894152c07cb",
       "nouveautes.json": "b11902f03f214d5d2d3d7fdf03f1bebf19249334",
-      "surveillance.json": "1db15b3f95f2bd1c9789f88304a7d05f80266586",
-      "veille.json": "pending_final_sha"
+      "surveillance.json": "1db15b3f95f2bd1c9789f88304a7d05f80266586"
     },
-    "all_reloaded": true
+    "all_reloaded": true,
+    "journal_file": "veille.json ; SHA du fichier journal non embarqué dans son propre contenu pour éviter une auto-référence."
   },
   "workflow_error": {
     "run_id": 50614284493,
