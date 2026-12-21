@@ -19,7 +19,7 @@ LOCATION:Archives départementales de l’Ardèche\, 14 place André Malraux\, 0
 STATUS:CONFIRMED
 URL:https://www.ardeche-guide.com/fete-manifestation/exposition-un-debut-a-tout-les-premieres-fois-qui-ont-fait-lardeche-7723486/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition photos de Sabine Fischer
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20270105
@@ -32,7 +32,7 @@ LOCATION:RDB – Radio des Boutières\, 20 rue de la République\, 07160 Le Chey
 STATUS:CONFIRMED
 URL:https://www.ardeche-hautes-vallees.fr/agenda/exposition-photos-de-sabine-fischer/occ/137/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition « Là où elle pose\, quand l’intime s’habille avec style »
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270213
@@ -45,7 +45,7 @@ LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, France
 STATUS:CONFIRMED
 URL:https://www.theatredeprivas.com/saison/26-27/ou-elle-pose
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition d'Alice Grun
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20270109
@@ -57,7 +57,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:140 chemin de Champvert\, 07140\, Les Vans\, Com-com Pays des Vans en Cévennes\, FR
 URL:https://www.ardeche-guide.com/fete-manifestation/exposition-dalice-grun-8044547/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Visite libre de l'Abbatiale de Cruas
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261224
@@ -69,7 +69,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:07350\, Cruas\, Sur les bords du Rhône\, FR
 URL:https://www.ardeche-guide.com/fete-manifestation/visite-libre-de-labbatiale-de-cruas-6828533/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition « POUET POUET\, Images de cirque »
 DTSTART:20261114
 DTEND:20270130
@@ -82,7 +82,7 @@ LOCATION:La Cascade\, Pôle National Cirque\, 9 avenue Marc-Pradelle\, 07700 Bou
 STATUS:CONFIRMED
 URL:https://www.ardeche-guide.com/fete-manifestation/exposition-pouet-pouet-images-de-cirque-7976966/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition Carrefour des Arts – Olivier Muhlhoff
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270101
@@ -95,7 +95,7 @@ LOCATION:Autour de la Basilique\, 07520 Lalouvesc\, France
 STATUS:CONFIRMED
 URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-semaine/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Fééries d'Hiver : Grande roue
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20270111
@@ -107,7 +107,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/feeries-d-hiver-grande-roue-8050563/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition Paper Art : Le papier raconte... Une histoire de soie
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20270103
@@ -119,7 +119,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/exposition-paper-art-le-papier-raconte-une-histoire-de-soie-7814399/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition de photographies\, objets\, films : Gilbert Garcin
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270203
@@ -131,7 +131,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/exposition-de-photographies-objets-films-gilbert-garcin-7906118/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Fééries d'Hiver : Illuminations
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270111
@@ -143,7 +143,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/feeries-d-hiver-illuminations-8050569/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition « Traditions des fêtes de fin d’année »
 DTSTART:20261128
 DTEND:20270201
@@ -156,7 +156,7 @@ LOCATION:Patrimoine du Pays de l’Herbasse\, 27 rue Pasteur\, 26260 Saint-Donat
 STATUS:CONFIRMED
 URL:https://www.drome-cestmanature.com/fiches/exposition-traditions-des-fetes-de-fin-dannee-patrimoine-herbasse/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Fééries d’Hiver – Ateliers créatifs
 DTSTART:20261128
 DTEND:20261224
@@ -169,7 +169,7 @@ LOCATION:Village de Noël\, centre-ville\, 26000 Valence
 STATUS:CONFIRMED
 URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-ateliers-creatifs/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Fééries d'Hiver : Village de Noël
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261228
@@ -181,7 +181,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/feeries-d-hiver-village-de-noel-7402764/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
@@ -193,7 +193,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Quartier Tine Rodet n°8\, 07340\, Champagne\, Sur les bords du Rhône\, FR
 URL:https://www.ardeche-guide.com/fete-manifestation/exposition-8090315/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition : "Un Noël presque parfait"
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261231
@@ -205,7 +205,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26120 Chabeuil\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/chabeuil-3027705/exposition-un-noel-presque-parfait-8091086/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Crèche des Balmes - Noël à Romans
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270104
@@ -217,7 +217,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26100 Romans-Sur-Isère\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-isere-2983011/creche-des-balmes-noel-a-romans-8067136/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Le Mystère de la 13e heure - Noël à Romans
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270104
@@ -229,7 +229,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26100 Romans-Sur-Isère\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-isere-2983011/le-mystere-de-la-13e-heure-noel-a-romans-8067053/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Parcours des illuminations - Noël à Romans
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270111
@@ -241,7 +241,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26100 Romans-Sur-Isère\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-isere-2983011/parcours-des-illuminations-noel-a-romans-8067009/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:La magie des crèches au Mas Girodier – Colombier-le-Jeune
 DTSTART:20261205
 DTEND:20270111
@@ -254,7 +254,7 @@ LOCATION:Le Mas Girodier\, 910 route de Lamastre\, 07270 Colombier-le-Jeune
 STATUS:CONFIRMED
 URL:https://www.ardeche-guide.com/fete-manifestation/la-magie-des-creches-au-mas-girodier-colombier-le-jeune-8047543/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Maison du Père Noël de Boulieu-lès-Annonay
 DTSTART:20261205
 DTEND:20261223
@@ -267,7 +267,7 @@ LOCATION:Rue du Gris\, 07100 Boulieu-lès-Annonay
 STATUS:CONFIRMED
 URL:https://www.ardeche-guide.com/fete-manifestation/maison-du-pere-noel-8045880/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Marché de Noël d'artistes de Chabeuil
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261225
@@ -279,7 +279,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26120 Chabeuil\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/chabeuil-3027705/marche-de-noel-d-artistes-de-chabeuil-8066149/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition : "Hors des tiroirs vers les murs"
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20270116
@@ -291,7 +291,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/exposition-hors-des-tiroirs-vers-les-murs-8076434/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Exposition Domaine des Arcandres - Chanos-Curson
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270101
@@ -303,7 +303,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:905 route de Tain\, 26600\, Chanos-Curson\, Pays de l'Hermitage\, FR
 URL:https://www.ardeche-guide.com/fete-manifestation/exposition-domaine-des-arcandres-chanos-curson-8054280/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Halles Romanaises – Noël à Romans
 DTSTART:20261211
 DTEND:20261228
@@ -316,7 +316,7 @@ LOCATION:La Canopée\, place Jean Jaurès\, 26100 Romans-sur-Isère\, Drôme\, F
 STATUS:CONFIRMED
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/halles-romanaises-noel-a-romans-8062725/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Spectacle son et lumières à la cathédrale - La Région des Lumières
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20270104
@@ -328,7 +328,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/spectacle-son-et-lumieres-a-la-cathedrale-la-region-des-lumieres-8050555/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ateliers en fête
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261225
@@ -340,7 +340,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26300 Charpey\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/charpey-3026502/ateliers-en-fete-8090322/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Noël à Aubenas 2026 – animations en centre-ville
 DTSTART:20261212
 DTEND:20261228
@@ -353,7 +353,7 @@ LOCATION:Centre-ville\, 07200 Aubenas
 STATUS:CONFIRMED
 URL:https://www.ville-aubenas.fr/actualites-et-sorties/agenda/noel-aubenas-2026
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Fééries d’Hiver – Balades en calèche
 DTSTART:20261216
 DTEND:20261225
@@ -366,7 +366,7 @@ LOCATION:Centre-ville\, 26000 Valence
 STATUS:CONFIRMED
 URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-balades-en-caleche/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Fééries d’Hiver – Rencontre avec le Père Noël
 DTSTART:20261216
 DTEND:20261223
@@ -379,7 +379,7 @@ LOCATION:Village de Noël\, centre-ville\, 26000 Valence
 STATUS:CONFIRMED
 URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-a-la-rencontre-du-pere-noel/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Fééries d’Hiver – Déambulations musicales
 DTSTART:20261219
 DTEND:20261224
@@ -392,7 +392,7 @@ LOCATION:Centre-ville\, 26000 Valence
 STATUS:CONFIRMED
 URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-deambulations-musicales/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Les évènements sportifs en Ardèche
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270110
@@ -404,7 +404,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:07000 Privas\, Ardèche\, France
 URL:https://www.ardeche-guide.com/agenda/agenda-thematique/agenda-sportifs/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Les Soirées de Chauvet – parcours lumineux et sonore
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270104
@@ -417,7 +417,7 @@ LOCATION:Grotte Chauvet 2 – Ardèche\, 4941 route de Bourg-Saint-Andéol\, 071
 STATUS:CONFIRMED
 URL:https://www.cevennes-ardeche.com/evenement/les-soirees-de-chauvet-pendant-les-vacances-de-noel-6935090/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Glissades givrées – activité neige aux Estables
 DTSTART:20261221T143000
 DTSTAMP:20261220T050230Z
@@ -429,7 +429,7 @@ LOCATION:Les Estables\, 43150
 STATUS:CONFIRMED
 URL:https://www.lesestables.fr/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Fééries d’Hiver – Mascottes surprises de Noël
 DTSTART:20261222
 DTEND:20261227
@@ -442,7 +442,7 @@ LOCATION:Centre-ville\, 26000 Valence
 STATUS:CONFIRMED
 URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-mascottes-surprises-de-noel/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cinévacances – projection jeune public
 DTSTART:20261222T160000
 DTSTAMP:20261220T050230Z
@@ -453,7 +453,7 @@ DESCRIPTION:Projection d’un film jeune public à partir de 6 ans. Gratuit. Mar
 LOCATION:Médiathèque\, 47 rue de la République\, Saint-Péray
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/cinevacances-5067978/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Atelier bougies spécial table de Noël – Miellerie A Tire d’Aile
 DTSTART:20261223T140000
 DTSTAMP:20261220T050230Z
@@ -464,7 +464,7 @@ DESCRIPTION:Atelier familial de fabrication d’une bougie en cire d’abeille\,
 LOCATION:Miellerie A Tire d’Aile\, 40 allée des Coquelicots\, Champis
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/les-secrets-de-la-ferme-atelier-bougies-special-table-de-noel-6024564/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Balade de Noël à Dieulefit
 DTSTART:20261223T173000
 DTEND:20261223T190000
@@ -477,7 +477,7 @@ LOCATION:Office de Tourisme\, 1 place Abbé Magnet\, 26220 Dieulefit\, France
 STATUS:CONFIRMED
 URL:https://www.drome-cestmanature.com/fiches/balade-de-noel-a-dieulefit/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Balade « Pas à pas l’hiver » aux Estables
 DTSTART:20261227T140000
 DTSTAMP:20261220T050230Z
@@ -489,7 +489,7 @@ LOCATION:Les Estables\, 43150
 STATUS:CONFIRMED
 URL:https://www.lesestables.fr/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Glissades givrées – activité neige aux Estables
 DTSTART:20261228T143000
 DTSTAMP:20261220T050230Z
@@ -501,7 +501,7 @@ LOCATION:Les Estables\, 43150
 STATUS:CONFIRMED
 URL:https://www.lesestables.fr/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cinévacances – projection jeune public
 DTSTART:20261229T160000
 DTSTAMP:20261220T050230Z
@@ -512,7 +512,7 @@ DESCRIPTION:Projection d’un film jeune public à partir de 6 ans. Gratuit. Mar
 LOCATION:Médiathèque\, 47 rue de la République\, Saint-Péray
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/cinevacances-5067978/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Balade « La tête dans les étoiles »
 DTSTART:20261230T190000
 DTSTAMP:20261220T050230Z
@@ -524,7 +524,7 @@ LOCATION:Les Estables\, 43150
 STATUS:CONFIRMED
 URL:https://www.lesestables.fr/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Balade apéro du pré-réveillon
 DTSTART:20261231T170000
 DTSTAMP:20261220T050230Z
@@ -536,7 +536,7 @@ LOCATION:Les Estables\, 43150
 STATUS:CONFIRMED
 URL:https://www.lesestables.fr/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Michal Novak Sophie Chalencon Musique de chambre / Concert-sandwichs #21
 DTSTART;TZID=Europe/Paris:20270105T123000
 DTSTAMP:20261220T050230Z
@@ -547,7 +547,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/michal-novak-sophie-chalencon
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Soirée jeux de société
 DTSTART;TZID=Europe/Paris:20270108T180000
 DTEND;TZID=Europe/Paris:20270108T210000
@@ -560,7 +560,7 @@ LOCATION:La Tribu\, 145 rue de la Mairie\, 07440 Alboussière\, France
 STATUS:CONFIRMED
 URL:https://www.ardeche.com/alboussiere/soiree-jeux-549895.html
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Raphaël Karaoké / En collaboration artistique avec Cyril Teste
 DTSTART;TZID=Europe/Paris:20270108T200000
 DTSTAMP:20261220T050230Z
@@ -571,7 +571,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/raphael
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Théâtre – Raphaël\, karaoké
 DTSTART:20270108T200000
 DTEND:20270108T213000
@@ -584,7 +584,7 @@ LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Ardèche\, 
 STATUS:CONFIRMED
 URL:https://www.theatredeprivas.com/saison
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Concert du Nouvel An – Valence
 DTSTART:20270109
 DTEND:20270111
@@ -597,7 +597,7 @@ LOCATION:Théâtre de la Ville\, place de la Liberté\, 26000 Valence
 STATUS:CONFIRMED
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/concert-du-nouvel-an-7918904/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Coupe de France d'escalade de bloc et de vitesse
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
@@ -609,7 +609,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/coupe-de-france-d-escalade-de-bloc-et-de-vitesse-8064244/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Show d’impro – Ça pétille ! avec Les Artscène
 DTSTART:20270109T180000
 DTSTAMP:20261220T050230Z
@@ -620,7 +620,7 @@ DESCRIPTION:Spectacle d’improvisation. Samedi 9 janvier 2027 à partir de 18h.
 LOCATION:Maison des Vins & du Tourisme\, 2 rue de la République\, Saint-Péray
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/show-d-impro-ca-petille-avec-les-artscene-7968799/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cabaret – L’Heure exquise
 DTSTART:20270109T203000
 DTEND:20270109T223000
@@ -633,7 +633,7 @@ LOCATION:Théâtre des Cordeliers\, place des Cordeliers\, 07100 Annonay\, Franc
 STATUS:CONFIRMED
 URL:https://www.ardechegrandair.com/agenda/7978780_cabaret-lheure-exquise/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Après-midi dansante – Comité Municipal des Fêtes
 DTSTART:20270110T140000
 DTSTAMP:20261220T050230Z
@@ -644,7 +644,7 @@ DESCRIPTION:Après-midi dansante organisée par le Comité Municipal des Fêtes 
 LOCATION:Salle Agora\, 222 avenue Georges Clémenceau\, Guilherand-Granges
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/apres-midi-dansante-5950850/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Théâtre – La Chambre claire
 DTSTART:20270110T160000
 DTEND:20270110T173000
@@ -657,7 +657,7 @@ LOCATION:Espace Montgolfier\, 327 rue des Pâtureaux\, 07430 Davézieux\, France
 STATUS:CONFIRMED
 URL:https://www.ardechegrandair.com/agenda/7978795_theatre-la-chambre-claire/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Conférence : "Les puces électroniques : mal connues mais omniprésentes et indispensables"
 DTSTART;TZID=Europe/Paris:20270111T180000
 DTSTAMP:20261220T050230Z
@@ -668,7 +668,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/conference-les-puces-electroniques-mal-connues-mais-omnipresentes-et-indispensables-8023053/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Et puis on a sauté ! Odile Grosset-Grange / Théâtre Nouvelle génération - CDN de Lyon
 DTSTART;TZID=Europe/Paris:20270112T100000
 DTSTAMP:20261220T050230Z
@@ -679,7 +679,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/et-puis-on-a-saute
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jeune public – Et puis on a sauté ! (séance 10h)
 DTSTART:20270112T100000
 DTEND:20270112T111000
@@ -692,7 +692,7 @@ LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Ardèche\, 
 STATUS:CONFIRMED
 URL:https://theatredeprivas.com/saison/26-27/et-puis-on-a-saute
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Parle\, envole-toi ! ou comment le théâtre m’a sauvé la vie Bruno Abraham-Kremer / Théâtre de l'Invisible
 DTSTART;TZID=Europe/Paris:20270114T200000
 DTSTAMP:20261220T050230Z
@@ -703,7 +703,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/parle-envole-toi-ou-comment-theatre-ma-sauve-vie
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:bertrand-belin-davezieux-20270115@evenements-alboussiere
 DTSTAMP:20261220T050230Z
 LAST-MODIFIED:20261220T050230Z
@@ -716,7 +716,7 @@ LOCATION:Espace Montgolfier\, Davézieux\, Ardèche\, France
 STATUS:CONFIRMED
 URL:https://www.ardechegrandair.com/agenda/saison-en-scenes/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Salon Détente & Bien-être
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
@@ -728,7 +728,7 @@ DESCRIPTION:Du 15 au 17 janvier 2027. Vendredi 14h–19h\, samedi 10h–19h\, di
 LOCATION:Salle Agora\, 222 avenue Georges Clemenceau\, Guilherand-Granges
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/detail/salon-detente-bien-etre-6371104/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Théâtre – Parle\, envole-toi ! (Vernoux-en-Vivarais)
 DTSTART:20270115T200000
 DTEND:20270115T212000
@@ -741,7 +741,7 @@ LOCATION:Espace Louis Nodon\, Vernoux-en-Vivarais\, Ardèche\, France
 STATUS:CONFIRMED
 URL:https://theatredeprivas.com/saison/26-27/parle-envole-toi-ou-comment-theatre-ma-sauve-vie
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Immobile et Rebondi #1 Compagnie Lamento /
 DTSTART;TZID=Europe/Paris:20270119T100000
 DTSTAMP:20261220T050230Z
@@ -752,7 +752,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/immobile-et-rebondi-1
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:marius-annonay-20270120@evenements-alboussiere
 DTSTAMP:20261220T050230Z
 LAST-MODIFIED:20261220T050230Z
@@ -765,7 +765,7 @@ LOCATION:Théâtre des Cordeliers\, Annonay\, Ardèche\, France
 STATUS:CONFIRMED
 URL:https://www.ardechegrandair.com/agenda/saison-en-scenes/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Zéphyr Mourad Merzouki / Compagnie Käfig
 DTSTART;TZID=Europe/Paris:20270120T200000
 DTSTAMP:20261220T050230Z
@@ -776,7 +776,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/zephyr
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Salon Truffe\, Vin & Chocolat - 4ème édition
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
@@ -788,7 +788,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/salon-truffe-vin-chocolat-4eme-edition-7402778/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Octet Compagnie Mise à feu /
 DTSTART;TZID=Europe/Paris:20270126T200000
 DTSTAMP:20261220T050230Z
@@ -799,7 +799,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/octet
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:jazz-grill-valence-20270127@evenements-alboussiere
 DTSTAMP:20261220T050230Z
 LAST-MODIFIED:20261220T050230Z
@@ -812,7 +812,7 @@ LOCATION:Différents lieux\, Valence\, Drôme\, France
 STATUS:CONFIRMED
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/jazz-sur-le-grill-12-8060604/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:colette-annonay-20270127@evenements-alboussiere
 DTSTAMP:20261220T050230Z
 LAST-MODIFIED:20261220T050230Z
@@ -825,7 +825,7 @@ LOCATION:Théâtre des Cordeliers\, Annonay\, Ardèche\, France
 STATUS:CONFIRMED
 URL:https://www.ardechegrandair.com/agenda/saison-en-scenes/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:dixieme-symphonie-valence-20270127@evenements-alboussiere
 DTSTAMP:20261220T050230Z
 LAST-MODIFIED:20261220T050230Z
@@ -837,7 +837,7 @@ LOCATION:Lux Scène Nationale\, 36 boulevard Général de Gaulle\, 26000 Valence
 STATUS:CONFIRMED
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/cine-concert-la-dixieme-symphonie-festival-viva-cinema-7906161/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:a49-bpm-valence-20270129@evenements-alboussiere
 DTSTAMP:20261220T050230Z
 LAST-MODIFIED:20261220T050230Z
@@ -849,7 +849,7 @@ LOCATION:Mistral Palace\, 12 rue Pasteur\, 26000 Valence\, Drôme\, France
 STATUS:CONFIRMED
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/concert-a49-bpm-8086502/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:dark-energy-valence-20270130@evenements-alboussiere
 DTSTAMP:20261220T050230Z
 LAST-MODIFIED:20261220T050230Z
@@ -862,7 +862,7 @@ LOCATION:Mistral Palace\, 12 rue Pasteur\, 26000 Valence\, Drôme\, France
 STATUS:CONFIRMED
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/concert-dark-energy-8086507/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Rallye de Monte Carlo Historique - Passage en Ardèche
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -874,7 +874,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:07000\, Privas\, Privas Centre Ardèche (CAPCA)\, FR
 URL:https://www.ardeche-guide.com/fete-manifestation/rallye-de-monte-carlo-historique-passage-en-ardeche-125726/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Randonnée du Bas Vivarais — VTT Enduro
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
@@ -886,7 +886,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Ucel\, Ardèche\, France
 URL:https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Mini New Dans le cadre du HAPPY DAYS#1 / le nouvel événement phare de la saison
 DTSTART;TZID=Europe/Paris:20270131T170000
 DTSTAMP:20261220T050230Z
@@ -897,7 +897,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/mini-new
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bruno Angelini Solo / Concert-sandwichs #22
 DTSTART;TZID=Europe/Paris:20270202T123000
 DTSTAMP:20261220T050230Z
@@ -908,7 +908,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/bruno-angelini
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Le Dîner chez les Français de V. Giscard d’Estaing Léo Cohen-Paperman / Compagnie des Animaux en paradis
 DTSTART;TZID=Europe/Paris:20270204T200000
 DTSTAMP:20261220T050230Z
@@ -919,7 +919,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/diner-chez-francais-de-v-giscard-destaing
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Festival International du Premier Film
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270216
@@ -931,7 +931,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:34 Avenue de l'Europe\, 07100\, Annonay\, Ardèche Grand Air\, FR
 URL:https://www.ardeche-guide.com/fete-manifestation/festival-international-du-premier-film-559826/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Soirée jeux de société
 DTSTART;TZID=Europe/Paris:20270205T180000
 DTEND;TZID=Europe/Paris:20270205T210000
@@ -944,7 +944,7 @@ LOCATION:La Tribu\, 145 rue de la Mairie\, 07440 Alboussière\, France
 STATUS:CONFIRMED
 URL:https://www.ardeche.com/alboussiere/soiree-jeux-549895.html
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cabaret Chansons Primeur #11 Dans le cadre des Envolées du Théâtre de Privas /
 DTSTART;TZID=Europe/Paris:20270206T200000
 DTSTAMP:20261220T050230Z
@@ -955,7 +955,7 @@ LAST-MODIFIED:20261220T050230Z
 LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/cabaret-chansons-primeur-11
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 SUMMARY:Méliès dans tous ses états Bruno Angelini Quintet / Tournée du Théâtre de Privas
 DTSTART;TZID=Europe/Paris:20270210T200000
 DTSTAMP:20261220T050230Z
@@ -976,7 +976,7 @@ CATEGORIES:Culture et loisir
 DESCRIPTION:Événement annoncé le 2 janvier 2027 \; horaire et lieu précis non publiés.
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:racontines-20270106@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Racontines
@@ -986,7 +986,7 @@ CATEGORIES:Famille et nature
 DESCRIPTION:Animation annoncée le 6 janvier 2027 \; horaire et lieu précis non publiés.
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:patati-patata-20270106@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Patati et patata…
@@ -996,7 +996,7 @@ CATEGORIES:Famille et nature
 DESCRIPTION:Animation annoncée le 6 janvier 2027 \; horaire et lieu précis non publiés.
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:concert-alain-hiver-20270106@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Concert d’Alain Hiver
@@ -1006,7 +1006,7 @@ CATEGORIES:Culture et loisir
 DESCRIPTION:Concert « À Travers Chants »\, chansons guitare des années 1970. Tarif unique 12 €. Fin non publiée.
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/concert-d-alain-hiver-8100094/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:saint-vincent-20270110@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:La Confrérie du Saint-Péray fête la Saint-Vincent
@@ -1017,7 +1017,7 @@ CATEGORIES:Vie locale
 DESCRIPTION:Messe à 10h30\, verre offert à 11h30\, chapitre à 13h. Accès libre \; repas vigneron sur réservation 35 €.
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/la-confrerie-du-saint-peray-fete-la-saint-vincent-7138990/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:voeux-population-20270112@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Vœux à la population
@@ -1028,7 +1028,7 @@ CATEGORIES:Vie locale
 DESCRIPTION:Cérémonie des vœux de la municipalité\, annoncée par la mairie de Saint-Péray.
 URL:https://www.st-peray.com/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:cine-club-champis-20270112@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Ciné Club
@@ -1038,7 +1038,7 @@ CATEGORIES:Culture et loisir
 DESCRIPTION:Séance annoncée le 12 janvier 2027 \; horaire et lieu précis non publiés.
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:cartes-ign-20270119@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Découvrir les cartes IGN
@@ -1049,7 +1049,7 @@ CATEGORIES:Famille et nature
 DESCRIPTION:Atelier gratuit de découverte des applications de cartes IGN.
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/decouvrir-les-cartes-ign-8096412/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:projection-cinema-champis-20270119@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Projection cinéma
@@ -1059,7 +1059,7 @@ CATEGORIES:Culture et loisir
 DESCRIPTION:Projection annoncée le 19 janvier 2027 \; horaire et lieu précis non publiés.
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:belote-voisines-20270122@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:La Belote des Voisines
@@ -1070,7 +1070,7 @@ CATEGORIES:Vie locale
 DESCRIPTION:Concours de belote \; début des parties à 19h30. Tarif 16 € par équipe. Inscription obligatoire.
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/la-belote-des-voisines-8099483/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:concert-caritatif-valence-20270122@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Concert caritatif – association 123 Soleil
@@ -1080,7 +1080,7 @@ CATEGORIES:Culture et loisir
 DESCRIPTION:Ouverture des portes à 19h\, début de la soirée à 19h30. Bénéfices destinés aux interventions artistiques à l’hôpital. Fin et tarif non publiés.
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/concert-caritatif-8092847/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:match-impro-20270123@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Match d’impro : Les Artscène vs La Libjdo
@@ -1090,7 +1090,7 @@ CATEGORIES:Culture et loisir
 DESCRIPTION:Match d’improvisation annoncé le 23 janvier 2027 \; horaire et lieu précis non publiés.
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:decompte-prix-litteraire-20270123@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Décompte des voix du Prix Littéraire Rhône Crussol
@@ -1100,7 +1100,7 @@ CATEGORIES:Culture et loisir
 DESCRIPTION:Décompte annoncé le 23 janvier 2027 \; horaire et lieu précis non publiés.
 URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:temple-saint-ruf-20270124@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Visite guidée : Les mystères du temple Saint-Ruf
@@ -1110,7 +1110,7 @@ CATEGORIES:Culture et loisir
 DESCRIPTION:Visite guidée du patrimoine. Plein tarif 6 €\, réduit 4 €\, gratuit moins de 18 ans. Réservation obligatoire.
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/visite-guidee-les-mysteres-du-temple-saint-ruf-8079810/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:expo-etoiles-20270125@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Exposition « Je regarde les étoiles »
@@ -1121,7 +1121,7 @@ CATEGORIES:Culture et loisir
 DESCRIPTION:Exposition du 25 au 28 janvier 2027\, de 13h30 à 18h. Accès libre.
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/exposition-je-regarde-les-etoiles-8077361/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:romans-amour-20270202@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Romans d’Amour Festival – édition 2027
@@ -1132,7 +1132,7 @@ CATEGORIES:Culture et loisir
 DESCRIPTION:Festival du 2 au 13 février 2027\, sept événements annoncés autour de l’amour\, du cinéma\, de conférences\, débats\, concerts et lectures.
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-d-amour-festival-edition-2027-8090353/
 END:VEVENT
-,BEGIN:VEVENT
+BEGIN:VEVENT
 UID:visite-centre-historique-20270206@evenements-alboussiere
 DTSTAMP:20261221T045809Z
 SUMMARY:Visite guidée : Le centre historique de Valence
