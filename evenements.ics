@@ -3,40 +3,21 @@ VERSION:2.0
 PRODID:-//Cufflink9705//Agenda Alboussiere//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALDESC:VTT\, VTTAE et enduro autour d’Alboussière \; actualisé l
- e 21/12/2026.
+X-WR-CALDESC:VTT, VTTAE et enduro autour d’Alboussière ; actualisé le 22/12/2026.
 X-WR-CALNAME:Agenda VTT autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
-BEGIN:VEVENT
-SUMMARY:Noël à Valsoyo
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261223
-DTSTAMP:20261221T124309Z
-UID:nolvalsoyo2026121526120upiedrmefrance@evenements-alboussiere
-CATEGORIES:VTT
-DESCRIPTION:Cette année\, on vous ouvre les portes de «La Fabrique à Jo
- uets»\, notre spectacle original de Noël\, imaginé et cousu main à Val
- soyo ! Des lutins surexcités\, des jouets q\n\nSource vérifiée : https:
- //www.valence-romans-tourisme.com/fr/catalogue/detail/upie-2971372/noel-a-
- valsoyo-8050597/ | Découverte : 2026-12-21T13:43:09+01:00 | Distance appr
- oximative depuis Alboussière : 31.7 km
-LAST-MODIFIED:20261221T124309Z
-LOCATION:26120 Upie\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/upie-29713
- 72/noel-a-valsoyo-8050597/
-END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Randonnée du Bas Vivarais — VTT Enduro
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:2026-12-21 12:43:09+00:00
+DTSTAMP:20261222T045525Z
 UID:randonee-bas-vivarais-20270131@evenements-alboussiere
 CATEGORIES:VTT
 DESCRIPTION:Épreuve régionale FFC VTT Enduro organisée par l’U.C. Alb
  enassienne. Inscription non renseignée sur la fiche fédérale.\nSource o
  fficielle : https://competitions.ffc.fr/calendrier/competition/2027/C41070
  05029/
-LAST-MODIFIED:2026-12-21 12:43:09+00:00
+LAST-MODIFIED:20261222T045525Z
 LOCATION:Ucel\, Ardèche\, France
 URL:https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
 END:VEVENT
