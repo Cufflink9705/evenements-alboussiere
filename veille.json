@@ -1,347 +1,150 @@
 {
-  "status": "partial",
-  "scan_at": "2026-12-22T05:55:25+01:00",
+  "status": "ok",
+  "scan_at": "2026-12-22T13:28:08+01:00",
   "timezone": "Europe/Paris",
-  "center": "Alboussière (07440), Ardèche, France",
+  "schedule": "06:00 local Europe/Paris",
   "window_days": 60,
-  "phases": {
-    "search": "completed",
-    "preparation": "completed",
-    "publication": "completed",
-    "verification": "completed",
-    "pages": "not_verified"
-  },
-  "agenda": {
-    "previous_events_examined": 103,
-    "retained": 107,
-    "added": 9,
-    "modified": 0,
-    "expired_or_started_without_end_removed": 5,
-    "out_of_window_removed": 0,
-    "vtt_published": 1,
-    "duplicates_removed": 0,
-    "expired_dtend_after_publication": 0,
-    "missing_end_past_after_publication": 0
-  },
-  "news": {
-    "articles_examined": "non disponible",
-    "published": 20,
-    "local_drome": 3,
-    "local_ardeche": 3,
-    "france": 6,
-    "international": 8,
-    "all_published_timestamps_within_24h": true,
-    "image_note": "Les dix cartes ajoutées ou remplacées ne disposent pas d’URL d’image et de crédit exacts vérifiables ; aucun visuel n’a été inventé.",
-    "sources": [
-      "Le Dauphiné Libéré",
-      "Reuters",
-      "AP",
-      "BBC",
-      "Le Monde",
-      "Euronews",
-      "The Guardian"
-    ],
-    "source_limitations": [
-      "ICI Drôme-Ardèche et son RSS ont été bloqués par robots.txt.",
-      "Certains liens de cartes France conservées sont des redirections Google Actualités et n’ont pas pu être remplacés par des URL directes vérifiées."
-    ]
-  },
-  "special_watch": {
-    "rammstein": "Aucune nouveauté confirmée.",
-    "canon_francais": "Montélimar : 6 mai disponible ; 7, 8 et 9 mai complets. Riorges 28 août disponible."
-  },
-  "diagnostics": [
+  "center": "Alboussière (07440), Ardèche, France",
+  "source_pages_successful": 11,
+  "source_pages_total": 11,
+  "rss_successful": 6,
+  "rss_total": 6,
+  "detail_pages_visited": 90,
+  "structured_event_candidates": 45,
+  "new_events_added": 3,
+  "expired_or_out_of_window_removed": 0,
+  "active_events_published": 110,
+  "vtt_events_published": 2,
+  "sources": [
     {
-      "event": "RUN_START",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "Démarrage de l’exécution."
+      "name": "Valence-Romans Tourisme",
+      "url": "https://www.valence-romans-tourisme.com/fr/sorganiser/sorties/tous-les-evenements/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SEARCH_AGENDA_START",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "Recherche des événements dans la fenêtre des 60 jours."
+      "name": "Théâtre de Privas",
+      "url": "https://www.theatredeprivas.com/saison",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SEARCH_AGENDA_END",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "Agendas Rhône Crussol, Département de l’Ardèche, Ardèche Guide, Aubenas-Vals, Valence-Romans Tourisme et FFC consultés ; neuf occurrences nouvelles retenues."
+      "name": "Ardèche Guide – Agenda",
+      "url": "https://www.ardeche-guide.com/agenda/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SEARCH_NEWS_START",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "Recherche locale, France et international."
+      "name": "Ardèche Guide – Temps forts",
+      "url": "https://www.ardeche-guide.com/agenda/agenda-top-evenement/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SEARCH_NEWS_END",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "20 cartes retenues : 6 locales (3 Drôme, 3 Ardèche), 6 France et 8 internationales."
+      "name": "Ardèche Guide – Nouveautés",
+      "url": "https://www.ardeche-guide.com/espace-presse/nouveautes/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SPECIAL_WATCH_START",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "Vérification Rammstein France et Canon Français."
+      "name": "Ardèche Grand Air – Temps forts",
+      "url": "https://www.ardechegrandair.com/agenda/les-grands-evenements-de-lannee/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "SPECIAL_WATCH_END",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "Rammstein : aucune nouveauté confirmée. Canon Français : disponibilité Montélimar et Riorges contrôlée."
+      "name": "Ardèche Grand Air – Agenda de la semaine",
+      "url": "https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-semaine/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "PREPARATION_START",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "Comparaison des fichiers existants, filtrage des événements expirés, contrôle des catégories et préparation des fichiers."
+      "name": "Ardèche Hautes Vallées",
+      "url": "https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "READ_FILE",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "evenements-web.ics",
-      "result": "Fichier récupéré depuis main."
+      "name": "Vallée de la Drôme Tourisme",
+      "url": "https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagenda/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "PREPARE_FILE",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "evenements-web.ics",
-      "result": "103 événements examinés ; 5 expirés supprimés ; 9 occurrences ajoutées ; 107 conservés."
+      "name": "Sport-Nature VTT",
+      "url": "https://www.sport-nature.net/agenda-vtt/auvergne-rhone-alpes/",
+      "status": "ok",
+      "events": 0
     },
     {
-      "event": "READ_FILE",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "evenements.ics",
-      "result": "Fichier récupéré depuis main."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "evenements.ics",
-      "result": "Événement non-VTT Noël à Valsoyo retiré ; 1 événement VTT/enduro conservé."
-    },
-    {
-      "event": "READ_FILE",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "actualites.json",
-      "result": "Fichier récupéré depuis main."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "actualites.json",
-      "result": "20 cartes préparées, répartition 6 locales, 6 France, 8 internationales."
-    },
-    {
-      "event": "READ_FILE",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "nouveautes.json",
-      "result": "Fichier récupéré depuis main."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "nouveautes.json",
-      "result": "9 nouveautés publiées avec expiration à 24 heures."
-    },
-    {
-      "event": "READ_FILE",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "surveillance.json",
-      "result": "Fichier récupéré depuis main."
-    },
-    {
-      "event": "PREPARE_FILE",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "surveillance.json",
-      "result": "Veilles spéciales actualisées."
-    },
-    {
-      "event": "PREPARATION_END",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "Préparation terminée ; les fichiers sont prêts à publier."
-    },
-    {
-      "event": "WRITE_FILE_START",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "evenements-web.ics",
-      "result": "Écriture séquentielle avec SHA courant récupéré immédiatement avant l’écriture."
-    },
-    {
-      "event": "WRITE_FILE_SUCCESS",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "evenements-web.ics",
-      "commit_sha": "43ad364e2d954a2055a1140f55d96768db7e5d17",
-      "result": "Commit confirmé."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "evenements-web.ics",
-      "sha": "81358818f9baaae823fbf1e3005b6eead9019ea1",
-      "result": "Relecture depuis main et comparaison exacte du contenu réussies."
-    },
-    {
-      "event": "WRITE_FILE_START",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "evenements.ics",
-      "result": "Écriture séquentielle avec SHA courant récupéré immédiatement avant l’écriture."
-    },
-    {
-      "event": "WRITE_FILE_SUCCESS",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "evenements.ics",
-      "commit_sha": "59072368c09bf1810854839cd4e9ba5abb48752b",
-      "result": "Commit confirmé."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "evenements.ics",
-      "sha": "2b4f005a4c954f2a3578e1263556fb0ab0ddfa31",
-      "result": "Relecture depuis main et comparaison exacte du contenu réussies."
-    },
-    {
-      "event": "WRITE_FILE_START",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "actualites.json",
-      "result": "Écriture séquentielle avec SHA courant récupéré immédiatement avant l’écriture."
-    },
-    {
-      "event": "WRITE_FILE_SUCCESS",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "actualites.json",
-      "commit_sha": "1e3e01ed13eb574d55f66b27219e6080257610a7",
-      "result": "Commit confirmé."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "actualites.json",
-      "sha": "e9f9e47ed8f6d89a467e5b81e098aef4a10197cb",
-      "result": "Relecture depuis main et comparaison exacte du contenu réussies."
-    },
-    {
-      "event": "WRITE_FILE_START",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "nouveautes.json",
-      "result": "Écriture séquentielle avec SHA courant récupéré immédiatement avant l’écriture."
-    },
-    {
-      "event": "WRITE_FILE_SUCCESS",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "nouveautes.json",
-      "commit_sha": "1d6e0a0c1f0197ec497be6545f214367cad280dc",
-      "result": "Commit confirmé."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "nouveautes.json",
-      "sha": "1b54232f4c7029ce9520b0b9225fb30203fa52af",
-      "result": "Relecture depuis main et comparaison exacte du contenu réussies."
-    },
-    {
-      "event": "WRITE_FILE_START",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "surveillance.json",
-      "result": "Écriture séquentielle avec SHA courant récupéré immédiatement avant l’écriture."
-    },
-    {
-      "event": "WRITE_FILE_SUCCESS",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "surveillance.json",
-      "commit_sha": "b631d856040241c5e4128c5c8ad04cf443ca5504",
-      "result": "Commit confirmé."
-    },
-    {
-      "event": "VERIFY_FILE_SUCCESS",
-      "time": "2026-12-22T05:55:25+01:00",
-      "file": "surveillance.json",
-      "sha": "b03186b1455905b96814499536bd8753e427a612",
-      "result": "Relecture depuis main et comparaison exacte du contenu réussies."
-    },
-    {
-      "event": "PAGES_CHECK_START",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "Vérification des règles de déclenchement GitHub Pages."
-    },
-    {
-      "event": "PAGES_CHECK_END",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "Fichiers de données exclus par paths-ignore ; aucun déploiement déclenché ni vérifié."
-    },
-    {
-      "event": "RUN_END",
-      "time": "2026-12-22T05:55:25+01:00",
-      "result": "Publication terminée ; statut partiel en raison des limites de vérification des images et de Pages."
+      "name": "Pays de Lamastre Tourisme",
+      "url": "https://www.pays-lamastre-tourisme.com/fr/agenda/",
+      "status": "ok",
+      "events": 0
     }
   ],
-  "publication": {
-    "status": "published_and_reloaded",
-    "files": {
-      "evenements-web.ics": {
-        "commit": "43ad364e2d954a2055a1140f55d96768db7e5d17",
-        "sha": "81358818f9baaae823fbf1e3005b6eead9019ea1",
-        "verified": true
-      },
-      "evenements.ics": {
-        "commit": "59072368c09bf1810854839cd4e9ba5abb48752b",
-        "sha": "2b4f005a4c954f2a3578e1263556fb0ab0ddfa31",
-        "verified": true
-      },
-      "actualites.json": {
-        "commit": "1e3e01ed13eb574d55f66b27219e6080257610a7",
-        "sha": "e9f9e47ed8f6d89a467e5b81e098aef4a10197cb",
-        "verified": true
-      },
-      "nouveautes.json": {
-        "commit": "1d6e0a0c1f0197ec497be6545f214367cad280dc",
-        "sha": "1b54232f4c7029ce9520b0b9225fb30203fa52af",
-        "verified": true
-      },
-      "surveillance.json": {
-        "commit": "b631d856040241c5e4128c5c8ad04cf443ca5504",
-        "sha": "b03186b1455905b96814499536bd8753e427a612",
-        "verified": true
-      }
-    },
-    "non_modified": [
-      "brief.html",
-      "index.html",
-      "config.json",
-      ".github/workflows/pages.yml",
-      "README.md"
-    ]
-  },
-  "pages": {
-    "status": "non vérifié",
-    "note": "Les fichiers de données sont exclus par paths-ignore. Aucun déploiement Pages n’a été vérifié."
-  },
-  "errors": [
-    "Blocked by robots.txt pour ici.fr/drome-ardeche et le flux RSS ICI."
-  ],
-  "commit_inspection": [
+  "rss_queries": [
     {
-      "sha": "b631d856040241c5e4128c5c8ad04cf443ca5504",
-      "message": "Actualise la veille coordonnée du 22 décembre 2026",
-      "files": []
+      "name": "Google Actualités : agenda événement Ardèche Drôme décembre 2026 janvier 2027",
+      "status": "ok",
+      "items": 47,
+      "selected": 5
     },
     {
-      "sha": "1d6e0a0c1f0197ec497be6545f214367cad280dc",
-      "message": "Actualise la veille coordonnée du 22 décembre 2026",
-      "files": []
+      "name": "Google Actualités : concert spectacle exposition Valence Privas Annonay janvier 2027",
+      "status": "ok",
+      "items": 0,
+      "selected": 0
     },
     {
-      "sha": "1e3e01ed13eb574d55f66b27219e6080257610a7",
-      "message": "Actualise la veille coordonnée du 22 décembre 2026",
-      "files": []
+      "name": "Google Actualités : randonnée VTT Ardèche Drôme 2027",
+      "status": "ok",
+      "items": 0,
+      "selected": 0
     },
     {
-      "sha": "59072368c09bf1810854839cd4e9ba5abb48752b",
-      "message": "Actualise la veille coordonnée du 22 décembre 2026",
-      "files": []
+      "name": "Google Actualités : brocante bourse vide grenier Ardèche Drôme janvier 2027",
+      "status": "ok",
+      "items": 0,
+      "selected": 0
     },
     {
-      "sha": "43ad364e2d954a2055a1140f55d96768db7e5d17",
-      "message": "Actualise la veille coordonnée du 22 décembre 2026",
-      "files": []
+      "name": "Google Actualités : événement famille enfants Ardèche Drôme vacances hiver 2027",
+      "status": "ok",
+      "items": 8,
+      "selected": 5
+    },
+    {
+      "name": "Google Actualités : compétition sportive Ardèche Drôme janvier février 2027",
+      "status": "ok",
+      "items": 1,
+      "selected": 0
     }
   ],
-  "run_end": "non disponible"
+  "new_events": [
+    {
+      "title": "Crèche",
+      "date": "12/12/2026",
+      "location": "26120 Ourches, Drôme, France",
+      "category": "Famille et nature",
+      "description": "Retrouvez la grande crèche de Noël à l'église composée de santons et de décors réalisés par des bénévol",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/ourches-2988989/creche-8079643/"
+    },
+    {
+      "title": "Boutique de noël éphémère d'artisanes",
+      "date": "18/12/2026",
+      "location": "26000 Valence, Drôme, France",
+      "category": "Famille et nature",
+      "description": "Venez découvrir les créations de 8 artisanes locales : vannerie, bijoux, poteries, maroquinerie, savons et cosmétiques naturels, illustrations… Des cadeaux uniques faits main pour (te) faire plai",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/boutique-de-noel-ephemere-d-artisanes-8066114/"
+    },
+    {
+      "title": "Exposition : peinture, sculpture et dessins",
+      "date": "22/12/2026",
+      "location": "26750 Génissieux, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
+    }
+  ]
 }
