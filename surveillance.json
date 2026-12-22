@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:58:09+01:00",
+  "updated_at": "2026-12-22T05:55:25+01:00",
   "results": [
     {
       "title": "Banquet Drômois – Le Canon Français",
@@ -7,9 +7,9 @@
       "location": "Palais des Congrès de Montélimar – Charles Aznavour, avenue du 14 Juillet 1789, 26200 Montélimar, Drôme, France",
       "price": "79,99 €",
       "url": "https://lecanonfrancais.fr/banquets/montelimar/",
-      "source": "Site officiel consulté le 21 décembre 2026",
-      "checked_at": "2026-12-21T05:58:09+01:00",
-      "description": "État confirmé : jeudi 6 mai disponible ; 7, 8 et 9 mai complets."
+      "source": "Site officiel consulté le 22 décembre 2026",
+      "checked_at": "2026-12-22T05:55:25+01:00",
+      "description": "État vérifié : seule la date du jeudi 6 mai reste disponible ; les 7, 8 et 9 mai sont complets."
     },
     {
       "title": "Banquet Roannais – Le Canon Français",
@@ -17,20 +17,20 @@
       "location": "Le Scarabée, rue du Marclet, 42153 Riorges, Loire, France",
       "price": "79,99 €",
       "url": "https://lecanonfrancais.fr/banquets/roanne/",
-      "source": "Site officiel consulté le 21 décembre 2026",
-      "checked_at": "2026-12-21T05:58:09+01:00",
+      "source": "Site officiel consulté le 22 décembre 2026",
+      "checked_at": "2026-12-22T05:55:25+01:00",
       "description": "Date confirmée ; places disponibles au moment de la consultation."
     },
     {
       "title": "Rammstein – aucune nouvelle date française officielle confirmée",
-      "date": "Vérification du 21 décembre 2026",
+      "date": "Vérification du 22 décembre 2026",
       "location": "France",
       "url": "https://www.rammstein.de/en/news/",
-      "source": "Actualités officielles Rammstein, Live Nation France et calendrier public Rammstein World",
-      "checked_at": "2026-12-21T05:58:09+01:00",
-      "description": "Aucune nouveauté confirmée. Live Nation ne présente aucun événement et le calendrier public indique qu'aucune date n'est prévue."
+      "source": "Actualités officielles Rammstein et calendrier public Rammstein World",
+      "checked_at": "2026-12-22T05:55:25+01:00",
+      "description": "Aucune nouveauté confirmée. Le calendrier public indique qu’aucune date n’est prévue, le groupe étant en pause."
     }
   ],
-  "agenda_checked_at": "2026-12-21T13:43:09+01:00",
-  "agenda_sources_ok": 17
+  "agenda_checked_at": "2026-12-22T05:55:25+01:00",
+  "agenda_sources_ok": 12
 }
