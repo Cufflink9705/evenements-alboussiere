@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:44:58.702855+00:00",
+  "generated_at": "2026-12-22T05:55:25+01:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -143,94 +143,77 @@
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "16 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "16 article(s) sans image intégrée, faute de visuel et de crédit vérifiables.",
+    "Actualisation du 22 décembre 2026 : six articles locaux publiés le 21 décembre au soir ont remplacé les anciennes cartes locales.",
+    "Quatre actualités internationales Reuters datées du 21–22 décembre ont remplacé des sujets moins récents ou redondants.",
+    "Les visuels des dix nouvelles cartes n’ont pas été intégrés : URL directe et crédit vérifiable non disponibles."
   ],
   "items": [
     {
       "category": "local",
-      "title": "Montélimar. Échecs : les jeunes Montiliens brillent lors du Circuit jeunes Drôme",
-      "description": "Montélimar. Échecs : les jeunes Montiliens brillent lors du Circuit jeunes Drôme Le Dauphiné Libéré",
-      "source": "Le Dauphiné Libéré",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRF9wcWhjTHN4S0psZzNjdGtkRTNEX0ZXRV9na3NaMzJXNzI1TnJFX01CQkduU1lYUjJpSmE5R21LckJ1dDNNc0RvemtXQVlqYUNTdVY4S2FCYWhzWWNVLVA0S1NvMWtiWkFjc044UTFjVmtMMFdzS1huT09fdzRlQ0pwWjVJVWhOVXBsWnZjQXR5UlZpSHItOXJlMGg1dktKM2ZrMi1UQTlvRk9sZHV2SXhn?oc=5",
-      "published": "2026-12-21T12:40:25+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Insolite – La maison valentinoise où Noël se partage",
-      "description": "Insolite – La maison valentinoise où Noël se partage Hebdo de l'Ardèche",
-      "source": "Hebdo de l'Ardèche",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MVGM4M2FqTC1rZncwaXNzSE5UeS1YVDZmOEQzTmUzV2dWVm9sdnRPS0dZcWJDZm80QWliUkgtdkluWjktNTBXV1lTbFgxazNYT1RfaExSakN3M3hhT2V0cUlZeUl2QzFpenNTaQ?oc=5",
-      "published": "2026-12-21T11:00:00+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Drôme. Voies d’escalade aux noms obscènes : l’agrément de l’association Silex retiré par la préfecture",
-      "description": "Par un arrêté du 18 décembre, Marie-Aimée Gaspari, préfète de la Drôme, a décidé de retirer l’agrément de l’association club d’escalade Silex basée à Pont-de-Barret, apprend Le Dauphiné libéré.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/sport/2026/12/21/voies-d-escalade-aux-noms-obscenes-l-agrement-de-l-association-silex-retire-par-la-prefecture",
-      "published": "2026-12-21T12:35:00+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/573E8D94-4830-4079-9165-7E8C1A3D52E0/FB1200/photo-1797856535.jpg",
-        "alt": "Photo archives",
-        "credit": "archives",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré"
-      }
-    },
-    {
-      "category": "local",
-      "title": "Pétanque. « L’équipe de France a donné une très belle image » : le président de la Fédération dresse le bilan des Mondiaux",
-      "description": "Battue en finale des championnats du monde par Madagascar (13-9) après avoir mené 9-5, l’équipe de France est revenue de Thaïlande fin novembre, avec une médaille d’argent en triplette et une de bronze en tir de précision. Michel Le Bot, président de la Fédération française de pétanque et jeu provençal revient sur cette compétition et sur une sélection de joueurs qui avait fait beaucoup parler en amont du tournoi.",
+      "title": "Ardèche. L’église du village d’Ardoix victime d’un vol, un « geste indigne à quelques jours de Noël »",
+      "description": "La mairie d’Ardoix a signalé le vol du bouquet décoratif installé pour Noël dans l’église du village. Les bénévoles qui assurent son ouverture ont découvert le vol le 17 décembre ; la municipalité rappelle l’importance de respecter ce lieu patrimonial ouvert au public.",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/sport/2026/12/21/l-equipe-de-france-a-donne-une-tres-belle-image-le-president-de-la-federation-dresse-le-bilan-des-mondiaux",
-      "published": "2026-12-21T09:05:00+00:00",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/21/l-eglise-du-village-d-ardoix-victime-d-un-vol-un-geste-indigne-a-quelques-jours-de-noel",
+      "published": "2026-12-21T20:45:00+01:00",
       "department": "07",
       "department_name": "Ardèche",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/BB0E46FA-57E6-4C34-BDD3-3B6EC7F7B5B2/FB1200/photo-1797803039.jpg",
-        "alt": "Christophe Sarrio lors des Masters de pétanque. Photo archives Fabrice Hébrard.",
-        "credit": "archives Fabrice Hébrard.",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Christophe Sarrio lors des Masters de pétanque."
-      }
+      "image_note": "L’article mentionne une capture Google Street View ; aucune URL d’image réutilisable ni crédit photographique distinct n’a été vérifié."
     },
     {
       "category": "local",
-      "title": "Télévision. Le magicien drômois Dani Lary derrière Santa et l’incroyable talent de Kader Bueno",
-      "description": "Derrière Popcorn salé chanté au piano dans les airs par Santa, il y a le célèbre magicien romanais Dani Lary. Le maître de l’illusion est encore à la baguette pour un autre show tout aussi époustouflant ce mercredi 23 décembre à la télé. Confidences à la veille de la finale d’ “Incroyable talent”.",
+      "title": "Ardèche. Des sinistrés de la grêle réintègrent leur maison à Mercuer avant Noël",
+      "description": "Cinq mois après l’orage de grêle du 15 juillet, une famille de Mercuer a pu réintégrer son logement après plusieurs mois de travaux. Le retour chez eux avant Noël marque une étape importante pour les sinistrés du Sud-Ardèche.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/environnement/2026/12/21/on-sort-la-tete-de-l-eau-sinistres-a-cause-de-la-grele-ils-rentrent-chez-eux-pour-noel",
+      "published": "2026-12-21T20:12:00+01:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image_note": "Aucune URL d’image et aucun crédit photographique exploitable vérifiés dans la fiche accessible."
+    },
+    {
+      "category": "local",
+      "title": "Pradons. Un chantier de 12 000 m³ de matériaux pour sécuriser la rivière Ardèche",
+      "description": "À Pradons, l’EPTB Ardèche a présenté aux habitants les travaux menés pour sécuriser les ouvrages et restaurer le fonctionnement naturel de la rivière, notamment par la remobilisation des sédiments.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/environnement/2026/12/21/de-gros-travaux-en-cours-pour-securiser-la-riviere-ardeche",
+      "published": "2026-12-21T19:40:00+01:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image_note": "La page cite une photographie de Serge Varvatis, mais l’URL directe de l’image n’a pas été vérifiée."
+    },
+    {
+      "category": "local",
+      "title": "Drôme. La mère de Nicolas Dumas lance un appel à l’aide avant une audience clé",
+      "description": "À l’approche d’une audience prévue le 27 janvier, les parents de Nicolas Dumas, tué à Saint-Péray en 2024, cherchent à réunir les honoraires de leur avocat et ont lancé une cagnotte pour poursuivre leur démarche judiciaire.",
       "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/societe/2026/12/21/le-magicien-dromois-dani-lary-derriere-santa-et-l-incroyable-talent-de-kader-bueno",
-      "published": "2026-12-21T11:35:00+00:00",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/21/a-un-mois-d-une-audience-cle-l-appel-a-l-aide-de-la-maman-de-nicolas-dumas-tue-a-saint-peray",
+      "published": "2026-12-21T20:17:00+01:00",
       "department": "26",
       "department_name": "Drôme",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/83CB8EB3-FDBF-47EA-BF80-BA4FD52A4802/FB1200/photo-1797851391.jpg",
-        "alt": "Dani Lary et son impressionnant numéro de piano volant. Photo Loïc Pongan",
-        "credit": "Loïc Pongan",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Dani Lary et son impressionnant numéro de piano volant."
-      }
+      "image_note": "L’article crédite une photo de Fabrice Hébrard ; aucune URL directe de l’image n’a été récupérée."
     },
     {
       "category": "local",
-      "title": "Le réalisateur Patrice Leconte replonge dans ses souvenirs : \"à Annonay, on a été très heureux de tourner\"",
-      "description": "Pour ces fêtes de fin d'année, ICI Drôme Ardèche a demandé à des personnalités de raconter leur lien particulier avec la Drôme ou l'Ardèche ou les deux. Le célèbre réalisateur des Bronzés, Patrice Leconte, se souvient d'un tournage à Annonay où les gens ont été \"absolument parfaits\".",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/annonay/le-realisateur-patrice-leconte-replonge-dans-ses-souvenirs-a-annonay-on-a-ete-tres-heureux-de-tourner-1985435?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-21T06:29:04+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image": {
-        "url": "https://www.ici.fr/pikapi/images/bdbb158b-cb0a-4beb-b48d-fa85dabb00dc/1200x630?webp=false",
-        "alt": "illustration agrandir l'image",
-        "credit": "Maxppp - Claudio Onorati / Ansa",
-        "caption": "Patrice Leconte avec Johnny Hallyday et Jean Rochefort qu'il a réunis dans \"L'homme du train\""
-      }
+      "title": "Romans-sur-Isère. Les ex-salariés de Clergerie se remettent d’un « véritable deuil »",
+      "description": "Les anciens salariés de la marque romanaise Clergerie reviennent sur une année 2026 marquée par la procédure judiciaire, l’annulation de la vente de la marque et leur licenciement après plusieurs mois sans salaire.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/economie/2026/12/21/les-ex-salaries-du-magasin-clergerie-se-remettent-d-un-veritable-deuil",
+      "published": "2026-12-21T20:17:00+01:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "La page mentionne une photo d’archives de Laurie Muscio ; aucune URL directe de l’image n’a été vérifiée."
+    },
+    {
+      "category": "local",
+      "title": "Valence Romans Agglo. Le projet de supercalculateur ne fait l’objet d’aucun engagement financier de l’agglomération",
+      "description": "Lors du conseil communautaire, l’exécutif de Valence Romans Agglo a indiqué n’avoir pris aucun engagement financier concernant le projet de supercalculateur à Rovaltain, dont le permis de construire a été suspendu par le tribunal administratif de Grenoble.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/economie/2026/12/20/projet-de-supercalculateur-l-agglomeration-n-a-contracte-aucun-engagement-financier-pour-ce-projet",
+      "published": "2026-12-21T21:02:00+01:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "La page crédite une photo de Lucas Oriol ; aucune URL directe de l’image n’a été vérifiée."
     },
     {
       "category": "france",
@@ -324,39 +307,39 @@
     },
     {
       "category": "international",
-      "title": "Aman va ouvrir son troisième resort italien dans un palais du XIXe siècle à Rome",
-      "description": "Aman va ouvrir son troisième resort italien dans un palais du XIXe siècle à Rome Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDF4bzJwajR1OG5rMnNQOXFaUm50S0lIemdWUmNYdGVGQnhuYWhNRzFPb2k2bjZObnZBZ0JlSmxPeENMRjFiV252cnJkbVNmcVVMTVVYbXVsSlN4ZGhOc2RBUDVBTjdpeW0xdHRmNXpGd1hUSUlzM2xueGtNUEcxUXFja3FJbkZhblRuMk04UG9Oc3AwX1ZqYWQ0c09SV2xweUkxZmxDUXA3aFhjVHFWaE9PRWZBQQ?oc=5",
-      "published": "2026-12-21T11:17:14+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "title": "Les États-Unis adoptent un texte renforçant les contrôles sur les exportations de puces",
+      "description": "La Chambre des représentants américaine a approuvé à l’unanimité un texte donnant au Congrès davantage de contrôle sur les exportations de semi-conducteurs avancés, imposant un suivi des puces et faisant pression sur les alliés pour limiter les ventes d’équipements à la Chine.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+      "published": "2026-12-21T16:36:00-05:00",
+      "image_note": "Aucune image avec URL directe et crédit vérifiable n’a été intégrée."
     },
     {
       "category": "international",
-      "title": "Vidéo. Noël au palais présidentiel de Chypre : chants, cadeaux et joie pour petits et grands",
-      "description": "Vidéo. Noël au palais présidentiel de Chypre : chants, cadeaux et joie pour petits et grands Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYXBWSkZVd1l4YjFwbzlYWGRZVkh1UXM4X0RRbWkzYW9zb3d1Ym1wdGloODE2SE1RMGRaZkMwTXpFTnJCZDVSTVFmcmh0b1Q0b21kMkxuaUUta2hMNHFjVklyM0daZmV5VU1KMU1QaEFwRVgxcVNyOXViVHY4bWk4VzNEdHhNamxxMFZDS19VRWN6UjJFQnBPY3pNNy1zMWRLNER3TnIwREdJOEQ2SXFUdFpfbEV1alQzWEE2N1I1UVc?oc=5",
-      "published": "2026-12-21T11:04:35+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "title": "L’OTAN déploie des moyens antidrones en Roumanie face aux attaques en mer Noire",
+      "description": "Des équipements de brouillage et d’interception de drones ont été envoyés en Roumanie après des frappes visant des navires marchands en mer Noire. Ils doivent devenir opérationnels en janvier, selon une source gouvernementale citée par Reuters.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/nato-allies-deploy-anti-drone-assets-romania-black-sea-attacks-mount-2026-12-21/",
+      "published": "2026-12-21T12:54:00-05:00",
+      "image_note": "Aucune image avec URL directe et crédit vérifiable n’a été intégrée."
     },
     {
       "category": "international",
-      "title": "Noël au palais présidentiel de Chypre : chants, cadeaux et joie pour petits et grands",
-      "description": "Noël au palais présidentiel de Chypre : chants, cadeaux et joie pour petits et grands Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFgzRVAtMEhwYWZObTNIQXFQODhnbEFCeENiMU9GbUZCMDl4UWNqc1VOOExVYWdfd3BxWnJVU09rRnBzaHFLQTYwUWY1V3NoWEdRSWJvS1JqN0REeXJaeS03NjE1QkJaeGNiNGR0QWV4M1lpckFPaDNWOUdmaGloNFhZT3IwcGJsQ2g0ajBJOHRpR3ZZVnh4SEwyRW1KSWRzSkljQUdmMnZ6VTh2Y3hhQzhjY2hrTEU5?oc=5",
-      "published": "2026-12-21T11:04:35+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "title": "La Corée du Nord annonce de nouvelles mesures pour renforcer sa posture nucléaire",
+      "description": "Kim Jong Un a annoncé de nouvelles mesures destinées à renforcer les capacités nucléaires nord-coréennes, en invoquant l’évolution de la situation géopolitique. Le compte rendu de KCNA ne précise pas les mesures opérationnelles.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/north-korea-adopts-new-measures-bolster-nuclear-forces-kim-says-2026-12-21/",
+      "published": "2026-12-22T06:40:00+09:00",
+      "image_note": "Aucune image avec URL directe et crédit vérifiable n’a été intégrée."
     },
     {
       "category": "international",
-      "title": "Vidéo. L’info du jour | 21 décembre 2026 - Mi-journée",
-      "description": "Vidéo. L’info du jour | 21 décembre 2026 - Mi-journée Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeFNzUEhianh6dzNRRnlsNk9qZTFVWDRLSXZKV2hfQ281d3N4WVl5akFiZHBPVzJFcFRUM245MXh2WHpxQzE0QUlMRDN5a2cwckZZODZNZm5DZktTb3FnYnVFamFkMm9zU1R2VExJbmRZcGVZY2xtVWpzZlp0d2p6c0lXeHlWZ0QtQVE?oc=5",
-      "published": "2026-12-21T11:00:53+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "title": "Trois cas de MERS signalés en Chine font l’objet d’une enquête sanitaire",
+      "description": "Trois cas de syndrome respiratoire du Moyen-Orient ont été signalés à Urumqi. L’OMS n’a identifié aucune infection secondaire parmi 367 contacts au moment du point de situation ; les autorités poursuivent les investigations.",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/mers-cases-china-unusual-not-alarming-say-experts-2026-12-21/",
+      "published": "2026-12-22T05:24:00+05:30",
+      "image_note": "Aucune image avec URL directe et crédit vérifiable n’a été intégrée."
     }
   ]
 }
