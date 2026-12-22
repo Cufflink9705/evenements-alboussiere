@@ -1,63 +1,79 @@
 {
-  "generatedAt": "2026-12-21T13:43:09+01:00",
-  "publishedAt": "2026-12-21T13:43:09+01:00",
-  "expiresAt": "2026-12-22T13:43:09+01:00",
+  "generatedAt": "2026-12-22T05:55:25+01:00",
+  "publishedAt": "2026-12-22T05:55:25+01:00",
+  "expiresAt": "2026-12-23T05:55:25+01:00",
   "items": [
     {
-      "title": "Noël à Valsoyo",
-      "date": "15/12/2026",
-      "location": "26120 Upie, Drôme, France",
-      "category": "VTT",
-      "description": "Cette année, on vous ouvre les portes de «La Fabrique à Jouets», notre spectacle original de Noël, imaginé et cousu main à Valsoyo ! Des lutins surexcités, des jouets q",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/upie-2971372/noel-a-valsoyo-8050597/"
-    },
-    {
-      "title": "Spectacle : Panique au Pôle Nord",
-      "date": "16/12/2026",
-      "location": "26320 Saint-Marcel-Lès-Valence, Drôme, France",
+      "title": "Saveurs de truffes et vins d’Ardèche – Domaine Terra Noé",
+      "date": "16/01/2027",
+      "location": "Secteur Saint-Sernin, Ardèche",
       "category": "Culture et loisir",
-      "description": "Soyez acteur d'un spectacle participatif mêlant cirque humour et féer",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/saint-marcel-les-valence-2978568/spectacle-panique-au-pole-nord-8092127/"
+      "description": "Découverte du cavage, du métier de vigneron et dégustation. 14h–18h, tarif 30 €.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/saveurs-de-truffes-et-vins-dardeche-au-domaine-terra-noe-6730194/"
     },
     {
-      "title": "La Patinoire de Romans - Les Halles Romanaises",
-      "date": "18/12/2026",
-      "location": "26100 Romans-Sur-Isère, Drôme, France",
-      "category": "Famille et nature",
-      "description": "La patinoire synthétique des Halles Romanaises, sous la Canopée de la place Jean-Jaurès de Romans a ouvert ses portes pour permettre aux enfants de découvrir les joies de la glis",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-isere-2983011/la-patinoire-de-romans-les-halles-romanaises-8099983/"
-    },
-    {
-      "title": "Exposition : peinture, sculpture et dessins",
-      "date": "21/12/2026",
-      "location": "26750 Génissieux, Drôme, France",
+      "title": "Saveurs de truffes et vins d’Ardèche – Domaine de Vigier",
+      "date": "23/01/2027",
+      "location": "07150 Lagorce, Ardèche",
       "category": "Culture et loisir",
-      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
+      "description": "Matinée de 9h à 13h autour de la truffe et du vin. Tarif 30 €.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/saveurs-de-truffes-et-vins-dardeche-avec-le-domaine-de-vigier-5960515/"
     },
     {
-      "title": "Visite de la ferme Intégrale",
-      "date": "21/12/2026",
-      "location": "26730 La Baume-D’Hostun, Drôme, France",
+      "title": "Saveurs de truffes et vins d’Ardèche – Caves Vivaraises",
+      "date": "23/01/2027",
+      "location": "07200 Saint-Sernin, Ardèche",
       "category": "Culture et loisir",
-      "description": "Rangez vos bottes de cheval, à la Ferme Intégrale on ne parle pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remis au goût du jour cette méthode",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite-de-la-ferme-integrale-6395122/"
+      "description": "14h–18h : cavage, découverte de la vinification et dégustation. Tarif 30 €.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/saveurs-de-truffes-et-vins-dardeche-aux-caves-vivaraises-6325324/"
     },
     {
-      "title": "Marché du lundi - Place Danton",
-      "date": "21/12/2026",
-      "location": "26000 Valence, Drôme, France",
-      "category": "Vie locale",
-      "description": "Marché alimenta",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/marche-du-lundi-place-danton-6646678/"
-    },
-    {
-      "title": "Exposition de crèches et peintures de Michel Cornu",
-      "date": "21/12/2026",
-      "location": "26750 Saint-Paul-Lès-Romans, Drôme, France",
+      "title": "Décompte des voix du Prix Littéraire Rhône Crussol",
+      "date": "23/01/2027",
+      "location": "Guilherand-Granges, Ardèche",
       "category": "Culture et loisir",
-      "description": "La Paroisse St Jacques en Pays de Romans vous invite à découvrir son exposition de crèches au cœur de l'église de Saint Paul les Romans à l'occasion des fêtes",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/saint-paul-les-romans-2977645/exposition-de-creches-et-peintures-de-michel-cornu-8078791/"
+      "description": "11h–12h, annonce du lauréat, échanges et quiz. Gratuit.",
+      "url": "https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda/detail/decompte-des-voix-du-prix-litteraire-rhone-crussol-8096440/"
+    },
+    {
+      "title": "Brunch vigneron de la Maison des Vins",
+      "date": "23/01/2027",
+      "location": "Saint-Péray, Ardèche",
+      "category": "Culture et loisir",
+      "description": "Manifestation annoncée par le Département de l’Ardèche ; horaires, tarif et adresse précise non publiés dans la fiche consultée.",
+      "url": "https://www.ardeche.fr/agenda/?canton=guilherand-granges"
+    },
+    {
+      "title": "Saveurs de truffes et vins d’Ardèche – Les Agrions",
+      "date": "30/01/2027",
+      "location": "07150 Lagorce, Ardèche",
+      "category": "Culture et loisir",
+      "description": "9h–13h : découverte du cavage, du vin et dégustation. Tarif 30 €.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/saveurs-de-truffes-et-vins-dardeche-avec-les-agrions-8100150/"
+    },
+    {
+      "title": "Saveurs de truffes et vins d’Ardèche – Château des Lèbres",
+      "date": "06/02/2027",
+      "location": "07460 Banne, Ardèche",
+      "category": "Culture et loisir",
+      "description": "Matinée à partir de 9h, découverte de la truffe et du vin. Tarif 30 €.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/saveurs-de-truffes-et-vins-dardeche-au-chateau-des-lebres-7191737/"
+    },
+    {
+      "title": "Saveurs de truffes et vins d’Ardèche – Château de la Selve",
+      "date": "13/02/2027",
+      "location": "07150 Lagorce, Ardèche",
+      "category": "Culture et loisir",
+      "description": "9h–13h : découverte du cavage, du vin et dégustation. Tarif 30 €.",
+      "url": "https://www.ardeche-guide.com/fete-manifestation/saveurs-de-truffes-et-vins-dardeche-avec-le-chateau-de-la-selve-7599812/"
+    },
+    {
+      "title": "Saveurs de truffes et vins d’Ardèche – Domaine de Pécoulas",
+      "date": "20/02/2027",
+      "location": "Ardèche (commune non précisée)",
+      "category": "Culture et loisir",
+      "description": "9h–13h selon le programme de la série ; tarif non communiqué pour cette date.",
+      "url": "https://www.aubenas-vals.com/agenda-ardeche/saveurs-de-truffes-et-vins-dardeche/"
     }
   ]
 }
