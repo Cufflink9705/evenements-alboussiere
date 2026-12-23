@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:12:07.691282+00:00",
+  "generated_at": "2026-12-23T08:14:53.511337+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -12,15 +12,17 @@
     "international": 8
   },
   "source_summary": {
-    "local_feeds_successful": 11,
-    "local_feeds_total": 11,
+    "local_feeds_successful": 15,
+    "local_feeds_total": 15,
+    "direct_feeds_successful": 7,
+    "direct_feeds_total": 7,
     "google_queries_successful": 15,
     "google_queries_total": 15,
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 4,
-    "images_not_retrieved": 16,
+    "images_with_verified_source_and_credit": 12,
+    "images_not_retrieved": 8,
     "local_articles_geolocated": 0,
     "local_articles_location_unverified": 4
   },
@@ -36,9 +38,29 @@
       "articles_added": 14
     },
     {
-      "name": "France 3 — Ardèche",
+      "name": "Le Dauphiné Libéré — Département Ardèche",
       "ok": true,
       "articles_added": 5
+    },
+    {
+      "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
+      "ok": true,
+      "articles_added": 11
+    },
+    {
+      "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
+      "ok": true,
+      "articles_added": 14
+    },
+    {
+      "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
+      "ok": true,
+      "articles_added": 8
+    },
+    {
+      "name": "France 3 — Ardèche",
+      "ok": true,
+      "articles_added": 6
     },
     {
       "name": "France 3 — Drôme",
@@ -73,7 +95,7 @@
     {
       "name": "ICI — Drôme-Ardèche — Dailymotion",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 2
     },
     {
       "name": "Porte de DrômArdèche",
@@ -81,14 +103,49 @@
       "articles_added": 1
     },
     {
+      "name": "franceinfo — Titres",
+      "ok": true,
+      "articles_added": 33
+    },
+    {
+      "name": "France 24 — Français",
+      "ok": true,
+      "articles_added": 21
+    },
+    {
+      "name": "BBC News — Monde",
+      "ok": true,
+      "articles_added": 29
+    },
+    {
+      "name": "The Guardian — Monde",
+      "ok": true,
+      "articles_added": 36
+    },
+    {
+      "name": "Euronews",
+      "ok": true,
+      "articles_added": 50
+    },
+    {
+      "name": "Al Jazeera — Monde",
+      "ok": true,
+      "articles_added": 25
+    },
+    {
+      "name": "Deutsche Welle",
+      "ok": true,
+      "articles_added": 24
+    },
+    {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 67
+      "articles_added": 56
     },
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 63
+      "articles_added": 53
     },
     {
       "name": "Google News — Valence Drôme",
@@ -103,12 +160,12 @@
     {
       "name": "Google News — Annonay Ardèche",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 2
     },
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 57
+      "articles_added": 48
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -118,7 +175,7 @@
     {
       "name": "Google News — site:publicsenat.fr/actualites",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 1
     },
     {
       "name": "Google News — actualité internationale",
@@ -153,7 +210,7 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 56
+      "articles_added": 48
     }
   ],
   "source_errors": [],
@@ -162,7 +219,7 @@
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "16 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "8 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
@@ -261,12 +318,58 @@
     },
     {
       "category": "france",
+      "title": "Les recherches se poursuivent pour retrouver Luka Gaugein, disparu le 12 décembre",
+      "description": "Les recherches se poursuivent pour retrouver Luka Gaugein, disparu le 12 décembre Franceinfo",
+      "source": "Franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbUNyaWRjVEZvdGhlMjhId3BlMjBvWE85UXNGdXZjZmRmaGxlaFFTMXlxN2NiOU5TVmpjZVZVQUdsN2pCeTBNc2NKSW5CU3lZQ1hsWDlLYU9PdDRaV0VHS0JuMFRyakE2MHhQeEtfdkZWcTVDT1RHMDBKUzhVazJSTk5HbHpDQngtMFBOcHFSbnE0Y1FRNlJMUlk4dFc2cFNOLUV0eWU0M3phdkd6aG1JRzBZaDNYakNrNHNWUkxIeWY2OVI0alV3M0UxMWtWYWw1cUdkQjJn?oc=5",
+      "published": "2026-12-23T08:10:09+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Mort de Clint Eastwood : Morgan Freeman rend hommage à \"un cinéaste légendaire\", mais aussi \"un ami\"",
+      "description": "L'acteur et réalisateur l'a dirigé dans trois films, dont \"Invictus\" en 2009.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-23T08:06:56+00:00",
+      "image": {
+        "url": "https://www.franceinfo.fr/pictures/y1okFWEnFH1U3Usrmj0M32A4PS8/0x67:768x499/1500x843/2026/12/23/6b2b80e24eb1b600202383.jpg",
+        "alt": "Clint Eastwood et Morgan Freeman le 9 juin 2011 en Californie.",
+        "credit": "s alloués aux ministères, portant à 11 milliards d'euros le montant total des sommes mises en réserve.#ISRAEL #ETATS_UNIS Le nouveau Premier ministre de l'Etat hébreu, Gadi Eisenko",
+        "caption": "Clint Eastwood et Morgan Freeman le 9 juin 2011 en Californie. (FRAZER HARRISON / GETTY IMAGES NORTH AMERICA / AFP)"
+      }
+    },
+    {
+      "category": "france",
       "title": "Des retraits bien plus massifs que les dépôts : les épargnants continuent de se détourner du Livret A",
       "description": "Des retraits bien plus massifs que les dépôts : les épargnants continuent de se détourner du Livret A TF1 Info",
       "source": "TF1 Info",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYTVUaWFNbXkxN1NxMVB4RWJoc1IzQzNEVzZOdzdfczRuTGplUzhMc2ZOSWdjbkwycWd1SFBwNHBrbW1NX3RJMk1yTDNvQnBzcjBsLW5XUU1OVnpFc0oybUR5LUE2MHRrRjNZYXNNZlBiZjBtanJpZFJWcklfQXhrQUg1Q25UeWg1ZjA3eElSTWJPUGhWSEF2TDJZSUhxb1RIZ1p4T1IxUmhhWEY2dFlabldxOGo2c0ZKWUFlWkUtSks2ejlRWHJ4Qkc0dlB1Z0NkUnE5cXJrUFZILWZt?oc=5",
       "published": "2026-12-23T08:06:46+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Nicolas ose : La France va emprunter 340 milliards d'euros, un record !",
+      "description": "Nicolas ose : La France va emprunter 340 milliards d'euros, un record ! TF1+",
+      "source": "TF1+",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdWRWNUtacnVYM09ZNWtKbzZOQUlLVDFwalItWEtDX2NhTzRRaE1RcDl4M1JsbmpXUXM0bzhWODAwcnNIVEcyVjk4ZE8yUlBiOV8xaHk0RFk3cEpkRjRfY2d6bHRvVFJ6MW9ITGFBNkpkVzkzeTh5UVVJRTVOMWlueG1VSllYTF82dW0xYzJrZHFTZk5XZ002R1lYX0JFbEdtMWNWVjQ4N1NtRWlKdm5YTUtnSmg1Vi1KMURwLW02S3RKQWRWbGt0NnJTRHpwZjJjNzlweEthLXo?oc=5",
+      "published": "2026-12-23T08:00:18+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "\"La menace est toujours là\", déplore la compositrice ukrainienne Kateryna Rohova, après de nouveaux bombardements russes en Ukraine avant Noël",
+      "description": "À quelques heures d'une trêve de Noël, de nouveaux bombardements ont eu lieu dans la nuit de mardi à mercredi, faisant sept morts à Kiev et Zaporijia. Sur franceinfo, la compositrice ukrainienne Kateryna Rohova confesse ne plus avoir d'espoir sur un cessez-le-feu durable.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-menace-est-toujours-la-deplore-la-compositrice-ukrainienne-kateryna-rohova-apres-de-nouveaux-bombardements-russes-en-ukraine-avant-noel_8341136.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-23T07:52:19+00:00",
+      "image": {
+        "url": "https://www.franceinfo.fr/pictures/vMb-EGGXgxWbWQaok0JTtOb23VA/0x23:1280x743/1500x843/2026/12/23/6b2b7b22d59dd603507569.jpg",
+        "alt": "Des bombardements russes à Kiev, le mercredi 23 décembre.",
+        "credit": "d'illustration. (georgeclerk / iStock Unreleased / GETTY)\" width=\"100\" height=\"100\" data-sizes=\"auto\"",
+        "caption": "Des bombardements russes à Kiev, le mercredi 23 décembre. (HANDOUT / STATE EMERGENSY SERVICE OF UKRAINE)"
+      }
     },
     {
       "category": "france",
@@ -278,40 +381,18 @@
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
-      "category": "france",
-      "title": "Carnac, il y a 7 000 ans, un monde déjà connecté",
-      "description": "Carnac, il y a 7 000 ans, un monde déjà connecté Public Sénat",
-      "source": "Public Sénat",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkV2a3pkRE5vclJrcmlCSXdhajdCWWlvMXBZd2syODBoT2R6NlJwLW1VRWY0b01UVGxPUEVHVjdZTFN5dzB3Y1BfQXVxQUtaU3gyQ0QyQzhyM1hZNXV4MDdvanhyUE1mYThVb2RvY2VEMnhmUUFmM2RkRGVtdUJWYnoxd2hVUTVOLUxZVDlRZ0ZZakpiV0prdF93?oc=5",
-      "published": "2026-12-23T07:00:19+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Des centaines de migrants prisonniers sur une île en Thaïlande",
-      "description": "Des centaines de migrants prisonniers sur une île en Thaïlande Franceinfo",
-      "source": "Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUWdaZVRFNnBuQ0dPUG5xSEpONXZIVXBxa1VqVWFtX0RmRlZ2MHlRZWRDbXNtR0xSQXlCZjJ3RjEtOUhfUkRZNENMM3l3VklIYloyN0tqQVpwVXFDOXFpUjFKX3M5aDNiS2JGQWExeDBHaWxXbmJyMFFhdHBrYk9fbUkxcWVOaExKY01BWTVSSlBTbGpRejR1WWZvbExnU3REajRBTUxxdDQ3TkRMLTB0c09naFY3bkJ3MHMxbS1Ib2s4VTBlTjREenln?oc=5",
-      "published": "2026-12-23T07:00:02+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Présidentielle 2027 : 5 choses à savoir sur l’organisation du scrutin",
-      "description": "Présidentielle 2027 : 5 choses à savoir sur l’organisation du scrutin Public Sénat",
-      "source": "Public Sénat",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWY2NlhqcWU2bDh3UkdDdkVUSm80dV9HeVJ3a08zTnZCclY1eVNxdUJhT3ZDWW1pZjlhUzJXNzhQeS1TNDR0VlZ0WmxoNFduck1oc1BDcy0yT0VIbzRqOHczQmtHQ2pxeUZvd1NWWEd0YlB6TUZpWE8xSWI0NlZEbGdKSnIyQWpweHM4TDJlLTZPSVBSUVlvRlZ6Z3pYbmhTNGVpc1dCYk1EZ2s3ZVVXd3F0NXE?oc=5",
-      "published": "2026-12-23T06:02:45+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "\"Confinement sécuritaire\" : à Lyon, 1600 commerçants et la préfecture s'opposent sur les conséquences économiques des manifestations en Presqu'île",
-      "description": "\"Confinement sécuritaire\" : à Lyon, 1600 commerçants et la préfecture s'opposent sur les conséquences économiques des manifestations en Presqu'île France 3 Régions",
-      "source": "France 3 Régions",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOV2diUHRBMk5YVmVkUWFLTWVvY0praFVkcUxzR0JkMWlVZUx0UW14R2l5Rk9JRkxVQngyQ29mWHVMNmVrdmFJNnphb3RKR19KY1NLWjRwcTFMa2VtbVFSYVdLS2Q1MVk4RDVPektmR3lIOG81YzdKZl9uWi03WW9oLUxyZmtVbFFlUE5lU0Vub3MxNjFhcUhzNkNuaWtubXpraE9EcjY3V0NPRmhwUjN2bVVTSmIxUlg0N1BpbjB4QVhESmtaUDFpNndDYTZTSzJMMlV3T0xyNTdESF8tZ2RmR1NnRHBfd1VzWklvVlFTb1loaGwzTmNtMklVckN2OW11TnFpa25sUlJraExJcml0UUExcUR3ZWJ4MGtSbWg3dFFxUU96NXhrZzhKYmFkSjliUDJTQl9nbVZjbFhuZTBqTjR5aHoyOGs?oc=5",
-      "published": "2026-12-23T04:45:03+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "category": "international",
+      "title": "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says",
+      "description": "Japan announced last week it was overhauling its national security strategy and had approved sharp increases to the defence budget due to a \"strong sense of crisis\".",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says",
+      "published": "2026-12-23T08:12:36+00:00",
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/04/59/28/1200x675_cmsv2_417d18c4-82cb-55e1-8301-921137f07ca9-10045928.jpg",
+        "alt": "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says",
+        "credit": "North Korean leader Kim Jong-un attends the meeting of the ruling Workers’ Party’s Central Committee in Pyongyang, 18-21 December, 2026 AP Photo",
+        "caption": "Members of the Japan Ground Self-Defence Force take part in a military drill in Gotemba, 15 March, 2022 AP"
+      }
     },
     {
       "category": "international",
@@ -324,6 +405,48 @@
     },
     {
       "category": "international",
+      "title": "Policing the past: X-rays reveal altered witness statement from ancient Egyptian papyrus testimony",
+      "description": "In 236 BC, a woman named Demetria gave evidence before a police chief in Egypt. Using X-rays, researchers in Germany have discovered that someone used a different ink to rewrite her name on the witness statement.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/23/policing-the-past-x-rays-reveal-altered-witness-statement-from-ancient-egyptian-papyrus-te",
+      "published": "2026-12-23T08:07:57+00:00",
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/04/25/34/1200x675_cmsv2_cd69530c-0dcb-5111-9276-fdf6ed28b2e0-10042534.jpg",
+        "alt": "Policing the past: X-rays reveal altered witness statement from ancient Egyptian papyrus testimony",
+        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
+        "caption": "Infrared images of both sides of the papyrus reveal the surviving Greek handwriting. Olivier Bonnerot and Grzegorz Nehring/npj Heritage Science"
+      }
+    },
+    {
+      "category": "international",
+      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+      "description": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T08:04:26+00:00",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
+        "alt": "Jimmy Lai in a grey collared suit and a green surgical mask",
+        "credit": "during an interview with AFP news agency in Hong Kong\" loading=\"lazy\" src=\" srcSet=\" 240w, 320w, 480w, 624w, 800w, 976w\" width=\"1024\" height=\"576\" class=\"ssrcss-egie1y-Image edrdn9",
+        "caption": "Image caption, Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+      "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T08:03:46+00:00",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
+        "alt": "Former Governor of National Bank of Serbia (NBS) and a candidate on the electoral list \"Student List - Students Win\", Dejan Soskic, celebrates following the first results of the parliamentary election in Belgrade, Serbia, October 25, 2026",
+        "credit": "shows the destruction of the Prva Iskra explosives factory and area surrounding it in Baric.\" loading=\"lazy\" src=\" srcSet=\" 240w, 320w, 480w, 624w, 800w, 976w\" width=\"1024\" height=",
+        "caption": "Image caption, Dejan Å oÅ¡kiÄ (R) is one of the very few figures on the Student List to have headed a major Serbian state institution Image caption, The 12 December disaster at BariÄ is likely to overshadow the first period of Student List government"
+      }
+    },
+    {
+      "category": "international",
       "title": "La start-up norvégienne Space Lab mise sur Draken, sa fusée réutilisable",
       "description": "La start-up norvégienne Space Lab mise sur Draken, sa fusée réutilisable Euronews",
       "source": "Euronews",
@@ -333,57 +456,31 @@
     },
     {
       "category": "international",
-      "title": "Vidéo. À Stonehenge, druides et visiteurs célèbrent le premier lever de soleil après le solstice",
-      "description": "Vidéo. À Stonehenge, druides et visiteurs célèbrent le premier lever de soleil après le solstice Euronews",
+      "title": "Reusable rockets: The key to a more sustainable space industry? | Euronews Tech Talks",
+      "description": "Several companies, including the Norwegian start-up Space Lab, are developing reusable rockets to make access to space cheaper and more sustainable. But are reusable rockets really better for the environment?",
       "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR1J2LUNITkdsbmt6eTJxZ0dLcHJuNFFTRGpBTk5BTWpUb2lGeEczRGhWQVJ0RHcwWE9NUVhBcGdJOURxbm91d3pCLTI5bk81SjNkQTVBVXVIR1Z4UHVMOUxjMl9ERFBRMlVhempwRTJMMTFrRjhRZnp2RWV6ekhYazhpeUJDNVZwT2VPUzZ0dm1KcF9UUlp2dUtuVUVfdFl0aHJCT3JGeXBRNFRsd0VvZHBYNHJqWlkwSzdBTkZ4Z2t3ZmpDdXptWQ?oc=5",
-      "published": "2026-12-23T07:39:26+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "url": "https://www.euronews.com/2026/12/23/reusable-rockets-the-key-to-a-more-sustainable-space-industry-euronews-tech-talks",
+      "published": "2026-12-23T08:00:44+00:00",
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/02/66/28/1200x675_cmsv2_31272526-4afe-5e81-ae83-42e112b4aebe-10026628.jpg",
+        "alt": "Reusable rockets: The key to a more sustainable space industry? | Euronews Tech Talks",
+        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
+        "caption": ""
+      }
     },
     {
       "category": "international",
-      "title": "Noël sous pression : les prix alimentaires s'envolent à Chypre, beaucoup moins en Grèce",
-      "description": "Noël sous pression : les prix alimentaires s'envolent à Chypre, beaucoup moins en Grèce Euronews",
+      "title": "Working across borders: What is labour mobility worth to Europe’s economy?",
+      "description": "Europe wants to boost cross-border mobility because cross-border labour mobility remains low. This is costing the bloc's economy, especially as Europe's working-age population is expected to shrink by 13% by 2060.",
       "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFpmbXg5cXNsSVIxWEMzY0syc0w1SjhSVmVRUFFlR2FoNm0yUWhmRF84LWViWkk2MzBqMnJsdC1jcjljTHIwSHJxSGItd3RZb1Bhczgyb1FLUGxMOGh1aHpGUjdFVkxUTnlCc0pHRkVidGVrMVJZMVo4TERPZTRQZjl3aThKcFY3Zm93a1hjQm1faWlkMmp4Wjc2WG5jMTlwRUc3NUdOYnVFYnJMQ0h6bkM5djRlT2U1cEE?oc=5",
-      "published": "2026-12-23T07:34:11+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Clint Eastwood, légende de Hollywood, est mort à 96 ans",
-      "description": "Clint Eastwood, légende de Hollywood, est mort à 96 ans Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZU14THlsNXdjYlNSeldEMi04RG9Nb2pZMTlWLWpBeGhoWWtBQ1JoS3BrUmVoTDFGU254QWgydjlBQy1ubV9tS2Q5bmpIUHdLdFVYTWZvdloyNm5CWVFMNHZuYlFtaVpreGhsOUpDLTdXckUtUXVoRHQ1bXhEMmw2a3hjSVZFM050ejFtNFlZcHpxZw?oc=5",
-      "published": "2026-12-23T06:58:37+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Serbie : le GRU soupçonné d'avoir utilisé des drones pour faire exploser l'usine",
-      "description": "Serbie : le GRU soupçonné d'avoir utilisé des drones pour faire exploser l'usine Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVFSalF2cDc0M2RVTWZxX2ZXelNQSUNmTFRDck9saWZHeXN5STU2OGtyNEljVV81TUJDZjJ3UFVoSlMza2N0UWE3bktZWGlkMDVReWlDYzBXZnhsN0lkNHVhMV9LSEZZakttYmdZOHhhNi1ha3E1NE1zdWkyZE1manpQbl9Cb0dKMDR5S2FRTVJTUEl2eXJYTnNDZl9ia1dnVkoyaWp6SGRsQThONS1yTA?oc=5",
-      "published": "2026-12-23T06:54:38+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Trump écarte de nouvelles frappes contre l’Iran après sa rencontre avec le Premier ministre israélien",
-      "description": "Trump écarte de nouvelles frappes contre l’Iran après sa rencontre avec le Premier ministre israélien Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0FnME82OE5kVURQN3hwT0I3X082NWoydzVhQU5XdlBKNTdoY1lIVGtYRHdUZDE2OWFyZXJsSmpzLVRpd2xLNUZNdnFYcTdrU25jM3hpdEZsajZiUnpkQWcyODZPY2NCMndGY1g5N1hlU0h4dmVIbFlxa3BZNm52M095aFNVeWt4blJPUWNCaGJHdVVXVEpDcDkzbjdrVzZRU2Iwb285eW5xblZIZGMzT2RRYWlNdktaQVhHbU9NZmoyQmM?oc=5",
-      "published": "2026-12-23T06:15:49+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Singapour, premier au monde pour le vieillissement en bonne santé selon une étude",
-      "description": "Singapour, premier au monde pour le vieillissement en bonne santé selon une étude Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRWN6THRoYVBLREN4amtxRVRGSTJXUUU3cjZXemFyeTJBUVRtdWlpaXh6UFFheXpkMVZuWFRybXYzOG4wVmtaZFI4YmUxTXFKbjZEcVhnNGlpX1VOeDloV2FOZ1otY0p4ZzUzZ25KTEVETzNMa285dklXU3JYTzU1VVg5MGJfMS0yVHUzM0t3MHM3ajk0bGp4UlpRazZ1WmM1WUJTa05wMS0zYXFZV2xxalN3XzQtUQ?oc=5",
-      "published": "2026-12-23T06:15:43+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "url": "https://www.euronews.com/2026/12/23/working-across-borders-what-is-labour-mobility-worth-to-europes-economy",
+      "published": "2026-12-23T08:00:05+00:00",
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/03/96/85/1200x675_cmsv2_e9d65f08-8826-59ee-bf9a-19873d8bf997-10039685.jpg",
+        "alt": "Working across borders: What is labour mobility worth to Europe’s economy?",
+        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
+        "caption": ""
+      }
     }
   ]
 }
