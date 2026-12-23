@@ -53,6 +53,9 @@ def validate_calendar(path: Path):
                     raise ValueError(f"{path.name}: événement terminé conservé ({uid})")
             elif as_local(end) <= NOW:
                 raise ValueError(f"{path.name}: événement terminé conservé ({uid})")
+        elif isinstance(start, date) and not isinstance(start, datetime):
+            if start < NOW.date():
+                raise ValueError(f"{path.name}: événement passé sans DTEND confirmé ({uid})")
         elif as_local(start) < NOW:
             raise ValueError(f"{path.name}: événement passé sans DTEND confirmé ({uid})")
         if not str(event.get("URL", "")).startswith(("https://", "http://")):
