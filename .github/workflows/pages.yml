@@ -24,7 +24,7 @@ permissions:
 
 concurrency:
   group: agenda-alboussiere-v3
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   gate:
@@ -79,6 +79,14 @@ jobs:
 
       - name: Collecter les actualités récentes
         run: python .github/scripts/refresh_news.py
+
+      - name: Valider les fichiers générés
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m py_compile .github/scripts/refresh_calendar.py .github/scripts/refresh_news.py .github/scripts/validate_outputs.py
+          python -m json.tool actualites.json > /dev/null
+          python .github/scripts/validate_outputs.py
 
       - name: Enregistrer les données actualisées dans main
         shell: bash
