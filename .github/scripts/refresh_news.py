@@ -6,6 +6,7 @@ import html
 import json
 import re
 import sys
+import time
 import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -38,6 +39,10 @@ LOCAL_FEEDS = [
     ("France 3 — Drôme", "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/rss"),
     ("ICI — Drôme-Ardèche — À la une", "https://www.ici.fr/rss/drome-ardeche/a-la-une.xml"),
     ("ICI — Drôme-Ardèche — Infos", "https://www.ici.fr/rss/drome-ardeche/rubrique/infos.xml"),
+    ("ICI — Drôme-Ardèche — Culture", "https://www.ici.fr/rss/drome-ardeche/rubrique/culture.xml"),
+    ("ICI — Drôme-Ardèche — Vie quotidienne", "https://www.ici.fr/rss/drome-ardeche/rubrique/vie-quotidienne.xml"),
+    ("ICI — Drôme-Ardèche — Émissions", "https://www.ici.fr/rss/drome-ardeche/emissions.xml"),
+    ("ICI — Drôme-Ardèche — Dailymotion", "https://www.dailymotion.com/rss/user/icidromeardeche/1"),
     ("Porte de DrômArdèche", "https://www.portededromardeche.fr/actualites/feed"),
 ]
 
@@ -173,7 +178,7 @@ def copy_previous_metadata(item: dict) -> None:
     old = previous_by_url.get(canonical_url(item.get("url", "")))
     if not old:
         return
-    for key in ("image", "image_note", "department", "department_name", "updated_at", "update_note", "date_only"):
+    for key in ("image", "image_note", "department", "department_name", "updated_at", "update_note", "date_only", "latitude", "longitude", "location_name", "location_precision", "location_status"):
         if key in old and (key not in item or not item.get(key)):
             item[key] = old[key]
 
@@ -211,23 +216,47 @@ def child_text(node: ET.Element, *names: str) -> str:
     return ""
 
 
+def media_metadata(node: ET.Element) -> dict:
+    image_url = ""
+    credit = ""
+    for child in node.iter():
+        local = child.tag.rsplit("}", 1)[-1].casefold()
+        attrs = {str(k).casefold(): v for k, v in child.attrib.items()}
+        if local in {"content", "thumbnail", "enclosure"} and not image_url:
+            candidate = attrs.get("url") or attrs.get("href") or ""
+            media_type = attrs.get("type", "")
+            if candidate and (local != "enclosure" or not media_type or media_type.startswith("image/")):
+                image_url = candidate
+        if local in {"credit", "copyright"} and child.text and not credit:
+            credit = plain(child.text)
+    return {"url": image_url, "credit": credit}
+
+
 def extract_entries(xml_text: str):
     root = ET.fromstring(xml_text)
     for node in root.iter():
         if node.tag.rsplit("}", 1)[-1].casefold() not in {"item", "entry"}:
             continue
+        link = child_text(node, "link")
+        if not link:
+            for child in node:
+                if child.tag.rsplit("}", 1)[-1].casefold() == "link":
+                    link = child.attrib.get("href", "")
+                    if link:
+                        break
         yield (
             child_text(node, "title"),
-            child_text(node, "link"),
+            link,
             child_text(node, "description", "summary", "content", "encoded"),
             child_text(node, "pubDate", "published", "updated", "date"),
             child_text(node, "source"),
+            media_metadata(node),
         )
 
 
 def add_entry(category: str, title: str, link: str, description: str,
               published: datetime, source: str, max_age: timedelta,
-              date_only: bool = False) -> bool:
+              date_only: bool = False, rss_media: dict | None = None) -> bool:
     age = NOW - published
     if not title or not link.startswith(("http://", "https://")):
         return False
@@ -255,6 +284,10 @@ def add_entry(category: str, title: str, link: str, description: str,
     }
     if date_only:
         record["date_only"] = True
+    if rss_media and rss_media.get("url") and rss_media.get("credit"):
+        image_url = urljoin(link, rss_media["url"])
+        if urlparse(image_url).scheme in {"http", "https"}:
+            record["image"] = {"url": image_url, "alt": title[:240], "credit": rss_media["credit"][:180], "caption": ""}
     if category == "local":
         dept = infer_department(category, title, description, link, source)
         if dept:
@@ -356,10 +389,10 @@ for source, url in LOCAL_FEEDS:
         response = session.get(url, timeout=TIMEOUT)
         response.raise_for_status()
         added = 0
-        for title, link, description, raw_date, _feed_source in extract_entries(response.text):
+        for title, link, description, raw_date, _feed_source, rss_media in extract_entries(response.text):
             published = parse_date(raw_date)
             if published and add_entry("local", title, link, description,
-                                       published, source, LOCAL_WINDOW, raw_date_only(raw_date)):
+                                       published, source, LOCAL_WINDOW, raw_date_only(raw_date), rss_media):
                 added += 1
         local_success += 1
         source_status.append({"name": source, "ok": True, "articles_added": added})
@@ -378,10 +411,10 @@ for category, query in GOOGLE_QUERIES:
         response = session.get(url, timeout=TIMEOUT)
         response.raise_for_status()
         added = 0
-        for title, link, description, raw_date, source in extract_entries(response.text):
+        for title, link, description, raw_date, source, rss_media in extract_entries(response.text):
             published = parse_date(raw_date)
             if published and add_entry(category, title, link, description,
-                                       published, source, max_age, raw_date_only(raw_date)):
+                                       published, source, max_age, raw_date_only(raw_date), rss_media):
                 added += 1
         google_success += 1
         source_status.append({
@@ -392,6 +425,78 @@ for category, query in GOOGLE_QUERIES:
         source_status.append({
             "name": f"Google News — {query}", "ok": False, "error": str(exc)
         })
+
+COMMUNES = {
+    "Alboussière": "07", "Saint-Péray": "07", "Guilherand-Granges": "07",
+    "Tournon-sur-Rhône": "07", "Annonay": "07", "Privas": "07", "Aubenas": "07",
+    "Le Cheylard": "07", "Lamastre": "07", "Vernoux-en-Vivarais": "07",
+    "Saint-Agrève": "07", "Bourg-Saint-Andéol": "07", "Cruas": "07",
+    "Le Teil": "07", "La Voulte-sur-Rhône": "07", "Chomérac": "07",
+    "Valence": "26", "Romans-sur-Isère": "26", "Bourg-de-Péage": "26",
+    "Tain-l'Hermitage": "26", "Tournon-sur-Rhône": "07", "Crest": "26",
+    "Die": "26", "Montélimar": "26", "Nyons": "26", "Dieulefit": "26",
+    "Livron-sur-Drôme": "26", "Loriol-sur-Drôme": "26", "Saint-Vallier": "26",
+    "Pierrelatte": "26", "Buis-les-Baronnies": "26", "Saint-Donat-sur-l'Herbasse": "26",
+}
+
+
+def find_commune(item: dict):
+    haystack = norm(" ".join((item.get("title", ""), item.get("description", ""))))
+    matches = [(len(norm(name)), name, code) for name, code in COMMUNES.items()
+               if norm(name) and norm(name) in haystack]
+    if not matches:
+        return None
+    _, name, code = max(matches)
+    return name, code
+
+
+def geocode_local_articles(records: list[dict]) -> None:
+    cache = {}
+    for item in records:
+        if item.get("category") != "local" or not item.get("image", {}).get("url"):
+            continue
+        match = find_commune(item)
+        if not match:
+            item["location_status"] = "not_verified"
+            item["location_precision"] = None
+            continue
+        commune, department = match
+        key = (commune, department)
+        if key not in cache:
+            try:
+                response = session.get(
+                    "https://nominatim.openstreetmap.org/search",
+                    params={"q": f"{commune}, {department}, France", "format": "jsonv2", "limit": 1, "addressdetails": 1},
+                    headers={"User-Agent": "AgendaAlboussiereNews/2.1 (public local news map)"},
+                    timeout=(8, 15),
+                )
+                response.raise_for_status()
+                result = response.json()
+                if result:
+                    first = result[0]
+                    address = first.get("address", {})
+                    display = norm(first.get("display_name", ""))
+                    dept_name = "ardeche" if department == "07" else "drome"
+                    county = norm(address.get("county", ""))
+                    valid = address.get("country_code") == "fr" and (dept_name in county or dept_name in display)
+                    cache[key] = (float(first["lat"]), float(first["lon"])) if valid else None
+                else:
+                    cache[key] = None
+            except Exception as exc:
+                cache[key] = None
+                source_errors.append(f"Géolocalisation {commune}: {type(exc).__name__}: {exc}")
+            time.sleep(1.1)
+        coords = cache[key]
+        if coords:
+            item.update({
+                "latitude": coords[0], "longitude": coords[1],
+                "location_name": commune, "location_precision": "commune",
+                "location_status": "approximate",
+            })
+        else:
+            item["location_status"] = "not_verified"
+            item["location_precision"] = None
+
 
 def select_items(all_items: list[dict]) -> list[dict]:
     fresh = [item for item in all_items if is_recent(item)]
@@ -424,6 +529,7 @@ def select_items(all_items: list[dict]) -> list[dict]:
 kept = select_items(items)
 for item in kept:
     enrich_article(item)
+geocode_local_articles(kept)
 
 deduped = []
 final_urls = set()
@@ -464,6 +570,8 @@ payload = {
         "local_ardeche": local_ardeche,
         "images_with_verified_source_and_credit": images_found,
         "images_not_retrieved": len(kept) - images_found,
+        "local_articles_geolocated": sum(1 for item in kept if item.get("latitude") is not None and item.get("longitude") is not None),
+        "local_articles_location_unverified": sum(1 for item in kept if item.get("category") == "local" and item.get("location_status") == "not_verified"),
     },
     "sources": source_status,
     "source_errors": source_errors,
