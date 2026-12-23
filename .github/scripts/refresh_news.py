@@ -2,6 +2,7 @@
 """Collect recent local, French and international news from dedicated RSS feeds."""
 from __future__ import annotations
 
+import difflib
 import html
 import json
 import re
@@ -285,8 +286,14 @@ def add_entry(category: str, title: str, link: str, description: str,
     if not title or norm(description) == norm(title):
         return False
     title_key = norm(title)
+    title_signature = f"{category}:{title_key}"
     url_key = canonical_url(link)
-    if not title_key or title_key in seen_titles or url_key in seen_urls:
+    near_duplicate = any(
+        existing.startswith(category + ":") and
+        difflib.SequenceMatcher(None, title_key, existing.split(":", 1)[1]).ratio() >= 0.96
+        for existing in seen_titles
+    )
+    if not title_key or title_signature in seen_titles or near_duplicate or url_key in seen_urls:
         return False
     record = {
         "category": category, "title": title, "description": description[:500],
@@ -305,7 +312,7 @@ def add_entry(category: str, title: str, link: str, description: str,
     copy_previous_metadata(record)
     if not record.get("image"):
         record.setdefault("image_note", "Aucun visuel avec crédit photographique explicite récupéré à la source.")
-    seen_titles.add(title_key)
+    seen_titles.add(title_signature)
     seen_urls.add(url_key)
     items.append(record)
     return True
