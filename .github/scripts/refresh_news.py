@@ -240,8 +240,9 @@ def media_metadata(node: ET.Element) -> dict:
         attrs = {str(k).casefold(): v for k, v in child.attrib.items()}
         if local in {"content", "thumbnail", "enclosure"} and not image_url:
             candidate = attrs.get("url") or attrs.get("href") or ""
-            media_type = attrs.get("type", "")
-            if candidate and (local != "enclosure" or not media_type or media_type.startswith("image/")):
+            media_type = attrs.get("type", "").casefold()
+            is_image = local == "thumbnail" or media_type.startswith("image/")
+            if candidate and is_image:
                 image_url = candidate
         if local in {"credit", "copyright"} and child.text and not credit:
             credit = plain(child.text)
