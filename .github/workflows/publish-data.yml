@@ -35,6 +35,20 @@ jobs:
         with:
           ref: main
 
+      - name: Installer Python et dépendances de validation
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Valider les fichiers avant déploiement
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check "icalendar==6.1.3"
+          python -m py_compile .github/scripts/validate_outputs.py
+          python -m json.tool actualites.json > /dev/null
+          python .github/scripts/validate_outputs.py
+
       - name: Configurer GitHub Pages
         uses: actions/configure-pages@v5
         with:
