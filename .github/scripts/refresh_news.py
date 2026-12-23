@@ -366,8 +366,15 @@ class ArticleMetaParser(HTMLParser):
 
 def enrich_article(item: dict) -> None:
     original_url = item.get("url", "")
-    needs_redirect = "news.google.com" in urlparse(original_url).netloc.casefold()
+    host = urlparse(original_url).netloc.casefold().removeprefix("www.")
+    needs_redirect = "news.google.com" in host
     copy_previous_metadata(item)
+    # ICI and its Dailymotion channel are discovered through their RSS feeds only.
+    # Do not fetch article pages where the publisher's crawl rules prohibit it.
+    if host.endswith("ici.fr") or host.endswith("dailymotion.com"):
+        if not item.get("image"):
+            item["image_note"] = "Métadonnées RSS uniquement : page éditeur non parcourue."
+        return
     if item.get("image") and not needs_redirect:
         return
     try:
