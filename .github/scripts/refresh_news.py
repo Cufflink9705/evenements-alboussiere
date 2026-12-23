@@ -36,6 +36,10 @@ TIMEOUT = (8, 15)
 LOCAL_FEEDS = [
     ("Le Dauphiné Libéré — Ardèche", "https://www.ledauphine.com/ardeche/rss"),
     ("Le Dauphiné Libéré — Drôme", "https://www.ledauphine.com/drome/rss"),
+    ("Le Dauphiné Libéré — Département Ardèche", "https://www.ledauphine.com/departement/ardeche/rss"),
+    ("Le Dauphiné Libéré — Valence Rhône-Crussol", "https://www.ledauphine.com/edition-valence-rhone-crussol-vallee-de-la-drome/rss"),
+    ("Le Dauphiné Libéré — Annonay Nord-Ardèche", "https://www.ledauphine.com/edition-annonay-nord-ardeche/rss"),
+    ("Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône", "https://www.ledauphine.com/edition-aubenas-privas-vallee-du-rhone/rss"),
     ("France 3 — Ardèche", "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/ardeche/rss"),
     ("France 3 — Drôme", "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/drome/rss"),
     ("ICI — Drôme-Ardèche — À la une", "https://www.ici.fr/rss/drome-ardeche/a-la-une.xml"),
