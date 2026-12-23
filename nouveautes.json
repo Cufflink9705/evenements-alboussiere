@@ -1,31 +1,16 @@
 {
-  "generatedAt": "2026-12-22T13:28:08+01:00",
-  "publishedAt": "2026-12-22T13:28:08+01:00",
-  "expiresAt": "2026-12-23T13:28:08+01:00",
+  "generatedAt": "2026-12-23T06:02:44+01:00",
+  "publishedAt": "2026-12-23T06:02:44+01:00",
+  "expiresAt": "2026-12-24T06:02:44+01:00",
   "items": [
     {
-      "title": "Crèche",
-      "date": "12/12/2026",
-      "location": "26120 Ourches, Drôme, France",
-      "category": "Famille et nature",
-      "description": "Retrouvez la grande crèche de Noël à l'église composée de santons et de décors réalisés par des bénévol",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/ourches-2988989/creche-8079643/"
-    },
-    {
-      "title": "Boutique de noël éphémère d'artisanes",
-      "date": "18/12/2026",
-      "location": "26000 Valence, Drôme, France",
-      "category": "Famille et nature",
-      "description": "Venez découvrir les créations de 8 artisanes locales : vannerie, bijoux, poteries, maroquinerie, savons et cosmétiques naturels, illustrations… Des cadeaux uniques faits main pour (te) faire plai",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/boutique-de-noel-ephemere-d-artisanes-8066114/"
-    },
-    {
-      "title": "Exposition : peinture, sculpture et dessins",
-      "date": "22/12/2026",
-      "location": "26750 Génissieux, Drôme, France",
+      "title": "Histoires de la grande Histoire",
+      "date": "15/01/2027",
+      "time": "17h30–18h30",
+      "location": "Médiathèque, 10 rue des Écoliers, 07440 Alboussière, France",
       "category": "Culture et loisir",
-      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
+      "description": "Conférence historique animée par Paul Michalon. Entrée gratuite.",
+      "url": "https://www.plats.fr/agenda/921555?end_date=2026-12-18&start_date=2026-12-18"
     }
   ]
 }
