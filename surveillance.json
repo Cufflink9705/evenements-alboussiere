@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T05:55:25+01:00",
+  "updated_at": "2026-12-23T06:02:44+01:00",
   "results": [
     {
       "title": "Banquet Drômois – Le Canon Français",
-      "date": "6 au 9 mai 2027 : jeudi 6 mai 12h–17h disponible ; vendredi 7 mai 19h–23h55, samedi 8 mai 12h–17h et dimanche 9 mai 12h–17h complets (liste d’attente)",
+      "date": "6 au 9 mai 2027 : jeudi 6 mai 12h–17h disponible ; vendredi 7 mai 19h–23h55 disponible ; samedi 8 mai 12h–17h et dimanche 9 mai 12h–17h complets (liste d’attente)",
       "location": "Palais des Congrès de Montélimar – Charles Aznavour, avenue du 14 Juillet 1789, 26200 Montélimar, Drôme, France",
       "price": "79,99 €",
       "url": "https://lecanonfrancais.fr/banquets/montelimar/",
-      "source": "Site officiel consulté le 22 décembre 2026",
-      "checked_at": "2026-12-22T05:55:25+01:00",
-      "description": "État vérifié : seule la date du jeudi 6 mai reste disponible ; les 7, 8 et 9 mai sont complets."
+      "source": "Site officiel consulté le 23 décembre 2026",
+      "checked_at": "2026-12-23T06:02:44+01:00",
+      "description": "Changement confirmé : la date du vendredi 7 mai est désormais disponible ; les 8 et 9 mai restent complets."
     },
     {
       "title": "Banquet Roannais – Le Canon Français",
@@ -17,20 +17,20 @@
       "location": "Le Scarabée, rue du Marclet, 42153 Riorges, Loire, France",
       "price": "79,99 €",
       "url": "https://lecanonfrancais.fr/banquets/roanne/",
-      "source": "Site officiel consulté le 22 décembre 2026",
-      "checked_at": "2026-12-22T05:55:25+01:00",
+      "source": "Site officiel consulté le 23 décembre 2026",
+      "checked_at": "2026-12-23T06:02:44+01:00",
       "description": "Date confirmée ; places disponibles au moment de la consultation."
     },
     {
       "title": "Rammstein – aucune nouvelle date française officielle confirmée",
-      "date": "Vérification du 22 décembre 2026",
+      "date": "Vérification du 23 décembre 2026",
       "location": "France",
       "url": "https://www.rammstein.de/en/news/",
       "source": "Actualités officielles Rammstein et calendrier public Rammstein World",
-      "checked_at": "2026-12-22T05:55:25+01:00",
-      "description": "Aucune nouveauté confirmée. Le calendrier public indique qu’aucune date n’est prévue, le groupe étant en pause."
+      "checked_at": "2026-12-23T06:02:44+01:00",
+      "description": "Aucune nouveauté confirmée. Le calendrier public indique qu’aucune date n’est prévue pour le moment."
     }
   ],
-  "agenda_checked_at": "2026-12-22T13:28:08+01:00",
-  "agenda_sources_ok": 17
+  "agenda_checked_at": "2026-12-23T06:02:44+01:00",
+  "agenda_sources_ok": "non disponible"
 }
