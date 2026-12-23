@@ -1,150 +1,128 @@
 {
-  "status": "ok",
-  "scan_at": "2026-12-22T13:28:08+01:00",
+  "status": "partial",
+  "scan_at": "2026-12-23T06:02:44+01:00",
   "timezone": "Europe/Paris",
   "schedule": "06:00 local Europe/Paris",
   "window_days": 60,
   "center": "Alboussière (07440), Ardèche, France",
-  "source_pages_successful": 11,
-  "source_pages_total": 11,
-  "rss_successful": 6,
-  "rss_total": 6,
-  "detail_pages_visited": 90,
-  "structured_event_candidates": 45,
-  "new_events_added": 3,
-  "expired_or_out_of_window_removed": 0,
-  "active_events_published": 110,
-  "vtt_events_published": 2,
-  "sources": [
-    {
-      "name": "Valence-Romans Tourisme",
-      "url": "https://www.valence-romans-tourisme.com/fr/sorganiser/sorties/tous-les-evenements/",
-      "status": "ok",
-      "events": 0
-    },
-    {
-      "name": "Théâtre de Privas",
-      "url": "https://www.theatredeprivas.com/saison",
-      "status": "ok",
-      "events": 0
-    },
-    {
-      "name": "Ardèche Guide – Agenda",
-      "url": "https://www.ardeche-guide.com/agenda/",
-      "status": "ok",
-      "events": 0
-    },
-    {
-      "name": "Ardèche Guide – Temps forts",
-      "url": "https://www.ardeche-guide.com/agenda/agenda-top-evenement/",
-      "status": "ok",
-      "events": 0
-    },
-    {
-      "name": "Ardèche Guide – Nouveautés",
-      "url": "https://www.ardeche-guide.com/espace-presse/nouveautes/",
-      "status": "ok",
-      "events": 0
-    },
-    {
-      "name": "Ardèche Grand Air – Temps forts",
-      "url": "https://www.ardechegrandair.com/agenda/les-grands-evenements-de-lannee/",
-      "status": "ok",
-      "events": 0
-    },
-    {
-      "name": "Ardèche Grand Air – Agenda de la semaine",
-      "url": "https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-semaine/",
-      "status": "ok",
-      "events": 0
-    },
-    {
-      "name": "Ardèche Hautes Vallées",
-      "url": "https://www.ardeche-hautes-vallees.fr/l-agenda/sport-rando-loisirs/",
-      "status": "ok",
-      "events": 0
-    },
-    {
-      "name": "Vallée de la Drôme Tourisme",
-      "url": "https://www.valleedeladrome-tourisme.com/votre-sejour/sortir/tout-lagenda/",
-      "status": "ok",
-      "events": 0
-    },
-    {
-      "name": "Sport-Nature VTT",
-      "url": "https://www.sport-nature.net/agenda-vtt/auvergne-rhone-alpes/",
-      "status": "ok",
-      "events": 0
-    },
-    {
-      "name": "Pays de Lamastre Tourisme",
-      "url": "https://www.pays-lamastre-tourisme.com/fr/agenda/",
-      "status": "ok",
-      "events": 0
-    }
+  "source_pages_successful": "non disponible",
+  "source_pages_total": "non disponible",
+  "rss_successful": "non disponible",
+  "rss_total": "non disponible",
+  "detail_pages_visited": "non disponible",
+  "structured_event_candidates": "non disponible",
+  "new_events_added": 1,
+  "expired_or_out_of_window_removed": 8,
+  "active_events_published": 103,
+  "vtt_events_published": 1,
+  "news_articles_examined": "non disponible",
+  "news_articles_published": 20,
+  "news_counts": {
+    "local": 6,
+    "france": 6,
+    "international": 8
+  },
+  "news_generated_at": "2026-12-22T12:29:48.027654+00:00",
+  "search_sources": [
+    "Rhône Crussol Tourisme",
+    "Valence-Romans Tourisme",
+    "Mairie de Plats",
+    "FFC",
+    "Le Dauphiné",
+    "ICI Drôme-Ardèche",
+    "AFP",
+    "Reuters",
+    "Le Monde",
+    "Rammstein World",
+    "Le Canon Français"
   ],
-  "rss_queries": [
-    {
-      "name": "Google Actualités : agenda événement Ardèche Drôme décembre 2026 janvier 2027",
-      "status": "ok",
-      "items": 47,
-      "selected": 5
-    },
-    {
-      "name": "Google Actualités : concert spectacle exposition Valence Privas Annonay janvier 2027",
-      "status": "ok",
-      "items": 0,
-      "selected": 0
-    },
-    {
-      "name": "Google Actualités : randonnée VTT Ardèche Drôme 2027",
-      "status": "ok",
-      "items": 0,
-      "selected": 0
-    },
-    {
-      "name": "Google Actualités : brocante bourse vide grenier Ardèche Drôme janvier 2027",
-      "status": "ok",
-      "items": 0,
-      "selected": 0
-    },
-    {
-      "name": "Google Actualités : événement famille enfants Ardèche Drôme vacances hiver 2027",
-      "status": "ok",
-      "items": 8,
-      "selected": 5
-    },
-    {
-      "name": "Google Actualités : compétition sportive Ardèche Drôme janvier février 2027",
-      "status": "ok",
-      "items": 1,
-      "selected": 0
-    }
+  "errors": [
+    "ICI Drôme-Ardèche : accès direct et RSS non confirmés dans cette exécution ; pas de compteur de flux disponible."
   ],
-  "new_events": [
+  "diagnostic": [
     {
-      "title": "Crèche",
-      "date": "12/12/2026",
-      "location": "26120 Ourches, Drôme, France",
-      "category": "Famille et nature",
-      "description": "Retrouvez la grande crèche de Noël à l'église composée de santons et de décors réalisés par des bénévol",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/ourches-2988989/creche-8079643/"
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "RUN_START",
+      "result": "Démarrage du contrôle coordonné",
+      "file": null
     },
     {
-      "title": "Boutique de noël éphémère d'artisanes",
-      "date": "18/12/2026",
-      "location": "26000 Valence, Drôme, France",
-      "category": "Famille et nature",
-      "description": "Venez découvrir les créations de 8 artisanes locales : vannerie, bijoux, poteries, maroquinerie, savons et cosmétiques naturels, illustrations… Des cadeaux uniques faits main pour (te) faire plai",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/boutique-de-noel-ephemere-d-artisanes-8066114/"
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "SEARCH_AGENDA_START",
+      "result": "Recherche Alboussière, Rhône Crussol, Valence-Romans et VTT FFC",
+      "file": null
     },
     {
-      "title": "Exposition : peinture, sculpture et dessins",
-      "date": "22/12/2026",
-      "location": "26750 Génissieux, Drôme, France",
-      "category": "Culture et loisir",
-      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "SEARCH_AGENDA_END",
+      "result": "1 nouvelle conférence datée confirmée ; événements existants revérifiés",
+      "file": null
+    },
+    {
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "SEARCH_NEWS_START",
+      "result": "Recherche locale, France et international ; actualités existantes relues",
+      "file": null
+    },
+    {
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "SEARCH_NEWS_END",
+      "result": "20 cartes existantes encore dans la fenêtre glissante de 24 h (20 datées à partir de la borne de contrôle) ; aucune nouvelle carte locale suffisamment documentée",
+      "file": "actualites.json"
+    },
+    {
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "SPECIAL_WATCH_START",
+      "result": "Contrôle des annonces Rammstein et Canon Français",
+      "file": null
+    },
+    {
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "SPECIAL_WATCH_END",
+      "result": "Rammstein : aucune nouveauté confirmée ; Canon : vendredi 7 mai redevenu disponible",
+      "file": "surveillance.json"
+    },
+    {
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "PREPARATION_START",
+      "result": "Filtrage des DTEND échus et des DTSTART passés sans DTEND",
+      "file": null
+    },
+    {
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "PREPARATION_END",
+      "result": "Calendrier général : 110 examinés, 8 supprimés, 103 conservés ; calendrier VTT : 1 conservé",
+      "file": null
+    },
+    {
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "PREPARE_FILE",
+      "result": "Contenu préparé et contrôlé",
+      "file": "evenements-web.ics"
+    },
+    {
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "PREPARE_FILE",
+      "result": "Contenu préparé et contrôlé",
+      "file": "evenements.ics"
+    },
+    {
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "PREPARE_FILE",
+      "result": "Tuile NOUVEAUTÉ préparée",
+      "file": "nouveautes.json"
+    },
+    {
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "PREPARE_FILE",
+      "result": "Veilles spéciales actualisées",
+      "file": "surveillance.json"
+    },
+    {
+      "at": "2026-12-23T06:02:44+01:00",
+      "step": "PREPARE_FILE",
+      "result": "Journal de diagnostic préparé",
+      "file": "veille.json"
     }
   ]
 }
