@@ -1,0 +1,70 @@
+name: Publication GitHub Pages après mise à jour des données
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "evenements-web.ics"
+      - "evenements.ics"
+      - "actualites.json"
+      - "config.json"
+      - "nouveautes.json"
+      - "surveillance.json"
+      - "veille.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-data-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Préparer le site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+          name: agenda-data-pages
+
+      - name: Déployer
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: agenda-data-pages
+
+      - name: Vérifier le site publié
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in {1..8}; do
+            if curl --fail --silent --show-error --location \
+              "https://cufflink9705.github.io/evenements-alboussiere/brief.html?check=$(date +%s)" \
+              -o /tmp/brief.html && grep -qi "OpenStreetMap" /tmp/brief.html; then
+              echo "Page actualités publiée et accessible."
+              exit 0
+            fi
+            echo "Vérification $attempt/8 : page pas encore accessible."
+            sleep 10
+          done
+          echo "::error::La page actualités n'est pas accessible après le déploiement."
+          exit 1
