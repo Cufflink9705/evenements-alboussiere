@@ -76,11 +76,28 @@ def main():
     payload = json.loads(news_path.read_text(encoding="utf-8"))
     if not isinstance(payload.get("items"), list):
         raise ValueError("actualites.json: items doit être une liste")
+    seen_urls = set()
     for item in payload["items"]:
         if not all(item.get(k) for k in ("title", "description", "source", "url", "published")):
             raise ValueError("actualites.json: article incomplet")
         if not str(item["url"]).startswith(("https://", "http://")):
             raise ValueError("actualites.json: URL invalide")
+        canonical = item["url"].split("#", 1)[0].rstrip("/")
+        if canonical in seen_urls:
+            raise ValueError("actualites.json: URL d’article doublonnée")
+        seen_urls.add(canonical)
+        try:
+            published = datetime.fromisoformat(str(item["published"]).replace("Z", "+00:00"))
+            if published.tzinfo is None:
+                published = published.replace(tzinfo=TZ)
+            published = published.astimezone(TZ)
+        except ValueError as exc:
+            raise ValueError("actualites.json: date de publication invalide") from exc
+        if item.get("date_only"):
+            if published.date() != NOW.date():
+                raise ValueError("actualites.json: article daté uniquement du jour précédent ou suivant")
+        elif published < NOW - timedelta(hours=24) or published > NOW + timedelta(minutes=10):
+            raise ValueError("actualites.json: article hors fenêtre des 24 heures")
         if item.get("latitude") is not None or item.get("longitude") is not None:
             lat, lon = item.get("latitude"), item.get("longitude")
             if not isinstance(lat, (int, float)) or not isinstance(lon, (int, float)):
@@ -89,6 +106,15 @@ def main():
                 raise ValueError("actualites.json: coordonnées hors limites")
             if not item.get("location_name") or item.get("location_status") != "approximate":
                 raise ValueError("actualites.json: géolocalisation sans commune/precision")
+    brief = (ROOT / "brief.html").read_text(encoding="utf-8")
+    if "tile.openstreetmap.org" not in brief or "OpenStreetMap contributors" not in brief or "news-red-marker" not in brief:
+        raise ValueError("brief.html: carte OpenStreetMap ou marqueur rouge absent")
+    if "articleMapMarkup" not in brief:
+        raise ValueError("brief.html: affichage conditionnel des cartes absent")
+    local_count = sum(1 for item in payload["items"] if item.get("category") == "local")
+    national_count = len(payload["items"]) - local_count
+    if local_count > 6 or national_count > 14:
+        raise ValueError("actualites.json: dépassement des quotas d’articles")
     print(f"Validation OK : {len(web_events)} événements web, {len(vtt_events)} événements VTT, {len(payload['items'])} actualités.")
     return 0
 
