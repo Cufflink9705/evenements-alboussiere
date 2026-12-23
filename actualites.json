@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:14:53.511337+00:00",
+  "generated_at": "2026-12-23T08:17:58.861117+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -105,7 +105,7 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 33
+      "articles_added": 31
     },
     {
       "name": "France 24 — Français",
@@ -115,7 +115,7 @@
     {
       "name": "BBC News — Monde",
       "ok": true,
-      "articles_added": 29
+      "articles_added": 27
     },
     {
       "name": "The Guardian — Monde",
@@ -125,7 +125,7 @@
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 50
+      "articles_added": 46
     },
     {
       "name": "Al Jazeera — Monde",
@@ -140,12 +140,12 @@
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 56
+      "articles_added": 55
     },
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 53
+      "articles_added": 52
     },
     {
       "name": "Google News — Valence Drôme",
@@ -160,12 +160,12 @@
     {
       "name": "Google News — Annonay Ardèche",
       "ok": true,
-      "articles_added": 2
+      "articles_added": 3
     },
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 48
+      "articles_added": 47
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -175,7 +175,7 @@
     {
       "name": "Google News — site:publicsenat.fr/actualites",
       "ok": true,
-      "articles_added": 1
+      "articles_added": 3
     },
     {
       "name": "Google News — actualité internationale",
@@ -210,7 +210,7 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 48
+      "articles_added": 54
     }
   ],
   "source_errors": [],
