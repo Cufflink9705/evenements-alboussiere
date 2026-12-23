@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:17:58.861117+00:00",
+  "generated_at": "2026-12-23T12:03:45.149241+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -21,10 +21,10 @@
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 12,
-    "images_not_retrieved": 8,
+    "images_with_verified_source_and_credit": 10,
+    "images_not_retrieved": 10,
     "local_articles_geolocated": 0,
-    "local_articles_location_unverified": 4
+    "local_articles_location_unverified": 2
   },
   "sources": [
     {
@@ -35,7 +35,7 @@
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 14
+      "articles_added": 13
     },
     {
       "name": "Le Dauphiné Libéré — Département Ardèche",
@@ -55,7 +55,7 @@
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 6
     },
     {
       "name": "France 3 — Ardèche",
@@ -85,12 +85,12 @@
     {
       "name": "ICI — Drôme-Ardèche — Vie quotidienne",
       "ok": true,
-      "articles_added": 1
+      "articles_added": 0
     },
     {
       "name": "ICI — Drôme-Ardèche — Émissions",
       "ok": true,
-      "articles_added": 1
+      "articles_added": 0
     },
     {
       "name": "ICI — Drôme-Ardèche — Dailymotion",
@@ -105,7 +105,7 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 31
+      "articles_added": 32
     },
     {
       "name": "France 24 — Français",
@@ -115,12 +115,12 @@
     {
       "name": "BBC News — Monde",
       "ok": true,
-      "articles_added": 27
+      "articles_added": 23
     },
     {
       "name": "The Guardian — Monde",
       "ok": true,
-      "articles_added": 36
+      "articles_added": 38
     },
     {
       "name": "Euronews",
@@ -140,32 +140,32 @@
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 55
+      "articles_added": 56
     },
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 52
+      "articles_added": 55
     },
     {
       "name": "Google News — Valence Drôme",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 9
     },
     {
       "name": "Google News — Privas Ardèche",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 4
     },
     {
       "name": "Google News — Annonay Ardèche",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 2
     },
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 47
+      "articles_added": 48
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -180,7 +180,7 @@
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 7
+      "articles_added": 8
     },
     {
       "name": "Google News — site:reuters.com/world",
@@ -210,76 +210,65 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 54
+      "articles_added": 62
     }
   ],
   "source_errors": [],
-  "image_errors": [],
+  "image_errors": [
+    "France 24 — Français — https://www.france24.com/fr/vid%C3%A9o/20261223-clap-de-fin-pour-la-l%C3%A9gende-du-cin%C3%A9ma-clint-eastwood — HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/fr/vid%C3%A9o/20261223-clap-de-fin-pour-la-l%C3%A9gende-du-cin%C3%A9ma-clint-eastwood",
+    "France 24 — Français — https://www.france24.com/fr/vid%C3%A9o/20261223-premi%C3%A8re-rencontre-eisenkot-trump-que-faut-il-retenir — HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/fr/vid%C3%A9o/20261223-premi%C3%A8re-rencontre-eisenkot-trump-que-faut-il-retenir"
+  ],
   "notes": [
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "8 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "10 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "Comme chaque Noël, l'association Vaincre les maladies lysosomales emballe des cadeaux à Valence et récolte des fonds",
-      "description": "Depuis 30 ans et l'installation de la FNAC au centre commercial Victor Hugo à Valence, l'association Vaincre les maladies lysosomales installe son stand et emballe des cadeaux pour les clients. \"Une bonne méthode pour récolter des fonds, et une bonne visibilité\" explique la responsable.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-drome-ardeche/comme-chaque-noel-l-association-vaincre-les-maladies-lysosomales-emballe-des-cadeaux-a-valence-et-recolte-des-fonds-1500192?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-23T06:32:30+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image": {
-        "url": "https://www.ici.fr/pikapi/images/74cbca41-7546-4dfc-aacd-3233bdeca8ff/1200x630?webp=false",
-        "alt": "illustration agrandir l'image",
-        "credit": "Radio France - Damien Triomphe",
-        "caption": "Devant la FNAC au centre commercial Vicor Hugo, les bénévoles de l'association se relaient depuis le 27 novembre"
-      },
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
-      "title": "\"Jean Ferrat s'extasiait devant la beauté de cette montagne\", plongée dans les souvenirs de Michel Drucker en Ardèche",
-      "description": "À l'occasion des fêtes de fin d'année, ICI Drôme Ardèche explore le lien particulier entre des personnalités et la Drôme ou l'Ardèche. Pour l'emblématique animateur télé Michel Drucker, c'est le village d'Antraigues et l'indéfectible amitié qui le liait à Jean Ferrat.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/jean-ferrat-s-extasiait-devant-la-beaute-de-cette-montagne-plongee-dans-les-souvenirs-de-michel-drucker-en-ardeche-4116014?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-23T06:29:03+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image": {
-        "url": "https://www.ici.fr/pikapi/images/c279b11e-8ce8-4e35-902a-0e0ed8702772/1200x630?webp=false",
-        "alt": "illustration agrandir l'image",
-        "credit": "Maxppp - Boris Rebeyrotte",
-        "caption": "Michel Drucker, ici en octobre 2026, a été ami durant 40 ans avec Jean Ferrat"
-      },
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
-      "title": "Drôme : où déposer votre sapin de Noël après les fêtes à Montélimar ?",
-      "description": "Drôme : où déposer votre sapin de Noël après les fêtes à Montélimar ? Actu.fr",
-      "source": "Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTjlrYm9iaDUxT2YyQWl4NjM0VG1KbC1nQmd6RzBZSWpRVzZVek95alAwaENoNklCMzlvN2VCMFRlSmk2Z3FpMi1sTmQ0dFRwN0ZQYTZ4ZW1CZ19feUtLNnUxMERtUEJiMzFpaVp3Vm4yMGZwamRpRnNpaFFKUkt2RXFhWnJkZzRnQjA0RG1vMUo4U2ItUWItaXFPY3BLVmpwTzluSGVvVUhrWEdxR1ZOM3JKUnVUWEFxZjYzRW9ITWpRVWh2b1lqZGFoSG52UQ?oc=5",
-      "published": "2026-12-23T06:32:01+00:00",
+      "title": "ZAZIE, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 21 mai 2027",
+      "description": "ZAZIE, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 21 mai 2027 Unidivers",
+      "source": "Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLXF4WGxYMktKMVZLQ0lnWTV2bVRlMUtrakd5Z2owQlFCYWZFUDh1UnZkWG1jZTk1UXVFMGxSaFM2SEVseWtZUzlUQlB2bXlGWl9GMERTTjdaWG1Hc0NCaGdNZ01NQzdwS1NZRldJR0t5dzZDSng4a2NVckJPVmdXZDRsVkttU1RNWXg3SS1UVG1wdnBGYTRrVTBsYTVRZkkzWTB2LQ?oc=5",
+      "published": "2026-12-23T09:48:30+00:00",
       "department": "26",
       "department_name": "Drôme",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "local",
-      "title": "Thierry, 55 ans. Ce boucher considère le vote comme un devoir et espère que « le salaire brut devienne le net »",
-      "description": "Dans le cadre de nos 500 portraits pour la présidentielle, étape en Ardèche. Au Teil, Thierry Veyrenche, 55 ans, s’est fait tout seul en travaillant 80 heures par semaine. Le boucher hyperactif emploie une trentaine de personnes. Pour lui, le futur président de la République aura deux réformes primordiales à mettre en place. « Le reste, on se débrouille. »",
+      "title": "Ardèche : un magasin touché par un incendie aux Vans",
+      "description": "Le magasin \"Cristel Kora\", aux Vans, a été touché par un incendie ce mercredi 23 décembre. Les pompiers de l'Ardèche ont pu maîtriser le feu, mais une partie de la marchandise est partie en fumées. La gérante de la boutique appelle désormais à la solidarité pour tout nettoyer.",
+      "source": "ICI — Drôme-Ardèche — À la une",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/les-vans/ardeche-un-magasin-touche-par-un-incendie-aux-vans-4532612?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-23T11:46:23+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
+    },
+    {
+      "category": "local",
+      "title": "AMINE RADI, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 13 avril 2027",
+      "description": "AMINE RADI, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 13 avril 2027 Unidivers",
+      "source": "Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRWtJM250M1p4ckMtb0FqWDJRTTZNQnRIVGhfcWEzOXhGekQ5UzI5VmhUMkZrZ2hDRkNrdUU0TXlUbFQwLWtOV3RtN3Z0WF9adHJJQWtQdDRoUWdsX2ZrU2pKaXl4UkpjNHNKY2theU1YVXJ1enVwekZiSF9WbzBMMzFsM1ZYNU5zcDJsVFZ4LTRCb01EZ1pFTHVnRnZTN2ZRWmRYamxObzdQcXc?oc=5",
+      "published": "2026-12-23T09:48:30+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "local",
+      "title": "Ardèche. Les Vans : un départ de feu dans un magasin rapidement maîtrisé",
+      "description": "Les sapeurs-pompiers de l'Ardèche sont intervenus ce mercredi 23 décembre à 10 h 56 pour un départ de feu dans un magasin situé au 13 rue du Marché, sur la commune des Vans (Ardèche).",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/elections/2026/12/23/ce-boucher-qui-considere-le-vote-comme-un-devoir-espere-que-le-salaire-brut-devienne-le-net-pour-le-reste-on-se-debrouille",
-      "published": "2026-12-23T05:00:00+00:00",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/23/les-vans-un-depart-de-feu-dans-un-magasin-rapidement-maitrise",
+      "published": "2026-12-23T11:25:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/3DE24415-F7D1-408C-A645-E38A7D7A0C5D/NW_listB/ce-boucher-considere-le-vote-comme-un-devoir-et-espere-que-le-salaire-brut-devienne-le-net-1797973984.jpg",
-        "alt": "Thierry, 55 ans. Ce boucher considère le vote comme un devoir et espère que « le salaire brut devienne le net »",
-        "credit": "Ce boucher considère le vote comme un devoir et espère que « le salaire brut devienne le net »",
+        "url": "https://cdn-s-www.ledauphine.com/images/5821BA0E-E061-47CD-8410-556F506E7E7D/NW_listB/les-vans-un-depart-de-feu-dans-un-magasin-rapidement-maitrise-1798025109.jpg",
+        "alt": "Ardèche. Les Vans : un départ de feu dans un magasin rapidement maîtrisé",
+        "credit": "Les Vans : un départ de feu dans un magasin rapidement maîtrisé",
         "caption": ""
       },
       "department": "07",
@@ -289,198 +278,198 @@
     },
     {
       "category": "local",
-      "title": "Hockey sur glace - Division 1. « On est un peu dégouté » : Valence a explosé en vol dans le troisième tiers à Épinal",
-      "description": "Dans une partie équilibrée pendant deux tiers, Valence a complètement cédé dans la dernière période face un ensemble vosgien plus fringuant et bien plus efficace dans la zone de vérité mardi soir (7-2).",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/sport/2026/12/23/on-est-un-peu-degoute-valence-a-explose-en-vol-dans-le-troisieme-tiers-a-epinal",
-      "published": "2026-12-23T06:05:00+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/2D9939A0-3A7A-49F6-B5E2-20603BB2EB87/NW_listB/on-est-un-peu-degoute-valence-a-explose-en-vol-dans-le-troisieme-tiers-a-epinal-1795298759.jpg",
-        "alt": "Hockey sur glace - Division 1. « On est un peu dégouté » : Valence a explosé en vol dans le troisième tiers à Épinal",
-        "credit": "« On est un peu dégouté » : Valence a explosé en vol dans le troisième tiers à Épinal",
-        "caption": ""
-      },
+      "title": "ILYES DJADEL, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 12 mai 2027",
+      "description": "ILYES DJADEL, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 12 mai 2027 Unidivers",
+      "source": "Unidivers",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd0p4b3J6ZmZMQTFqQ2VlRTFFTHlFUTVSMFVIUzdDRzNycmxraVZRT2RDLUx6SjR4eEl0SG5KNExPamtxaVQ5bDh5TTJHYlI4MGNFMDZoR2ZtYnlCci1zQTYtR1M4aHoxXzhTMkFRV2VSbWVKN2diUFVMVllBd0s0N2xOU2N2MkhVWDE2QWh4dkFPTHBnNlMzWE1BRDVuQzJqZlFHT3NWZVdjNkdvanc?oc=5",
+      "published": "2026-12-23T09:48:03+00:00",
       "department": "26",
       "department_name": "Drôme",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "local",
+      "title": "En images. Ben Dhiman et Blandine L'Hirondel rois de l'UTMB, Aurélien Dunand-Pallaz dompte le GR20... Revivez l'année du trail et de l'athlétisme",
+      "description": "Des performances, encore et encore, toute l'année, sur toutes les pistes et tous les sentiers. Le record du GR20, battu par François D'Haene avant d'être explosé par Aurélien Dunand-Pallaz. La démonstration de Ben Dhiman autour du mont Blanc. Ludovic Pommeret, légende du Colorado. Les frères Collet sur le toit de la France à Albi, ou encore Mélina Robert-Michon qui bat un record aux championnats d'Europe... Revivez les grands moments de cette année en images.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/sport/2026/12/23/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-owsx",
+      "published": "2026-12-23T11:05:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/24F99ECE-39E1-4DCE-AC4C-2326CD115FBE/NW_listB/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-1797870003.jpg",
+        "alt": "En images. Ben Dhiman et Blandine L'Hirondel rois de l'UTMB, Aurélien Dunand-Pallaz dompte le GR20... Revivez l'année du trail et de l'athlétisme",
+        "credit": "Ben Dhiman et Blandine L'Hirondel rois de l'UTMB, Aurélien Dunand-Pallaz dompte le GR20... Revivez l'année du trail et de l'athlétisme",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
       "location_status": "not_verified",
       "location_precision": null
     },
     {
-      "category": "local",
-      "title": "Drôme : Un jeune homme de 17 ans blessé à l’arme blanche",
-      "description": "Drôme : Un jeune homme de 17 ans blessé à l’arme blanche Chérie FM Annonay Vallée du Rhône",
-      "source": "Chérie FM Annonay Vallée du Rhône",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRUY4bjQ5d0VDaVNjNXpvYXItYVc2NkdCbVlBcFVhNHllYTg3RWZxdVdQZnduR2JnMm03Z2phZTNiTExzNTQzZTgwR3NDSVZ3VjZLYmJkVm1FVFdkWXRPNW1jVGg0dzVJZjNtSk9oNU90OGlIQ0l1RTI4YmE4OHV3b0xZNUdUcFpndks4Q2xVQ01jQlR2VlE?oc=5",
-      "published": "2026-12-22T20:28:57+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
       "category": "france",
-      "title": "Les recherches se poursuivent pour retrouver Luka Gaugein, disparu le 12 décembre",
-      "description": "Les recherches se poursuivent pour retrouver Luka Gaugein, disparu le 12 décembre Franceinfo",
-      "source": "Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbUNyaWRjVEZvdGhlMjhId3BlMjBvWE85UXNGdXZjZmRmaGxlaFFTMXlxN2NiOU5TVmpjZVZVQUdsN2pCeTBNc2NKSW5CU3lZQ1hsWDlLYU9PdDRaV0VHS0JuMFRyakE2MHhQeEtfdkZWcTVDT1RHMDBKUzhVazJSTk5HbHpDQngtMFBOcHFSbnE0Y1FRNlJMUlk4dFc2cFNOLUV0eWU0M3phdkd6aG1JRzBZaDNYakNrNHNWUkxIeWY2OVI0alV3M0UxMWtWYWw1cUdkQjJn?oc=5",
-      "published": "2026-12-23T08:10:09+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Mort de Clint Eastwood : Morgan Freeman rend hommage à \"un cinéaste légendaire\", mais aussi \"un ami\"",
-      "description": "L'acteur et réalisateur l'a dirigé dans trois films, dont \"Invictus\" en 2009.",
+      "title": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+      "description": "Malgré le soutien des Ecologistes à Jean-Luc Mélenchon, le candidat de Place publique a enregistré plusieurs soutiens de poids en décembre. Dès la rentrée, l'essayiste veut réduire l'écart face aux favoris des sondages, ce qu'il n'avait pas réussi à faire après la primaire.",
       "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-23T08:06:56+00:00",
+      "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-23T11:33:05+00:00",
       "image": {
-        "url": "https://www.franceinfo.fr/pictures/y1okFWEnFH1U3Usrmj0M32A4PS8/0x67:768x499/1500x843/2026/12/23/6b2b80e24eb1b600202383.jpg",
-        "alt": "Clint Eastwood et Morgan Freeman le 9 juin 2011 en Californie.",
-        "credit": "s alloués aux ministères, portant à 11 milliards d'euros le montant total des sommes mises en réserve.#ISRAEL #ETATS_UNIS Le nouveau Premier ministre de l'Etat hébreu, Gadi Eisenko",
-        "caption": "Clint Eastwood et Morgan Freeman le 9 juin 2011 en Californie. (FRAZER HARRISON / GETTY IMAGES NORTH AMERICA / AFP)"
+        "url": "https://www.franceinfo.fr/pictures/ab-UNRYyryOLyqzLFsPHgOGqopg/0x39:7286x4137/1500x843/2026/12/22/6b2a918d2b62d401464526.jpg",
+        "alt": "L'élu et militant contre le narcotrafic Amine Kessaci aux côtés du candidat Place publique à l'élection présidentielle, Raphaël Glucksmann, à Marseille, le 22 décembre 2026.",
+        "credit": "images FFhandball).\" data-author-date=\"franceinfo: sport - 23/12\" data-content-url=\" >",
+        "caption": "L'élu et militant contre le narcotrafic Amine Kessaci aux côtés du candidat Place publique à l'élection présidentielle, Raphaël Glucksmann, à Marseille, le 22 décembre 2026. (MIGUEL MEDINA / AFP)"
       }
     },
     {
       "category": "france",
-      "title": "Des retraits bien plus massifs que les dépôts : les épargnants continuent de se détourner du Livret A",
-      "description": "Des retraits bien plus massifs que les dépôts : les épargnants continuent de se détourner du Livret A TF1 Info",
+      "title": "Les placards, symbole du mouvement étudiant qui secoue la France",
+      "description": "Les placards, symbole du mouvement étudiant qui secoue la France Euronews",
+      "source": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdHJSdDhxTm11TmUzVWMxMlNGRGFaa1RUZ184aUE3a2lOYll6SjRGcWZtM2taemNDU1F6NUNVRk9IV1JEbEF3MXZWOTMwOWJxa2dLWUFYb1dKeHdXVUVHZG9CWHlIZXRnX0FhekxhT2JKbFR4NU94NFJNenVlUF9OaDFnTzRWZHBkclFlb0dXWXVsRmhYU1VaM0U0S2xNdU0?oc=5",
+      "published": "2026-12-23T11:32:04+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "\"Je me suis toujours considéré comme libertarien sur les questions de société\" : quand Clint Eastwood parlait de politique",
+      "description": "Le géant du cinéma américain, mort mardi à l'âge de 96 ans, a également marqué les esprits en raison de ses prises de position politiques.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/je-me-suis-toujours-considere-comme-libertarien-sur-les-questions-de-societe-quand-clint-eastwood-parlait-de-politique_8341118.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-23T11:32:00+00:00",
+      "image": {
+        "url": "https://www.franceinfo.fr/pictures/fxnba_XISa0zbLJ05ajICllPFFw/0x0:3000x1687/1500x843/2026/12/23/6b2b73db074bc297013007.jpg",
+        "alt": "L'acteur et réalisateur Clint Eastwood lors de la convention nationale du Parti républicain, le 30 août 2012.",
+        "credit": "S / MAXPPP) Le panneau de la ville de Carmel-by-the-Sea (Etats-Unis), dirigée par Clint Eastwood de 1986 à 1988. (CRAIG LOVELL / MAXPPP)",
+        "caption": "L'acteur et réalisateur Clint Eastwood lors de la convention nationale du Parti républicain, le 30 août 2012. (RON SACHS / CONSOLIDATED NEWS"
+      }
+    },
+    {
+      "category": "france",
+      "title": "Clap de fin pour la légende du cinéma Clint Eastwood",
+      "description": "L'acteur et cinéaste américain Clint Eastwood, un grand d'Hollywood connu pour ses rôles de cow-boy taciturne, de flic brutal ou de vieillard faussement misanthrope, est mort mardi à l'âge de 96 ans, a annoncé une agente de la famille.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-clap-de-fin-pour-la-l%C3%A9gende-du-cin%C3%A9ma-clint-eastwood",
+      "published": "2026-12-23T11:05:28+00:00",
+      "image_note": "Visuel non récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Première rencontre Eisenkot - Trump : que faut-il retenir ?",
+      "description": "Le nouveau Premier ministre israélien Gadi Eisenkot a rencontré mardi 22 décembre Donald Trump en Floride pour un premier échange. Que faut-il retenir de cette rencontre et comment l'analyser ? Le décryptage de notre chroniqueur international, Gauthier Rybinski.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-premi%C3%A8re-rencontre-eisenkot-trump-que-faut-il-retenir",
+      "published": "2026-12-23T11:03:19+00:00",
+      "image_note": "Visuel non récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "EN DIRECT - Présidentielle 2027 : \"La dynamique est là\" pour Raphaël Glucksmann, assure Jérôme Guedj sur LCI",
+      "description": "EN DIRECT - Présidentielle 2027 : \"La dynamique est là\" pour Raphaël Glucksmann, assure Jérôme Guedj sur LCI TF1 Info",
       "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYTVUaWFNbXkxN1NxMVB4RWJoc1IzQzNEVzZOdzdfczRuTGplUzhMc2ZOSWdjbkwycWd1SFBwNHBrbW1NX3RJMk1yTDNvQnBzcjBsLW5XUU1OVnpFc0oybUR5LUE2MHRrRjNZYXNNZlBiZjBtanJpZFJWcklfQXhrQUg1Q25UeWg1ZjA3eElSTWJPUGhWSEF2TDJZSUhxb1RIZ1p4T1IxUmhhWEY2dFlabldxOGo2c0ZKWUFlWkUtSks2ejlRWHJ4Qkc0dlB1Z0NkUnE5cXJrUFZILWZt?oc=5",
-      "published": "2026-12-23T08:06:46+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Nicolas ose : La France va emprunter 340 milliards d'euros, un record !",
-      "description": "Nicolas ose : La France va emprunter 340 milliards d'euros, un record ! TF1+",
-      "source": "TF1+",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdWRWNUtacnVYM09ZNWtKbzZOQUlLVDFwalItWEtDX2NhTzRRaE1RcDl4M1JsbmpXUXM0bzhWODAwcnNIVEcyVjk4ZE8yUlBiOV8xaHk0RFk3cEpkRjRfY2d6bHRvVFJ6MW9ITGFBNkpkVzkzeTh5UVVJRTVOMWlueG1VSllYTF82dW0xYzJrZHFTZk5XZ002R1lYX0JFbEdtMWNWVjQ4N1NtRWlKdm5YTUtnSmg1Vi1KMURwLW02S3RKQWRWbGt0NnJTRHpwZjJjNzlweEthLXo?oc=5",
-      "published": "2026-12-23T08:00:18+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "\"La menace est toujours là\", déplore la compositrice ukrainienne Kateryna Rohova, après de nouveaux bombardements russes en Ukraine avant Noël",
-      "description": "À quelques heures d'une trêve de Noël, de nouveaux bombardements ont eu lieu dans la nuit de mardi à mercredi, faisant sept morts à Kiev et Zaporijia. Sur franceinfo, la compositrice ukrainienne Kateryna Rohova confesse ne plus avoir d'espoir sur un cessez-le-feu durable.",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-menace-est-toujours-la-deplore-la-compositrice-ukrainienne-kateryna-rohova-apres-de-nouveaux-bombardements-russes-en-ukraine-avant-noel_8341136.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-23T07:52:19+00:00",
-      "image": {
-        "url": "https://www.franceinfo.fr/pictures/vMb-EGGXgxWbWQaok0JTtOb23VA/0x23:1280x743/1500x843/2026/12/23/6b2b7b22d59dd603507569.jpg",
-        "alt": "Des bombardements russes à Kiev, le mercredi 23 décembre.",
-        "credit": "d'illustration. (georgeclerk / iStock Unreleased / GETTY)\" width=\"100\" height=\"100\" data-sizes=\"auto\"",
-        "caption": "Des bombardements russes à Kiev, le mercredi 23 décembre. (HANDOUT / STATE EMERGENSY SERVICE OF UKRAINE)"
-      }
-    },
-    {
-      "category": "france",
-      "title": "Gel de près de deux milliards d'euros supplémentaires pour les ministères : Eric Coquerel dénonce \"un coup de rabot dans le dos\"",
-      "description": "Gel de près de deux milliards d'euros supplémentaires pour les ministères : Eric Coquerel dénonce \"un coup de rabot dans le dos\" Franceinfo",
-      "source": "Franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbEtQVm9RVjR1Q1JvRTRuX0tVdmdQbzBuTHI1ejhfblFybGRtTW80bEFKU01yYlJLVURGVS1nQy1SRjNaLUZjSXotYWJ2aXNMcWVlZ21mZXpuV0psNlZyckNOdUtFYXZzU3UxZzctMnBSdjl0U250RzNkZ1JUQkpTZ3JxR1FsQkJKaFFUajJYZVlFdXZfX3ZNQnJqLXJabWc5aERMelBnYTJFZXZUSFJhTUVrMmpSYnpneTRwd2pxR0YwVkdwTXlDeENqSnNJQmlqUkdFQkFHQzIxemZFTjA3aW5CQ2Q5ci1KZm1uTTdmMjR1aEk4cXdicGJtSDhybGxSVzUyWE9hbjYzS2s?oc=5",
-      "published": "2026-12-23T07:33:41+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOVTM4SW14VUVqc0doVnlvQjM1YUhHWVlXbmlSSlAySV9veWI2UmZLNzItTE9BbkFqaV9ZemFad3RTSVcxeG5UNWI2a2NWTkpnOGNRa3B6SHYxZmpHbTMtSzdUaXNmLXFrc3lURTk1Q0VKdW1uS0ZrRmtjdEdDS2Y0Y2VMOTV4WHktWGx3c0NPSW9ZNDJrRGd5SVFBS0dTa1l1clhMMkwtakxxQ1V0d0JMcjFIMGdPaE9PQXN3YVFSNkhfdk5VUnNKRE94NW5IdFd4WXZpWDNvOGdCbWVLYVVMTVk0X2hEcW93Zk5XZXp5WFFXYlYtT1ZRR01wY29pUS1xTTItREhkQVdCaE42dnQtTmlNeTdwX1VwSENFUFgxVWd4a1k1dWZXUUplbVNzUFNTQmlzRlRhUVlHMUNuS19MM2RPeTdwQ0dnLTJUTnV0enU?oc=5",
+      "published": "2026-12-23T11:00:26+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says",
-      "description": "Japan announced last week it was overhauling its national security strategy and had approved sharp increases to the defence budget due to a \"strong sense of crisis\".",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/23/north-korea-threatens-to-target-japan-over-reckless-military-buildup-kcna-says",
-      "published": "2026-12-23T08:12:36+00:00",
+      "title": "Serbia's Student List nominates economics professor as prime minister",
+      "description": "Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became a frequent critic of former Serbian leader Aleksandar Vucic.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/serbia-dejan-soskic-new-prime-minister-student-list/a-80286458?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-23T11:56:00+00:00",
       "image": {
-        "url": "https://images.euronews.com/articles/stories/10/04/59/28/1200x675_cmsv2_417d18c4-82cb-55e1-8301-921137f07ca9-10045928.jpg",
-        "alt": "North Korea threatens to target Japan over 'reckless' military buildup, KCNA says",
-        "credit": "North Korean leader Kim Jong-un attends the meeting of the ruling Workers’ Party’s Central Committee in Pyongyang, 18-21 December, 2026 AP Photo",
-        "caption": "Members of the Japan Ground Self-Defence Force take part in a military drill in Gotemba, 15 March, 2022 AP"
+        "url": "https://static.dw.com/image/80285126_6.jpg",
+        "alt": "Dejan Soskic celebrates following the first results of the parliamentary election in Belgrade, Serbia",
+        "credit": "showing German Chancellor Friedrich Merz and India's Prime Minister Narendra Modi, both looking glum. Behind Modi are images of people in India protesting waving India's flag. Behi",
+        "caption": "Dejan Soskic was elected to parliament as part of a wave of Student List candidates Image: Marko Djurica/REUTERS"
       }
     },
     {
       "category": "international",
-      "title": "Des rayons X révèlent une déclaration de témoin modifiée sur un papyrus égyptien",
-      "description": "Des rayons X révèlent une déclaration de témoin modifiée sur un papyrus égyptien Euronews",
+      "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+      "description": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great loser from the two hours Gadi Eisenkot spent at Mar-a-Lago on Tuesday was potentially Netanyahu, and the destructive legacy of a foreign policy in search of security that has left wars in Lebanon, Gaz",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+      "published": "2026-12-23T11:55:29+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/264_179_1046_837/master/1046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4f2dd4026465cd5138dfac9c9adfd4b9",
+        "alt": "Gadi Eisenkot and Donald Trump stand side by side in front of their national flags, each giving a thumbs-up",
+        "credit": "Office of the Israeli prime minister/APAImages/Shutterstock Gadi Eisenkot and Donald Trump give thumbs-ups for the media at Mar-a-Lago. Photograph: Office of the Israeli prime mini",
+        "caption": "Gadi Eisenkot and Donald Trump give thumbs-ups for the media at Mar-a-Lago."
+      }
+    },
+    {
+      "category": "international",
+      "title": "Hollywood mourns death of screen legend Clint Eastwood | First Thing",
+      "description": "Actor and director, who died on his California ranch aged 96, described as ‘a towering, singular figure’. Plus: the best Black Christmas movies of all time Good morning. Clint Eastwood, a colossus of American cinema over eight decades, has died aged 96 . A family spokesperson said the actor and director died “among the rolling hills and old growth oaks, madrones and pines” on his ranch in Carmel, California, the seaside town where he once served as mayor. They described Eastwood as “a towering, ",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood",
+      "published": "2026-12-23T11:49:14+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/94bc2337e4d665d49d82c8b59adc72fa409a2a91/43_0_2466_1972/master/2466.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1e606bc854d44bd61abbf7e76688ae77",
+        "alt": "Clint Eastwood.",
+        "credit": "Warner Bros/Everett/Shutterstock Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director. Photograph: Warner Bros/Everett",
+        "caption": "Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director."
+      }
+    },
+    {
+      "category": "international",
+      "title": "L'Espagne confirme son retrait de l'Eurovision 2027 en raison de la présence d'Israël",
+      "description": "L'Espagne confirme son retrait de l'Eurovision 2027 en raison de la présence d'Israël Euronews",
       "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXR6S0FGV3lmd1FLMVdhSzg4d25tSy1taFA2VHpQTEtuNlJTdlpEblAwVTRGX0tGZ2o0dHlEamQ1VjFwSFpkRkZtMl9FWU5DOUFpQXl3LUNVNUxuakZjWXlUbFd6bWcwLUMtQnhKcElrejVjOWM2TVhtak82UjZ6TVAzNGxiN1F6VWd2Qllzbjc2cUFNTnZBMjU3dklvQjRVNWZCbi1ZZXRYcHhFU0pFcThiOHZZdw?oc=5",
-      "published": "2026-12-23T08:09:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYUJQcmpwUmJWZDRrRktvcUdyRTgzQkREN2pTMVBNZnhuS2xXYzlWYmxqdEVtV3RYWXBjZV9QSTRzQmhDbjlGUmstWXRIODNKcWJpMDhmQ3BYbXVxMlRyUGJRcnRSVjAxUzdxc0M3WXloSnVMTThvcnZlTWotd0ZqZ3p2d0hMckliVHIyZTlXMnVFNUhPQWhmb1NvMVZqTndlZzU3cG14ZDY2TW45ZHo3c3g3TERFc0Jr?oc=5",
+      "published": "2026-12-23T11:46:27+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Policing the past: X-rays reveal altered witness statement from ancient Egyptian papyrus testimony",
-      "description": "In 236 BC, a woman named Demetria gave evidence before a police chief in Egypt. Using X-rays, researchers in Germany have discovered that someone used a different ink to rewrite her name on the witness statement.",
+      "title": "Spain confirms Eurovision 2027 boycott over Israel's participation",
+      "description": "The Board of Directors of 'RTVE' has confirmed Spain's withdrawal from the Eurovision Song Contest for the second year in a row, deeming the reforms introduced by the European Broadcasting Union insufficient.",
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/23/policing-the-past-x-rays-reveal-altered-witness-statement-from-ancient-egyptian-papyrus-te",
-      "published": "2026-12-23T08:07:57+00:00",
+      "url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation",
+      "published": "2026-12-23T11:46:03+00:00",
       "image": {
-        "url": "https://images.euronews.com/articles/stories/10/04/25/34/1200x675_cmsv2_cd69530c-0dcb-5111-9276-fdf6ed28b2e0-10042534.jpg",
-        "alt": "Policing the past: X-rays reveal altered witness statement from ancient Egyptian papyrus testimony",
+        "url": "https://images.euronews.com/articles/stories/10/04/61/51/1200x675_cmsv2_3c0cfd73-8e66-5469-97d2-7c4e9046a4e9-10046151.jpg",
+        "alt": "Spain confirms Eurovision 2027 boycott over Israel's participation",
         "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
-        "caption": "Infrared images of both sides of the papyrus reveal the surviving Greek handwriting. Olivier Bonnerot and Grzegorz Nehring/npj Heritage Science"
+        "caption": "Dara, winner of Eurovision 2026, reacts on her return home to Sofia on Sunday 17 May 2026, after giving the south-eastern European country its first victory. Valentina Petrova / AP"
       }
     },
     {
       "category": "international",
-      "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-      "description": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-      "source": "BBC News — Monde",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T08:04:26+00:00",
+      "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+      "description": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
+      "published": "2026-12-23T11:45:11+00:00",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
-        "alt": "Jimmy Lai in a grey collared suit and a green surgical mask",
-        "credit": "during an interview with AFP news agency in Hong Kong\" loading=\"lazy\" src=\" srcSet=\" 240w, 320w, 480w, 624w, 800w, 976w\" width=\"1024\" height=\"576\" class=\"ssrcss-egie1y-Image edrdn9",
-        "caption": "Image caption, Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars"
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a8b751916-1797950325.jpg?resize=1920%2C1440",
+        "alt": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+        "credit": "of a historic building with the Red Cross emblem on its top facade.\"/>",
+        "caption": "The American Red Cross national headquarters building in Washington, DC [File: Mandel Ngan/AFP]"
       }
     },
     {
       "category": "international",
-      "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
-      "description": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-      "source": "BBC News — Monde",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-23T08:03:46+00:00",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
-        "alt": "Former Governor of National Bank of Serbia (NBS) and a candidate on the electoral list \"Student List - Students Win\", Dejan Soskic, celebrates following the first results of the parliamentary election in Belgrade, Serbia, October 25, 2026",
-        "credit": "shows the destruction of the Prva Iskra explosives factory and area surrounding it in Baric.\" loading=\"lazy\" src=\" srcSet=\" 240w, 320w, 480w, 624w, 800w, 976w\" width=\"1024\" height=",
-        "caption": "Image caption, Dejan Å oÅ¡kiÄ (R) is one of the very few figures on the Student List to have headed a major Serbian state institution Image caption, The 12 December disaster at BariÄ is likely to overshadow the first period of Student List government"
-      }
-    },
-    {
-      "category": "international",
-      "title": "La start-up norvégienne Space Lab mise sur Draken, sa fusée réutilisable",
-      "description": "La start-up norvégienne Space Lab mise sur Draken, sa fusée réutilisable Euronews",
+      "title": "What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two?",
+      "description": "Residents who have stayed throughout nearly five years of Russia's full-scale invasion told Euronews they were now considering leaving.",
       "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXBIVDF6RlhpVm9Id2JhelhRQmhNRHRMdFV6eXQtcVpUTU10V0VUS1dPeWFZLWtyb1ExelZBYm95Z01lY1hOd01jUlBjX0tTZl90RVpxdXVYcm9RdmtMMnBqTDBHbFB6RmRoOUkyWW91cVpkZzVhNjFZV0RBU0xQR2hqX1lsekZIR3BIMFBrSlRidE1LMWN3bkt2cEtzcVdLVmdMWnpydnEtQQ?oc=5",
-      "published": "2026-12-23T08:00:44+00:00",
+      "url": "https://www.euronews.com/2026/12/23/what-is-happening-in-zaporizhzhia-the-southern-ukrainian-city-russia-wants-to-cut-in-two",
+      "published": "2026-12-23T11:40:34+00:00",
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/04/61/48/1200x675_cmsv2_8f859286-becf-51d5-aff6-d294c3fd66db-10046148.jpg",
+        "alt": "What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two?",
+        "credit": "Rescue workers inspect a residential building damaged by a Russian airstrike in Zaporizhzhia, 23 December, 2026 AP Photo A rescue worker inspects a burned out car damaged by a Russ",
+        "caption": "People walk on a central beach as water in the Dnipro river dropped more than 4 metres after the explosion of the Kakhovka dam in Zaporizhzhia, 9 July, 2023 AP"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Vidéo. Les sculptures de neige géantes et les châteaux de glace de Harbin attirent les visiteurs d'hiver",
+      "description": "Vidéo. Les sculptures de neige géantes et les châteaux de glace de Harbin attirent les visiteurs d'hiver Euronews",
+      "source": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOElKUS1lUHNBNnJ5RVczOGFwQzNuZ0toUm5YX1NHZUg2ZlhkMG9GVkpTQjNVT2ZxN0VCUTlCTmdvdE1pWlV1N3RXa3h6dXVhYUVuRGF4b2JHQWFDeTNOdF9DZHdRdVVJLVVMbkVaV3R0Y1NJWnNYZk1ZeWR0aWE4cTZuOVVxUEtxWUtZWjA0RWY1WjBEX2J2VmthZUxadUpHRUNhem1wQ1gzU1VaVlF5amVscjRyc1Rnd2UyUGFxNjdKbmhfSHl1LXFR?oc=5",
+      "published": "2026-12-23T11:40:14+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Reusable rockets: The key to a more sustainable space industry? | Euronews Tech Talks",
-      "description": "Several companies, including the Norwegian start-up Space Lab, are developing reusable rockets to make access to space cheaper and more sustainable. But are reusable rockets really better for the environment?",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/23/reusable-rockets-the-key-to-a-more-sustainable-space-industry-euronews-tech-talks",
-      "published": "2026-12-23T08:00:44+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/02/66/28/1200x675_cmsv2_31272526-4afe-5e81-ae83-42e112b4aebe-10026628.jpg",
-        "alt": "Reusable rockets: The key to a more sustainable space industry? | Euronews Tech Talks",
-        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
-        "caption": ""
-      }
-    },
-    {
-      "category": "international",
-      "title": "Working across borders: What is labour mobility worth to Europe’s economy?",
-      "description": "Europe wants to boost cross-border mobility because cross-border labour mobility remains low. This is costing the bloc's economy, especially as Europe's working-age population is expected to shrink by 13% by 2060.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/23/working-across-borders-what-is-labour-mobility-worth-to-europes-economy",
-      "published": "2026-12-23T08:00:05+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/03/96/85/1200x675_cmsv2_e9d65f08-8826-59ee-bf9a-19873d8bf997-10039685.jpg",
-        "alt": "Working across borders: What is labour mobility worth to Europe’s economy?",
-        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
-        "caption": ""
-      }
     }
   ]
 }
