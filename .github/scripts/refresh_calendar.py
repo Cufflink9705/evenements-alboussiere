@@ -198,7 +198,7 @@ def event_active_and_in_window(comp, days: int) -> bool:
             return False
         if isinstance(end, datetime):
             end_local = end.replace(tzinfo=TZ) if end.tzinfo is None else end.astimezone(TZ)
-            return end_local >= NOW
+            return end_local > NOW
         return start_local >= NOW
     if start > horizon:
         return False
