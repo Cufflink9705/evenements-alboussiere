@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:29:48.027654+00:00",
+  "generated_at": "2026-12-23T08:12:07.691282+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -12,31 +12,33 @@
     "international": 8
   },
   "source_summary": {
-    "local_feeds_successful": 7,
-    "local_feeds_total": 7,
-    "google_queries_successful": 14,
+    "local_feeds_successful": 11,
+    "local_feeds_total": 11,
+    "google_queries_successful": 15,
     "google_queries_total": 15,
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 6,
-    "images_not_retrieved": 14
+    "images_with_verified_source_and_credit": 4,
+    "images_not_retrieved": 16,
+    "local_articles_geolocated": 0,
+    "local_articles_location_unverified": 4
   },
   "sources": [
     {
       "name": "Le Dauphiné Libéré — Ardèche",
       "ok": true,
-      "articles_added": 16
+      "articles_added": 19
     },
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 13
+      "articles_added": 14
     },
     {
       "name": "France 3 — Ardèche",
       "ok": true,
-      "articles_added": 6
+      "articles_added": 5
     },
     {
       "name": "France 3 — Drôme",
@@ -46,12 +48,32 @@
     {
       "name": "ICI — Drôme-Ardèche — À la une",
       "ok": true,
-      "articles_added": 37
+      "articles_added": 35
     },
     {
       "name": "ICI — Drôme-Ardèche — Infos",
       "ok": true,
+      "articles_added": 2
+    },
+    {
+      "name": "ICI — Drôme-Ardèche — Culture",
+      "ok": true,
+      "articles_added": 0
+    },
+    {
+      "name": "ICI — Drôme-Ardèche — Vie quotidienne",
+      "ok": true,
       "articles_added": 1
+    },
+    {
+      "name": "ICI — Drôme-Ardèche — Émissions",
+      "ok": true,
+      "articles_added": 1
+    },
+    {
+      "name": "ICI — Drôme-Ardèche — Dailymotion",
+      "ok": true,
+      "articles_added": 4
     },
     {
       "name": "Porte de DrômArdèche",
@@ -61,17 +83,17 @@
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 68
+      "articles_added": 67
     },
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 62
+      "articles_added": 63
     },
     {
       "name": "Google News — Valence Drôme",
       "ok": true,
-      "articles_added": 9
+      "articles_added": 8
     },
     {
       "name": "Google News — Privas Ardèche",
@@ -81,12 +103,12 @@
     {
       "name": "Google News — Annonay Ardèche",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 3
     },
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 71
+      "articles_added": 57
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -101,7 +123,7 @@
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 9
+      "articles_added": 7
     },
     {
       "name": "Google News — site:reuters.com/world",
@@ -125,255 +147,243 @@
     },
     {
       "name": "Google News — site:france24.com/en/international",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afrance24.com%2Fen%2Finternational&hl=fr&gl=FR&ceid=FR%3Afr"
+      "ok": true,
+      "articles_added": 0
     },
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 87
+      "articles_added": 56
     }
   ],
-  "source_errors": [
-    "Google News — site:france24.com/en/international: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afrance24.com%2Fen%2Finternational&hl=fr&gl=FR&ceid=FR%3Afr"
-  ],
-  "image_errors": [
-    "TF1 Info — https://news.google.com/rss/articles/CBMi8gFBVV95cUxONS1nQXFkdFUxTkFwdEEyM2NXMDVXVlZhWmxMS2d6S0RDd2hHWld5MWl2alZ5YUR6QWx3VTBuc2dwSVVTWGJvZXlZTENQOHJEOHFtM2RyVXo5WWNycTNHSEJqbFlNb21pOTR1WUhxQktEcjE1MHdEZUFTY29DanluUjY2bkxRc2JpUGJzN3JIVkMyWXlFZmdqalNoNEx6d3NjS2lkTG9XTW9SdzFpQWptOUdDbkZTZlZRTjljVnFLMWhzWmZ6UFNicm41LVF6Mmh3eWFacWJQYjdzZ1U0dFhScHNhTmswSDd4WThJbGJ4bHRhdw?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMi8gFBVV95cUxONS1nQXFkdFUxTkFwdEEyM2NXMDVXVlZhWmxMS2d6S0RDd2hHWld5MWl2alZ5YUR6QWx3VTBuc2dwSVVTWGJvZXlZTENQOHJEOHFtM2RyVXo5WWNycTNHSEJqbFlNb21pOTR1WUhxQktEcjE1MHdEZUFTY29DanluUjY2bkxRc2JpUGJzN3JIVkMyWXlFZmdqalNoNEx6d3NjS2lkTG9XTW9SdzFpQWptOUdDbkZTZlZRTjljVnFLMWhzWmZ6UFNicm41LVF6Mmh3eWFacWJQYjdzZ1U0dFhScHNhTmswSDd4WThJbGJ4bHRhdw?oc=5",
-    "franceinfo — https://news.google.com/rss/articles/CBMiggJBVV95cUxOcE5mUGpzY1dKWU5XaS0xQmpleWZsZkltU0g2bXVjU2NXcE5hbW93Qzd6NE03Y0VZOEFoajNQM0JYRFQ3eGRwc08xRk9QZGFTcFVOWG50WjZ2Tk9wSzJsaVFfNkZtYXlEeFg3ZGlIVFRpV2xZMDZuLV9ESjB0Rk5rRVZTeUdFNlVPUk9PdU94NG9ZQ3U5YTZQM3p1SkFuV1hSYVdFcHBkOWhHeHhaVTBtcm9CeFlQRnZRdVhqZ0daZnlZeFJkT0NpYmdrR1lmMnE0MWNnWmF0U2psdlNGLWVSSjNGZDI5UURQWUhraEEyTUdQNXJFZnhqa0huVkc0OWRremc?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMiggJBVV95cUxOcE5mUGpzY1dKWU5XaS0xQmpleWZsZkltU0g2bXVjU2NXcE5hbW93Qzd6NE03Y0VZOEFoajNQM0JYRFQ3eGRwc08xRk9QZGFTcFVOWG50WjZ2Tk9wSzJsaVFfNkZtYXlEeFg3ZGlIVFRpV2xZMDZuLV9ESjB0Rk5rRVZTeUdFNlVPUk9PdU94NG9ZQ3U5YTZQM3p1SkFuV1hSYVdFcHBkOWhHeHhaVTBtcm9CeFlQRnZRdVhqZ0daZnlZeFJkT0NpYmdrR1lmMnE0MWNnWmF0U2psdlNGLWVSSjNGZDI5UURQWUhraEEyTUdQNXJFZnhqa0huVkc0OWRremc?oc=5",
-    "20 Minutes — https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdkhBeFp1RXhfZWxUVVNiZng1OHljZlJqY0xBOUxsc003S01qc0RLVHI2Nm43eldjZVNGMlBLczI5eHZBRUN0c1dESmp1dTB1aV9DamwtTmhpdXV5QWlmMVhnNWVKb0NkTnIyRTJUeW8tUjk3UzVqSG1QMzJZZTdjNkNkS2JFZEhFT1Z5WTFBUi0wRGktTGg1Rm9sZHZFblMzVDRjM0NzVDA2RmdPcWwtQm1nd1l1RzE4b1ZEczZfSXBGWU1Wb1NLZG5FZEdKRUxIN1Z1eEtBZw?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdkhBeFp1RXhfZWxUVVNiZng1OHljZlJqY0xBOUxsc003S01qc0RLVHI2Nm43eldjZVNGMlBLczI5eHZBRUN0c1dESmp1dTB1aV9DamwtTmhpdXV5QWlmMVhnNWVKb0NkTnIyRTJUeW8tUjk3UzVqSG1QMzJZZTdjNkNkS2JFZEhFT1Z5WTFBUi0wRGktTGg1Rm9sZHZFblMzVDRjM0NzVDA2RmdPcWwtQm1nd1l1RzE4b1ZEczZfSXBGWU1Wb1NLZG5FZEdKRUxIN1Z1eEtBZw?oc=5",
-    "Turbo.fr — https://news.google.com/rss/articles/CBMiugFBVV95cUxNeEYwai1xZm5mSUw0XzlmSHFwcFhmUHJPQmVzWGZ3MlJkUWtaTm1DNFBBWGJqLXBtNk15TGlweEIzSEhoRDkzTzBYWEV4NzVSRjdwSzlybTB0U3BvVEpNZW9wQ2ZCMm1YQlZxU0wxTWstb1hIVzVSNUxxcEc0am1ZaWREVGtLUHFIOEQwU3d5aW9uR1FvaERwUFBOSmI3enZObHFEcEJrOVVfQW5lT3dYV2pqaXJjR2R2Umc?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMiugFBVV95cUxNeEYwai1xZm5mSUw0XzlmSHFwcFhmUHJPQmVzWGZ3MlJkUWtaTm1DNFBBWGJqLXBtNk15TGlweEIzSEhoRDkzTzBYWEV4NzVSRjdwSzlybTB0U3BvVEpNZW9wQ2ZCMm1YQlZxU0wxTWstb1hIVzVSNUxxcEc0am1ZaWREVGtLUHFIOEQwU3d5aW9uR1FvaERwUFBOSmI3enZObHFEcEJrOVVfQW5lT3dYV2pqaXJjR2R2Umc?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "Euronews.com — https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDE0MUliODF2SC1UQzdzRVl6M2U3SU9KUTBLSGV5Q0RWUzVrUzd2elBpM1UxX1NVZUdnVlRYcGN3Uml2b2ZIR1dEU0haQXVTYWRBZjV2RVluUU1VMWgyUi1LNEhmSVhhZ1Q3b2FEbThEd1MwMHdiLTUzQXZJTnhBZ2dmeHVobzdKQjRXYWNR?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDE0MUliODF2SC1UQzdzRVl6M2U3SU9KUTBLSGV5Q0RWUzVrUzd2elBpM1UxX1NVZUdnVlRYcGN3Uml2b2ZIR1dEU0haQXVTYWRBZjV2RVluUU1VMWgyUi1LNEhmSVhhZ1Q3b2FEbThEd1MwMHdiLTUzQXZJTnhBZ2dmeHVobzdKQjRXYWNR?oc=5",
-    "Euronews.com — https://news.google.com/rss/articles/CBMiywFBVV95cUxPbzNqZWNHSzR5WTZjNlNtQ3NXMlc0V3gzWWtFQzlrQWpBYU5RMGxqZ2phYklzbjAxcDYtaGt1N3R4OWcyVU5QeUdOY0RDbUV6SHRUeDFJV2RDMmExZ1FFR3JKa2FBYW02NjZfQTgxbkFodllNOW1FYWktWWw3Z1R4U2MtQVhGczN1bzNKVjloeS1vZzhxSUVMaU45ZTVuZkVHUFVGNW1nYnpwWkZtWGNmNUhSVHI2ZEVSbFhMVWotbjBuTHE5T1Mta2p0UQ?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMiywFBVV95cUxPbzNqZWNHSzR5WTZjNlNtQ3NXMlc0V3gzWWtFQzlrQWpBYU5RMGxqZ2phYklzbjAxcDYtaGt1N3R4OWcyVU5QeUdOY0RDbUV6SHRUeDFJV2RDMmExZ1FFR3JKa2FBYW02NjZfQTgxbkFodllNOW1FYWktWWw3Z1R4U2MtQVhGczN1bzNKVjloeS1vZzhxSUVMaU45ZTVuZkVHUFVGNW1nYnpwWkZtWGNmNUhSVHI2ZEVSbFhMVWotbjBuTHE5T1Mta2p0UQ?oc=5",
-    "Euronews.com — https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblhpRzhVQ2xsNzNMci1PU0lMTmJPNDNIUzdVWGFqNV9kU04zeXJ6YnpoMlRqMEZ3VVUyY0wxNkZVMVlQZ18wNVZKSGc1dVlVa3JXOFpxY3ZqemVLMW9SSGFtN083MFNfRUJxZVRuYkhmclNpaXMwYzVINVBaOEowZndUMjZ4dldyVl9aYkxSdGJXWmNoMXpmM05zWUxZNmdrWEd4NjhDNWZsQ1pqVnkxWFNaaVN4SURuT3NTWkktT1Bfdw?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblhpRzhVQ2xsNzNMci1PU0lMTmJPNDNIUzdVWGFqNV9kU04zeXJ6YnpoMlRqMEZ3VVUyY0wxNkZVMVlQZ18wNVZKSGc1dVlVa3JXOFpxY3ZqemVLMW9SSGFtN083MFNfRUJxZVRuYkhmclNpaXMwYzVINVBaOEowZndUMjZ4dldyVl9aYkxSdGJXWmNoMXpmM05zWUxZNmdrWEd4NjhDNWZsQ1pqVnkxWFNaaVN4SURuT3NTWkktT1Bfdw?oc=5&hl=en-US&gl=US&ceid=US:en"
-  ],
+  "source_errors": [],
+  "image_errors": [],
   "notes": [
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "14 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "16 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "Plan CASI : 2,88 millions d'euros versés à 506 agriculteurs drômois touchés par la sécheresse et les incendies de l'été",
-      "description": "Après les canicules et la sécheresse inédite de l'été 2026, ainsi que les incendies du Diois, 506 exploitations agricoles drômoises ont bénéficié, cet automne, de près de 2,88 millions d'euros d'aides. Ces indemnisations s'inscrivent dans le cadre du plan CASI, déployé à l'échelle nationale.",
+      "title": "Comme chaque Noël, l'association Vaincre les maladies lysosomales emballe des cadeaux à Valence et récolte des fonds",
+      "description": "Depuis 30 ans et l'installation de la FNAC au centre commercial Victor Hugo à Valence, l'association Vaincre les maladies lysosomales installe son stand et emballe des cadeaux pour les clients. \"Une bonne méthode pour récolter des fonds, et une bonne visibilité\" explique la responsable.",
       "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/plan-casi-2-88-millions-d-euros-verses-a-506-agriculteurs-dromois-touches-par-la-secheresse-et-les-incendies-de-l-ete-1743595?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-22T11:03:35+00:00",
+      "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-drome-ardeche/comme-chaque-noel-l-association-vaincre-les-maladies-lysosomales-emballe-des-cadeaux-a-valence-et-recolte-des-fonds-1500192?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-23T06:32:30+00:00",
       "department": "26",
       "department_name": "Drôme",
       "image": {
-        "url": "https://www.ici.fr/pikapi/images/ffc78352-ede2-49de-bbfc-465212ac6343/1200x630?webp=false",
+        "url": "https://www.ici.fr/pikapi/images/74cbca41-7546-4dfc-aacd-3233bdeca8ff/1200x630?webp=false",
         "alt": "illustration agrandir l'image",
-        "credit": "Radio France - Pierre-jean Pluvy",
-        "caption": "La sécheresse dans la Drôme de l'été 2026 a été la plus importante que le département ait connu depuis 1958."
-      }
+        "credit": "Radio France - Damien Triomphe",
+        "caption": "Devant la FNAC au centre commercial Vicor Hugo, les bénévoles de l'association se relaient depuis le 27 novembre"
+      },
+      "location_status": "not_verified",
+      "location_precision": null
     },
     {
       "category": "local",
-      "title": "\"On dirait que l'activité s'est arrêtée hier \" : grâce à la Fondation du Patrimoine, d'anciens moulinages de soie arrêtés depuis 80 ans vont revivre",
-      "description": "Parmi les douze projets retenus pour 2026 en Auvergne-Rhône-Alpes par le loto du patrimoine, d'anciennes fabriques de soie ardéchoises vont pouvoir redonner une nouvelle vie à des machines exceptionnellement bien conservées.",
-      "source": "France 3 — Ardèche",
-      "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/ardeche/on-dirait-que-l-activite-s-est-arretee-hier-grace-a-la-fondation-du-patrimoine-d-anciens-moulinages-de-soie-arretes-depuis-80-ans-vont-revivre-3469436.html",
-      "published": "2026-12-22T12:07:46+00:00",
+      "title": "\"Jean Ferrat s'extasiait devant la beauté de cette montagne\", plongée dans les souvenirs de Michel Drucker en Ardèche",
+      "description": "À l'occasion des fêtes de fin d'année, ICI Drôme Ardèche explore le lien particulier entre des personnalités et la Drôme ou l'Ardèche. Pour l'emblématique animateur télé Michel Drucker, c'est le village d'Antraigues et l'indéfectible amitié qui le liait à Jean Ferrat.",
+      "source": "ICI — Drôme-Ardèche — À la une",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/jean-ferrat-s-extasiait-devant-la-beaute-de-cette-montagne-plongee-dans-les-souvenirs-de-michel-drucker-en-ardeche-4116014?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-23T06:29:03+00:00",
       "department": "07",
       "department_name": "Ardèche",
       "image": {
-        "url": "https://france3-regions.franceinfo.fr/image/2UUlq4IMjx5G008BvzJCVjqCRfE/930x620/regions/2026/12/20/6b28089b7c22c204006940.jpg",
-        "alt": "Les Fabriques de Meyras, seul site ardéchois retenu en 2026 par le loto du patrimoine",
-        "credit": "ICI Rhône Alpes Meyras, village ardéchois de caractère",
-        "caption": "Les Fabriques de Meyras, seul site ardéchois retenu en 2026 par le loto du patrimoine • • •"
-      }
-    },
-    {
-      "category": "local",
-      "title": "Drôme. Neige en altitude : circulation délicate sur les routes du massif du Vercors",
-      "description": "Sur le massif du Vercors, les chutes de neige devraient durer toute la journée ce mardi 22 décembre.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/environnement/2026/12/22/neige-en-altitude-circulation-delicate-sur-les-routes-du-massif-du-vercors",
-      "published": "2026-12-22T09:29:00+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/DABEDF58-2B14-4D6E-A1F0-1772236A3E19/FB1200/photo-1797931778.jpg",
-        "alt": "La route d’accès à Font d’Urle est bien enneigée ce mardi 22 décembre matin. Photo webcam Cd26",
-        "credit": "webcam Cd26",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré La route d’accès à Font d’Urle est bien enneigée ce mardi 22 décembre matin."
-      }
-    },
-    {
-      "category": "local",
-      "title": "\"On est face à un mur d'investissements et on a les poches vides\" : les maires de l'Ardèche dénoncent le budget 2027",
-      "description": "Le budget 2027 de l'État rend la facture salée pour les communes et intercommunalités de l'Ardèche. Olivier Peverelli, le président de l'Association des maires du département, dénonce un manque à gagner de plus de 15 millions d'euros, pesant sur notamment sur les investissements.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/on-est-face-a-un-mur-d-investissements-et-on-a-les-poches-vides-les-maires-de-l-ardeche-denoncent-le-budget-2027-9444380?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-22T11:41:39+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image": {
-        "url": "https://www.ici.fr/pikapi/images/7bb2d197-542d-4a6b-b6b2-28e4a7b6e2e5/1200x630?webp=false",
+        "url": "https://www.ici.fr/pikapi/images/c279b11e-8ce8-4e35-902a-0e0ed8702772/1200x630?webp=false",
         "alt": "illustration agrandir l'image",
-        "credit": "Radio France - Bastien Chapelle",
-        "caption": "Olivier Peverelli, président de l'Association des maires de l'Ardèche, estime à 15,7 millions d'euros les pertes pour les communes et intercommunalités."
-      }
+        "credit": "Maxppp - Boris Rebeyrotte",
+        "caption": "Michel Drucker, ici en octobre 2026, a été ami durant 40 ans avec Jean Ferrat"
+      },
+      "location_status": "not_verified",
+      "location_precision": null
     },
     {
       "category": "local",
-      "title": "Vaucluse. “Brantes dans les étoiles” ou la magie d’un village d’artisans, à découvrir du 27 au 29 décembre",
-      "description": "Les 27, 28 et 29 décembre, c’est le retour de la biennale d’art “Brantes dans les étoiles” pour sa 12e édition. Découvrez le programme !",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/21/brantes-dans-les-etoiles-ou-la-magie-d-un-village-d-artisans",
-      "published": "2026-12-22T06:30:00+00:00",
+      "title": "Drôme : où déposer votre sapin de Noël après les fêtes à Montélimar ?",
+      "description": "Drôme : où déposer votre sapin de Noël après les fêtes à Montélimar ? Actu.fr",
+      "source": "Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTjlrYm9iaDUxT2YyQWl4NjM0VG1KbC1nQmd6RzBZSWpRVzZVek95alAwaENoNklCMzlvN2VCMFRlSmk2Z3FpMi1sTmQ0dFRwN0ZQYTZ4ZW1CZ19feUtLNnUxMERtUEJiMzFpaVp3Vm4yMGZwamRpRnNpaFFKUkt2RXFhWnJkZzRnQjA0RG1vMUo4U2ItUWItaXFPY3BLVmpwTzluSGVvVUhrWEdxR1ZOM3JKUnVUWEFxZjYzRW9ITWpRVWh2b1lqZGFoSG52UQ?oc=5",
+      "published": "2026-12-23T06:32:01+00:00",
       "department": "26",
       "department_name": "Drôme",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/ABBDF237-D660-481A-A1AD-C98E0892BEA3/FB1200/photo-1797873819.jpg",
-        "alt": "Les artisans donnent rendez-vous pendant trois jours, pour faire découvrir leur savoir-faire. Photo Laure Néron-Devoureix",
-        "credit": "Laure Néron-Devoureix",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré Les artisans donnent rendez-vous pendant trois jours, pour faire découvrir leur savoir-faire."
-      }
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "local",
-      "title": "En images. La folie Paul Seixas, l'Alpe d'Huez en majesté, la reine Célia Géry... Revivez l'année du cyclisme",
-      "description": "Qui oserait dire que les Alpes et ses environs ne sont pas une terre de vélo ? En 2026 encore, quelques-uns des moments les plus forts de la saison se sont joués sur nos routes, dans nos montagnes. L'Alpe d'Huez, point final du cinquième sacre de Tadej Pogacar sur le Tour de France. Le mont Ventoux, pour la première fois gravi par le peloton de la Grande Boucle féminine en août. Comment ne pas citer le nom de Célia Géry, époustouflante championne de France dans deux disciplines. Celui de Paul Ma",
+      "title": "Thierry, 55 ans. Ce boucher considère le vote comme un devoir et espère que « le salaire brut devienne le net »",
+      "description": "Dans le cadre de nos 500 portraits pour la présidentielle, étape en Ardèche. Au Teil, Thierry Veyrenche, 55 ans, s’est fait tout seul en travaillant 80 heures par semaine. Le boucher hyperactif emploie une trentaine de personnes. Pour lui, le futur président de la République aura deux réformes primordiales à mettre en place. « Le reste, on se débrouille. »",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/sport/2026/12/22/la-folie-paul-seixas-l-alpe-d-huez-en-majeste-la-reine-celia-gery-revivez-l-annee-du-cyclisme",
-      "published": "2026-12-22T11:05:00+00:00",
+      "url": "https://www.ledauphine.com/elections/2026/12/23/ce-boucher-qui-considere-le-vote-comme-un-devoir-espere-que-le-salaire-brut-devienne-le-net-pour-le-reste-on-se-debrouille",
+      "published": "2026-12-23T05:00:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/3DE24415-F7D1-408C-A645-E38A7D7A0C5D/NW_listB/ce-boucher-considere-le-vote-comme-un-devoir-et-espere-que-le-salaire-brut-devienne-le-net-1797973984.jpg",
+        "alt": "Thierry, 55 ans. Ce boucher considère le vote comme un devoir et espère que « le salaire brut devienne le net »",
+        "credit": "Ce boucher considère le vote comme un devoir et espère que « le salaire brut devienne le net »",
+        "caption": ""
+      },
       "department": "07",
       "department_name": "Ardèche",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Hockey sur glace - Division 1. « On est un peu dégouté » : Valence a explosé en vol dans le troisième tiers à Épinal",
+      "description": "Dans une partie équilibrée pendant deux tiers, Valence a complètement cédé dans la dernière période face un ensemble vosgien plus fringuant et bien plus efficace dans la zone de vérité mardi soir (7-2).",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/sport/2026/12/23/on-est-un-peu-degoute-valence-a-explose-en-vol-dans-le-troisieme-tiers-a-epinal",
+      "published": "2026-12-23T06:05:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/9B4C217A-B10C-4C97-BAB1-88B2D8F147C6/FB1200/photo-1797860735.jpg",
-        "alt": "28 décembre 2025 / Coupe du monde de cyclo-cross - Elle n'a même pas attendu 2026 pour s'adjuger la Coupe du monde juniors de cyclo-cross. Vainqueure de trois des quatre premières manches, la Vauclusienne Lise Revol est déjà assurée de s'of",
-        "credit": "Ebra/L'Alsace/Vincent Voegtlin 10 janvier 2026 / Championnats de France de cyclo-cross - Elle vient de fêter ses 20 ans, et pourtant, Célia Géry est déjà la plus forte. Véritable p",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré 28 décembre 2025 / Coupe du monde de cyclo-cross - Elle n'a même pas attendu 2026 pour s'adjuger la Coupe du monde juniors de cyclo-cross. Vainqueure de trois des quatre premières manches, la Vauclusienne Lise Revol est déjà assurée de s'offrir l'un des Graals de la saison dans les"
-      }
+        "url": "https://cdn-s-www.ledauphine.com/images/2D9939A0-3A7A-49F6-B5E2-20603BB2EB87/NW_listB/on-est-un-peu-degoute-valence-a-explose-en-vol-dans-le-troisieme-tiers-a-epinal-1795298759.jpg",
+        "alt": "Hockey sur glace - Division 1. « On est un peu dégouté » : Valence a explosé en vol dans le troisième tiers à Épinal",
+        "credit": "« On est un peu dégouté » : Valence a explosé en vol dans le troisième tiers à Épinal",
+        "caption": ""
+      },
+      "department": "26",
+      "department_name": "Drôme",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Drôme : Un jeune homme de 17 ans blessé à l’arme blanche",
+      "description": "Drôme : Un jeune homme de 17 ans blessé à l’arme blanche Chérie FM Annonay Vallée du Rhône",
+      "source": "Chérie FM Annonay Vallée du Rhône",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRUY4bjQ5d0VDaVNjNXpvYXItYVc2NkdCbVlBcFVhNHllYTg3RWZxdVdQZnduR2JnMm03Z2phZTNiTExzNTQzZTgwR3NDSVZ3VjZLYmJkVm1FVFdkWXRPNW1jVGg0dzVJZjNtSk9oNU90OGlIQ0l1RTI4YmE4OHV3b0xZNUdUcFpndks4Q2xVQ01jQlR2VlE?oc=5",
+      "published": "2026-12-22T20:28:57+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Récoltes en chute, prix des légumes en forte hausse... premier bilan d'une agriculture fragilisée en 2026",
-      "description": "Récoltes en chute, prix des légumes en forte hausse... premier bilan d'une agriculture fragilisée en 2026 TF1 Info",
+      "title": "Des retraits bien plus massifs que les dépôts : les épargnants continuent de se détourner du Livret A",
+      "description": "Des retraits bien plus massifs que les dépôts : les épargnants continuent de se détourner du Livret A TF1 Info",
       "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONS1nQXFkdFUxTkFwdEEyM2NXMDVXVlZhWmxMS2d6S0RDd2hHWld5MWl2alZ5YUR6QWx3VTBuc2dwSVVTWGJvZXlZTENQOHJEOHFtM2RyVXo5WWNycTNHSEJqbFlNb21pOTR1WUhxQktEcjE1MHdEZUFTY29DanluUjY2bkxRc2JpUGJzN3JIVkMyWXlFZmdqalNoNEx6d3NjS2lkTG9XTW9SdzFpQWptOUdDbkZTZlZRTjljVnFLMWhzWmZ6UFNicm41LVF6Mmh3eWFacWJQYjdzZ1U0dFhScHNhTmswSDd4WThJbGJ4bHRhdw?oc=5",
-      "published": "2026-12-22T12:24:37+00:00",
-      "image_note": "Visuel non récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Canicule, municipales, sports… avez-vous bien suivi l’actualité en Mayenne cette année ? Faites le test avec notre quiz 2026 !",
-      "description": "Canicule, municipales, sports… avez-vous bien suivi l’actualité en Mayenne cette année ? Faites le test avec notre quiz 2026 ! Ouest-France",
-      "source": "Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOTVJ6YnEyNTA3SG5UV3J2ZTVNdWdTdzZxdVoybVctX2haVEstY0RpaUdWM1ZQb0QwNnI0ZUdnNmluNV9KemdVQUFCcFg1TEM2bmVaUWZvV0EwX2JhWDhvdDg1eTZta2tablZEYW5RSlpKbXo2M2VPOFNQaFlUMnU0X2pZNVpXMTN6VDBLQUNqRlRjZk5RTnI1ZU1wcE9xYUVXZTduYWdSbHhVTVlVRzhUcFJKV2Z1a25zcG9Oa1I2Z0NVZGlIbGplYmVydkUzRnhiRHlTNWs4bVNYSThuaEZoZXZMakJsYW90b2M4bHRIYjlxMTVaWUt4c0N1TkY2TGtCN0Y5S0ZoejhWSkFNSGh2NnFQdTgyaHhqdGkwa0VkQ1Q2MWZZVEpBQTd5MGhfcDJmbmc?oc=5",
-      "published": "2026-12-22T11:01:16+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYTVUaWFNbXkxN1NxMVB4RWJoc1IzQzNEVzZOdzdfczRuTGplUzhMc2ZOSWdjbkwycWd1SFBwNHBrbW1NX3RJMk1yTDNvQnBzcjBsLW5XUU1OVnpFc0oybUR5LUE2MHRrRjNZYXNNZlBiZjBtanJpZFJWcklfQXhrQUg1Q25UeWg1ZjA3eElSTWJPUGhWSEF2TDJZSUhxb1RIZ1p4T1IxUmhhWEY2dFlabldxOGo2c0ZKWUFlWkUtSks2ejlRWHJ4Qkc0dlB1Z0NkUnE5cXJrUFZILWZt?oc=5",
+      "published": "2026-12-23T08:06:46+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "La Fédération française du prêt-à-porter féminin \"salue\" la prolongation des soldes d'hiver, et propose d'en \"mesurer les effets\"",
-      "description": "La Fédération française du prêt-à-porter féminin \"salue\" la prolongation des soldes d'hiver, et propose d'en \"mesurer les effets\" franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcE5mUGpzY1dKWU5XaS0xQmpleWZsZkltU0g2bXVjU2NXcE5hbW93Qzd6NE03Y0VZOEFoajNQM0JYRFQ3eGRwc08xRk9QZGFTcFVOWG50WjZ2Tk9wSzJsaVFfNkZtYXlEeFg3ZGlIVFRpV2xZMDZuLV9ESjB0Rk5rRVZTeUdFNlVPUk9PdU94NG9ZQ3U5YTZQM3p1SkFuV1hSYVdFcHBkOWhHeHhaVTBtcm9CeFlQRnZRdVhqZ0daZnlZeFJkT0NpYmdrR1lmMnE0MWNnWmF0U2psdlNGLWVSSjNGZDI5UURQWUhraEEyTUdQNXJFZnhqa0huVkc0OWRremc?oc=5",
-      "published": "2026-12-22T10:56:52+00:00",
-      "image_note": "Visuel non récupéré à la source."
+      "title": "Gel de près de deux milliards d'euros supplémentaires pour les ministères : Eric Coquerel dénonce \"un coup de rabot dans le dos\"",
+      "description": "Gel de près de deux milliards d'euros supplémentaires pour les ministères : Eric Coquerel dénonce \"un coup de rabot dans le dos\" Franceinfo",
+      "source": "Franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbEtQVm9RVjR1Q1JvRTRuX0tVdmdQbzBuTHI1ejhfblFybGRtTW80bEFKU01yYlJLVURGVS1nQy1SRjNaLUZjSXotYWJ2aXNMcWVlZ21mZXpuV0psNlZyckNOdUtFYXZzU3UxZzctMnBSdjl0U250RzNkZ1JUQkpTZ3JxR1FsQkJKaFFUajJYZVlFdXZfX3ZNQnJqLXJabWc5aERMelBnYTJFZXZUSFJhTUVrMmpSYnpneTRwd2pxR0YwVkdwTXlDeENqSnNJQmlqUkdFQkFHQzIxemZFTjA3aW5CQ2Q5ci1KZm1uTTdmMjR1aEk4cXdicGJtSDhybGxSVzUyWE9hbjYzS2s?oc=5",
+      "published": "2026-12-23T07:33:41+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Présidentielle sous tension, grabuge chez les écolos… Toute l’info du jour",
-      "description": "Présidentielle sous tension, grabuge chez les écolos… Toute l’info du jour 20 Minutes",
-      "source": "20 Minutes",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdkhBeFp1RXhfZWxUVVNiZng1OHljZlJqY0xBOUxsc003S01qc0RLVHI2Nm43eldjZVNGMlBLczI5eHZBRUN0c1dESmp1dTB1aV9DamwtTmhpdXV5QWlmMVhnNWVKb0NkTnIyRTJUeW8tUjk3UzVqSG1QMzJZZTdjNkNkS2JFZEhFT1Z5WTFBUi0wRGktTGg1Rm9sZHZFblMzVDRjM0NzVDA2RmdPcWwtQm1nd1l1RzE4b1ZEczZfSXBGWU1Wb1NLZG5FZEdKRUxIN1Z1eEtBZw?oc=5",
-      "published": "2026-12-22T10:50:00+00:00",
-      "image_note": "Visuel non récupéré à la source."
+      "title": "Carnac, il y a 7 000 ans, un monde déjà connecté",
+      "description": "Carnac, il y a 7 000 ans, un monde déjà connecté Public Sénat",
+      "source": "Public Sénat",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkV2a3pkRE5vclJrcmlCSXdhajdCWWlvMXBZd2syODBoT2R6NlJwLW1VRWY0b01UVGxPUEVHVjdZTFN5dzB3Y1BfQXVxQUtaU3gyQ0QyQzhyM1hZNXV4MDdvanhyUE1mYThVb2RvY2VEMnhmUUFmM2RkRGVtdUJWYnoxd2hVUTVOLUxZVDlRZ0ZZakpiV0prdF93?oc=5",
+      "published": "2026-12-23T07:00:19+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "RAM Rampage : le pick-up américain débarque en France à partir de 52 800 €",
-      "description": "RAM Rampage : le pick-up américain débarque en France à partir de 52 800 € Turbo.fr",
-      "source": "Turbo.fr",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeEYwai1xZm5mSUw0XzlmSHFwcFhmUHJPQmVzWGZ3MlJkUWtaTm1DNFBBWGJqLXBtNk15TGlweEIzSEhoRDkzTzBYWEV4NzVSRjdwSzlybTB0U3BvVEpNZW9wQ2ZCMm1YQlZxU0wxTWstb1hIVzVSNUxxcEc0am1ZaWREVGtLUHFIOEQwU3d5aW9uR1FvaERwUFBOSmI3enZObHFEcEJrOVVfQW5lT3dYV2pqaXJjR2R2Umc?oc=5",
-      "published": "2026-12-22T10:30:20+00:00",
-      "image_note": "Visuel non récupéré à la source."
+      "title": "Des centaines de migrants prisonniers sur une île en Thaïlande",
+      "description": "Des centaines de migrants prisonniers sur une île en Thaïlande Franceinfo",
+      "source": "Franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUWdaZVRFNnBuQ0dPUG5xSEpONXZIVXBxa1VqVWFtX0RmRlZ2MHlRZWRDbXNtR0xSQXlCZjJ3RjEtOUhfUkRZNENMM3l3VklIYloyN0tqQVpwVXFDOXFpUjFKX3M5aDNiS2JGQWExeDBHaWxXbmJyMFFhdHBrYk9fbUkxcWVOaExKY01BWTVSSlBTbGpRejR1WWZvbExnU3REajRBTUxxdDQ3TkRMLTB0c09naFY3bkJ3MHMxbS1Ib2s4VTBlTjREenln?oc=5",
+      "published": "2026-12-23T07:00:02+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "France-Chili, première rencontre de Gaël Monfils comme capitaine, aura lieu à Caen",
-      "description": "France-Chili, première rencontre de Gaël Monfils comme capitaine, aura lieu à Caen L'Équipe",
-      "source": "L'Équipe",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNekpJdnNUZTVqRnpGZG1GUjd0N2VrLWI0M0xPZVBPelJvRFJ6ZXAwX0FCQThaWWFkN0I1UnJhTVB2RkdMNmVmdWd0VVh0eG9GRzZlRXpKd0ViU0ZZSEhPWkxjc0hXeEhIMW0zcVlDbkpFbEItNEpUNWdpZXo0eUFpdUFmZ2hPMTBoRDNmd2xqRTMxUjk3Y0pXQU5feDRqam9uNXpLUzUxREl3bnFXdTg2ZVk3WGdLTS1jLW9EeEEzOXJzN2Q2MmpvTw?oc=5",
-      "published": "2026-12-22T10:16:10+00:00",
+      "title": "Présidentielle 2027 : 5 choses à savoir sur l’organisation du scrutin",
+      "description": "Présidentielle 2027 : 5 choses à savoir sur l’organisation du scrutin Public Sénat",
+      "source": "Public Sénat",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWY2NlhqcWU2bDh3UkdDdkVUSm80dV9HeVJ3a08zTnZCclY1eVNxdUJhT3ZDWW1pZjlhUzJXNzhQeS1TNDR0VlZ0WmxoNFduck1oc1BDcy0yT0VIbzRqOHczQmtHQ2pxeUZvd1NWWEd0YlB6TUZpWE8xSWI0NlZEbGdKSnIyQWpweHM4TDJlLTZPSVBSUVlvRlZ6Z3pYbmhTNGVpc1dCYk1EZ2s3ZVVXd3F0NXE?oc=5",
+      "published": "2026-12-23T06:02:45+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "\"Confinement sécuritaire\" : à Lyon, 1600 commerçants et la préfecture s'opposent sur les conséquences économiques des manifestations en Presqu'île",
+      "description": "\"Confinement sécuritaire\" : à Lyon, 1600 commerçants et la préfecture s'opposent sur les conséquences économiques des manifestations en Presqu'île France 3 Régions",
+      "source": "France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOV2diUHRBMk5YVmVkUWFLTWVvY0praFVkcUxzR0JkMWlVZUx0UW14R2l5Rk9JRkxVQngyQ29mWHVMNmVrdmFJNnphb3RKR19KY1NLWjRwcTFMa2VtbVFSYVdLS2Q1MVk4RDVPektmR3lIOG81YzdKZl9uWi03WW9oLUxyZmtVbFFlUE5lU0Vub3MxNjFhcUhzNkNuaWtubXpraE9EcjY3V0NPRmhwUjN2bVVTSmIxUlg0N1BpbjB4QVhESmtaUDFpNndDYTZTSzJMMlV3T0xyNTdESF8tZ2RmR1NnRHBfd1VzWklvVlFTb1loaGwzTmNtMklVckN2OW11TnFpa25sUlJraExJcml0UUExcUR3ZWJ4MGtSbWg3dFFxUU96NXhrZzhKYmFkSjliUDJTQl9nbVZjbFhuZTBqTjR5aHoyOGs?oc=5",
+      "published": "2026-12-23T04:45:03+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Explosions en Serbie : le bilan s'alourdit à 20 morts",
-      "description": "Explosions en Serbie : le bilan s'alourdit à 20 morts Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMDE0MUliODF2SC1UQzdzRVl6M2U3SU9KUTBLSGV5Q0RWUzVrUzd2elBpM1UxX1NVZUdnVlRYcGN3Uml2b2ZIR1dEU0haQXVTYWRBZjV2RVluUU1VMWgyUi1LNEhmSVhhZ1Q3b2FEbThEd1MwMHdiLTUzQXZJTnhBZ2dmeHVobzdKQjRXYWNR?oc=5",
-      "published": "2026-12-22T11:41:24+00:00",
-      "image_note": "Visuel non récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Vidéo. Les sculpteurs de neige de Changbai glissent du Cloud Top Heavenly Palace",
-      "description": "Vidéo. Les sculpteurs de neige de Changbai glissent du Cloud Top Heavenly Palace Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXozUjVfNVNiY2hDV2pSUkR2V3RyLUc4Zk5Nb1JkMDEwb1F3QUs2MS1IeXBNS3lYekdSMDNrN1A3YWNIVmQ3emZRaXg0ek5vSXd4TjRjU3AzZ2FLek5mUmVvS2tCUUFxclM1YlZBVFd4ejlNUVdBOEwtSm9vMUNveVV4Z3pWODYxaUNNb1ExWUZaMGVTYmdueFFPeHdyVF9sVjdvTEtJcmktZFdycEEyeU82Nmg?oc=5",
-      "published": "2026-12-22T11:30:41+00:00",
+      "title": "Des rayons X révèlent une déclaration de témoin modifiée sur un papyrus égyptien",
+      "description": "Des rayons X révèlent une déclaration de témoin modifiée sur un papyrus égyptien Euronews",
+      "source": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXR6S0FGV3lmd1FLMVdhSzg4d25tSy1taFA2VHpQTEtuNlJTdlpEblAwVTRGX0tGZ2o0dHlEamQ1VjFwSFpkRkZtMl9FWU5DOUFpQXl3LUNVNUxuakZjWXlUbFd6bWcwLUMtQnhKcElrejVjOWM2TVhtak82UjZ6TVAzNGxiN1F6VWd2Qllzbjc2cUFNTnZBMjU3dklvQjRVNWZCbi1ZZXRYcHhFU0pFcThiOHZZdw?oc=5",
+      "published": "2026-12-23T08:09:04+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Vidéo. L’info du jour | 22 décembre 2026 - Mi-journée",
-      "description": "Vidéo. L’info du jour | 22 décembre 2026 - Mi-journée Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNDVSTUZEdU1hWThOVFhpd2xxTW9Ea1Jhc3BLaV9RSjZocW5oUDBSN0Z5WVBkN1BKenUtVTcyb0hENDR5MzJiamtLY0twMzMxZzZqRDhJRVVaZUpSM0gwUENYYnM0OW1GaFRCQU9nd3lmZjJ6UnM4cGdMWk1WLW5IMThkQVVnTDN0U0E?oc=5",
-      "published": "2026-12-22T11:00:53+00:00",
+      "title": "La start-up norvégienne Space Lab mise sur Draken, sa fusée réutilisable",
+      "description": "La start-up norvégienne Space Lab mise sur Draken, sa fusée réutilisable Euronews",
+      "source": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXBIVDF6RlhpVm9Id2JhelhRQmhNRHRMdFV6eXQtcVpUTU10V0VUS1dPeWFZLWtyb1ExelZBYm95Z01lY1hOd01jUlBjX0tTZl90RVpxdXVYcm9RdmtMMnBqTDBHbFB6RmRoOUkyWW91cVpkZzVhNjFZV0RBU0xQR2hqX1lsekZIR3BIMFBrSlRidE1LMWN3bkt2cEtzcVdLVmdMWnpydnEtQQ?oc=5",
+      "published": "2026-12-23T08:00:44+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "L'Europe domine le classement Kuoni des destinations de digital detox, avec l'Islande en tête",
-      "description": "L'Europe domine le classement Kuoni des destinations de digital detox, avec l'Islande en tête Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY1h2eHRBMnRFZ2VqNXNsVDZ1LVlsOGt5YTNVbjhBNWdSaE83MW1WemdTNUpqdGRlcWctQXVqWGVWNDZleThvWGJuWi0xbFloOWEwWWpFajVTVGc3QmJCYl93NlB2T1FuTXRxbktSVnJvcFB0NjZDUlh1SlpTT2dEcnA2X2xnZ3lLRnJvYncwMXpYcWtDXzNibjFBLTVscThfQlhwOTNhWVE1cWFvcWM0M1FJNlNlUlBnWkRRSzd5TzlNZDQ?oc=5",
-      "published": "2026-12-22T10:57:54+00:00",
+      "title": "Vidéo. À Stonehenge, druides et visiteurs célèbrent le premier lever de soleil après le solstice",
+      "description": "Vidéo. À Stonehenge, druides et visiteurs célèbrent le premier lever de soleil après le solstice Euronews",
+      "source": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR1J2LUNITkdsbmt6eTJxZ0dLcHJuNFFTRGpBTk5BTWpUb2lGeEczRGhWQVJ0RHcwWE9NUVhBcGdJOURxbm91d3pCLTI5bk81SjNkQTVBVXVIR1Z4UHVMOUxjMl9ERFBRMlVhempwRTJMMTFrRjhRZnp2RWV6ekhYazhpeUJDNVZwT2VPUzZ0dm1KcF9UUlp2dUtuVUVfdFl0aHJCT3JGeXBRNFRsd0VvZHBYNHJqWlkwSzdBTkZ4Z2t3ZmpDdXptWQ?oc=5",
+      "published": "2026-12-23T07:39:26+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Les chercheurs tchèques testent une appli vocale pour repérer la fatigue des pilotes",
-      "description": "Les chercheurs tchèques testent une appli vocale pour repérer la fatigue des pilotes Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRUk0bXRSajRIQVo1cklKTmdqRUd0X3Z6LXBCcGVoX1BOb1NqbVd6MjgxWDV2aEJxNElLVjd5SU1Nd2xBZXVoRjFQWWVCZUZNU0FvUkxucHNQTDQ3cUFaNENrMndTNTk4WHZSLUQ2WTh2clNXLTVaS1VUVHZTVGtBckJGbzRvNE9BQ05BMjMwQ0ppcTRNRTJVc002SXVmZFVXTU9pelJfVUFPVzFCNmNxTWgtWnlPcnp2UHd3?oc=5",
-      "published": "2026-12-22T10:56:05+00:00",
+      "title": "Noël sous pression : les prix alimentaires s'envolent à Chypre, beaucoup moins en Grèce",
+      "description": "Noël sous pression : les prix alimentaires s'envolent à Chypre, beaucoup moins en Grèce Euronews",
+      "source": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFpmbXg5cXNsSVIxWEMzY0syc0w1SjhSVmVRUFFlR2FoNm0yUWhmRF84LWViWkk2MzBqMnJsdC1jcjljTHIwSHJxSGItd3RZb1Bhczgyb1FLUGxMOGh1aHpGUjdFVkxUTnlCc0pHRkVidGVrMVJZMVo4TERPZTRQZjl3aThKcFY3Zm93a1hjQm1faWlkMmp4Wjc2WG5jMTlwRUc3NUdOYnVFYnJMQ0h6bkM5djRlT2U1cEE?oc=5",
+      "published": "2026-12-23T07:34:11+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Des volontaires perçoivent des textures avec un troisième pouce robotique éteint",
-      "description": "Des volontaires perçoivent des textures avec un troisième pouce robotique éteint Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnZhbkFNQmtSb1RaVmgzQnZWMWRleWNjcTdfcGtrZVRnLUJ1R1ZWZF9vaWRVbUxPak04RVFHeVhjRjFmaWN4RlF0NjJhazh3OHZJakNOb185SzRVdFFfajZ5Z3Noc0Q3bHVDQnAzeE5BdjJ1QllPeUdKOTZfYk5GLVJLc2YwSXN5VGl0S09NVzBmNjJDb0FoS0N5aEpfLWtUVDNYOVJqVV9sUGhnTldDY09GUWRkdw?oc=5",
-      "published": "2026-12-22T10:41:47+00:00",
+      "title": "Clint Eastwood, légende de Hollywood, est mort à 96 ans",
+      "description": "Clint Eastwood, légende de Hollywood, est mort à 96 ans Euronews",
+      "source": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZU14THlsNXdjYlNSeldEMi04RG9Nb2pZMTlWLWpBeGhoWWtBQ1JoS3BrUmVoTDFGU254QWgydjlBQy1ubV9tS2Q5bmpIUHdLdFVYTWZvdloyNm5CWVFMNHZuYlFtaVpreGhsOUpDLTdXckUtUXVoRHQ1bXhEMmw2a3hjSVZFM050ejFtNFlZcHpxZw?oc=5",
+      "published": "2026-12-23T06:58:37+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Vidéo. En Équateur, la ville de San Vicente demande plus d'aide après la mort de 19 morts dans des inondations",
-      "description": "Vidéo. En Équateur, la ville de San Vicente demande plus d'aide après la mort de 19 morts dans des inondations Euronews.com",
+      "title": "Serbie : le GRU soupçonné d'avoir utilisé des drones pour faire exploser l'usine",
+      "description": "Serbie : le GRU soupçonné d'avoir utilisé des drones pour faire exploser l'usine Euronews.com",
       "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbzNqZWNHSzR5WTZjNlNtQ3NXMlc0V3gzWWtFQzlrQWpBYU5RMGxqZ2phYklzbjAxcDYtaGt1N3R4OWcyVU5QeUdOY0RDbUV6SHRUeDFJV2RDMmExZ1FFR3JKa2FBYW02NjZfQTgxbkFodllNOW1FYWktWWw3Z1R4U2MtQVhGczN1bzNKVjloeS1vZzhxSUVMaU45ZTVuZkVHUFVGNW1nYnpwWkZtWGNmNUhSVHI2ZEVSbFhMVWotbjBuTHE5T1Mta2p0UQ?oc=5",
-      "published": "2026-12-22T09:55:28+00:00",
-      "image_note": "Visuel non récupéré à la source."
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVFSalF2cDc0M2RVTWZxX2ZXelNQSUNmTFRDck9saWZHeXN5STU2OGtyNEljVV81TUJDZjJ3UFVoSlMza2N0UWE3bktZWGlkMDVReWlDYzBXZnhsN0lkNHVhMV9LSEZZakttYmdZOHhhNi1ha3E1NE1zdWkyZE1manpQbl9Cb0dKMDR5S2FRTVJTUEl2eXJYTnNDZl9ia1dnVkoyaWp6SGRsQThONS1yTA?oc=5",
+      "published": "2026-12-23T06:54:38+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "La directrice générale de Commerzbank va quitter son poste après la prise de contrôle par UniCredit",
-      "description": "La directrice générale de Commerzbank va quitter son poste après la prise de contrôle par UniCredit Euronews.com",
+      "title": "Trump écarte de nouvelles frappes contre l’Iran après sa rencontre avec le Premier ministre israélien",
+      "description": "Trump écarte de nouvelles frappes contre l’Iran après sa rencontre avec le Premier ministre israélien Euronews.com",
       "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblhpRzhVQ2xsNzNMci1PU0lMTmJPNDNIUzdVWGFqNV9kU04zeXJ6YnpoMlRqMEZ3VVUyY0wxNkZVMVlQZ18wNVZKSGc1dVlVa3JXOFpxY3ZqemVLMW9SSGFtN083MFNfRUJxZVRuYkhmclNpaXMwYzVINVBaOEowZndUMjZ4dldyVl9aYkxSdGJXWmNoMXpmM05zWUxZNmdrWEd4NjhDNWZsQ1pqVnkxWFNaaVN4SURuT3NTWkktT1Bfdw?oc=5",
-      "published": "2026-12-22T09:45:37+00:00",
-      "image_note": "Visuel non récupéré à la source."
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0FnME82OE5kVURQN3hwT0I3X082NWoydzVhQU5XdlBKNTdoY1lIVGtYRHdUZDE2OWFyZXJsSmpzLVRpd2xLNUZNdnFYcTdrU25jM3hpdEZsajZiUnpkQWcyODZPY2NCMndGY1g5N1hlU0h4dmVIbFlxa3BZNm52M095aFNVeWt4blJPUWNCaGJHdVVXVEpDcDkzbjdrVzZRU2Iwb285eW5xblZIZGMzT2RRYWlNdktaQVhHbU9NZmoyQmM?oc=5",
+      "published": "2026-12-23T06:15:49+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "Singapour, premier au monde pour le vieillissement en bonne santé selon une étude",
+      "description": "Singapour, premier au monde pour le vieillissement en bonne santé selon une étude Euronews",
+      "source": "Euronews",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRWN6THRoYVBLREN4amtxRVRGSTJXUUU3cjZXemFyeTJBUVRtdWlpaXh6UFFheXpkMVZuWFRybXYzOG4wVmtaZFI4YmUxTXFKbjZEcVhnNGlpX1VOeDloV2FOZ1otY0p4ZzUzZ25KTEVETzNMa285dklXU3JYTzU1VVg5MGJfMS0yVHUzM0t3MHM3ajk0bGp4UlpRazZ1WmM1WUJTa05wMS0zYXFZV2xxalN3XzQtUQ?oc=5",
+      "published": "2026-12-23T06:15:43+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     }
   ]
 }
