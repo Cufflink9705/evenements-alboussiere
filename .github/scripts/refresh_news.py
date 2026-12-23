@@ -203,10 +203,11 @@ def seed_previous_items() -> None:
         record = dict(old)
         key = canonical_url(record["url"])
         title_key = norm(record["title"])
-        if not key or not title_key or key in seen_urls or title_key in seen_titles:
+        title_signature = f"{record['category']}:{title_key}"
+        if not key or not title_key or key in seen_urls or title_signature in seen_titles:
             continue
         seen_urls.add(key)
-        seen_titles.add(title_key)
+        seen_titles.add(title_signature)
         if record.get("category") == "local" and not record.get("department"):
             dept = infer_department("local", record.get("title", ""), record.get("description", ""), record.get("url", ""), record.get("source", ""))
             if dept:
