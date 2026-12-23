@@ -47,6 +47,16 @@ LOCAL_FEEDS = [
 ]
 
 # Requêtes de secours indépendantes : un terme géographique simple par flux.
+DIRECT_NEWS_FEEDS = [
+    ("france", "franceinfo — Titres", "https://www.francetvinfo.fr/titres.rss"),
+    ("france", "France 24 — Français", "https://www.france24.com/fr/rss"),
+    ("international", "BBC News — Monde", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+    ("international", "The Guardian — Monde", "https://www.theguardian.com/world/rss"),
+    ("international", "Euronews", "https://www.euronews.com/rss"),
+    ("international", "Al Jazeera — Monde", "https://www.aljazeera.com/xml/rss/all.xml"),
+    ("international", "Deutsche Welle", "https://rss.dw.com/rdf/rss-en-all"),
+]
+
 GOOGLE_QUERIES = [
     ("local", "Ardèche"),
     ("local", "Drôme"),
@@ -400,7 +410,25 @@ for source, url in LOCAL_FEEDS:
         source_errors.append(f"{source}: {type(exc).__name__}: {exc}")
         source_status.append({"name": source, "ok": False, "error": str(exc)})
 
-# 2) Google News complète les flux locaux et fournit les grands titres nationaux.
+# 2) Flux directs nationaux et internationaux : moins de dépendance à Google News.
+direct_success = 0
+for category, source, url in DIRECT_NEWS_FEEDS:
+    try:
+        response = session.get(url, timeout=TIMEOUT)
+        response.raise_for_status()
+        added = 0
+        for title, link, description, raw_date, _feed_source, rss_media in extract_entries(response.text):
+            published = parse_date(raw_date)
+            if published and add_entry(category, title, link, description,
+                                       published, source, NEWS_WINDOW, raw_date_only(raw_date), rss_media):
+                added += 1
+        direct_success += 1
+        source_status.append({"name": source, "ok": True, "articles_added": added})
+    except Exception as exc:
+        source_errors.append(f"{source}: {type(exc).__name__}: {exc}")
+        source_status.append({"name": source, "ok": False, "error": str(exc)})
+
+# 3) Google News complète les flux directs et sert de source de secours.
 google_success = 0
 for category, query in GOOGLE_QUERIES:
     url = "https://news.google.com/rss/search?" + urlencode({
@@ -563,6 +591,8 @@ payload = {
     "source_summary": {
         "local_feeds_successful": local_success,
         "local_feeds_total": len(LOCAL_FEEDS),
+        "direct_feeds_successful": direct_success,
+        "direct_feeds_total": len(DIRECT_NEWS_FEEDS),
         "google_queries_successful": google_success,
         "google_queries_total": len(GOOGLE_QUERIES),
         "articles_selected": len(kept),
