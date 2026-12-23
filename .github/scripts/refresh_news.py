@@ -497,6 +497,8 @@ def geocode_local_articles(records: list[dict]) -> None:
             continue
         match = find_commune(item)
         if not match:
+            for field in ("latitude", "longitude", "location_name"):
+                item.pop(field, None)
             item["location_status"] = "not_verified"
             item["location_precision"] = None
             continue
@@ -534,6 +536,8 @@ def geocode_local_articles(records: list[dict]) -> None:
                 "location_status": "approximate",
             })
         else:
+            for field in ("latitude", "longitude", "location_name"):
+                item.pop(field, None)
             item["location_status"] = "not_verified"
             item["location_precision"] = None
 
