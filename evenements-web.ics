@@ -4,7 +4,7 @@ PRODID:-//Cufflink9705//Agenda Alboussiere//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALDESC:Événements publics autour d’Alboussière \; horizon 60 jo
- urs \; calendrier actualisé le 23/12/2026 à 13:02 (Europe/Paris).
+ urs \; calendrier actualisé le 24/12/2026 à 06:01 (Europe/Paris).
 X-WR-CALNAME:Agenda événements autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
@@ -82,26 +82,6 @@ LOCATION:140 chemin de Champvert\, 07140\, Les Vans\, Com-com Pays des Van
  s en Cévennes\, FR
 URL:https://www.ardeche-guide.com/fete-manifestation/exposition-dalice-gru
  n-8044547/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite libre de l'Abbatiale de Cruas
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261224
-DTSTAMP:2026-12-23 12:02:03+00:00
-UID:visitelibredelabbatialedecruas2026110207350cruassurlesbordsdurhnefr@ev
- enements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Venez découvrir à votre rythme\, la majestueuse abbatiale de
-  Cruas ! Chef d’œuvre de l’architecture romane\, elle recèle de nomb
- reux trésors : la crypte et son fabuleux bestiaire\, une mosaïque\, et s
- urtout la rare tribune monastique et ses chapiteaux.\n\nSource vérifiée 
- : https://www.ardeche-guide.com/fete-manifestation/visite-libre-de-labbati
- ale-de-cruas-6828533/ | Découverte : 2026-12-11T05:58:19+01:00 | Distance
-  approximative depuis Alboussière : 41.6 km
-LAST-MODIFIED:2026-12-23 12:02:03+00:00
-LOCATION:07350\, Cruas\, Sur les bords du Rhône\, FR
-URL:https://www.ardeche-guide.com/fete-manifestation/visite-libre-de-labba
- tiale-de-cruas-6828533/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Exposition Carrefour des Arts – Olivier Muhlhoff
@@ -247,22 +227,6 @@ LAST-MODIFIED:2026-12-23 12:02:03+00:00
 LOCATION:26000 Valence\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
  71053/feeries-d-hiver-village-de-noel-7402764/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fééries d’Hiver – Ateliers créatifs
-DTSTART:20261128
-DTEND:20261224
-DTSTAMP:2026-12-23 12:02:03+00:00
-UID:ateliers-creatifs@evenements-alboussiere
-CATEGORIES:Famille et nature
-DESCRIPTION:Sessions annoncées les 28 novembre\, 5\, 13\, 19 et 23 décem
- bre\, principalement l’après-midi. Vérifier les horaires précis de ch
- aque date.
-LAST-MODIFIED:2026-12-23 12:02:03+00:00
-LOCATION:Village de Noël\, centre-ville\, 26000 Valence
-STATUS:CONFIRMED
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-ateliers-creatif
- s/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Exposition
@@ -581,21 +545,6 @@ URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur
  -isere-2983011/la-patinoire-de-romans-les-halles-romanaises-8099983/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fééries d’Hiver – Déambulations musicales
-DTSTART:20261219
-DTEND:20261224
-DTSTAMP:2026-12-23 12:02:03+00:00
-UID:deambulations@evenements-alboussiere
-CATEGORIES:Famille et nature
-DESCRIPTION:Déambulations annoncées les 19\, 20 et 23 décembre\, l’ap
- rès-midi. Accès libre.
-LAST-MODIFIED:2026-12-23 12:02:03+00:00
-LOCATION:Centre-ville\, 26000 Valence
-STATUS:CONFIRMED
-URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-deambulations-mu
- sicales/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Les Soirées de Chauvet – parcours lumineux et sonore
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20270104
@@ -666,44 +615,6 @@ LOCATION:Centre-ville\, 26000 Valence
 STATUS:CONFIRMED
 URL:https://www.drome-cestmanature.com/sit/feeries-dhiver-mascottes-surpri
  ses-de-noel/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Exposition : peinture\, sculpture et dessins
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-DTSTAMP:2026-12-23 12:02:03+00:00
-UID:expositionpeinturesculptureetdessins2026122326750gnissieuxdrmefrance@e
- venements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Venez découvrir les oeuvres de Sophie Bofis (Peintre plastici
- enne)\, Philippe Robin (Dessin)\, Peggy Lisch (Sculpteuse). Vernissage ven
- dredi 4 Décembre à partir de 19\n\nSource vérifiée : https://www.valen
- ce-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-p
- einture-sculpture-et-dessins-8070229/ | Découverte : 2026-12-23T09:10:15+
- 01:00 | Distance approximative depuis Alboussière : 31.1 km
-LAST-MODIFIED:2026-12-23 12:02:03+00:00
-LOCATION:26750 Génissieux\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux
- -3016333/exposition-peinture-sculpture-et-dessins-8070229/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite de la ferme Intégrale
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-DTSTAMP:2026-12-23 12:02:03+00:00
-UID:visitedelafermeintgrale2026122326730labaumedhostundrmefrance@evenement
- s-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Rangez vos bottes de cheval\, à la Ferme Intégrale on ne par
- le pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remi
- s au goût du jour cette méthode\n\nSource vérifiée : https://www.valen
- ce-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite
- -de-la-ferme-integrale-6395122/ | Découverte : 2026-12-23T09:10:15+01:00 
- | Distance approximative depuis Alboussière : 39.0 km
-LAST-MODIFIED:2026-12-23 12:02:03+00:00
-LOCATION:26730 La Baume-D’Hostun\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-d
- hostun-3011195/visite-de-la-ferme-integrale-6395122/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Balade « Pas à pas l’hiver » aux Estables
