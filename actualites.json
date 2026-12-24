@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:03:45.149241+00:00",
+  "generated_at": "2026-12-24T05:05:14.337832+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -21,26 +21,26 @@
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 10,
-    "images_not_retrieved": 10,
-    "local_articles_geolocated": 0,
-    "local_articles_location_unverified": 2
+    "images_with_verified_source_and_credit": 19,
+    "images_not_retrieved": 1,
+    "local_articles_geolocated": 3,
+    "local_articles_location_unverified": 3
   },
   "sources": [
     {
       "name": "Le Dauphiné Libéré — Ardèche",
       "ok": true,
-      "articles_added": 19
+      "articles_added": 18
     },
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 13
+      "articles_added": 19
     },
     {
       "name": "Le Dauphiné Libéré — Département Ardèche",
       "ok": true,
-      "articles_added": 5
+      "articles_added": 8
     },
     {
       "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
@@ -50,27 +50,27 @@
     {
       "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
       "ok": true,
-      "articles_added": 14
+      "articles_added": 12
     },
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
       "ok": true,
-      "articles_added": 6
+      "articles_added": 9
     },
     {
       "name": "France 3 — Ardèche",
       "ok": true,
-      "articles_added": 6
+      "articles_added": 4
     },
     {
       "name": "France 3 — Drôme",
       "ok": true,
-      "articles_added": 2
+      "articles_added": 3
     },
     {
       "name": "ICI — Drôme-Ardèche — À la une",
       "ok": true,
-      "articles_added": 35
+      "articles_added": 36
     },
     {
       "name": "ICI — Drôme-Ardèche — Infos",
@@ -85,7 +85,7 @@
     {
       "name": "ICI — Drôme-Ardèche — Vie quotidienne",
       "ok": true,
-      "articles_added": 0
+      "articles_added": 3
     },
     {
       "name": "ICI — Drôme-Ardèche — Émissions",
@@ -105,37 +105,37 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 32
+      "articles_added": 30
     },
     {
       "name": "France 24 — Français",
       "ok": true,
-      "articles_added": 21
+      "articles_added": 23
     },
     {
       "name": "BBC News — Monde",
       "ok": true,
-      "articles_added": 23
+      "articles_added": 27
     },
     {
       "name": "The Guardian — Monde",
       "ok": true,
-      "articles_added": 38
+      "articles_added": 39
     },
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 46
+      "articles_added": 48
     },
     {
       "name": "Al Jazeera — Monde",
       "ok": true,
-      "articles_added": 25
+      "articles_added": 24
     },
     {
       "name": "Deutsche Welle",
       "ok": true,
-      "articles_added": 24
+      "articles_added": 20
     },
     {
       "name": "Google News — Ardèche",
@@ -145,12 +145,12 @@
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 55
+      "articles_added": 59
     },
     {
       "name": "Google News — Valence Drôme",
       "ok": true,
-      "articles_added": 9
+      "articles_added": 6
     },
     {
       "name": "Google News — Privas Ardèche",
@@ -160,12 +160,12 @@
     {
       "name": "Google News — Annonay Ardèche",
       "ok": true,
-      "articles_added": 2
+      "articles_added": 5
     },
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 48
+      "articles_added": 55
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -175,12 +175,12 @@
     {
       "name": "Google News — site:publicsenat.fr/actualites",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 2
     },
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 6
     },
     {
       "name": "Google News — site:reuters.com/world",
@@ -210,65 +210,50 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 62
+      "articles_added": 53
     }
   ],
   "source_errors": [],
-  "image_errors": [
-    "France 24 — Français — https://www.france24.com/fr/vid%C3%A9o/20261223-clap-de-fin-pour-la-l%C3%A9gende-du-cin%C3%A9ma-clint-eastwood — HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/fr/vid%C3%A9o/20261223-clap-de-fin-pour-la-l%C3%A9gende-du-cin%C3%A9ma-clint-eastwood",
-    "France 24 — Français — https://www.france24.com/fr/vid%C3%A9o/20261223-premi%C3%A8re-rencontre-eisenkot-trump-que-faut-il-retenir — HTTPError: 403 Client Error: Forbidden for url: https://www.france24.com/fr/vid%C3%A9o/20261223-premi%C3%A8re-rencontre-eisenkot-trump-que-faut-il-retenir"
-  ],
+  "image_errors": [],
   "notes": [
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "10 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "1 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "ZAZIE, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 21 mai 2027",
-      "description": "ZAZIE, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 21 mai 2027 Unidivers",
-      "source": "Unidivers",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLXF4WGxYMktKMVZLQ0lnWTV2bVRlMUtrakd5Z2owQlFCYWZFUDh1UnZkWG1jZTk1UXVFMGxSaFM2SEVseWtZUzlUQlB2bXlGWl9GMERTTjdaWG1Hc0NCaGdNZ01NQzdwS1NZRldJR0t5dzZDSng4a2NVckJPVmdXZDRsVkttU1RNWXg3SS1UVG1wdnBGYTRrVTBsYTVRZkkzWTB2LQ?oc=5",
-      "published": "2026-12-23T09:48:30+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Ardèche : un magasin touché par un incendie aux Vans",
-      "description": "Le magasin \"Cristel Kora\", aux Vans, a été touché par un incendie ce mercredi 23 décembre. Les pompiers de l'Ardèche ont pu maîtriser le feu, mais une partie de la marchandise est partie en fumées. La gérante de la boutique appelle désormais à la solidarité pour tout nettoyer.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/les-vans/ardeche-un-magasin-touche-par-un-incendie-aux-vans-4532612?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-23T11:46:23+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
-    },
-    {
-      "category": "local",
-      "title": "AMINE RADI, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 13 avril 2027",
-      "description": "AMINE RADI, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 13 avril 2027 Unidivers",
-      "source": "Unidivers",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRWtJM250M1p4ckMtb0FqWDJRTTZNQnRIVGhfcWEzOXhGekQ5UzI5VmhUMkZrZ2hDRkNrdUU0TXlUbFQwLWtOV3RtN3Z0WF9adHJJQWtQdDRoUWdsX2ZrU2pKaXl4UkpjNHNKY2theU1YVXJ1enVwekZiSF9WbzBMMzFsM1ZYNU5zcDJsVFZ4LTRCb01EZ1pFTHVnRnZTN2ZRWmRYamxObzdQcXc?oc=5",
-      "published": "2026-12-23T09:48:30+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Ardèche. Les Vans : un départ de feu dans un magasin rapidement maîtrisé",
-      "description": "Les sapeurs-pompiers de l'Ardèche sont intervenus ce mercredi 23 décembre à 10 h 56 pour un départ de feu dans un magasin situé au 13 rue du Marché, sur la commune des Vans (Ardèche).",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/23/les-vans-un-depart-de-feu-dans-un-magasin-rapidement-maitrise",
-      "published": "2026-12-23T11:25:00+00:00",
+      "title": "Loriol-sur-Drôme. Une soirée poilante chez les Alcoolytes et la classe 2008",
+      "description": "Dimanche 20 décembre, les Alcoolytes et la classe 2008 ont uni leurs forces pour accueillir la royauté 2027 des Bouviers.",
+      "source": "Le Dauphiné Libéré — Valence Rhône-Crussol",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/23/une-soiree-poilante-chez-les-alcoolytes-et-la-classe-2008",
+      "published": "2026-12-23T22:19:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/5821BA0E-E061-47CD-8410-556F506E7E7D/NW_listB/les-vans-un-depart-de-feu-dans-un-magasin-rapidement-maitrise-1798025109.jpg",
-        "alt": "Ardèche. Les Vans : un départ de feu dans un magasin rapidement maîtrisé",
-        "credit": "Les Vans : un départ de feu dans un magasin rapidement maîtrisé",
+        "url": "https://cdn-s-www.ledauphine.com/images/A44FFC2C-FC48-4852-8631-467E31AD977B/NW_listB/une-soiree-poilante-chez-les-alcoolytes-et-la-classe-2008-1798064350.jpg",
+        "alt": "Loriol-sur-Drôme. Une soirée poilante chez les Alcoolytes et la classe 2008",
+        "credit": "Une soirée poilante chez les Alcoolytes et la classe 2008",
+        "caption": ""
+      },
+      "department": "26",
+      "department_name": "Drôme",
+      "latitude": 44.7518413,
+      "longitude": 4.822279,
+      "location_name": "Loriol-sur-Drôme",
+      "location_precision": "commune",
+      "location_status": "approximate"
+    },
+    {
+      "category": "local",
+      "title": "Ardèche. Elle explique pourquoi elle fête Noël en solo depuis quatre ans : « Je veux penser un peu à moi »",
+      "description": "Qui a dit que Noël devait se faire en grand comité ? À 55 ans, Mathilde Claustrat a fait un choix qui peut surprendre : depuis quatre ans, elle passe les fêtes de Noël seule, loin des grandes réunions familiales. Un moment de tranquillité pleinement assumé, pour profiter à son rythme de sa maison ardéchoise et se recentrer sur elle-même.",
+      "source": "Le Dauphiné Libéré — Département Ardèche",
+      "url": "https://www.ledauphine.com/societe/2026/12/24/elle-explique-pourquoi-elle-fete-noel-en-solo-depuis-quatre-ans-je-veux-penser-un-peu-a-moi",
+      "published": "2026-12-24T05:05:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/C2D8FB77-835B-471E-B8B3-F133B50F88AC/NW_listB/elle-explique-pourquoi-elle-fete-noel-en-solo-depuis-quatre-ans-je-veux-penser-un-peu-a-moi-1798062609.jpg",
+        "alt": "Ardèche. Elle explique pourquoi elle fête Noël en solo depuis quatre ans : « Je veux penser un peu à moi »",
+        "credit": "Elle explique pourquoi elle fête Noël en solo depuis quatre ans : « Je veux penser un peu à moi »",
         "caption": ""
       },
       "department": "07",
@@ -278,26 +263,75 @@
     },
     {
       "category": "local",
-      "title": "ILYES DJADEL, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 12 mai 2027",
-      "description": "ILYES DJADEL, Palais des Congrès – Charles Aznavour, MONTÉLIMAR – 12 mai 2027 Unidivers",
-      "source": "Unidivers",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd0p4b3J6ZmZMQTFqQ2VlRTFFTHlFUTVSMFVIUzdDRzNycmxraVZRT2RDLUx6SjR4eEl0SG5KNExPamtxaVQ5bDh5TTJHYlI4MGNFMDZoR2ZtYnlCci1zQTYtR1M4aHoxXzhTMkFRV2VSbWVKN2diUFVMVllBd0s0N2xOU2N2MkhVWDE2QWh4dkFPTHBnNlMzWE1BRDVuQzJqZlFHT3NWZVdjNkdvanc?oc=5",
-      "published": "2026-12-23T09:48:03+00:00",
+      "title": "Livron-sur-Drôme | Loriol-sur-Drôme. Le père Noël a rencontré les jeunes rugbymen de Lovali XV",
+      "description": "Vendredi 18 décembre, l’ambiance était à la fête à la salle Simone-Signoret de Livron-sur-Drôme. Le père Noël avait donné rendez-vous aux jeunes licenciés de l’école de rugby de Lovali XV, réunis pour l’occasion avec leurs parents.",
+      "source": "Le Dauphiné Libéré — Valence Rhône-Crussol",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/23/le-pere-noel-a-rencontre-les-jeunes-rugbymen-de-lovali-xv",
+      "published": "2026-12-23T22:19:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/A728B5E8-6FD9-41BD-AF0C-158D294246EE/NW_listB/le-pere-noel-a-rencontre-les-jeunes-rugbymen-de-lovali-xv-1798064350.jpg",
+        "alt": "Livron-sur-Drôme | Loriol-sur-Drôme. Le père Noël a rencontré les jeunes rugbymen de Lovali XV",
+        "credit": "Le père Noël a rencontré les jeunes rugbymen de Lovali XV",
+        "caption": ""
+      },
       "department": "26",
       "department_name": "Drôme",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "latitude": 44.7518413,
+      "longitude": 4.822279,
+      "location_name": "Loriol-sur-Drôme",
+      "location_precision": "commune",
+      "location_status": "approximate"
     },
     {
       "category": "local",
-      "title": "En images. Ben Dhiman et Blandine L'Hirondel rois de l'UTMB, Aurélien Dunand-Pallaz dompte le GR20... Revivez l'année du trail et de l'athlétisme",
-      "description": "Des performances, encore et encore, toute l'année, sur toutes les pistes et tous les sentiers. Le record du GR20, battu par François D'Haene avant d'être explosé par Aurélien Dunand-Pallaz. La démonstration de Ben Dhiman autour du mont Blanc. Ludovic Pommeret, légende du Colorado. Les frères Collet sur le toit de la France à Albi, ou encore Mélina Robert-Michon qui bat un record aux championnats d'Europe... Revivez les grands moments de cette année en images.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/sport/2026/12/23/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-owsx",
-      "published": "2026-12-23T11:05:00+00:00",
+      "title": "Présidentielle. 40 adhérents du Parti communiste ardéchois sortent du bois pour soutenir publiquement Jean-Luc Mélenchon",
+      "description": "Les communistes ardéchois se rallient au candidat de La France Insoumise (LFI) et demandent à celui du PCF, Fabien Roussel, de se retirer.",
+      "source": "Le Dauphiné Libéré — Département Ardèche",
+      "url": "https://www.ledauphine.com/elections/2026/12/24/40-adherents-du-parti-communiste-ardechois-sortent-du-bois-pour-soutenir-publiquement-jean-luc-melenchon",
+      "published": "2026-12-24T05:05:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/24F99ECE-39E1-4DCE-AC4C-2326CD115FBE/NW_listB/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-1797870003.jpg",
-        "alt": "En images. Ben Dhiman et Blandine L'Hirondel rois de l'UTMB, Aurélien Dunand-Pallaz dompte le GR20... Revivez l'année du trail et de l'athlétisme",
-        "credit": "Ben Dhiman et Blandine L'Hirondel rois de l'UTMB, Aurélien Dunand-Pallaz dompte le GR20... Revivez l'année du trail et de l'athlétisme",
+        "url": "https://cdn-s-www.ledauphine.com/images/84133A99-8F24-46E7-ADAE-D2620087C562/NW_listB/40-adherents-du-parti-communiste-ardechois-sortent-du-bois-pour-soutenir-publiquement-jean-luc-melenchon-1798051454.jpg",
+        "alt": "Présidentielle. 40 adhérents du Parti communiste ardéchois sortent du bois pour soutenir publiquement Jean-Luc Mélenchon",
+        "credit": "40 adhérents du Parti communiste ardéchois sortent du bois pour soutenir publiquement Jean-Luc Mélenchon",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Loriol-sur-Drôme. La belle solidarité des handballeurs pour le premier lancer de peluches",
+      "description": "Après la belle soirée de handball remportée samedi 19 décembre par les Loriolais aux dépens de Cournon-d’Auvergne, les dirigeants du HBCL ont fait les comptes de l’opération réalisée en faveur des Restos du cœur avec le premier Lancer de peluches à la fin du match.",
+      "source": "Le Dauphiné Libéré — Valence Rhône-Crussol",
+      "url": "https://www.ledauphine.com/sport/2026/12/23/la-belle-solidarite-des-handballeurs-pour-le-premier-lancer-de-peluches",
+      "published": "2026-12-23T22:19:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/3DCB5529-78B5-48EF-A709-990F366AD36F/NW_listB/la-belle-solidarite-des-handballeurs-pour-le-premier-lancer-de-peluches-1798064351.jpg",
+        "alt": "Loriol-sur-Drôme. La belle solidarité des handballeurs pour le premier lancer de peluches",
+        "credit": "La belle solidarité des handballeurs pour le premier lancer de peluches",
+        "caption": ""
+      },
+      "department": "26",
+      "department_name": "Drôme",
+      "latitude": 44.7518413,
+      "longitude": 4.822279,
+      "location_name": "Loriol-sur-Drôme",
+      "location_precision": "commune",
+      "location_status": "approximate"
+    },
+    {
+      "category": "local",
+      "title": "Rugby. Après avoir quitté La Rochelle, Romain Carmignani en passe de rebondir dans un autre club de Top 14 ?",
+      "description": "Quelques semaines après l'annonce de son départ immédiat de La Rochelle, l'Ardéchois Romain Carmignani devrait retrouver un banc en Top 14 la saison prochaine.",
+      "source": "Le Dauphiné Libéré — Département Ardèche",
+      "url": "https://www.ledauphine.com/sport/2026/12/24/apres-avoir-quitte-la-rochelle-romain-carmignani-en-passe-de-rebondir-dans-un-autre-club-de-top-14",
+      "published": "2026-12-24T05:05:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/B04419B6-95FF-4C77-B6DD-206427C5A6BF/NW_listB/apres-avoir-quitte-la-rochelle-romain-carmignani-en-passe-de-rebondir-dans-un-autre-club-de-top-14-1776793543.jpg",
+        "alt": "Rugby. Après avoir quitté La Rochelle, Romain Carmignani en passe de rebondir dans un autre club de Top 14 ?",
+        "credit": "Après avoir quitté La Rochelle, Romain Carmignani en passe de rebondir dans un autre club de Top 14 ?",
         "caption": ""
       },
       "department": "07",
@@ -307,169 +341,194 @@
     },
     {
       "category": "france",
-      "title": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
-      "description": "Malgré le soutien des Ecologistes à Jean-Luc Mélenchon, le candidat de Place publique a enregistré plusieurs soutiens de poids en décembre. Dès la rentrée, l'essayiste veut réduire l'écart face aux favoris des sondages, ce qu'il n'avait pas réussi à faire après la primaire.",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-23T11:33:05+00:00",
-      "image": {
-        "url": "https://www.franceinfo.fr/pictures/ab-UNRYyryOLyqzLFsPHgOGqopg/0x39:7286x4137/1500x843/2026/12/22/6b2a918d2b62d401464526.jpg",
-        "alt": "L'élu et militant contre le narcotrafic Amine Kessaci aux côtés du candidat Place publique à l'élection présidentielle, Raphaël Glucksmann, à Marseille, le 22 décembre 2026.",
-        "credit": "images FFhandball).\" data-author-date=\"franceinfo: sport - 23/12\" data-content-url=\" >",
-        "caption": "L'élu et militant contre le narcotrafic Amine Kessaci aux côtés du candidat Place publique à l'élection présidentielle, Raphaël Glucksmann, à Marseille, le 22 décembre 2026. (MIGUEL MEDINA / AFP)"
-      }
-    },
-    {
-      "category": "france",
-      "title": "Les placards, symbole du mouvement étudiant qui secoue la France",
-      "description": "Les placards, symbole du mouvement étudiant qui secoue la France Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdHJSdDhxTm11TmUzVWMxMlNGRGFaa1RUZ184aUE3a2lOYll6SjRGcWZtM2taemNDU1F6NUNVRk9IV1JEbEF3MXZWOTMwOWJxa2dLWUFYb1dKeHdXVUVHZG9CWHlIZXRnX0FhekxhT2JKbFR4NU94NFJNenVlUF9OaDFnTzRWZHBkclFlb0dXWXVsRmhYU1VaM0U0S2xNdU0?oc=5",
-      "published": "2026-12-23T11:32:04+00:00",
+      "title": "Championnat de France de cyclo-cross : La sélection Auvergne-Rhône-Alpes",
+      "description": "Championnat de France de cyclo-cross : La sélection Auvergne-Rhône-Alpes DirectVelo",
+      "source": "DirectVelo",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORWxoSHgwdVRJUXRnc3ZTUkd3Wi1nNVI2YS15LW5Lb0gzNWdZV0UyTTdWblZjQVhoV1laaUxaTnVubVRZZ2dvVm5OblNJUWRnUEJSX3FubTB3RGhfY1VHV3JVQ0hOYy1uRlhVcV9fTFBmR3dDU2FmYVllMWpVR0kyVXZEY1REY0RfeWFUY3NKNURHVEw3NzlPaFJqM19rYUx4TnVkUWRybXdtbHI4Y04tSmJxSVU?oc=5",
+      "published": "2026-12-24T04:05:28+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "\"Je me suis toujours considéré comme libertarien sur les questions de société\" : quand Clint Eastwood parlait de politique",
-      "description": "Le géant du cinéma américain, mort mardi à l'âge de 96 ans, a également marqué les esprits en raison de ses prises de position politiques.",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/je-me-suis-toujours-considere-comme-libertarien-sur-les-questions-de-societe-quand-clint-eastwood-parlait-de-politique_8341118.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-23T11:32:00+00:00",
-      "image": {
-        "url": "https://www.franceinfo.fr/pictures/fxnba_XISa0zbLJ05ajICllPFFw/0x0:3000x1687/1500x843/2026/12/23/6b2b73db074bc297013007.jpg",
-        "alt": "L'acteur et réalisateur Clint Eastwood lors de la convention nationale du Parti républicain, le 30 août 2012.",
-        "credit": "S / MAXPPP) Le panneau de la ville de Carmel-by-the-Sea (Etats-Unis), dirigée par Clint Eastwood de 1986 à 1988. (CRAIG LOVELL / MAXPPP)",
-        "caption": "L'acteur et réalisateur Clint Eastwood lors de la convention nationale du Parti républicain, le 30 août 2012. (RON SACHS / CONSOLIDATED NEWS"
-      }
-    },
-    {
-      "category": "france",
-      "title": "Clap de fin pour la légende du cinéma Clint Eastwood",
-      "description": "L'acteur et cinéaste américain Clint Eastwood, un grand d'Hollywood connu pour ses rôles de cow-boy taciturne, de flic brutal ou de vieillard faussement misanthrope, est mort mardi à l'âge de 96 ans, a annoncé une agente de la famille.",
+      "title": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+      "description": "La Russie et l'Ukraine ont entamé mercredi soir le premier de trois cessez-le-feu de 48 heures prévus pendant les fêtes de fin d'année, après des frappes russes qui ont fait au moins douze morts et privé 330 000 foyers d'électricité à Kiev. Le Kremlin menace d'une réplique \"massive et immédiate\" en cas de rupture de la trêve, tandis que Volodymyr Zelensky promet de \"répondre par la pareille\".",
       "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-clap-de-fin-pour-la-l%C3%A9gende-du-cin%C3%A9ma-clint-eastwood",
-      "published": "2026-12-23T11:05:28+00:00",
-      "image_note": "Visuel non récupéré à la source."
+      "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+      "published": "2026-12-23T22:42:56+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/632d86fc-ff21-11f1-ab8a-93f4f5b28d02/w:1280/p:16x9/AP26357591865393.jpg",
+        "alt": "Un immeuble endommagé par un missile russe, le 23 décembre 2026 à Kiev.",
+        "credit": "Efrem Lukatsky, AP",
+        "caption": "Un immeuble endommagé par un missile russe le 23 décembre 2026 à Kiev."
+      }
     },
     {
       "category": "france",
-      "title": "Première rencontre Eisenkot - Trump : que faut-il retenir ?",
-      "description": "Le nouveau Premier ministre israélien Gadi Eisenkot a rencontré mardi 22 décembre Donald Trump en Floride pour un premier échange. Que faut-il retenir de cette rencontre et comment l'analyser ? Le décryptage de notre chroniqueur international, Gauthier Rybinski.",
+      "title": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
+      "description": "Les observateurs internationaux européens restent prudents sur la capacité de la Russie à respecter le cessez-le-feu qui doit durer deux jours.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-23T22:29:15+00:00",
+      "image": {
+        "url": "https://www.franceinfo.fr/pictures/ZpFQVPgTvj5Arbw06m9cTHRowic/0x312:5992x3682/1500x843/2026/12/23/6b2c4a1332bf3292420837.jpg",
+        "alt": "Personnes se tenant dans un parc à Kiev, le 23 décembre 2026.",
+        "credit": "d'archive prise depuis un avion de chasse de l'armée de l'air finlandaise, diffusée le 23 décembre 2026, montre le lieu où elle a intercepté un objet volant isolé dans la région de",
+        "caption": "Personnes se tenant dans un parc à Kiev, le 23 décembre 2026. (ROMAN PILIPEY / AFP)"
+      }
+    },
+    {
+      "category": "france",
+      "title": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
+      "description": "Afin d'\"éviter des interruptions évitables\" à l'économie, les États-Unis et la Chine vont prolonger jusqu'au 10 juillet la trêve sur les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi le secrétaire américain au Trésor. Malgré tout, les tensions persistent en raison de l'adoption par le Congrès américain de textes sur les exportations de puces et les importations de voitures chinoises.",
       "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-premi%C3%A8re-rencontre-eisenkot-trump-que-faut-il-retenir",
-      "published": "2026-12-23T11:03:19+00:00",
-      "image_note": "Visuel non récupéré à la source."
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
+      "published": "2026-12-23T22:07:51+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/3bacbca6-f8a5-11f1-a766-216aed18483f/w:1280/p:16x9/2026-12-15T161646Z-1750875999-RC2G8PARTI52-RTRMADP-3-G20-SUMMIT.jpg",
+        "alt": "Donald Trump serre la main de son homologue chinois Xi Jinping lors de la deuxième séance plénière du G20 à Miami, à Doral, en Floride, le 15 décembre 2026.",
+        "credit": "Jonathan Ernst, Reuters",
+        "caption": "Donald Trump serre la main de son homologue chinois Xi Jinping lors de la deuxième séance plénière du G20 à Miami, à Doral, en Floride, aux États-Unis, le 15 décembre 2026."
+      }
     },
     {
       "category": "france",
-      "title": "EN DIRECT - Présidentielle 2027 : \"La dynamique est là\" pour Raphaël Glucksmann, assure Jérôme Guedj sur LCI",
-      "description": "EN DIRECT - Présidentielle 2027 : \"La dynamique est là\" pour Raphaël Glucksmann, assure Jérôme Guedj sur LCI TF1 Info",
-      "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOVTM4SW14VUVqc0doVnlvQjM1YUhHWVlXbmlSSlAySV9veWI2UmZLNzItTE9BbkFqaV9ZemFad3RTSVcxeG5UNWI2a2NWTkpnOGNRa3B6SHYxZmpHbTMtSzdUaXNmLXFrc3lURTk1Q0VKdW1uS0ZrRmtjdEdDS2Y0Y2VMOTV4WHktWGx3c0NPSW9ZNDJrRGd5SVFBS0dTa1l1clhMMkwtakxxQ1V0d0JMcjFIMGdPaE9PQXN3YVFSNkhfdk5VUnNKRE94NW5IdFd4WXZpWDNvOGdCbWVLYVVMTVk0X2hEcW93Zk5XZXp5WFFXYlYtT1ZRR01wY29pUS1xTTItREhkQVdCaE42dnQtTmlNeTdwX1VwSENFUFgxVWd4a1k1dWZXUUplbVNzUFNTQmlzRlRhUVlHMUNuS19MM2RPeTdwQ0dnLTJUTnV0enU?oc=5",
-      "published": "2026-12-23T11:00:26+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "title": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+      "description": "Les autorités kényanes ont déclaré mercredi la fin de la première épidémie d'Ebola au Kenya, qui a fait deux morts dans ce pays d'Afrique de l'Est, 42 jours après la sortie de l'hôpital du dernier patient recensé.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+      "published": "2026-12-23T21:44:19+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/8aede0a4-ff19-11f1-af05-b345180e84f4/w:1280/p:16x9/capture-2f314f74-1.jpg",
+        "alt": "kenya",
+        "credit": "france 24",
+        "caption": "Image de couverture : kenya"
+      }
     },
     {
-      "category": "international",
-      "title": "Serbia's Student List nominates economics professor as prime minister",
-      "description": "Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became a frequent critic of former Serbian leader Aleksandar Vucic.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/serbia-dejan-soskic-new-prime-minister-student-list/a-80286458?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-23T11:56:00+00:00",
+      "category": "france",
+      "title": "\"C'est beaucoup trop cher\" : pourquoi certains automobilistes boudent l'autoroute A69 ?",
+      "description": "Ouverte le 6 novembre, l'autoroute A69 entre Toulouse et Castres divise toujours les automobilistes. Si certains apprécient le temps gagné sur leurs trajets quotidiens, la plupart jugent le péage trop cher et continuent d'emprunter les routes nationales et départementales.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/chantier-de-l-autoroute-a69/c-est-beaucoup-trop-cher-pourquoi-certains-automobilistes-boudent-l-autoroute-a69_8342060.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-23T21:28:41+00:00",
       "image": {
-        "url": "https://static.dw.com/image/80285126_6.jpg",
-        "alt": "Dejan Soskic celebrates following the first results of the parliamentary election in Belgrade, Serbia",
-        "credit": "showing German Chancellor Friedrich Merz and India's Prime Minister Narendra Modi, both looking glum. Behind Modi are images of people in India protesting waving India's flag. Behi",
-        "caption": "Dejan Soskic was elected to parliament as part of a wave of Student List candidates Image: Marko Djurica/REUTERS"
+        "url": "https://www.franceinfo.fr/pictures/fHZYUwMtUIvNF7MN_xE_sY2BZIk/0x0:1920x1080/1500x843/2026/12/23/6b2c3cf760678956632288.jpg",
+        "alt": "\"Je trouve l'initiative très cool\" : dans l'Allier, une piscine accueille les chiens le temps d'une journée",
+        "credit": "voltaïques stoppés, retraites indexées. Cette dernière mesure prouvant que le gouvernement a cédé au Rassemblement national.",
+        "caption": ""
       }
     },
     {
       "category": "international",
-      "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-      "description": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great loser from the two hours Gadi Eisenkot spent at Mar-a-Lago on Tuesday was potentially Netanyahu, and the destructive legacy of a foreign policy in search of security that has left wars in Lebanon, Gaz",
+      "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
+      "description": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast Christmas Eve started with an unseasonal dusting of snow on Australia’s alpine peaks but closed with warnings of a “cold, wet and windy” Christmas Day and potential flooding on parts of the east coast. A low pressure system was building off the New South Wales coast on Thursday and the Bure",
       "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-      "published": "2026-12-23T11:55:29+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+      "published": "2026-12-24T04:56:33+00:00",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/fed1b8509ba0fb5ccdaf8d5a2391fe3ddaf2fb10/264_179_1046_837/master/1046.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4f2dd4026465cd5138dfac9c9adfd4b9",
-        "alt": "Gadi Eisenkot and Donald Trump stand side by side in front of their national flags, each giving a thumbs-up",
-        "credit": "Office of the Israeli prime minister/APAImages/Shutterstock Gadi Eisenkot and Donald Trump give thumbs-ups for the media at Mar-a-Lago. Photograph: Office of the Israeli prime mini",
-        "caption": "Gadi Eisenkot and Donald Trump give thumbs-ups for the media at Mar-a-Lago."
+        "url": "https://i.guim.co.uk/img/media/1b41c6db015bbc1c59eaff0b7b9c51ccaa6f5683/739_0_13003_10400/master/13003.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=993d9d887eef846e16cc1ad9845432e6",
+        "alt": "A woman gestures as a storm cloud passes over the Sydney Opera House in Sydney",
+        "credit": "Hollie Adams/Reuters The Bureau of Meteorology forecasts Sydney will reach a maximum of 21C on Friday, its coolest Christmas Day in 14 years at 4.3C below the December average. Pho",
+        "caption": "The Bureau of Meteorology forecasts Sydney will reach a maximum of 21C on Friday, its coolest Christmas Day in 14 years at 4.3C below the December average."
       }
     },
     {
       "category": "international",
-      "title": "Hollywood mourns death of screen legend Clint Eastwood | First Thing",
-      "description": "Actor and director, who died on his California ranch aged 96, described as ‘a towering, singular figure’. Plus: the best Black Christmas movies of all time Good morning. Clint Eastwood, a colossus of American cinema over eight decades, has died aged 96 . A family spokesperson said the actor and director died “among the rolling hills and old growth oaks, madrones and pines” on his ranch in Carmel, California, the seaside town where he once served as mayor. They described Eastwood as “a towering, ",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/first-thing-hollywood-mourns-death-of-screen-legend-clint-eastwood",
-      "published": "2026-12-23T11:49:14+00:00",
+      "title": "US and China agree to extend trade truce by six months",
+      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T04:50:47+00:00",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/94bc2337e4d665d49d82c8b59adc72fa409a2a91/43_0_2466_1972/master/2466.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1e606bc854d44bd61abbf7e76688ae77",
-        "alt": "Clint Eastwood.",
-        "credit": "Warner Bros/Everett/Shutterstock Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director. Photograph: Warner Bros/Everett",
-        "caption": "Clint Eastwood, gunslinger of the old west, antihero of the 70s cop thriller, and acclaimed Oscar-winning director."
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+        "alt": "China's President Xi Jinping (R) and US President Donald Trump visit the Temple of Heaven in Beijing on May 14, 2026. Xi warned Trump that the issue of Taiwan could push their two countries into \"conflict\" if mishandled, a stark opening sal",
+        "credit": "s of Jesse Jackson, Dolly Parton and Michael Caine against a gold background.\" loading=\"lazy\" src=\" srcSet=\" 1x\" width=\"385\" height=\"216\" class=\"ssrcss-egie1y-Image edrdn950\"/>",
+        "caption": "Image caption, Chinese leader Xi Jinping and President Donald Trump in Beijing in May Image caption, US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer pictured in September Figure caption, Watch: Why the US plans to restrict AI chip exports matters"
       }
     },
     {
       "category": "international",
-      "title": "L'Espagne confirme son retrait de l'Eurovision 2027 en raison de la présence d'Israël",
-      "description": "L'Espagne confirme son retrait de l'Eurovision 2027 en raison de la présence d'Israël Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYUJQcmpwUmJWZDRrRktvcUdyRTgzQkREN2pTMVBNZnhuS2xXYzlWYmxqdEVtV3RYWXBjZV9QSTRzQmhDbjlGUmstWXRIODNKcWJpMDhmQ3BYbXVxMlRyUGJRcnRSVjAxUzdxc0M3WXloSnVMTThvcnZlTWotd0ZqZ3p2d0hMckliVHIyZTlXMnVFNUhPQWhmb1NvMVZqTndlZzU3cG14ZDY2TW45ZHo3c3g3TERFc0Jr?oc=5",
-      "published": "2026-12-23T11:46:27+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Spain confirms Eurovision 2027 boycott over Israel's participation",
-      "description": "The Board of Directors of 'RTVE' has confirmed Spain's withdrawal from the Eurovision Song Contest for the second year in a row, deeming the reforms introduced by the European Broadcasting Union insufficient.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation",
-      "published": "2026-12-23T11:46:03+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/04/61/51/1200x675_cmsv2_3c0cfd73-8e66-5469-97d2-7c4e9046a4e9-10046151.jpg",
-        "alt": "Spain confirms Eurovision 2027 boycott over Israel's participation",
-        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
-        "caption": "Dara, winner of Eurovision 2026, reacts on her return home to Sofia on Sunday 17 May 2026, after giving the south-eastern European country its first victory. Valentina Petrova / AP"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
-      "description": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
+      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "description": "Houthis claim attacks on three energy sites in Saudi Arabia after strikes hit Sanaa and as fighting rages in Taiz.",
       "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
-      "published": "2026-12-23T11:45:11+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+      "published": "2026-12-24T04:36:40+00:00",
       "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a8b751916-1797950325.jpg?resize=1920%2C1440",
-        "alt": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
-        "credit": "of a historic building with the Red Cross emblem on its top facade.\"/>",
-        "caption": "The American Red Cross national headquarters building in Washington, DC [File: Mandel Ngan/AFP]"
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2ca50b9bfeb-1798087947.jpg?resize=1920%2C1440",
+        "alt": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+        "credit": "/Osamah Abdulrahman)\"/>",
+        "caption": "Firefighters and civilians put out a fire following an airstrike on the Noor Al-Asimah market, a clothing and fabric market, in the Bani Al-Harith district of Sanaa, Yemen, Wednesday, Dec. 23, 2026 [Osamah Abdulrahman/AP]"
       }
     },
     {
       "category": "international",
-      "title": "What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two?",
-      "description": "Residents who have stayed throughout nearly five years of Russia's full-scale invasion told Euronews they were now considering leaving.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/23/what-is-happening-in-zaporizhzhia-the-southern-ukrainian-city-russia-wants-to-cut-in-two",
-      "published": "2026-12-23T11:40:34+00:00",
+      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+      "description": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities say. The 40-year-old Indian national, who police said had a history of mental illness, died in hospital from gunshot wounds after the incident late on Wednesday. Continue reading...",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+      "published": "2026-12-24T04:17:18+00:00",
       "image": {
-        "url": "https://images.euronews.com/articles/stories/10/04/61/48/1200x675_cmsv2_8f859286-becf-51d5-aff6-d294c3fd66db-10046148.jpg",
-        "alt": "What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two?",
-        "credit": "Rescue workers inspect a residential building damaged by a Russian airstrike in Zaporizhzhia, 23 December, 2026 AP Photo A rescue worker inspects a burned out car damaged by a Russ",
-        "caption": "People walk on a central beach as water in the Dnipro river dropped more than 4 metres after the explosion of the Kakhovka dam in Zaporizhzhia, 9 July, 2023 AP"
+        "url": "https://i.guim.co.uk/img/media/d3f3daeea52e4bbda650dfb52619ea35c60fcdf9/0_0_3544_2837/master/3544.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=994a993218835b9e77608df32a88f0bb",
+        "alt": "A Singapore expressway after a bus struck multiple vehicles late on Wednesday",
+        "credit": "Xinhua/Shutterstock A Singapore expressway after a bus struck multiple vehicles late on Wednesday. Police fatally shot the 40-year-old driver, who they said had a history of mental",
+        "caption": "A Singapore expressway after a bus struck multiple vehicles late on Wednesday. Police fatally shot the 40-year-old driver, who they said had a history of mental illness."
       }
     },
     {
       "category": "international",
-      "title": "Vidéo. Les sculptures de neige géantes et les châteaux de glace de Harbin attirent les visiteurs d'hiver",
-      "description": "Vidéo. Les sculptures de neige géantes et les châteaux de glace de Harbin attirent les visiteurs d'hiver Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOElKUS1lUHNBNnJ5RVczOGFwQzNuZ0toUm5YX1NHZUg2ZlhkMG9GVkpTQjNVT2ZxN0VCUTlCTmdvdE1pWlV1N3RXa3h6dXVhYUVuRGF4b2JHQWFDeTNOdF9DZHdRdVVJLVVMbkVaV3R0Y1NJWnNYZk1ZeWR0aWE4cTZuOVVxUEtxWUtZWjA0RWY1WjBEX2J2VmthZUxadUpHRUNhem1wQ1gzU1VaVlF5amVscjRyc1Rnd2UyUGFxNjdKbmhfSHl1LXFR?oc=5",
-      "published": "2026-12-23T11:40:14+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
+      "description": "Hackers also claim to have obtained information on disability, homelessness, refugee status and criminal history from government-contracted provider Matchworks Federal employment services provider Matchworks is the latest in the deluge of Australian organisations to report a data breach, with hackers obtaining the personal data of jobseekers including their medical information. Matchworks, which provides outsourced job agency employment services as part of both the Workforce Australia and Inclus",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
+      "published": "2026-12-24T04:10:09+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/b7b9e2601289caedefbcb1ab215347beb3427659/292_0_2760_2208/master/2760.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=861bc5e237580c3f854959e705d6b0cb",
+        "alt": "A man walks into a Centrelink office, part of the Australian government's department of human services where jobseekers search for employment",
+        "credit": "Jason Reed/Reuters Hackers claim to have obtained thousands of files containing jobseekers’ personal information after job services provider Matchworks reported a data breach on Th",
+        "caption": "Hackers claim to have obtained thousands of files containing jobseekers’ personal information after job services provider Matchworks reported a data breach on Thursday."
+      }
+    },
+    {
+      "category": "international",
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
+      "description": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+      "published": "2026-12-24T03:46:57+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c55d2314e-1798067666.jpg?resize=1920%2C1440",
+        "alt": "Finland shoots down flying object, probes suspected airspace violation",
+        "credit": "taken from a fighter jet by the Finnish Air Force (Ilmavoimat) and released on December 23, 2026 shows the site where the Finnish Air Force intercepted a single airborne object in ",
+        "caption": "The site of an intercepted airborne object in the Havukkamaeki area, about 20km northeast of Pihtipudas in central Finland, on December 23, 2026 [Handout: Finnish Air Force via AFP]"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Trump signs $1.4 trillion farm bill into law",
+      "description": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
+      "published": "2026-12-24T03:43:41+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798083796.jpg?resize=1920%2C1080&quality=80",
+        "alt": "Trump signs $1.4 trillion farm bill into law",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": ""
+      }
+    },
+    {
+      "category": "international",
+      "title": "Two Indigenous people die in custody on the same day in Western Australia",
+      "description": "The deaths of a woman in a Perth prison and a man in police custody come as Australia recorded its highest number of Indigenous deaths in custody since 1979 • Warning: this article contains references to Indigenous Australians who have died Get our breaking news email , free app or daily news podcast Two Indigenous people have died in custody on the same day in Western Australia, as advocates warn the state government that the grim statistics will only worsen unless they change the trajectory of",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
+      "published": "2026-12-24T03:43:01+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/720461c5aa385b666c44ec303ab16b03918aee9f/272_0_2438_1950/master/2438.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=25e597d826df4df39e44641b65ba29b4",
+        "alt": "Aboriginal flag",
+        "credit": "Ian Waldie/Getty Images Advocates warn the grim Indigenous deaths in custody statistics will only worsen unless governments change the trajectory of legal reforms. Photograph: Ian ",
+        "caption": "Advocates warn the grim Indigenous deaths in custody statistics will only worsen unless governments change the trajectory of legal reforms."
+      }
     }
   ]
 }
