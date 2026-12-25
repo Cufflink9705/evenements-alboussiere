@@ -4,21 +4,21 @@ PRODID:-//Cufflink9705//Agenda Alboussiere//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALDESC:VTT\, VTTAE et enduro autour d’Alboussière \; actualisé l
- e 24/12/2026.
+ e 25/12/2026.
 X-WR-CALNAME:Agenda VTT autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
 SUMMARY:Randonnée du Bas Vivarais — VTT Enduro
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:2026-12-24 12:11:21+00:00
+DTSTAMP:2026-12-25 05:01:38+00:00
 UID:randonee-bas-vivarais-20270131@evenements-alboussiere
 CATEGORIES:VTT
 DESCRIPTION:Épreuve régionale FFC VTT Enduro organisée par l’U.C. Alb
  enassienne. Inscription non renseignée sur la fiche fédérale.\nSource o
  fficielle : https://competitions.ffc.fr/calendrier/competition/2027/C41070
  05029/
-LAST-MODIFIED:2026-12-24 12:11:21+00:00
+LAST-MODIFIED:2026-12-25 05:01:38+00:00
 LOCATION:Ucel\, Ardèche\, France
 URL:https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/
 END:VEVENT

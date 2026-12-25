@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:13:14.547850+00:00",
+  "generated_at": "2026-12-25T05:03:28.181934+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -21,10 +21,10 @@
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 15,
-    "images_not_retrieved": 5,
-    "local_articles_geolocated": 1,
-    "local_articles_location_unverified": 2
+    "images_with_verified_source_and_credit": 16,
+    "images_not_retrieved": 4,
+    "local_articles_geolocated": 2,
+    "local_articles_location_unverified": 4
   },
   "sources": [
     {
@@ -35,27 +35,27 @@
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 18
+      "articles_added": 17
     },
     {
       "name": "Le Dauphiné Libéré — Département Ardèche",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 5
     },
     {
       "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
       "ok": true,
-      "articles_added": 9
+      "articles_added": 12
     },
     {
       "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
       "ok": true,
-      "articles_added": 12
+      "articles_added": 10
     },
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
       "ok": true,
-      "articles_added": 10
+      "articles_added": 7
     },
     {
       "name": "France 3 — Ardèche",
@@ -105,12 +105,12 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 30
+      "articles_added": 27
     },
     {
       "name": "France 24 — Français",
       "ok": true,
-      "articles_added": 20
+      "articles_added": 24
     },
     {
       "name": "BBC News — Monde",
@@ -120,17 +120,17 @@
     {
       "name": "The Guardian — Monde",
       "ok": true,
-      "articles_added": 36
+      "articles_added": 25
     },
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 50
+      "articles_added": 49
     },
     {
       "name": "Al Jazeera — Monde",
       "ok": true,
-      "articles_added": 23
+      "articles_added": 25
     },
     {
       "name": "Deutsche Welle",
@@ -140,7 +140,7 @@
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 51
+      "articles_added": 57
     },
     {
       "name": "Google News — Drôme",
@@ -150,17 +150,17 @@
     {
       "name": "Google News — Valence Drôme",
       "ok": true,
-      "articles_added": 6
+      "articles_added": 7
     },
     {
       "name": "Google News — Privas Ardèche",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 3
     },
     {
       "name": "Google News — Annonay Ardèche",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 5
     },
     {
       "name": "Google News — actualité France",
@@ -175,12 +175,12 @@
     {
       "name": "Google News — site:publicsenat.fr/actualites",
       "ok": true,
-      "articles_added": 2
+      "articles_added": 0
     },
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 7
+      "articles_added": 3
     },
     {
       "name": "Google News — site:reuters.com/world",
@@ -210,7 +210,7 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 68
+      "articles_added": 48
     }
   ],
   "source_errors": [],
@@ -219,42 +219,20 @@
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "5 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "4 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "Drôme : une journée d’animations à Montélimar ce jeudi avant le passage du Père Noël",
-      "description": "Drôme : une journée d’animations à Montélimar ce jeudi avant le passage du Père Noël Actu.fr",
-      "source": "Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR0VhTUFYZUI5RFVVRjB1Z0x4aHQ3MTlBemJXOGRQMXR5RlE5Z1JlRDVaR0JWVzhGQnotS1h5SllIRnpSXzJjeUJvUmJfS25DR3dmem12M2ZVcEhiZXBnQ2JvcHREd0tuQzY0eS1Lclc3UUVMQzBXNm8xZHQyX3B4Wlc4X05vS0tyQ2JodzRramNwSDI4Z3gtWmhfSjl3cVRxbmp6aVlmRGxfSVU4ZV9hV2E3VElhNWVVZ3ExN0Myb2VwNWtNbmdXQUVIVjVVOWJqUEVUQXR5STB4OFprYlFPSFBGWk4?oc=5",
-      "published": "2026-12-24T10:02:23+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Festivités – Annonay – Les Hivernales se poursuivent",
-      "description": "Festivités – Annonay – Les Hivernales se poursuivent Hebdo de l'Ardèche",
-      "source": "Hebdo de l'Ardèche",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUZfYVc1dTZXTG1xendGZjV0SUtlWl8xUW4wUjVndGpPa0NzYjBVWkp1ek1Od3FLeEtFMzU0MnlYaWRvZnhXMGZRQ1BmZDdkNDQ0dHhWel9WYURmVGRGNVFFcFlmNkpnaXZ1N1Z4T0FzelB0UlFFRGE4Sm01VC1feGl6b2k?oc=5",
-      "published": "2026-12-24T12:00:00+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Drôme. Il s'appelle Noël et il est né prématuré le 25 décembre : cet homme raconte son histoire",
-      "description": "Il y a des histoires de vie qui ne s’inventent pas. De jolies rencontres qui tombent à pic pour Le Dauphiné Libéré. Comme celle-ci, avec Noël Barbier à Bouchet près de Suze-la-Rousse, dans le sud de la Drôme, qui chaque année joue les pères Noël du village.",
+      "title": "Insolite. « Les ravioles, j’adore ça ! » : l’interview du père Noël en exclusivité",
+      "description": "C'est Noël ! Et entre deux familles, alors que les guirlandes s’illuminent un peu plus fort dans la pénombre, le père Noël a accepté il y a quelques jours de répondre à nos questions, sans jamais tout à fait quitter son costume.",
       "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/societe/2026/12/24/a-bouchet-le-pere-noel-s-appelle-vraiment-noel-et-est-ne-le-25-decembre",
-      "published": "2026-12-24T09:15:00+00:00",
+      "url": "https://www.ledauphine.com/actualite/2026/12/24/les-ravioles-j-adore-ca-l-interview-du-pere-noel-romanais",
+      "published": "2026-12-25T05:00:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/14375411-BAFC-429F-9D50-3725299435D5/NW_listB/il-s-appelle-noel-et-il-est-ne-premature-le-25-decembre-cet-homme-raconte-son-histoire-1798103309.jpg",
-        "alt": "Drôme. Il s'appelle Noël et il est né prématuré le 25 décembre : cet homme raconte son histoire",
-        "credit": "Il s'appelle Noël et il est né prématuré le 25 décembre : cet homme raconte son histoire",
+        "url": "https://cdn-s-www.ledauphine.com/images/611AAB02-6DC7-4BBF-A016-14623AEA1235/NW_listB/les-ravioles-j-adore-ca-l-interview-du-pere-noel-en-exclusivite-1798136806.jpg",
+        "alt": "Insolite. « Les ravioles, j’adore ça ! » : l’interview du père Noël en exclusivité",
+        "credit": "« Les ravioles, j’adore ça ! » : l’interview du père Noël en exclusivité",
         "caption": ""
       },
       "department": "26",
@@ -264,238 +242,274 @@
     },
     {
       "category": "local",
-      "title": "Ardèche. Circulation : la RD 578 b est fermée jusqu'à nouvel ordre",
-      "description": "À la suite d'un incident de la circulation survenu ce jeudi 24 décembre au matin, la RD 578 b est fermée à Ucel, « du carrefour avec le chemin du grand village jusqu’au panneau de l’agglomération », indique le Département de l’Ardèche.",
+      "title": "Privas. “Un livre comme cadeau de choix”, la coupe “à la garçonne” inquiète les médecins... ces sujets à la une du journal local, il y a un siècle, à Noël",
+      "description": "Comment fêtait-on Noël et le Nouvel An à Privas il y a cent ans ? Plongée dans la presse locale de 1926, conservée aux Archives départementales de l’Ardèche, où annonces et publicités racontent le quotidien des habitants de l’époque.",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/societe/2026/12/24/la-rd-578-b-fermee-a-ucel",
-      "published": "2026-12-24T11:23:00+00:00",
+      "url": "https://www.ledauphine.com/societe/2026/12/25/un-livre-comme-cadeau-de-choix-la-coupe-a-la-garconne-inquiete-les-medecins-ces-sujets-a-la-une-du-journal-local-il-y-a-un-siecle-a-noel",
+      "published": "2026-12-25T05:02:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/E0A6CE29-6303-4D75-B1A1-959BCA328FB6/NW_listB/circulation-la-rd-578-b-est-fermee-jusqu-a-nouvel-ordre-1798111392.jpg",
-        "alt": "Ardèche. Circulation : la RD 578 b est fermée jusqu'à nouvel ordre",
-        "credit": "Circulation : la RD 578 b est fermée jusqu'à nouvel ordre",
+        "url": "https://cdn-s-www.ledauphine.com/images/1D6DA5EA-FC03-464E-8C8C-C5AE212931DC/NW_listB/un-livre-comme-cadeau-de-choix-la-coupe-a-la-garconne-inquiete-les-medecins-ces-sujets-a-la-une-du-journal-local-il-y-a-un-siecle-a-noel-1798046053.jpg",
+        "alt": "Privas. “Un livre comme cadeau de choix”, la coupe “à la garçonne” inquiète les médecins... ces sujets à la une du journal local, il y a un siècle, à Noël",
+        "credit": "“Un livre comme cadeau de choix”, la coupe “à la garçonne” inquiète les médecins... ces sujets à la une du journal local, il y a un siècle, à Noël",
         "caption": ""
       },
       "department": "07",
       "department_name": "Ardèche",
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
-      "title": "Stations de la Drôme : la saison est lancée ! -",
-      "description": "Stations de la Drôme : la saison est lancée ! - conseil départemental de la Drôme",
-      "source": "conseil départemental de la Drôme",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWpWQ3RmSmdNeUt3cVMxSHA1RVZ6TEtFU1hCUWlmMExvcjAyRjUyekVHRG1FVGZqQTFpb0FZVHk3b3JabndLQnBpTHZ4a3IzQXZqRVZXMmt5bU54QTF4cmlfb21iWTFTanhRYS1TY0VlWl95SlExcWhUdFBKNEVibC1B?oc=5",
-      "published": "2026-12-24T09:15:00+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Ardèche. Démantèlement d’un point de deal : il fournissait plusieurs dizaines de clients par jour",
-      "description": "Suite à plusieurs surveillances et renseignements collectés par les gendarmes de la communauté de brigades du Cheylard et la brigade de recherches de Tournon-sur-Rhône, un point de deal a été détecté et confirmé sur la commune du Cheylard.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/24/demantelement-d-un-point-de-deal-qui-fournissait-plusieurs-dizaines-de-clients-par-jour",
-      "published": "2026-12-24T10:05:00+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/D9E29CC1-5080-4294-97C0-0F6ECE4CCC7B/NW_listB/demantelement-d-un-point-de-deal-il-fournissait-plusieurs-dizaines-de-clients-par-jour-1798106746.jpg",
-        "alt": "Ardèche. Démantèlement d’un point de deal : il fournissait plusieurs dizaines de clients par jour",
-        "credit": "Démantèlement d’un point de deal : il fournissait plusieurs dizaines de clients par jour",
-        "caption": ""
-      },
-      "department": "07",
-      "department_name": "Ardèche",
-      "latitude": 45.0675156,
-      "longitude": 4.832852,
-      "location_name": "Tournon-sur-Rhône",
+      "latitude": 44.7352708,
+      "longitude": 4.5986733,
+      "location_name": "Privas",
       "location_precision": "commune",
       "location_status": "approximate"
     },
     {
-      "category": "france",
-      "title": "\"Le racisme est un poison\" : 10 jours après l'agression de trois enfants à Lisieux, les réactions se multiplient",
-      "description": "Après l'attaque raciste contre trois enfants à la sortie d'une école à Lisieux (Calvados), les réactions politiques se multiplient pour condamner cette agression. Mardi 15 décembre, un homme a tenté de les renverser en voiture, après avoir notamment imité un singe et mimé le geste de se trancher la gorge.",
-      "source": "franceinfo — Titres",
-      "url": "https://france3-regions.franceinfo.fr/normandie/calvados/lisieux/le-racisme-est-un-poisson-10-jours-apres-l-agression-de-trois-enfants-a-lisieux-les-reactions-se-multiplient-3471158.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-24T12:02:18+00:00",
+      "category": "local",
+      "title": "Valence. L’École du chat sensibilise le public à la stérilisation",
+      "description": "La Ville de Valence propose depuis trois ans à l’École du Chat un stand sur le village de Noël. L’occasion pour l’association de mieux se faire connaître.",
+      "source": "Le Dauphiné Libéré — Valence Rhône-Crussol",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/24/l-ecole-du-chat-sensibilise-le-public-a-la-sterilisation-des-chats",
+      "published": "2026-12-24T22:04:55+00:00",
       "image": {
-        "url": "https://france3-regions.franceinfo.fr/image/rk62YFU5LGCq86UmKIFsPvC16qE/930x620/regions/2026/12/24/6b2d01ab9a7ef928354198.jpg",
-        "alt": "10 jours après l'attaque raciste devant une école de Lisieux, et après la publication d'un article de Mediapart, les réactions politiques se multiplient.",
-        "credit": "France Télévisions",
-        "caption": "10 jours après l'attaque raciste devant une école de Lisieux, et après la publication d'un article de Mediapart, les réactions politiques se multiplient. •"
-      }
+        "url": "https://cdn-s-www.ledauphine.com/images/0145E247-2EF0-478A-AC3A-A861081A8A6E/NW_listB/l-ecole-du-chat-sensibilise-le-public-a-la-sterilisation-1798149907.jpg",
+        "alt": "Valence. L’École du chat sensibilise le public à la stérilisation",
+        "credit": "L’École du chat sensibilise le public à la stérilisation",
+        "caption": ""
+      },
+      "department": "26",
+      "department_name": "Drôme",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Ardèche. Votez pour la personnalité de l'année 2026 à Aubenas",
+      "description": "La rédaction d'Aubenas a sélectionné six personnalités locales qui ont marqué l'année 2026, à l'échelle de la commune ou au-delà. Aux internautes maintenant de voter, du 25 décembre au 1er janvier, pour celle qu'ils considèrent comme la figure majeure de l'année.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/societe/2026/12/25/votez-pour-la-personnalite-de-l-annee-2026-a-aubenas",
+      "published": "2026-12-25T05:01:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/51AB8F4A-180E-4D30-9615-E23EACC9C118/NW_listB/votez-pour-la-personnalite-de-l-annee-2026-a-aubenas-1797930338.jpg",
+        "alt": "Ardèche. Votez pour la personnalité de l'année 2026 à Aubenas",
+        "credit": "Votez pour la personnalité de l'année 2026 à Aubenas",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "latitude": 44.6205476,
+      "longitude": 4.3902399,
+      "location_name": "Aubenas",
+      "location_precision": "commune",
+      "location_status": "approximate"
+    },
+    {
+      "category": "local",
+      "title": "Valence. Une histoire de soie à voir au CPA",
+      "description": "L’exposition Une histoire de soie visible à la médiathèque François-Mitterrand jusqu’au 3 janvier voit son prolongement avec une suite exposée au Centre du patrimoine arménien avec deux autres installations : le mur des Mémoires et une robe de mariée en papier symbolisant les robes de soie réalisées pendant la guerre avec la soie des parachutes récupérés.",
+      "source": "Le Dauphiné Libéré — Valence Rhône-Crussol",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/24/une-histoire-de-soie-a-voir-au-cpa",
+      "published": "2026-12-24T22:04:55+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/E2D5765E-B1C5-495D-9C05-D38DC968951C/NW_listB/une-histoire-de-soie-a-voir-au-cpa-1798149908.jpg",
+        "alt": "Valence. Une histoire de soie à voir au CPA",
+        "credit": "Une histoire de soie à voir au CPA",
+        "caption": ""
+      },
+      "department": "26",
+      "department_name": "Drôme",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Ardèche. Au Safari de Peaugres, les “Lumières sauvages” s’allument à la nuit tombée",
+      "description": "Pour la 6e édition, les “Lumières sauvages” se sont rallumées au Wow Safari de Peaugres, en Ardèche.",
+      "source": "Le Dauphiné Libéré — Département Ardèche",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/24/au-safari-de-peaugres-les-lumieres-sauvages-s-allument-a-la-nuit-tombee",
+      "published": "2026-12-24T19:12:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/6590110B-79F0-4C27-9714-DD49A2C654F4/NW_listB/au-safari-de-peaugres-les-lumieres-sauvages-s-allument-a-la-nuit-tombee-1798139537.jpg",
+        "alt": "Ardèche. Au Safari de Peaugres, les “Lumières sauvages” s’allument à la nuit tombée",
+        "credit": "Au Safari de Peaugres, les “Lumières sauvages” s’allument à la nuit tombée",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "location_status": "not_verified",
+      "location_precision": null
     },
     {
       "category": "france",
-      "title": "Les avions les plus bruyants seront progressivement interdits à l'aéroport Paris-Charles-de-Gaulle d'ici 2033",
-      "description": "Des dérogations demeurent possibles, notamment pour les vols sanitaires ou humanitaires, les situations d'urgence et les impératifs de sécurité aérienne.",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/economie/transports/les-avions-les-plus-bruyants-seront-progressivement-interdits-a-l-aeroport-paris-charles-de-gaulle-d-ici-2033_8342837.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-24T11:50:24+00:00",
-      "image": {
-        "url": "https://www.franceinfo.fr/pictures/BwBQNgF3NvpaTXH0bqyouMpk4Ug/0x323:5514x3425/1500x843/2026/12/24/6b2d069e7f9c1045612078.jpg",
-        "alt": "Du personnel aéroportuaire est sur le tarmac, à l'aéroport Paris-Charles-de-Gaulle, le 1er septembre 2025.",
-        "credit": "voltaïques stoppés, retraites indexées. Cette dernière mesure prouvant que le gouvernement a cédé au Rassemblement national.",
-        "caption": "Du personnel aéroportuaire est sur le tarmac, à l'aéroport Paris-Charles-de-Gaulle, le 1er septembre 2025. (THIBAUT DURAND / HANS LUCAS / AFP)"
-      }
-    },
-    {
-      "category": "france",
-      "title": "Le chef des droits de l'Homme de l'ONU \"consterné\" par le plan américain d'expulsion de réfugiés somaliens",
-      "description": "Ce plan vise à expulser les réfugiés somaliens qui n'ont pas obtenu le statut de résident permanent aux Etats-Unis.",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/monde/usa/le-chef-des-droits-de-l-homme-de-l-onu-consterne-par-le-plan-americain-d-expulsion-de-refugies-somaliens_8342822.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-24T11:41:54+00:00",
-      "image": {
-        "url": "https://www.franceinfo.fr/pictures/VHMj7TMW1iVylZ0sKOfBFyBzQ0Q/0x460:5000x3272/1500x843/2026/12/24/6b2d0317a96b9265476994.jpg",
-        "alt": "Le Haut-Commissaire des Nations Unies aux droits de l'homme, Volker Türk, prononce un discours à Genève, le 7 décembre 2026.",
-        "credit": "NONSTOP / PHOTONONSTOP VIA AFP)\" width=\"100\" height=\"100\" data-sizes=\"auto\"",
-        "caption": "Le Haut-Commissaire des Nations Unies aux droits de l'homme, Volker Türk, prononce un discours à Genève, le 7 décembre 2026. (FABRICE COFFRINI / AFP)"
-      }
-    },
-    {
-      "category": "france",
-      "title": "Grippe aviaire : plus aucun foyer en France mais le risque reste \"élevé\"",
-      "description": "Grippe aviaire : plus aucun foyer en France mais le risque reste \"élevé\" Boursorama",
-      "source": "Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc0JsNjI4LVpkZl9DakRvNmhfMno3ZGhDdExvRTVZUWxFUVFwcXZxSWY2MS1VOEtMUW1zSUk3RjF4WlU4WFRLR2N6dll4SV82MzBvUHZOaDhCYTNSSXB5QzduM05GVlIxR01abi1pY25wR3phX0lVVTBsMDkyUGN6Y0lnSjJub2YwN3RscDZPVnlFb3dmcHFVY19Odkl5ZVhxYVZLNkFxRDJ6LTY1d3BRQlExTlc4SjQ2RE9SVFRJQ3ZjdGc4RHpoeVUyUjJ3STVrOTRLLVlnRHVmbnktcHdDNl9ObzZLSnlXY1REM3M2Rm5Ed9IB9wFBVV95cUxNSzdlMXI1Y2lWQ21HWWZOQU9uQ3ZmQWVublRwOFBIdnQ0TzRqODRyMFJXblRsaWpRUWJKdVhlUDRicEhrRElTak41NEF3TjhLQ3JJMmxGeWN2UFBiQ2JFUkZJbHM3S1hsR0M4TmpDdnVrQlphMmVtalJzS3RSek9QWGZGY0k3cFZBU0JNY2tXQUp1bThlV3NmRS1uVm5ZUzNzY0c3M2xwdXFzUlk1aTQwV3BiejZfSnZ4Zy0tbmk4LUFsMUdjUjVfb2VLczRWc19SbklPRnZqZ3hiakVNZWZsQ0d6ejRWdzAwZzR0RFlLS3FUS1JhX2tR?oc=5",
-      "published": "2026-12-24T11:39:35+00:00",
+      "title": "Les \"goûteurs\", de la table des empereurs romains à celle des rois de France",
+      "description": "Les \"goûteurs\", de la table des empereurs romains à celle des rois de France Radio France",
+      "source": "Radio France",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQjNnNVJ1WFk1MS0tNXpWdGk5TDdveXNicEFNSmJBeE1naVNxZFVDZjBjUjJGR1J4b3VyelE0eG5ma3owVVltSkVDTndBX050MWstQmd1bGZGNFVUMnI2N052VlVpSzFIbW9Ec1hlZ3hMVjktUExJVTh1Z0oxM2lnT2U5VnhvdHVuZjhEcVNLNzhXWEFHck1wQWlTNHluT0k1S2tNQUh5OUw0Wjh2ODFGbWdOSHpTem94UnNUc1ZYN1lMa3lOT1V1eWhfUXgwVDQtRnBER3Vkanp4eG9EVG8xbkd6LWtWcUNfS0xVaGp3RGFBeGRQLWtPMHZ2d25SU0YwUlc0RWEyUDluZw?oc=5",
+      "published": "2026-12-24T23:55:36+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "À cause d'une grève à l'Opéra de Paris, les représentations des 24 et 25 décembre annulées",
-      "description": "Depuis fin novembre, une partie du personnel de l'Opéra de Paris est en grève, notamment pour des revendications salariales. La direction annonce l'annulation de quatre représentations prévues jeudi et vendredi.",
+      "title": "Guerre en Ukraine : un Noël particulier sur le front",
+      "description": "Depuis mercredi 23 décembre, le cessez-le-feu entre l'Ukraine et la Russie est en vigueur, mais il reste particulièrement fragile. Cette trêve fait, au moins, du bien au moral des troupes.",
       "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/economie/greve/a-cause-d-une-greve-a-l-opera-de-paris-les-representations-des-24-et-25-decembre-annulees_8342819.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-24T11:38:37+00:00",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-noel-particulier-sur-le-front_8343383.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-24T21:29:23+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Une météo douce pour Noël avant le retour de la pluie : les prévisions pour la fin de la semaine",
+      "description": "Une météo douce pour Noël avant le retour de la pluie : les prévisions pour la fin de la semaine TF1 Info",
+      "source": "TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUm9sd2Q0YUVycnJOXzEteE5NYlJQbUFKQW5nTjd5YUk4UGQyYlZkbllQSlFLNmZIaGpDQkJsbW1IcDE4bGdzYllhc3NGSlYzNThaTVJtcHk0S2R0d3dTd3c1X0ZhVnI2WlMtZFlLamtzcW85N1RJbXppUlRvVGNvN2FEUEhpZDgtM1ZSQXRyUGdzdGlTMTBjeU1BVXJsRk43VDJNVGNrcFJkcXJkLU5Pb1hzR2VOVTM2Xzd3RzVRa2ltWVM1OFM3M1h4a2VfSTFmSVVUUUxEbC1VR1ZRcDRfcEtROA?oc=5",
+      "published": "2026-12-24T21:28:32+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
+      "description": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale a révélé avoir subi une tentative de corruption lorsqu'il était Premier ministre dans le but de faire passer certaines lois à l'Assemblée nationale. Ousmane Sonko annonce ce jeudi avoir saisi l'Ofnac en lui donnant les informations sur l'identité de son présumé corrupteur.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
+      "published": "2026-12-24T21:25:59+00:00",
       "image": {
-        "url": "https://www.franceinfo.fr/pictures/O2d9P0GtKRe9UAKutuX9Thgj2dg/0x192:6000x3567/1500x843/2026/12/24/6b2d02f76e579885961627.jpg",
-        "alt": "Plusieurs représentations à l'opéra Garnier et à l'opéra Bastille sont annulées.",
-        "credit": "/NEWSCOM/MAXPPP)",
-        "caption": "Plusieurs représentations à l'opéra Garnier et à l'opéra Bastille sont annulées. (LOTHAR M. PETER/PICTURE ALLIANCE / SZ"
+        "url": "https://s.france24.com/media/display/a4ce7030-ffdf-11f1-8a5d-dda51d11c6f2/w:1280/p:16x9/capture-67d0f293-1.jpg",
+        "alt": "sonko",
+        "credit": "france 24",
+        "caption": "Image de couverture : sonko"
       }
     },
     {
       "category": "france",
-      "title": "\"Des jeunes ont vu les bébés tomber de l'appartement\" : à Pantin, sidération et colère après la défenestration de deux nourrissons",
-      "description": "Quelques heures après le drame survenu dans un immeuble de Pantin, les habitants sont sous le choc. Alors que l'homme suspecté d'avoir jeté les deux nourrissons par la fenêtre est en garde à vue, la population est profondément bouleversée par le sort des deux enfants à peine âgés de trois mois.",
+      "title": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur",
+      "description": "Le paiement en ligne des contraventions est suspendu après une suspicion de fuite de données visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées.",
       "source": "franceinfo — Titres",
-      "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/seine-saint-denis/des-jeunes-ont-vu-les-bebes-tomber-de-l-appartement-a-pantin-sideration-et-colere-apres-la-defenestration-de-deux-nourrissons-3471107.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-24T11:38:29+00:00",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-24T21:09:06+00:00",
       "image": {
-        "url": "https://france3-regions.franceinfo.fr/image/Id_OKJqAQED3kIdwck529-rc5hY/930x620/regions/2026/12/24/6b2cfc1d876d5206241159.jpg",
-        "alt": "Les faits se sont déroulés dans cet immeuble de Pantin, que certains habitants présentent comme le \"plus calme de la commune\".",
-        "credit": "France Télévisions La police a signalisé les indices de ces défenestrations commises par un ex-compagnon d'une mère de famille, à Pantin.",
-        "caption": "Les faits se sont déroulés dans cet immeuble de Pantin, que certains habitants présentent comme le \"plus calme de la commune\". • • •"
+        "url": "https://www.franceinfo.fr/pictures/l5ke4UYr6AHTQaZN9fD_kPHxcb4/24x0:1386x766/1500x843/2026/12/24/6b2d88fe0b005649419400.jpg",
+        "alt": "Capture d'écran du site Antai, Agence nationale de traitement automatisé des infractions",
+        "credit": "ies\". (SEBASTIEN JARRY / MAXPPP)\" width=\"100\" height=\"100\" data-sizes=\"auto\"",
+        "caption": "Capture d'écran du site Antai, Agence nationale de traitement automatisé des infractions (capture d'écran)"
+      }
+    },
+    {
+      "category": "france",
+      "title": "Suspicion de cyberattaque du système de traitement des contraventions : le paiement en ligne des contraventions suspendu \"à titre conservatoire\"",
+      "description": "Suspicion de cyberattaque du système de traitement des contraventions : le paiement en ligne des contraventions suspendu \"à titre conservatoire\" franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQb1dzVllpc3BidGdwd09VOUV6THoxdTR4ZHEyQ29jaU1UYjNPTWVNWGxvc0ExdjNrOVhGM0gxV1VWcFZKY3h6eW9SRTVqR2NFVGtxUUM5QmV2UVJoWjhWRTN6aURHT0R4c3hxNzJMalBFVnBqbFFnQUFWQWlUSEQwY2tBeHIzd3U5QzhXbjduX0ZDTm1oQmVhNXBvX2NhM2lJTExYRFdfZUdPYllQZG5PQm9jSXd6czh5bUN1bjJOUUF2M2dja29zbkc5S3NacU1faVhfSFdldnZ4S1lPanlRVkpFSUMwNUdFT05DRkRNSkNYNUJLaUFZbmlXTjRQUnIyVUxaZGM5Y3VmODJjNWpPcE9oLUlha1owYzYtTXBPZUpqSVBfOVFOeDJwY1IyZkFoZk56cFBaS2JSbVVhdUM0b2Zmck5peEE?oc=5",
+      "published": "2026-12-24T21:05:40+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "Trump doesn't rule out US military action against Cuba",
+      "description": "Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/trump-doesnt-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-25T04:29:00+00:00",
+      "image": {
+        "url": "https://static.dw.com/image/79997891_6.jpg",
+        "alt": "US Marines being deployed to Naval Station Guantanamo Bay in Cuba",
+        "credit": "s of Diaz-Canel receiving a military security briefing in Havana, as he called for increased combat readiness.\\n\\\"We have achieved high levels of combat readiness, but we must cont",
+        "caption": "Recently, when asked about the possibility of military intervention, Trump said \"something very dramatic and positive\" will happen in Cuba [FILE: February 2, 2025] Image: Orlanys Diaz Figueroa/US Department of Defense/AFP"
       }
     },
     {
       "category": "international",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "title": "Christmas Eve flooding hits California’s Bay Area",
+      "description": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+      "published": "2026-12-25T04:23:51+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798172618.jpg?resize=1920%2C1080&quality=80",
+        "alt": "Christmas Eve flooding hits California’s Bay Area",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": ""
+      }
+    },
+    {
+      "category": "international",
+      "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "description": "Cuba denounces Trinidad's decision to downgrade ties, calling it 'total submission' to US policy.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+      "published": "2026-12-25T04:16:29+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2de50d-1798169869.jpg?resize=1920%2C1440",
+        "alt": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": "A Cuban flag flies outside the Cuban embassy in Bogota, Colombia, on December 15, 2026 [File: Luisa Gonzalez/Reuters]"
+      }
+    },
+    {
+      "category": "international",
+      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "description": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions. While many on the east coast shivered through a wet – if not white – Christmas morning, in Western Austr",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+      "published": "2026-12-25T04:15:30+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/fd8d59534c47c5a5d247c09609fdd2f14bbe61dd/748_0_3725_2981/master/3725.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c711c35dc1243d5024c2e588094535c0",
+        "alt": "Beachgoers in wet weather on Christmas Day holding on to railings as waves strike the shore, throwing up spray",
+        "credit": "David Gray/AFP/Getty Images Strong winds and rough surf mark Christmas Day in south-east Australia. Photograph: David Gray/AFP/Getty Images The SES has responded to a large number ",
+        "caption": "Strong winds and rough surf mark Christmas Day in south-east Australia."
+      }
+    },
+    {
+      "category": "international",
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "description": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "published": "2026-12-25T03:58:01+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg?resize=1620%2C1080&quality=80",
+        "alt": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": ""
+      }
+    },
+    {
+      "category": "international",
+      "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+      "description": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+      "published": "2026-12-25T03:45:37+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798170328.jpg?resize=1920%2C1080&quality=80",
+        "alt": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": ""
+      }
+    },
+    {
+      "category": "international",
+      "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+      "description": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+      "published": "2026-12-25T03:31:33+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2dc6cd2c458-1798162125.jpg?resize=1920%2C1440",
+        "alt": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+        "credit": "] A motorcycle passes a flooded section of a road damaged after deadly floods in Kinshasa, Democratic Republic of the Congo, on Thursday [Arsene Mpiana/Reuters] People sit beside t",
+        "caption": "People inspect damage to their homes caused by landslides in Kinshasa, Democratic Republic of the Congo, on Thursday [Samy Ntumba Shambuyi/AP"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
       "source": "BBC News — Monde",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T12:04:53+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T03:16:22+00:00",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
-        "alt": "A ukranian soldier looks at a monitor, and is surrounded by other tech, at a command and observation post in Ukraine. Another person in the background looks at other screens",
-        "credit": "d'Affaires at the Ukrainian Embassy in Washington, Denys Sienik, told the BBC that Ukraine had previously enjoyed \"uninterrupted access to Starshield services since their initial d",
-        "caption": ""
-      }
-    },
-    {
-      "category": "international",
-      "title": "Nigel Farage to be given tax-payer funded armed security",
-      "description": "Move is first time Reform UK leader will have armed protection and comes after he repeatedly said he faces serious threats Nigel Farage will be protected by taxpayer-funded armed security after he repeatedly said that he faces serious threats. The new provision will be the first time that the Reform UK leader will receive armed protection. Continue reading...",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
-      "published": "2026-12-24T12:02:41+00:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/afe059a509e5fc42d170c96aead46d04daac06eb/643_0_6942_5553/master/6942.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ffc05ef3e2a1f3fbc81a72e8e475a3ea",
-        "alt": "Nigel Farage, in a dark suit and tie, looks to the side",
-        "credit": "Carl Court/Getty Images Nigel Farage attends a memorial service for the Reform UK politician Ann Widdecombe who was killed at her home in July. Photograph: Carl Court/Getty Images ",
-        "caption": "Nigel Farage attends a memorial service for the Reform UK politician Ann Widdecombe who was killed at her home in July."
-      }
-    },
-    {
-      "category": "international",
-      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-      "description": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
-      "published": "2026-12-24T12:00:14+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d092d-1798113581.jpg?resize=1600%2C1080",
-        "alt": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": ""
-      }
-    },
-    {
-      "category": "international",
-      "title": "Sam Altman réclame un régulateur fédéral de l’IA, l’Europe a déjà un cadre similaire",
-      "description": "Sam Altman réclame un régulateur fédéral de l’IA, l’Europe a déjà un cadre similaire Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXZRNGxWQVk5dUhVLUgwRGVMZWJLbmdNZkFLOTFnVVlHS2dhb3lraGE0TFpxR01RQ2ZqSmZ4YWg5TEZGY2hwMDVOMkNjZVE4ekk3RzFlcUYtb0RiYTZYMUhTUFpwS1dmdXprWVB4ZmNRT1R3WHNIeVFybjNLZ0pwVDJPdUgtTU5oVEFQVUx2aEVtc0lJTVItallQeERibUhnZS1uYnR5X3BvTHlTNm9UaktDZlJjMDg?oc=5",
-      "published": "2026-12-24T11:57:53+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-      "description": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war . Writing on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”. Continue reading...",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "published": "2026-12-24T11:57:43+00:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=885d4e3a10eab4ed9a9765bebda9a947",
-        "alt": "A Ukrainian police officer inspects the site of a Russian strike on an office building in central Kyiv on 22 December. A ceasefire is now in effect",
-        "credit": "Kostiantyn Liberov/Libkos/Getty Images A Ukrainian police officer inspects the site of a Russian strike on an office building in central Kyiv on 22 December. A ceasefire is now in ",
-        "caption": "A Ukrainian police officer inspects the site of a Russian strike on an office building in central Kyiv on 22 December. A ceasefire is now in effect"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
-      "description": "The company's CEO says it has slowed its capability improvements to focus on security.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one",
-      "published": "2026-12-24T11:56:00+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/04/71/89/1200x675_cmsv2_46a72ed0-49d3-59f1-96d9-7ccddde9f593-10047189.jpg",
-        "alt": "Open AI boss Altman asks Washington for a regulator - Europe already has one",
-        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
-        "caption": ""
-      }
-    },
-    {
-      "category": "international",
-      "title": "Celtics rally past Blazers for 10th NBA win in row; Spurs, Hawks also win",
-      "description": "Boston Celtics beat Portland Trail Blazers in OT, as Neemias Queta stars; Atlanta Hawks and San Antonio Spurs also win.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/celtics-rally-past-blazers-for-10th-nba-win-in-row-spurs-hawks-also-win?traffic_source=rss",
-      "published": "2026-12-24T11:49:04+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__2309860830__v1__HighRes__UtahJazzVBostonCeltics-1798110505.jpg?resize=1920%2C1440",
-        "alt": "Celtics rally past Blazers in OT for 10th NBA win in a row",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": "Neemias Queta of the Boston Celtics drives to the basket during the game against the Utah Jazz [Brian Babineau/NBAE/Getty Images via AFP]"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
-      "description": "Scientists in Norway fit camera traps with CO 2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling behaviour: large numbers of lemmings suddenly emerging from their sheltered tunnels in the Arctic snow, exposing themselves to freezing temperatures, hungry predators and possible starvation. Prof Rolf Anker Im",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
-      "published": "2026-12-24T11:45:47+00:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/6e5deb2e398fca6189465bb631c696abcaf6fe4f/288_0_2880_2304/master/2880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bb15c30c54595ccc65a66d2d0ad14888",
-        "alt": "A round, furry lemming with black and orange fur sits on snow",
-        "credit": "Rolf A Ims Lemmings have become symbolic of mindless following. Photograph: Rolf A Ims Camera traps are increasingly providing a window into this hidden world. Photograph: Climate-",
-        "caption": "Lemmings have become symbolic of mindless following."
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+        "alt": "Pope Leo XIV speaks during a Christmas Eve mass at St Peter's Basilica in the Vatican.",
+        "credit": "24 December 2026.\" loading=\"lazy\" src=\" srcSet=\" 240w, 320w, 480w, 624w, 800w, 976w\" width=\"999\" height=\"562.4369999999999\" class=\"ssrcss-egie1y-Image edrdn950\"/>",
+        "caption": "Image caption, Millions of Ukrainians attended Christmas Eve church services around the country on Thursday Figure caption, 'The silence frightens us': Ceasefire calm unsettles residents of front-line Ukrainian city"
       }
     }
   ]
