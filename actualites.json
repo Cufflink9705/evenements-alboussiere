@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:00:51.550680+00:00",
+  "generated_at": "2026-12-26T05:02:03+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -7,9 +7,9 @@
     "international": 24
   },
   "counts": {
-    "local": 6,
+    "local": 5,
     "france": 6,
-    "international": 8
+    "international": 6
   },
   "source_summary": {
     "local_feeds_successful": 15,
@@ -18,13 +18,13 @@
     "direct_feeds_total": 7,
     "google_queries_successful": 9,
     "google_queries_total": 15,
-    "articles_selected": 20,
-    "local_drome": 3,
+    "articles_selected": 17,
+    "local_drome": 2,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 13,
-    "images_not_retrieved": 7,
+    "images_with_verified_source_and_credit": 11,
+    "images_not_retrieved": 6,
     "local_articles_geolocated": 0,
-    "local_articles_location_unverified": 4
+    "local_articles_location_unverified": 5
   },
   "sources": [
     {
@@ -231,7 +231,8 @@
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "7 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "7 article(s) sans image intégrée, faute de visuel et de crédit vérifiables.",
+    "Édition du 26/12/2026 : filtrage strict des dernières 24 heures ; un article expiré et un doublon de sujet Marvel ont été écartés. Aucun sujet local nouveau suffisamment documenté avec image/crédit et horodatage complet n'a été ajouté. Quotas non forcés."
   ],
   "items": [
     {
@@ -296,24 +297,6 @@
       },
       "department": "07",
       "department_name": "Ardèche",
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
-      "title": "Insolite. « Les ravioles, j’adore ça ! » : l’interview du père Noël en exclusivité",
-      "description": "C'est Noël ! Et entre deux familles, alors que les guirlandes s’illuminent un peu plus fort dans la pénombre, le père Noël a accepté il y a quelques jours de répondre à nos questions, sans jamais tout à fait quitter son costume.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/actualite/2026/12/24/les-ravioles-j-adore-ca-l-interview-du-pere-noel-romanais",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/611AAB02-6DC7-4BBF-A016-14623AEA1235/NW_listB/les-ravioles-j-adore-ca-l-interview-du-pere-noel-en-exclusivite-1798136806.jpg",
-        "alt": "Insolite. « Les ravioles, j’adore ça ! » : l’interview du père Noël en exclusivité",
-        "credit": "« Les ravioles, j’adore ça ! » : l’interview du père Noël en exclusivité",
-        "caption": ""
-      },
-      "department": "26",
-      "department_name": "Drôme",
       "location_status": "not_verified",
       "location_precision": null
     },
@@ -437,29 +420,6 @@
         "alt": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
         "credit": "2026 Al Jazeera Media Network",
         "caption": "Bangladesh is building its Rooppur nuclear power plant with Russian technical and financial assistance [Al Jazeera] Russian nationals seen at a market near the Bangladesh nuclear plant [Al Jazeera] The Green City complex near the nuclear power plant [Al Jazeera] Russian workers seen at Bangladesh nuclear power plant [A"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Les frères Russo défendent leurs « films pour enfants » et irritent les fans de Marvel",
-      "description": "Les frères Russo défendent leurs « films pour enfants » et irritent les fans de Marvel Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGdnX2hPZThXRXNUSVd3c0Rrb2xIMXNZYnl5Zmd4TUV4VW9CV3laXzlVd29HN0xJZXFzMld6Q3N2aUM4MWFwdnByZ1RULVdVYjZpYjFVR2Nzb1l5UmtwVm1Rcjg4b2syeWNRM0VJbEhCSnVPRERCQjVid3ZINkNFeEQ5aDlLM0hpal9CaG1odm5tY1dxV1NDY3dtZEllblZNMG9yM2VlY1NMbmtjdG5pU3A1cHM4emJB?oc=5",
-      "published": "2026-12-25T11:08:57+00:00",
-      "image_note": "Visuel non récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "'Avengers: Doomsday' backlash: Directors defend 'kids movies' - making Marvel fans angry",
-      "description": "A once mighty and respected empire continues to crumble... The Russo brothers have defended 'Avengers: Doomsday' against widespread criticism – but one recent comment has angered fans further.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/25/avengers-doomsday-backlash-directors-defend-kids-movies-making-marvel-fans-angry",
-      "published": "2026-12-25T11:07:16+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/04/82/45/1200x675_cmsv2_dcdd975f-a222-5933-86e8-bd9ab7a2dba6-10048245.jpg",
-        "alt": "'Avengers: Doomsday' backlash: Directors defend 'kids movies' - making Marvel fans angry",
-        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
-        "caption": "The Russo brothers at the premiere for Avengers Doomsday - Monday 7 December 2026 AP Photo"
       }
     },
     {
