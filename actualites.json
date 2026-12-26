@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:06:12.933083+00:00",
+  "generated_at": "2026-12-26T05:09:21.484658+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -23,14 +23,14 @@
     "local_ardeche": 3,
     "images_with_verified_source_and_credit": 15,
     "images_not_retrieved": 5,
-    "local_articles_geolocated": 0,
-    "local_articles_location_unverified": 5
+    "local_articles_geolocated": 1,
+    "local_articles_location_unverified": 4
   },
   "sources": [
     {
       "name": "Le Dauphiné Libéré — Ardèche",
       "ok": true,
-      "articles_added": 18
+      "articles_added": 17
     },
     {
       "name": "Le Dauphiné Libéré — Drôme",
@@ -45,12 +45,12 @@
     {
       "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
       "ok": true,
-      "articles_added": 12
+      "articles_added": 11
     },
     {
       "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
       "ok": true,
-      "articles_added": 6
+      "articles_added": 7
     },
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
@@ -70,7 +70,7 @@
     {
       "name": "ICI — Drôme-Ardèche — À la une",
       "ok": true,
-      "articles_added": 32
+      "articles_added": 34
     },
     {
       "name": "ICI — Drôme-Ardèche — Infos",
@@ -105,32 +105,32 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 27
+      "articles_added": 25
     },
     {
       "name": "France 24 — Français",
       "ok": true,
-      "articles_added": 21
+      "articles_added": 24
     },
     {
       "name": "BBC News — Monde",
       "ok": true,
-      "articles_added": 18
+      "articles_added": 16
     },
     {
       "name": "The Guardian — Monde",
       "ok": true,
-      "articles_added": 23
+      "articles_added": 22
     },
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 39
+      "articles_added": 41
     },
     {
       "name": "Al Jazeera — Monde",
       "ok": true,
-      "articles_added": 24
+      "articles_added": 20
     },
     {
       "name": "Deutsche Welle",
@@ -150,7 +150,7 @@
     {
       "name": "Google News — Valence Drôme",
       "ok": true,
-      "articles_added": 11
+      "articles_added": 10
     },
     {
       "name": "Google News — Privas Ardèche",
@@ -165,7 +165,7 @@
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 52
+      "articles_added": 49
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -210,7 +210,7 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 34
+      "articles_added": 35
     }
   ],
   "source_errors": [],
@@ -242,21 +242,24 @@
     },
     {
       "category": "local",
-      "title": "Quiz. Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
-      "description": "Êtes-vous un fidèle lecteur du Dauphiné Libéré ? Si oui, vous devriez être incollable sur les actualités qui ont marqué la Drôme et l'Ardèche en 2026.",
+      "title": "Rugby - Nationale 2. « J’ai fait mon choix, je ne regrette pas » : Adrian Fugit, la recrue de qualité du CS Annonay",
+      "description": "Arrivé en provenance de Bourgoin-Jallieu cet été, Adrian Fugit n’est pas étranger au bon début de saison réalisé par sa nouvelle équipe du CS Annonay.",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/societe/2026/12/26/testez-vos-connaissances-sur-l-actualite-de-2026-dans-la-drome-et-l-ardeche",
-      "published": "2026-12-26T05:00:00+00:00",
+      "url": "https://www.ledauphine.com/sport/2026/12/25/adrian-fugit-la-recrue-de-qualite-du-cs-annonay",
+      "published": "2026-12-26T05:05:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/BD2EEA49-23AB-4BE4-BB83-4C666AE174C1/NW_listB/testez-vos-connaissances-sur-l-actualite-de-2026-dans-la-drome-et-l-ardeche-1798056681.jpg",
-        "alt": "Quiz. Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
-        "credit": "Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
+        "url": "https://cdn-s-www.ledauphine.com/images/81DF56E9-BA61-4BE7-8E35-7468E6F2B350/NW_listB/j-ai-fait-mon-choix-je-ne-regrette-pas-adrian-fugit-la-recrue-de-qualite-du-cs-annonay-1798235729.jpg",
+        "alt": "Rugby - Nationale 2. « J’ai fait mon choix, je ne regrette pas » : Adrian Fugit, la recrue de qualité du CS Annonay",
+        "credit": "« J’ai fait mon choix, je ne regrette pas » : Adrian Fugit, la recrue de qualité du CS Annonay",
         "caption": ""
       },
       "department": "07",
       "department_name": "Ardèche",
-      "location_status": "not_verified",
-      "location_precision": null
+      "latitude": 45.2399639,
+      "longitude": 4.6675475,
+      "location_name": "Annonay",
+      "location_precision": "commune",
+      "location_status": "approximate"
     },
     {
       "category": "local",
@@ -271,15 +274,15 @@
     },
     {
       "category": "local",
-      "title": "Ardèche. Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
-      "description": "L’entourage de l’humoriste Arnaud Demanche a-t-il fait des paris sur les cadeaux que ce dernier allait glisser sous le sapin ?",
+      "title": "Quiz. Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
+      "description": "Êtes-vous un fidèle lecteur du Dauphiné Libéré ? Si oui, vous devriez être incollable sur les actualités qui ont marqué la Drôme et l'Ardèche en 2026.",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/insolite/2026/12/25/des-cadeaux-ardechois-au-pied-du-sapin-d-arnaud-demanche",
-      "published": "2026-12-25T19:38:00+00:00",
+      "url": "https://www.ledauphine.com/societe/2026/12/26/testez-vos-connaissances-sur-l-actualite-de-2026-dans-la-drome-et-l-ardeche",
+      "published": "2026-12-26T05:00:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/FC9148DA-8DF0-4DFD-AE30-7D28D0775F94/NW_listB/des-cadeaux-ardechois-au-pied-du-sapin-d-arnaud-demanche-1798228705.jpg",
-        "alt": "Ardèche. Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
-        "credit": "Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
+        "url": "https://cdn-s-www.ledauphine.com/images/BD2EEA49-23AB-4BE4-BB83-4C666AE174C1/NW_listB/testez-vos-connaissances-sur-l-actualite-de-2026-dans-la-drome-et-l-ardeche-1798056681.jpg",
+        "alt": "Quiz. Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
+        "credit": "Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
         "caption": ""
       },
       "department": "07",
@@ -307,15 +310,15 @@
     },
     {
       "category": "local",
-      "title": "Ardèche. André Barbut, le dernier berger des grads est décédé",
-      "description": "Il aimait les grands espaces et sa nature.",
+      "title": "Ardèche. Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
+      "description": "L’entourage de l’humoriste Arnaud Demanche a-t-il fait des paris sur les cadeaux que ce dernier allait glisser sous le sapin ?",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/societe/2026/12/25/andre-barbut-le-dernier-berger-des-grads-est-decede",
-      "published": "2026-12-25T18:43:00+00:00",
+      "url": "https://www.ledauphine.com/insolite/2026/12/25/des-cadeaux-ardechois-au-pied-du-sapin-d-arnaud-demanche",
+      "published": "2026-12-25T19:38:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/469C4C6A-72F3-4117-8146-5D1CFE384C90/NW_listB/andre-barbut-le-dernier-berger-des-grads-est-decede-1798225538.jpg",
-        "alt": "Ardèche. André Barbut, le dernier berger des grads est décédé",
-        "credit": "André Barbut, le dernier berger des grads est décédé",
+        "url": "https://cdn-s-www.ledauphine.com/images/FC9148DA-8DF0-4DFD-AE30-7D28D0775F94/NW_listB/des-cadeaux-ardechois-au-pied-du-sapin-d-arnaud-demanche-1798228705.jpg",
+        "alt": "Ardèche. Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
+        "credit": "Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
         "caption": ""
       },
       "department": "07",
@@ -385,6 +388,34 @@
         "alt": "Une femme et son fils de six ans ont été percutés par deux trains successifs à Bernay dans l'Eure, vendredi 25 décembre 2026.",
         "credit": "France télévisions A Bernay dans l'Eure, la voie de chemin de fer au niveau du viaduc de la Planquette.",
         "caption": "Une femme et son fils de six ans ont été percutés par deux trains successifs à Bernay dans l'Eure, vendredi 25 décembre 2026. • •"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+      "description": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+      "published": "2026-12-26T05:01:44+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798261251.jpg?resize=1920%2C1080&quality=80",
+        "alt": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": ""
+      }
+    },
+    {
+      "category": "international",
+      "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+      "description": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing Day hunt. Animal rights groups have claimed that trail hunting is often used as cover for traditional foxhunting with dogs, which was banned by the Labour government in 2005. Continue reading...",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+      "published": "2026-12-26T05:00:13+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8631e17a70403f7fa53de6f2a9fc0c09",
+        "alt": "Riders and the Master of the Hunt stand with foxhounds during a trail hunt event",
+        "credit": "Annabel Lee-Ellis/PA Riders with foxhounds during a trail hunt event to mark National Trail Hunting Day at South Charlton Farm near Alnwick. Photograph: Annabel Lee-Ellis/PA",
+        "caption": "Riders with foxhounds during a trail hunt event to mark National Trail Hunting Day at South Charlton Farm near Alnwick."
       }
     },
     {
@@ -469,34 +500,6 @@
         "alt": "Ghana looks to domestic funding after US healthcare aid cuts",
         "credit": "2026 Al Jazeera Media Network",
         "caption": "John Azumah poses at the Motherly Love Foundation on the outskirts of Accra. It is the only one catering to children living with HIV [Al Jazeera] Azumah talks to the children at the Motherly Love Foundation for kids living with HIV [Al Jazeera] Ghana’s President Dramani Mahama addresses the 81st United Nations General "
-      }
-    },
-    {
-      "category": "international",
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-      "source": "BBC News — Monde",
-      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T03:50:18+00:00",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
-        "alt": "A man looks on at a collapse bridge with a river rushing underneath",
-        "credit": "2026 BBC. The BBC is not responsible for the content of external sites.",
-        "caption": ""
-      }
-    },
-    {
-      "category": "international",
-      "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
-      "description": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
-      "published": "2026-12-26T03:39:42+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798256357.jpg?resize=1200%2C675",
-        "alt": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": ""
       }
     }
   ]

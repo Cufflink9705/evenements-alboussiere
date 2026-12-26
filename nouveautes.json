@@ -1,23 +1,6 @@
 {
-  "generatedAt": "2026-12-26T06:04:26+01:00",
-  "publishedAt": "2026-12-26T06:04:26+01:00",
-  "expiresAt": "2026-12-27T06:04:26+01:00",
-  "items": [
-    {
-      "title": "Exposition : Pourquoi pas",
-      "date": "27/11/2026",
-      "location": "26000 Valence, Drôme, France",
-      "category": "Culture et loisir",
-      "description": "Pourquoi pas, une exposition collective avec Joël Ducorroy, Philippe Chitarrini et Clément San",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/exposition-pourquoi-pas-8057154/"
-    },
-    {
-      "title": "Exposition : peinture, sculpture et dessins",
-      "date": "26/12/2026",
-      "location": "26750 Génissieux, Drôme, France",
-      "category": "Culture et loisir",
-      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
-    }
-  ]
+  "generatedAt": "2026-12-26T06:07:41+01:00",
+  "publishedAt": "2026-12-26T06:07:41+01:00",
+  "expiresAt": "2026-12-27T06:07:41+01:00",
+  "items": []
 }
