@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:02:03+00:00",
+  "generated_at": "2026-12-26T05:06:12.933083+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -7,22 +7,22 @@
     "international": 24
   },
   "counts": {
-    "local": 5,
+    "local": 6,
     "france": 6,
-    "international": 6
+    "international": 8
   },
   "source_summary": {
     "local_feeds_successful": 15,
     "local_feeds_total": 15,
     "direct_feeds_successful": 7,
     "direct_feeds_total": 7,
-    "google_queries_successful": 9,
+    "google_queries_successful": 15,
     "google_queries_total": 15,
-    "articles_selected": 17,
-    "local_drome": 2,
+    "articles_selected": 20,
+    "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 11,
-    "images_not_retrieved": 6,
+    "images_with_verified_source_and_credit": 15,
+    "images_not_retrieved": 5,
     "local_articles_geolocated": 0,
     "local_articles_location_unverified": 5
   },
@@ -35,22 +35,22 @@
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 17
+      "articles_added": 15
     },
     {
       "name": "Le Dauphiné Libéré — Département Ardèche",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 11
     },
     {
       "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
       "ok": true,
-      "articles_added": 9
+      "articles_added": 12
     },
     {
       "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 6
     },
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
@@ -60,7 +60,7 @@
     {
       "name": "France 3 — Ardèche",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 2
     },
     {
       "name": "France 3 — Drôme",
@@ -70,7 +70,7 @@
     {
       "name": "ICI — Drôme-Ardèche — À la une",
       "ok": true,
-      "articles_added": 35
+      "articles_added": 32
     },
     {
       "name": "ICI — Drôme-Ardèche — Infos",
@@ -105,7 +105,7 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 29
+      "articles_added": 27
     },
     {
       "name": "France 24 — Français",
@@ -115,57 +115,57 @@
     {
       "name": "BBC News — Monde",
       "ok": true,
-      "articles_added": 20
+      "articles_added": 18
     },
     {
       "name": "The Guardian — Monde",
       "ok": true,
-      "articles_added": 25
+      "articles_added": 23
     },
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 49
+      "articles_added": 39
     },
     {
       "name": "Al Jazeera — Monde",
       "ok": true,
-      "articles_added": 25
+      "articles_added": 24
     },
     {
       "name": "Deutsche Welle",
       "ok": true,
-      "articles_added": 17
+      "articles_added": 15
     },
     {
       "name": "Google News — Ardèche",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Ard%C3%A8che&hl=fr&gl=FR&ceid=FR%3Afr"
+      "ok": true,
+      "articles_added": 50
     },
     {
       "name": "Google News — Drôme",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Dr%C3%B4me&hl=fr&gl=FR&ceid=FR%3Afr"
+      "ok": true,
+      "articles_added": 48
     },
     {
       "name": "Google News — Valence Drôme",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Valence+Dr%C3%B4me&hl=fr&gl=FR&ceid=FR%3Afr"
+      "ok": true,
+      "articles_added": 11
     },
     {
       "name": "Google News — Privas Ardèche",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 2
     },
     {
       "name": "Google News — Annonay Ardèche",
       "ok": true,
-      "articles_added": 6
+      "articles_added": 2
     },
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 61
+      "articles_added": 52
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -180,7 +180,7 @@
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 5
     },
     {
       "name": "Google News — site:reuters.com/world",
@@ -194,87 +194,45 @@
     },
     {
       "name": "Google News — site:bbc.com/news/world",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Abbc.com%2Fnews%2Fworld&hl=fr&gl=FR&ceid=FR%3Afr"
+      "ok": true,
+      "articles_added": 0
     },
     {
       "name": "Google News — site:theguardian.com/world",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atheguardian.com%2Fworld&hl=fr&gl=FR&ceid=FR%3Afr"
+      "ok": true,
+      "articles_added": 0
     },
     {
       "name": "Google News — site:france24.com/en/international",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afrance24.com%2Fen%2Finternational&hl=fr&gl=FR&ceid=FR%3Afr"
+      "ok": true,
+      "articles_added": 0
     },
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 58
+      "articles_added": 34
     }
   ],
-  "source_errors": [
-    "Google News — Ardèche: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Ard%C3%A8che&hl=fr&gl=FR&ceid=FR%3Afr",
-    "Google News — Drôme: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Dr%C3%B4me&hl=fr&gl=FR&ceid=FR%3Afr",
-    "Google News — Valence Drôme: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Valence+Dr%C3%B4me&hl=fr&gl=FR&ceid=FR%3Afr",
-    "Google News — site:bbc.com/news/world: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Abbc.com%2Fnews%2Fworld&hl=fr&gl=FR&ceid=FR%3Afr",
-    "Google News — site:theguardian.com/world: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atheguardian.com%2Fworld&hl=fr&gl=FR&ceid=FR%3Afr",
-    "Google News — site:france24.com/en/international: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afrance24.com%2Fen%2Finternational&hl=fr&gl=FR&ceid=FR%3Afr"
-  ],
-  "image_errors": [
-    "TF1 Info — https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM1FCX2YyMTIyWmloNV9uMmtKRHh5eFB2MXRoZ3VfT25LQ2JvYUZYMnJpSmExTjhRY19PdUJxN1Y3MGtyOGVIczdQSGJLNUpjZnJGbkZoNHR5LTQyYmZieWJhMVUyZUNqUXdidDAwckE2U3phUnlkaVFaRzZXdnFKcnZUOV9UdHJYdDkyd2hpLW5fd0ZkekxKRDlOU1F3YlY1bGNWN2dpaE43Z01udlZkTDVWbWttcm40aUxOYXRnUXVHR2dPTDNvdEZiWUV5cVpEYkJ3Rmg4YjY3ZU40X29fT21uakthUmt5dEMtSmtQUjNZZVNqTHNtdg?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM1FCX2YyMTIyWmloNV9uMmtKRHh5eFB2MXRoZ3VfT25LQ2JvYUZYMnJpSmExTjhRY19PdUJxN1Y3MGtyOGVIczdQSGJLNUpjZnJGbkZoNHR5LTQyYmZieWJhMVUyZUNqUXdidDAwckE2U3phUnlkaVFaRzZXdnFKcnZUOV9UdHJYdDkyd2hpLW5fd0ZkekxKRDlOU1F3YlY1bGNWN2dpaE43Z01udlZkTDVWbWttcm40aUxOYXRnUXVHR2dPTDNvdEZiWUV5cVpEYkJ3Rmg4YjY3ZU40X29fT21uakthUmt5dEMtSmtQUjNZZVNqTHNtdg?oc=5",
-    "franceinfo — https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTlk4UVVmaGlIM0N5MXZ4VnEzSGV0T3Fnc0UtN3NZYVJaWXpuOF8tNS1Da0FzNGJfWE8wemVBTEhtWEdJMm9CM05zRTBVSUM2eC1CSHJhdkVBRzhPNHJ3bnJQZk5EdHFpa1loS0l6NHJjclZFaHhzVFBmNkFxQlVOVzNZZ2xRNTBfRXdBU21lTERoeHgzTW96Q3ZWV28wcFRlQVNNR040MUw0ZG5UN0lKV01QaVdESW5ubDNSTWE2TnpMYk82ejhzb2NWajVidFNiQl9Baldn?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTlk4UVVmaGlIM0N5MXZ4VnEzSGV0T3Fnc0UtN3NZYVJaWXpuOF8tNS1Da0FzNGJfWE8wemVBTEhtWEdJMm9CM05zRTBVSUM2eC1CSHJhdkVBRzhPNHJ3bnJQZk5EdHFpa1loS0l6NHJjclZFaHhzVFBmNkFxQlVOVzNZZ2xRNTBfRXdBU21lTERoeHgzTW96Q3ZWV28wcFRlQVNNR040MUw0ZG5UN0lKV01QaVdESW5ubDNSTWE2TnpMYk82ejhzb2NWajVidFNiQl9Baldn?oc=5",
-    "Euronews.com — https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGdnX2hPZThXRXNUSVd3c0Rrb2xIMXNZYnl5Zmd4TUV4VW9CV3laXzlVd29HN0xJZXFzMld6Q3N2aUM4MWFwdnByZ1RULVdVYjZpYjFVR2Nzb1l5UmtwVm1Rcjg4b2syeWNRM0VJbEhCSnVPRERCQjVid3ZINkNFeEQ5aDlLM0hpal9CaG1odm5tY1dxV1NDY3dtZEllblZNMG9yM2VlY1NMbmtjdG5pU3A1cHM4emJB?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGdnX2hPZThXRXNUSVd3c0Rrb2xIMXNZYnl5Zmd4TUV4VW9CV3laXzlVd29HN0xJZXFzMld6Q3N2aUM4MWFwdnByZ1RULVdVYjZpYjFVR2Nzb1l5UmtwVm1Rcjg4b2syeWNRM0VJbEhCSnVPRERCQjVid3ZINkNFeEQ5aDlLM0hpal9CaG1odm5tY1dxV1NDY3dtZEllblZNMG9yM2VlY1NMbmtjdG5pU3A1cHM4emJB?oc=5&hl=en-US&gl=US&ceid=US:en",
-    "Euronews.com — https://news.google.com/rss/articles/CBMiigFBVV95cUxOZURWcUsxM1FSUEoxVWdDem54aG5SZE1BMkNoaEdQVTc1WTdGRlFSbGpWMXpDc1U1WUt2YjloYTdrTDBZeVdYQURIZGpCMmprZEpOV050d0RGQS1LN09KeVFrM2FNMkZkRE1FZlF3R09tNUt4QVZPWnAwTm56ekoxUU51UkU4cXlJS0E?oc=5 — HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/articles/CBMiigFBVV95cUxOZURWcUsxM1FSUEoxVWdDem54aG5SZE1BMkNoaEdQVTc1WTdGRlFSbGpWMXpDc1U1WUt2YjloYTdrTDBZeVdYQURIZGpCMmprZEpOV050d0RGQS1LN09KeVFrM2FNMkZkRE1FZlF3R09tNUt4QVZPWnAwTm56ekoxUU51UkU4cXlJS0E?oc=5"
-  ],
+  "source_errors": [],
+  "image_errors": [],
   "notes": [
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "7 article(s) sans image intégrée, faute de visuel et de crédit vérifiables.",
-    "Édition du 26/12/2026 : filtrage strict des dernières 24 heures ; un article expiré et un doublon de sujet Marvel ont été écartés. Aucun sujet local nouveau suffisamment documenté avec image/crédit et horodatage complet n'a été ajouté. Quotas non forcés."
+    "5 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "\"Le soir de Noël, c'est pire que les autres jours\" : à Valence, un élan de solidarité pour les personnes sans-abri",
-      "description": "Ce 24 décembre, Elody, habitante de Saint-Marcel-lès-Valence (Drôme), a décidé d'organiser une distribution solidaire le soir de Noël. Grâce aux dons de commerçants et d'habitants, elle a pu préparer de quoi nourrir une soixantaine de personnes et leur offrir un moment de réconfort.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/le-soir-de-noel-c-est-pire-que-les-autres-jours-a-valence-un-elan-de-solidarite-pour-les-personnes-sans-abri-5296065?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-25T10:18:46+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
-    },
-    {
-      "category": "local",
-      "title": "En images. Giroud rentre dans un cerclé très fermé, le record du FC Annecy, un Vauclusien brille à la Coupe du monde... Revivez l'année du football",
-      "description": "Marquée par la Coupe du monde aux États-Unis cet été, l'année footballistique qui vient de s'écouler a une nouvelle fois été riche. Comment ne pas parler de l'Isérois Olivier Giroud qui, à 40 ans, fait encore trembler les filets et les défenses de Ligue 1 ? Dans nos départements, la jeunesse n'est pas en reste non plus et le Vauclusien Gessime Yassine en est le parfait exemple. Auteur d'une saison remarquable avec Strasbourg, il s'est illustré au Mondial en marquant avec le Maroc. Enfin, dans le",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/sport/2026/12/25/olivier-giroud-rentre-dans-un-cercle-tres-ferme-le-record-du-fc-annecy-un-vauclusien-brille-a-la-coupe-du-monde-revivez-l-annee-du-football",
-      "published": "2026-12-25T11:05:00+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/8AD7F114-B750-4FE9-9010-702B8967BA3B/NW_listB/giroud-rentre-dans-un-cercle-tres-ferme-le-record-du-fc-annecy-un-vauclusien-brille-a-la-coupe-du-monde-revivez-l-annee-du-football-1797943565.jpg",
-        "alt": "En images. Giroud rentre dans un cerclé très fermé, le record du FC Annecy, un Vauclusien brille à la Coupe du monde... Revivez l'année du football",
-        "credit": "Giroud rentre dans un cerclé très fermé, le record du FC Annecy, un Vauclusien brille à la Coupe du monde... Revivez l'année du football",
-        "caption": ""
-      },
-      "department": "07",
-      "department_name": "Ardèche",
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
-      "title": "En images. Dans le nord Drôme, venez visiter la maison enchantée de Jeanne et Jean-Noël",
-      "description": "À Saint-Michel-sur-Savasse, à l’approche de Noël, surgit dans la nuit une maison féerique, à nulle autre pareille, celle de Jeanne et Jean-Noël Bourguignon. La preuve en images.",
+      "title": "Montélimar. Conservation, plantation ou recyclage : après Noël, que faire de son sapin ?",
+      "description": "Le sapin de Noël n’a pas forcément dit son dernier mot une fois les fêtes terminées. Conservation, plantation ou recyclage : plusieurs solutions existent pour lui offrir une seconde vie. À la jardinerie Truffaut de Montélimar, les spécialistes livrent leurs conseils.",
       "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/25/dans-le-nord-drome-venez-visiter-la-maison-enchantee-de-jeanne-et-jean-noel",
-      "published": "2026-12-25T10:02:00+00:00",
+      "url": "https://www.ledauphine.com/economie/2026/12/26/conservation-plantation-ou-recyclage-apres-noel-que-faire-de-son-sapin",
+      "published": "2026-12-26T05:02:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/2237A958-2EAE-4EE2-905A-58A212454AAA/NW_listB/dans-le-nord-drome-venez-visiter-la-maison-enchantee-de-jeanne-et-jean-noel-1798193022.jpg",
-        "alt": "En images. Dans le nord Drôme, venez visiter la maison enchantée de Jeanne et Jean-Noël",
-        "credit": "Dans le nord Drôme, venez visiter la maison enchantée de Jeanne et Jean-Noël",
+        "url": "https://cdn-s-www.ledauphine.com/images/C6039506-1CC2-44D0-A0BC-6E5FA7C60F16/NW_listB/conservation-plantation-ou-recyclage-apres-noel-que-faire-de-son-sapin-1798224725.jpg",
+        "alt": "Montélimar. Conservation, plantation ou recyclage : après Noël, que faire de son sapin ?",
+        "credit": "Conservation, plantation ou recyclage : après Noël, que faire de son sapin ?",
         "caption": ""
       },
       "department": "26",
@@ -284,15 +242,15 @@
     },
     {
       "category": "local",
-      "title": "En images. Des sculptures de neige sous la super lune : le spectacle magique du Mézenc la veille de Noël",
-      "description": "Le Mézenc ne pouvait pas offrir meilleur cadeau la veille de Noël. Revêtu d’un manteau blanc et rougi par le lever de soleil, le mont qui domine à la fois l’Ardèche et la Haute-Loire a aussi été éclaire par la super lune. Sans compter sur les sculptures de neige, ciselées par le vent violent, qui ajoutent une touche de féerie à ce spectacle magique.",
+      "title": "Quiz. Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
+      "description": "Êtes-vous un fidèle lecteur du Dauphiné Libéré ? Si oui, vous devriez être incollable sur les actualités qui ont marqué la Drôme et l'Ardèche en 2026.",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/environnement/2026/12/25/la-neige-la-super-lune-et-le-soleil-revelent-la-legende-du-mezenc",
-      "published": "2026-12-25T09:03:00+00:00",
+      "url": "https://www.ledauphine.com/societe/2026/12/26/testez-vos-connaissances-sur-l-actualite-de-2026-dans-la-drome-et-l-ardeche",
+      "published": "2026-12-26T05:00:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/6A2E7043-7CBF-4E17-A607-066E7352FBCA/NW_listB/des-sculptures-de-neige-sous-la-super-lune-le-spectacle-magique-du-mezenc-la-veille-de-noel-1798186828.jpg",
-        "alt": "En images. Des sculptures de neige sous la super lune : le spectacle magique du Mézenc la veille de Noël",
-        "credit": "Des sculptures de neige sous la super lune : le spectacle magique du Mézenc la veille de Noël",
+        "url": "https://cdn-s-www.ledauphine.com/images/BD2EEA49-23AB-4BE4-BB83-4C666AE174C1/NW_listB/testez-vos-connaissances-sur-l-actualite-de-2026-dans-la-drome-et-l-ardeche-1798056681.jpg",
+        "alt": "Quiz. Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
+        "credit": "Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
         "caption": ""
       },
       "department": "07",
@@ -302,160 +260,242 @@
     },
     {
       "category": "local",
-      "title": "\"On est les petits lutins du Père Noël\", s'amuse le chocolatier Pierre Chauvet, qui fête ses 30 ans à Aubenas",
-      "description": "Pierre Chauvet et sa femme Françoise fêtent cette année les 30 ans de la chocolaterie albenassienne.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-drome-ardeche/pierre-chauvet-chocolatier-a-aubenas-est-l-invite-d-ici-drome-ardeche-9518120?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-25T06:47:00+00:00",
+      "title": "Météo. Les prévisions météorologiques du samedi 26 décembre 2026 à Valence et ses environs",
+      "description": "Météo. Les prévisions météorologiques du samedi 26 décembre 2026 à Valence et ses environs Ouest-France",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGJHc2tMTXFDbGp5REpHWEJScVVhMHMzQll3d3NrWmpacUl3WDFpeG43ekZKSXh6YTlTTkJKc2VFUEk1Q1FOaG9JZVg5MU42eXhYRXM0TEtYS25BTkc2RFI4RXk0QXVpbEpDV1dCMXJMVHlvc0pUUlludlNNTmNPYWt3X0dpT3RWTzV5MU5mWnVaNEZZQ1hmS3BKRlAyUXdxQm5idXBtSnpfMXNoSTdkOUMtWkFhMjVCNXRXRnNXWjJPUlhfT2l5S2wxUWw?oc=5",
+      "published": "2026-12-26T04:07:35+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "local",
+      "title": "Ardèche. Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
+      "description": "L’entourage de l’humoriste Arnaud Demanche a-t-il fait des paris sur les cadeaux que ce dernier allait glisser sous le sapin ?",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/insolite/2026/12/25/des-cadeaux-ardechois-au-pied-du-sapin-d-arnaud-demanche",
+      "published": "2026-12-25T19:38:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/FC9148DA-8DF0-4DFD-AE30-7D28D0775F94/NW_listB/des-cadeaux-ardechois-au-pied-du-sapin-d-arnaud-demanche-1798228705.jpg",
+        "alt": "Ardèche. Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
+        "credit": "Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
+        "caption": ""
+      },
       "department": "07",
       "department_name": "Ardèche",
-      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
+      "location_status": "not_verified",
+      "location_precision": null
     },
     {
-      "category": "france",
-      "title": "\"Harry Potter\", ou comment traduire des mots imaginaires",
-      "description": "\"Hogwarts\", \"Muggle\" ou encore \"Severus Snape\" : comment traduire ces noms essentiels de \"Harry Potter\" ? À l’occasion de la nouvelle série sur le monde des sorciers, testons vos connaissances sur les mots de la version anglaise et leur traduction en France ! Avec les explications de Thierry Laroche, éditeur chez Gallimard. Une vidéo réalisée en collaboration avec le Pass Culture.",
-      "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-harry-potter-ou-comment-traduire-des-mots-imaginaires-film-cin%C3%A9ma-litt%C3%A9rature-s%C3%A9rie-hbo-pass-culture-prime",
-      "published": "2026-12-25T11:42:31+00:00",
+      "category": "local",
+      "title": "Portes-lès-Valence. Le Judo-club est 3e au classement de Drôme-Ardèche",
+      "description": "Le Judo club de Portes-lès-Valence a tenu son assemblée générale, le 21 décembre, à la salle Iffly en présence d’un grand nombre d’adhérents. L’occasion de revenir sur la saison écoulée et de présenter les priorités du club.",
+      "source": "Le Dauphiné Libéré — Valence Rhône-Crussol",
+      "url": "https://www.ledauphine.com/sport/2026/12/25/le-judo-club-est-3e-au-classement-des-clubs-drome-ardeche",
+      "published": "2026-12-25T22:13:00+00:00",
       "image": {
-        "url": "https://s.france24.com/media/display/b3adec3a-feb7-11f1-8887-216aed18483f/w:1280/p:16x9/Miniature-Harry-Potter-Web.jpg",
-        "alt": "Traduire les mots du monde des sorciers, c'est tout un art.",
-        "credit": "Warner Bros, Valentin Cacheux / France 24",
-        "caption": "Image de couverture : Traduire les mots du monde des sorciers, c'est tout un art."
-      }
+        "url": "https://cdn-s-www.ledauphine.com/images/B03E8BB9-6E36-43A3-8B89-3EDFF30E7429/NW_listB/le-judo-club-est-3e-au-classement-de-drome-ardeche-1798236834.jpg",
+        "alt": "Portes-lès-Valence. Le Judo-club est 3e au classement de Drôme-Ardèche",
+        "credit": "Le Judo-club est 3e au classement de Drôme-Ardèche",
+        "caption": ""
+      },
+      "department": "26",
+      "department_name": "Drôme",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Ardèche. André Barbut, le dernier berger des grads est décédé",
+      "description": "Il aimait les grands espaces et sa nature.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/societe/2026/12/25/andre-barbut-le-dernier-berger-des-grads-est-decede",
+      "published": "2026-12-25T18:43:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/469C4C6A-72F3-4117-8146-5D1CFE384C90/NW_listB/andre-barbut-le-dernier-berger-des-grads-est-decede-1798225538.jpg",
+        "alt": "Ardèche. André Barbut, le dernier berger des grads est décédé",
+        "credit": "André Barbut, le dernier berger des grads est décédé",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "location_status": "not_verified",
+      "location_precision": null
     },
     {
       "category": "france",
-      "title": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
-      "description": "Sur la place Saint-Pierre à Rome, le pape a eu une pensée pour les victimes de plusieurs conflits dans le monde.",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-25T11:35:46+00:00",
+      "title": "Ponts 2027 en France : le 1er et le 8 mai tombent un samedi, mais 4 jours de congé en donnent 13 de repos",
+      "description": "Ponts 2027 en France : le 1er et le 8 mai tombent un samedi, mais 4 jours de congé en donnent 13 de repos La Revue des Hôtels",
+      "source": "La Revue des Hôtels",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41TEg2bmVveVRQUW5mM25mQlQ0MXZDR05KemFtYklMYlVjRnVlay1fWEloOXJ5UFZBbUZhYTJCd3ZLMElGcEhmR0pKYm1GNHlhZVBZMlV1WFYzZC1pai1zZV9R?oc=5",
+      "published": "2026-12-25T22:37:01+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "\"Un Noël pas tout à fait normal\" : une fin d'année 2026 sous le signe de la douceur avec jusqu'à 23°C attendus",
-      "description": "\"Un Noël pas tout à fait normal\" : une fin d'année 2026 sous le signe de la douceur avec jusqu'à 23°C attendus TF1 Info",
-      "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM1FCX2YyMTIyWmloNV9uMmtKRHh5eFB2MXRoZ3VfT25LQ2JvYUZYMnJpSmExTjhRY19PdUJxN1Y3MGtyOGVIczdQSGJLNUpjZnJGbkZoNHR5LTQyYmZieWJhMVUyZUNqUXdidDAwckE2U3phUnlkaVFaRzZXdnFKcnZUOV9UdHJYdDkyd2hpLW5fd0ZkekxKRDlOU1F3YlY1bGNWN2dpaE43Z01udlZkTDVWbWttcm40aUxOYXRnUXVHR2dPTDNvdEZiWUV5cVpEYkJ3Rmg4YjY3ZU40X29fT21uakthUmt5dEMtSmtQUjNZZVNqTHNtdg?oc=5",
-      "published": "2026-12-25T11:35:17+00:00",
-      "image_note": "Visuel non récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Cancer du pancréas : Emmanuel Macron annonce l’accès accéléré au Rasonque",
-      "description": "Cancer du pancréas : Emmanuel Macron annonce l’accès accéléré au Rasonque franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTlk4UVVmaGlIM0N5MXZ4VnEzSGV0T3Fnc0UtN3NZYVJaWXpuOF8tNS1Da0FzNGJfWE8wemVBTEhtWEdJMm9CM05zRTBVSUM2eC1CSHJhdkVBRzhPNHJ3bnJQZk5EdHFpa1loS0l6NHJjclZFaHhzVFBmNkFxQlVOVzNZZ2xRNTBfRXdBU21lTERoeHgzTW96Q3ZWV28wcFRlQVNNR040MUw0ZG5UN0lKV01QaVdESW5ubDNSTWE2TnpMYk82ejhzb2NWajVidFNiQl9Baldn?oc=5",
-      "published": "2026-12-25T11:30:01+00:00",
-      "image_note": "Visuel non récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Philippines : quatre mois et neuf messes d'affilée pour le Noël le plus long du monde",
-      "description": "Un Noël spectaculaire est en train de se dérouler aux Philippines : le plus long du monde ! Il a commencé il y a quatre mois avec des guirlandes lumineuses et des chants de Noël… et il commence maintenant à s’intensifier juste avant le 25 décembre, où des dizaines de millions de fidèles assistent à neuf messes d’affilée.",
-      "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-philippines-quatre-mois-et-neuf-messes-d-affil%C3%A9e-pour-le-no%C3%ABl-le-plus-long-du-monde",
-      "published": "2026-12-25T11:26:33+00:00",
+      "title": "Guerre en Ukraine : la France est \"déterminée à accroître la pression sur la Russie\" pour \"faire cesser ses actions hostiles\"",
+      "description": "La trêve entre Kiev et Moscou doit théoriquement s'achever dans la soirée de vendredi, alors que la Finlande a annoncé que ses forces avaient abattu un engin volant étant \"probablement\" un missile de croisière russe transportant des explosifs.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-25T21:52:01+00:00",
       "image": {
-        "url": "https://s.france24.com/media/display/a8183a0c-0055-11f2-b9ca-216aed18483f/w:1280/p:16x9/FR-20261225-120956-121322-CS.jpg",
-        "alt": "Philippines : quatre mois et neuf messes d'affilée pour le Noël le plus long du monde",
-        "credit": "France 24",
-        "caption": "Image de couverture :"
+        "url": "https://www.franceinfo.fr/pictures/O6TAzD4bx2chrlqnL_wmUuuAzc0/0x139:5472x3217/1500x843/2026/12/25/6b2eabbac6504709278806.jpg",
+        "alt": "Le ministre des Affaires étrangères, Jean-Noël Barrot, à Ramallah, en Cisjordanie, le 20 décembre 2026.",
+        "credit": "(en option) 1.5 Mo max. Format .gif, .jpg, .jpeg, ou .png",
+        "caption": "Le ministre des Affaires étrangères, Jean-Noël Barrot, à Ramallah, en Cisjordanie, le 20 décembre 2026. (ISSAM RIMAWI / ANADOLU / AFP)"
       }
     },
     {
       "category": "france",
-      "title": "Le Père Noël à Goma pour faire oublier la guerre aux enfants... et aux adultes",
-      "description": "Malgré la guerre, les habitants de Goma célèbrent Noël. Dans cette ville à l’Est de la RD Congo, contrôlée par les rebelles du M23 depuis janvier 2025, le Père Noël a pu redonner le sourire aux enfants. Récit de Carolyn Lamboley.",
-      "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
-      "published": "2026-12-25T11:23:54+00:00",
+      "title": "Plusieurs départements interdisent l'utilisation de feux d'artifice pour les fêtes de fin d’année",
+      "description": "Plusieurs départements interdisent l'utilisation de feux d'artifice pour les fêtes de fin d’année Orange Actualités",
+      "source": "Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPblRlNjdyMGhiYVFoX2xRS2FJMDZJUm1oWkk5SDBEWVNULVkyX1lsRGhoT0Vzb21SaERUTF9WaGZ1cEJfdm5WMUlnUWs1Sk45aDZYOVBYODNOOWJvRlZHMTY5MFl0a3ZHaE9fV0dLZXlaUGgtSHpfLS1xeFR2bVA2aF8zaGp6bnFJV19CTW1Walk3d25KZ2JpU0w5ZDAyOXZkQ0tkY29QY1lydU9DZmprY0tVTXdqQU5HX1RwRE9mZGMwY1YxLW1SSXl2VlhyU1ctc1ZLV1BIWTNDdFRHNTBJZHRxNFNlR1l0Y28yWWxWTU1oUFdka3E4QWl2VFRuZw?oc=5",
+      "published": "2026-12-25T21:47:26+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "La ville la plus cambriolée de France",
+      "description": "La ville la plus cambriolée de France TF1 Info",
+      "source": "TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzdQTFJzelk4S2tlRHlfajlyU0hjQloxbUlFWm1ickFORncxeW9yRG1pa1diZHNveDF5cXYySmNSRUgwYjlWVXVCM05ucHJPRWRORHlzNkdSRE82YW9rRmNDVHJXcGNXNDNGVmxsUWNYUS16UEF5cXR3MXNLbjJZOHFTdzhjSVJnbjU1MmRTX3pYZjJqZWkyT0RPMEoyQkRzSEE?oc=5",
+      "published": "2026-12-25T21:15:17+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
+      "description": "L'une des jumelles, âgées d'à peine 3 mois, est morte. L'autre se trouve toujours en réanimation avec un pronostic vital engagé. Le suspect nie les faits \"en dépit des témoignages convergents le mettant formellement en cause\", selon le procureur.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-25T21:11:26+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Un enfant de 6 ans et sa mère en urgence absolue après avoir été percutés par deux trains à Bernay : ce que l'on sait",
+      "description": "Deux personnes, un enfant et une femme, ont été heurtées par deux trains, vendredi 25 décembre 2026, sur une voie ferroviaire à Bernay, dans l'Eure, provoquant l’interruption du trafic SNCF entre Bernay et Lisieux. Les deux victimes sont en urgence absolue",
+      "source": "franceinfo — Titres",
+      "url": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-25T21:06:07+00:00",
       "image": {
-        "url": "https://s.france24.com/media/display/9f64e168-0054-11f2-b625-b345180e84f4/w:1280/p:16x9/FR-20261224-215444-215621-CS.jpg",
-        "alt": "Le Père Noël à Goma pour faire oublier la guerre aux enfants... et aux adultes",
-        "credit": "France 24",
-        "caption": "Image de couverture :"
+        "url": "https://france3-regions.franceinfo.fr/image/IPlDI-A-ugUsYfQ8yHyMx2lLbhE/930x620/regions/2026/12/25/6b2eaf02b85fb411833725.jpg",
+        "alt": "Une femme et son fils de six ans ont été percutés par deux trains successifs à Bernay dans l'Eure, vendredi 25 décembre 2026.",
+        "credit": "France télévisions A Bernay dans l'Eure, la voie de chemin de fer au niveau du viaduc de la Planquette.",
+        "caption": "Une femme et son fils de six ans ont été percutés par deux trains successifs à Bernay dans l'Eure, vendredi 25 décembre 2026. • •"
       }
     },
     {
       "category": "international",
-      "title": "Finland says downed unmanned object likely Russian missile",
-      "description": "A Finnish fighter jet on Wednesday shot down an unmanned flying object over central Finland that crossed into the country over its eastern Russian border.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile",
-      "published": "2026-12-25T11:35:40+00:00",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "description": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T04:59:12+00:00",
       "image": {
-        "url": "https://images.euronews.com/articles/stories/10/04/82/90/1200x675_cmsv2_9effa8cc-0d0b-5057-b184-11e8b29be742-10048290.jpg",
-        "alt": "Finland says downed unmanned object likely Russian missile",
-        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+        "alt": "A woman and a young child shelter inside a tent at the Maidan Nezalezhnosti metro station in central Kyiv, Ukraine, during a Russian ballistic missile attack. Photo: 26 December 2026",
+        "credit": "26 December 2026\"/>",
+        "caption": "Image caption, Many residents of Kyiv have been sheltering overnight in the capital's underground metro stations Image caption, The truce was the first of three which are meant to take effect over the next two weeks"
+      }
+    },
+    {
+      "category": "international",
+      "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+      "description": "An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-26T04:56:00+00:00",
+      "image": {
+        "url": "https://static.dw.com/image/80296659_6.jpg",
+        "alt": "Search and rescue operation underway after an explosion in an illegal coal mining in Meghalaya's east Jaintia Hills district",
+        "credit": "2026 Deutsche Welle",
+        "caption": "Mining accidents are common in India, where poor safety standards and hazardous working conditions have long put workers at risk [FILE: Feb 6, 2026] Image: Hafiz Ahmed/Anadolu/picture alliance"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+      "description": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+      "published": "2026-12-26T04:53:51+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f3b44672c-1798257476.jpg?resize=1920%2C1440",
+        "alt": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": "Israel's Prime Minister Gadi Eisenkot attends a cabinet meeting at his office in Jerusalem on December 20, 2026 [File: Ilia Yefimovich/Pool via EPA]"
+      }
+    },
+    {
+      "category": "international",
+      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+      "description": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+      "published": "2026-12-26T04:19:01+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-05-15T224437Z_99663994_RC2AZ0APH2X0_RTRMADP_3_NEW-ZEALAND-FIRE-HOSTEL-1798255984.jpg?resize=1920%2C1440",
+        "alt": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": "Firefighters and helicopter crews are deployed to contain a wildfire in West Melton, a town in New Zealand, on Friday [Lucy Craymer/Reuters]"
+      }
+    },
+    {
+      "category": "international",
+      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+      "description": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season. A cyclone watch is in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bu",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "published": "2026-12-26T04:12:09+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/5b77542ee61951d14115073721c719e4a894d9b2/251_0_3781_3024/master/3781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=254e81af4cf1aca07e3b2b488dc65b98",
+        "alt": "An SES worker surveys a large fallen tree crushing a house roof after a storm",
+        "credit": "NSW SES The NSW SES responded to more than 1,700 incidents, including storm damage and flash flooding, across the state on Christmas Day. Photograph: NSW SES Map issued by the Bure",
+        "caption": "The NSW SES responded to more than 1,700 incidents, including storm damage and flash flooding, across the state on Christmas Day."
+      }
+    },
+    {
+      "category": "international",
+      "title": "MahamaCares: After US aid cuts, Ghana looks within",
+      "description": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+      "published": "2026-12-26T03:54:11+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2050-1798116182.jpg?resize=1920%2C1440",
+        "alt": "Ghana looks to domestic funding after US healthcare aid cuts",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": "John Azumah poses at the Motherly Love Foundation on the outskirts of Accra. It is the only one catering to children living with HIV [Al Jazeera] Azumah talks to the children at the Motherly Love Foundation for kids living with HIV [Al Jazeera] Ghana’s President Dramani Mahama addresses the 81st United Nations General "
+      }
+    },
+    {
+      "category": "international",
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T03:50:18+00:00",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
+        "alt": "A man looks on at a collapse bridge with a river rushing underneath",
+        "credit": "2026 BBC. The BBC is not responsible for the content of external sites.",
         "caption": ""
       }
     },
     {
       "category": "international",
-      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-      "description": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+      "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+      "description": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org.",
       "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-      "published": "2026-12-25T11:32:57+00:00",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+      "published": "2026-12-26T03:39:42+00:00",
       "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e48e189a9-1798195425.jpg?resize=1920%2C1440",
-        "alt": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798256357.jpg?resize=1200%2C675",
+        "alt": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
         "credit": "2026 Al Jazeera Media Network",
-        "caption": "People are seen outside the Roman Catholic Church of the Holy Family, after attending a Christmas Eve Mass at the church in the Zeitoun neighbourhood of Gaza City on December 24, 2026 [Omar Al-Qattaa/AFP]"
-      }
-    },
-    {
-      "category": "international",
-      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-      "description": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-      "published": "2026-12-25T11:17:31+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_6483-1798193449.jpg?resize=1920%2C1440",
-        "alt": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": "Bangladesh is building its Rooppur nuclear power plant with Russian technical and financial assistance [Al Jazeera] Russian nationals seen at a market near the Bangladesh nuclear plant [Al Jazeera] The Green City complex near the nuclear power plant [Al Jazeera] Russian workers seen at Bangladesh nuclear power plant [A"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Sydney records coldest Christmas in 14 years",
-      "description": "Syndey sees one of the coldest Christmas Day in years after heavy rainfall in the state of New South Wales. Destructive weather also left thousands without power.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-25T11:05:00+00:00",
-      "image": {
-        "url": "https://static.dw.com/image/80293951_6.jpg",
-        "alt": "People wear sweaters on an uncharacteristically cold Christmas Day",
-        "credit": "2026 Deutsche Welle",
-        "caption": "People wear sweaters on an uncharacteristically cold Christmas Day Image: Christian Gillies/AAP/dpa/picture alliance A police official tells people to return to shore amid bad weather at Bondi Beach Image: David Gray/AFP"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Vidéo. L’info du jour | 25 décembre 2026 - Mi-journée",
-      "description": "Vidéo. L’info du jour | 25 décembre 2026 - Mi-journée Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZURWcUsxM1FSUEoxVWdDem54aG5SZE1BMkNoaEdQVTc1WTdGRlFSbGpWMXpDc1U1WUt2YjloYTdrTDBZeVdYQURIZGpCMmprZEpOV050d0RGQS1LN09KeVFrM2FNMkZkRE1FZlF3R09tNUt4QVZPWnAwTm56ekoxUU51UkU4cXlJS0E?oc=5",
-      "published": "2026-12-25T11:00:51+00:00",
-      "image_note": "Visuel non récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Expensive homes in Europe: Which cities will see prices rise or fall in 2027?",
-      "description": "Prices of the most expensive homes in Europe are set for modest growth next year, but the picture changes city by city. Taxes, borrowing costs and wealthy buyers on the move are reshaping the market.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/25/expensive-homes-in-europe-which-cities-will-see-prices-rise-or-fall-in-2027",
-      "published": "2026-12-25T11:00:15+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/04/26/81/1200x675_cmsv2_4cccd0bd-3c66-57c0-9b08-e41127dac88c-10042681.jpg",
-        "alt": "Expensive homes in Europe: Which cities will see prices rise or fall in 2027?",
-        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
         "caption": ""
       }
     }
