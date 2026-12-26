@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "scan_at": "2026-12-26T06:07:41+01:00",
+  "scan_at": "2026-12-26T12:30:02+01:00",
   "timezone": "Europe/Paris",
   "schedule": "06:00 local Europe/Paris",
   "window_days": 60,
   "center": "Alboussière (07440), Ardèche, France",
-  "source_pages_successful": 11,
+  "source_pages_successful": 10,
   "source_pages_total": 11,
-  "rss_successful": 6,
+  "rss_successful": 0,
   "rss_total": 6,
   "detail_pages_visited": 90,
   "structured_event_candidates": 40,
@@ -73,7 +73,7 @@
     {
       "name": "Sport-Nature VTT",
       "url": "https://www.sport-nature.net/agenda-vtt/auvergne-rhone-alpes/",
-      "status": "ok",
+      "status": "erreur: HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.sport-nature.net/agenda-vtt/auvergne-rhone-alpes/",
       "events": 0
     },
     {
@@ -86,39 +86,27 @@
   "rss_queries": [
     {
       "name": "Google Actualités : agenda événement Ardèche Drôme décembre 2026 janvier 2027",
-      "status": "ok",
-      "items": 55,
-      "selected": 5
+      "status": "erreur: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=agenda+%C3%A9v%C3%A9nement+Ard%C3%A8che+Dr%C3%B4me+d%C3%A9cembre+2026+janvie"
     },
     {
       "name": "Google Actualités : concert spectacle exposition Valence Privas Annonay janvier 2027",
-      "status": "ok",
-      "items": 0,
-      "selected": 0
+      "status": "erreur: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=concert+spectacle+exposition+Valence+Privas+Annonay+janvier+2027+after%3A202"
     },
     {
       "name": "Google Actualités : randonnée VTT Ardèche Drôme 2027",
-      "status": "ok",
-      "items": 0,
-      "selected": 0
+      "status": "erreur: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=randonn%C3%A9e+VTT+Ard%C3%A8che+Dr%C3%B4me+2027+after%3A2026-12-24&hl=fr&gl="
     },
     {
       "name": "Google Actualités : brocante bourse vide grenier Ardèche Drôme janvier 2027",
-      "status": "ok",
-      "items": 0,
-      "selected": 0
+      "status": "erreur: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=brocante+bourse+vide+grenier+Ard%C3%A8che+Dr%C3%B4me+janvier+2027+after%3A20"
     },
     {
       "name": "Google Actualités : événement famille enfants Ardèche Drôme vacances hiver 2027",
-      "status": "ok",
-      "items": 3,
-      "selected": 3
+      "status": "erreur: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%C3%A9v%C3%A9nement+famille+enfants+Ard%C3%A8che+Dr%C3%B4me+vacances+hiver+2"
     },
     {
       "name": "Google Actualités : compétition sportive Ardèche Drôme janvier février 2027",
-      "status": "ok",
-      "items": 0,
-      "selected": 0
+      "status": "erreur: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=comp%C3%A9tition+sportive+Ard%C3%A8che+Dr%C3%B4me+janvier+f%C3%A9vrier+2027+"
     }
   ],
   "new_events": []

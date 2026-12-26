@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:09:21.484658+00:00",
+  "generated_at": "2026-12-26T11:32:20.073729+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -12,50 +12,50 @@
     "international": 8
   },
   "source_summary": {
-    "local_feeds_successful": 15,
+    "local_feeds_successful": 14,
     "local_feeds_total": 15,
     "direct_feeds_successful": 7,
     "direct_feeds_total": 7,
-    "google_queries_successful": 15,
+    "google_queries_successful": 0,
     "google_queries_total": 15,
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 15,
-    "images_not_retrieved": 5,
-    "local_articles_geolocated": 1,
-    "local_articles_location_unverified": 4
+    "images_with_verified_source_and_credit": 16,
+    "images_not_retrieved": 4,
+    "local_articles_geolocated": 0,
+    "local_articles_location_unverified": 5
   },
   "sources": [
     {
       "name": "Le Dauphiné Libéré — Ardèche",
-      "ok": true,
-      "articles_added": 17
+      "ok": false,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 15
+      "articles_added": 18
     },
     {
       "name": "Le Dauphiné Libéré — Département Ardèche",
       "ok": true,
-      "articles_added": 11
+      "articles_added": 19
     },
     {
       "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
       "ok": true,
-      "articles_added": 11
+      "articles_added": 10
     },
     {
       "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
       "ok": true,
-      "articles_added": 7
+      "articles_added": 10
     },
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 9
     },
     {
       "name": "France 3 — Ardèche",
@@ -105,12 +105,12 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 25
+      "articles_added": 24
     },
     {
       "name": "France 24 — Français",
       "ok": true,
-      "articles_added": 24
+      "articles_added": 23
     },
     {
       "name": "BBC News — Monde",
@@ -120,119 +120,139 @@
     {
       "name": "The Guardian — Monde",
       "ok": true,
-      "articles_added": 22
+      "articles_added": 28
     },
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 41
+      "articles_added": 49
     },
     {
       "name": "Al Jazeera — Monde",
       "ok": true,
-      "articles_added": 20
+      "articles_added": 21
     },
     {
       "name": "Deutsche Welle",
       "ok": true,
-      "articles_added": 15
+      "articles_added": 20
     },
     {
       "name": "Google News — Ardèche",
-      "ok": true,
-      "articles_added": 50
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Ard%C3%A8che&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — Drôme",
-      "ok": true,
-      "articles_added": 48
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Dr%C3%B4me&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — Valence Drôme",
-      "ok": true,
-      "articles_added": 10
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Valence+Dr%C3%B4me&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — Privas Ardèche",
-      "ok": true,
-      "articles_added": 2
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Privas+Ard%C3%A8che&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — Annonay Ardèche",
-      "ok": true,
-      "articles_added": 2
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Annonay+Ard%C3%A8che&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — actualité France",
-      "ok": true,
-      "articles_added": 49
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=actualit%C3%A9+France&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — site:lemonde.fr/france",
-      "ok": true,
-      "articles_added": 0
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Alemonde.fr%2Ffrance&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — site:publicsenat.fr/actualites",
-      "ok": true,
-      "articles_added": 0
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apublicsenat.fr%2Factualites&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — actualité internationale",
-      "ok": true,
-      "articles_added": 5
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=actualit%C3%A9+internationale&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — site:reuters.com/world",
-      "ok": true,
-      "articles_added": 0
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Areuters.com%2Fworld&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — site:apnews.com/world-news",
-      "ok": true,
-      "articles_added": 0
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aapnews.com%2Fworld-news&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — site:bbc.com/news/world",
-      "ok": true,
-      "articles_added": 0
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abbc.com%2Fnews%2Fworld&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — site:theguardian.com/world",
-      "ok": true,
-      "articles_added": 0
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atheguardian.com%2Fworld&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — site:france24.com/en/international",
-      "ok": true,
-      "articles_added": 0
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Afrance24.com%2Fen%2Finternational&hl=fr&gl=FR&ceid=FR%3Afr"
     },
     {
       "name": "Google News — site:euronews.com",
-      "ok": true,
-      "articles_added": 35
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aeuronews.com&hl=fr&gl=FR&ceid=FR%3Afr"
     }
   ],
-  "source_errors": [],
+  "source_errors": [
+    "Le Dauphiné Libéré — Ardèche: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "Google News — Ardèche: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Ard%C3%A8che&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — Drôme: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Dr%C3%B4me&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — Valence Drôme: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Valence+Dr%C3%B4me&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — Privas Ardèche: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Privas+Ard%C3%A8che&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — Annonay Ardèche: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Annonay+Ard%C3%A8che&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — actualité France: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=actualit%C3%A9+France&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — site:lemonde.fr/france: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Alemonde.fr%2Ffrance&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — site:publicsenat.fr/actualites: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apublicsenat.fr%2Factualites&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — actualité internationale: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=actualit%C3%A9+internationale&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — site:reuters.com/world: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Areuters.com%2Fworld&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — site:apnews.com/world-news: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aapnews.com%2Fworld-news&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — site:bbc.com/news/world: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abbc.com%2Fnews%2Fworld&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — site:theguardian.com/world: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atheguardian.com%2Fworld&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — site:france24.com/en/international: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Afrance24.com%2Fen%2Finternational&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Google News — site:euronews.com: HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aeuronews.com&hl=fr&gl=FR&ceid=FR%3Afr",
+    "Géolocalisation Annonay: JSONDecodeError: Expecting value: line 2 column 1 (char 1)",
+    "Géolocalisation Saint-Vallier: JSONDecodeError: Expecting value: line 2 column 1 (char 1)",
+    "Géolocalisation Aubenas: JSONDecodeError: Expecting value: line 2 column 1 (char 1)"
+  ],
   "image_errors": [],
   "notes": [
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "5 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "4 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "Montélimar. Conservation, plantation ou recyclage : après Noël, que faire de son sapin ?",
-      "description": "Le sapin de Noël n’a pas forcément dit son dernier mot une fois les fêtes terminées. Conservation, plantation ou recyclage : plusieurs solutions existent pour lui offrir une seconde vie. À la jardinerie Truffaut de Montélimar, les spécialistes livrent leurs conseils.",
+      "title": "Circulation. Vacances de Noël : 70 kilomètres de bouchons sur l'A43, trafic très dense en Tarentaise et en direction des stations de l'Oisans",
+      "description": "Les grands départs pour les stations de ski, c'est parti ! Ce samedi 26 décembre, de nombreuses perturbations sont attendues sur nos routes. Suivez notre direct pour connaître l'évolution de la situation en temps réel.",
       "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/economie/2026/12/26/conservation-plantation-ou-recyclage-apres-noel-que-faire-de-son-sapin",
-      "published": "2026-12-26T05:02:00+00:00",
+      "url": "https://www.ledauphine.com/transport/2026/12/26/chasse-croise-des-vacances-de-noel-de-grosses-pertubations-attendues-en-direction-des-stations-de-ski",
+      "published": "2026-12-26T11:17:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/C6039506-1CC2-44D0-A0BC-6E5FA7C60F16/NW_listB/conservation-plantation-ou-recyclage-apres-noel-que-faire-de-son-sapin-1798224725.jpg",
-        "alt": "Montélimar. Conservation, plantation ou recyclage : après Noël, que faire de son sapin ?",
-        "credit": "Conservation, plantation ou recyclage : après Noël, que faire de son sapin ?",
+        "url": "https://cdn-s-www.ledauphine.com/images/71DC8526-87DA-425D-9C49-8D37EF78A0F0/NW_listB/vacances-de-noel-70-kilometres-de-bouchons-sur-l-a43-trafic-tres-dense-en-tarentaise-et-en-direction-des-stations-de-l-oisans-1798284229.jpg",
+        "alt": "Circulation. Vacances de Noël : 70 kilomètres de bouchons sur l'A43, trafic très dense en Tarentaise et en direction des stations de l'Oisans",
+        "credit": "Vacances de Noël : 70 kilomètres de bouchons sur l'A43, trafic très dense en Tarentaise et en direction des stations de l'Oisans",
         "caption": ""
       },
       "department": "26",
@@ -242,47 +262,15 @@
     },
     {
       "category": "local",
-      "title": "Rugby - Nationale 2. « J’ai fait mon choix, je ne regrette pas » : Adrian Fugit, la recrue de qualité du CS Annonay",
-      "description": "Arrivé en provenance de Bourgoin-Jallieu cet été, Adrian Fugit n’est pas étranger au bon début de saison réalisé par sa nouvelle équipe du CS Annonay.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/sport/2026/12/25/adrian-fugit-la-recrue-de-qualite-du-cs-annonay",
-      "published": "2026-12-26T05:05:00+00:00",
+      "title": "En images. Bielle-Biarrey et les Bleus raflent tout, la saison historique du VRDR, les montées de Vienne, Annonay et la Bièvre... revivez l'année du rugby",
+      "description": "Les performances remarquables du XV de France et de l'Isérois Louis Bielle-Biarrey sur le Tournoi des 6 nations et le championnat des nations ont rythmé l'année 2026 en rugby sur le plan international. Au niveau national, Bordeaux-Bègles, Montpellier et Toulouse ont brillé, tout comme le VRDR en Pro D2 avec une première qualification en phases finales. Enfin, trois clubs régionaux ont réussi à accéder à l'échelon supérieure après de jolis parcours.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/sport/2026/12/27/bielle-biarrey-et-les-bleus-raflent-tout-la-saison-historique-du-vrdr-les-montees-de-vienne-annonay-et-la-bievre-revivez-l-annee-du-rugby",
+      "published": "2026-12-26T11:05:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/81DF56E9-BA61-4BE7-8E35-7468E6F2B350/NW_listB/j-ai-fait-mon-choix-je-ne-regrette-pas-adrian-fugit-la-recrue-de-qualite-du-cs-annonay-1798235729.jpg",
-        "alt": "Rugby - Nationale 2. « J’ai fait mon choix, je ne regrette pas » : Adrian Fugit, la recrue de qualité du CS Annonay",
-        "credit": "« J’ai fait mon choix, je ne regrette pas » : Adrian Fugit, la recrue de qualité du CS Annonay",
-        "caption": ""
-      },
-      "department": "07",
-      "department_name": "Ardèche",
-      "latitude": 45.2399639,
-      "longitude": 4.6675475,
-      "location_name": "Annonay",
-      "location_precision": "commune",
-      "location_status": "approximate"
-    },
-    {
-      "category": "local",
-      "title": "Météo. Les prévisions météorologiques du samedi 26 décembre 2026 à Valence et ses environs",
-      "description": "Météo. Les prévisions météorologiques du samedi 26 décembre 2026 à Valence et ses environs Ouest-France",
-      "source": "Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGJHc2tMTXFDbGp5REpHWEJScVVhMHMzQll3d3NrWmpacUl3WDFpeG43ekZKSXh6YTlTTkJKc2VFUEk1Q1FOaG9JZVg5MU42eXhYRXM0TEtYS25BTkc2RFI4RXk0QXVpbEpDV1dCMXJMVHlvc0pUUlludlNNTmNPYWt3X0dpT3RWTzV5MU5mWnVaNEZZQ1hmS3BKRlAyUXdxQm5idXBtSnpfMXNoSTdkOUMtWkFhMjVCNXRXRnNXWjJPUlhfT2l5S2wxUWw?oc=5",
-      "published": "2026-12-26T04:07:35+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Quiz. Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
-      "description": "Êtes-vous un fidèle lecteur du Dauphiné Libéré ? Si oui, vous devriez être incollable sur les actualités qui ont marqué la Drôme et l'Ardèche en 2026.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/societe/2026/12/26/testez-vos-connaissances-sur-l-actualite-de-2026-dans-la-drome-et-l-ardeche",
-      "published": "2026-12-26T05:00:00+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/BD2EEA49-23AB-4BE4-BB83-4C666AE174C1/NW_listB/testez-vos-connaissances-sur-l-actualite-de-2026-dans-la-drome-et-l-ardeche-1798056681.jpg",
-        "alt": "Quiz. Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
-        "credit": "Testez vos connaissances sur l'actualité de 2026 dans la Drôme et l'Ardèche",
+        "url": "https://cdn-s-www.ledauphine.com/images/953A4D2F-8CF3-4E0E-A456-1AD82B0B50B4/NW_listB/bielle-biarrey-et-les-bleus-raflent-tout-la-saison-historique-du-vrdr-les-montees-de-vienne-annonay-et-la-bievre-revivez-l-annee-du-rugby-1797970035.jpg",
+        "alt": "En images. Bielle-Biarrey et les Bleus raflent tout, la saison historique du VRDR, les montées de Vienne, Annonay et la Bièvre... revivez l'année du rugby",
+        "credit": "Bielle-Biarrey et les Bleus raflent tout, la saison historique du VRDR, les montées de Vienne, Annonay et la Bièvre... revivez l'année du rugby",
         "caption": ""
       },
       "department": "07",
@@ -292,15 +280,15 @@
     },
     {
       "category": "local",
-      "title": "Portes-lès-Valence. Le Judo-club est 3e au classement de Drôme-Ardèche",
-      "description": "Le Judo club de Portes-lès-Valence a tenu son assemblée générale, le 21 décembre, à la salle Iffly en présence d’un grand nombre d’adhérents. L’occasion de revenir sur la saison écoulée et de présenter les priorités du club.",
-      "source": "Le Dauphiné Libéré — Valence Rhône-Crussol",
-      "url": "https://www.ledauphine.com/sport/2026/12/25/le-judo-club-est-3e-au-classement-des-clubs-drome-ardeche",
-      "published": "2026-12-25T22:13:00+00:00",
+      "title": "Drôme. Trois personnes légèrement intoxiquées après un feu à l’entrée d’une habitation : la piste volontaire privilégiée",
+      "description": "Un feu de poubelle et de porte d’habitation s’est déclaré dans la nuit du vendredi 25 au samedi 26 décembre, rue Camille-Claudel dans le quartier des Rioux à Saint-Vallier.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/26/trois-personnes-legerement-intoxiquees-apres-un-feu-a-l-entree-d-une-habitation-la-piste-volontaire-privilegiee",
+      "published": "2026-12-26T10:04:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/B03E8BB9-6E36-43A3-8B89-3EDFF30E7429/NW_listB/le-judo-club-est-3e-au-classement-de-drome-ardeche-1798236834.jpg",
-        "alt": "Portes-lès-Valence. Le Judo-club est 3e au classement de Drôme-Ardèche",
-        "credit": "Le Judo-club est 3e au classement de Drôme-Ardèche",
+        "url": "https://cdn-s-www.ledauphine.com/images/992EC49C-5B26-4E17-BC24-A8019415CF44/NW_listB/trois-personnes-legerement-intoxiquees-apres-un-feu-a-l-entree-d-une-habitation-la-piste-volontaire-privilegiee-1798279488.jpg",
+        "alt": "Drôme. Trois personnes légèrement intoxiquées après un feu à l’entrée d’une habitation : la piste volontaire privilégiée",
+        "credit": "Trois personnes légèrement intoxiquées après un feu à l’entrée d’une habitation : la piste volontaire privilégiée",
         "caption": ""
       },
       "department": "26",
@@ -310,15 +298,44 @@
     },
     {
       "category": "local",
-      "title": "Ardèche. Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
-      "description": "L’entourage de l’humoriste Arnaud Demanche a-t-il fait des paris sur les cadeaux que ce dernier allait glisser sous le sapin ?",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/insolite/2026/12/25/des-cadeaux-ardechois-au-pied-du-sapin-d-arnaud-demanche",
-      "published": "2026-12-25T19:38:00+00:00",
+      "title": "Aubenas. Clap de fin pour la patinoire",
+      "description": "Après avoir fait ses premiers pas, il y a déjà quelques années sur l’Agora du Champs de Mars, la patinoire est devenue au fil du temps, une animation habituelle des fêtes de Noël, initiée par la municipalité pour petits et grands.",
+      "source": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/26/clap-de-fin-pour-la-patinoire",
+      "published": "2026-12-26T11:00:04+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/FC9148DA-8DF0-4DFD-AE30-7D28D0775F94/NW_listB/des-cadeaux-ardechois-au-pied-du-sapin-d-arnaud-demanche-1798228705.jpg",
-        "alt": "Ardèche. Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
-        "credit": "Des cadeaux ardéchois au pied du sapin d’Arnaud Demanche",
+        "url": "https://cdn-s-www.ledauphine.com/images/A6F02146-6263-42E8-A8BD-7A92C467C40F/NW_listB/clap-de-fin-pour-la-patinoire-1798282804.jpg",
+        "alt": "Aubenas. Clap de fin pour la patinoire",
+        "credit": "Clap de fin pour la patinoire",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Noël : à peine déballés, des cadeaux déjà revendus sur les sites de petites annonces",
+      "description": "Au lendemain de Noël, les cadeaux dont on ne veut pas trouvent parfois rapidement preneur sur des sites de revente. Selon une étude Ifop pour Leboncoin, publiée ce vendredi 25 décembre, plus d'un Français sur dix a déjà revendu ou mis en vente un cadeau de Noël.",
+      "source": "ICI — Drôme-Ardèche — À la une",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/noel-a-peine-deballes-des-cadeaux-deja-revendus-sur-les-sites-de-petites-annonces-4910570?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-26T06:16:43+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
+    },
+    {
+      "category": "local",
+      "title": "Aubenas. Combien êtes-vous prêts à payer pour un restaurant à la Saint-Sylvestre ?",
+      "description": "« La Saint-Sylvestre n’est pas une soirée que j’imagine systématiquement au restaurant.",
+      "source": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
+      "url": "https://www.ledauphine.com/economie/2026/12/26/combien-etes-vous-prets-a-payer-pour-un-restaurant-a-la-saint-sylvestre",
+      "published": "2026-12-26T09:17:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/EE765B68-BB88-49B2-953A-A2ED73D396D2/NW_listB/combien-etes-vous-prets-a-payer-pour-un-restaurant-a-la-saint-sylvestre-1798276621.jpg",
+        "alt": "Aubenas. Combien êtes-vous prêts à payer pour un restaurant à la Saint-Sylvestre ?",
+        "credit": "Combien êtes-vous prêts à payer pour un restaurant à la Saint-Sylvestre ?",
         "caption": ""
       },
       "department": "07",
@@ -328,178 +345,183 @@
     },
     {
       "category": "france",
-      "title": "Ponts 2027 en France : le 1er et le 8 mai tombent un samedi, mais 4 jours de congé en donnent 13 de repos",
-      "description": "Ponts 2027 en France : le 1er et le 8 mai tombent un samedi, mais 4 jours de congé en donnent 13 de repos La Revue des Hôtels",
-      "source": "La Revue des Hôtels",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41TEg2bmVveVRQUW5mM25mQlQ0MXZDR05KemFtYklMYlVjRnVlay1fWEloOXJ5UFZBbUZhYTJCd3ZLMElGcEhmR0pKYm1GNHlhZVBZMlV1WFYzZC1pai1zZV9R?oc=5",
-      "published": "2026-12-25T22:37:01+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Guerre en Ukraine : la France est \"déterminée à accroître la pression sur la Russie\" pour \"faire cesser ses actions hostiles\"",
-      "description": "La trêve entre Kiev et Moscou doit théoriquement s'achever dans la soirée de vendredi, alors que la Finlande a annoncé que ses forces avaient abattu un engin volant étant \"probablement\" un missile de croisière russe transportant des explosifs.",
+      "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+      "description": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire.",
       "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-dernieres-heures-de-treve-pour-noel-avec-la-russie_8344076.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-25T21:52:01+00:00",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-26T11:10:01+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
+      "description": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. Les exercices militaires américains se multiplient dans la zone, laissant planer la menace d'une intervention militaire des États-Unis sur l'île.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
+      "published": "2026-12-26T11:07:21+00:00",
       "image": {
-        "url": "https://www.franceinfo.fr/pictures/O6TAzD4bx2chrlqnL_wmUuuAzc0/0x139:5472x3217/1500x843/2026/12/25/6b2eabbac6504709278806.jpg",
-        "alt": "Le ministre des Affaires étrangères, Jean-Noël Barrot, à Ramallah, en Cisjordanie, le 20 décembre 2026.",
-        "credit": "(en option) 1.5 Mo max. Format .gif, .jpg, .jpeg, ou .png",
-        "caption": "Le ministre des Affaires étrangères, Jean-Noël Barrot, à Ramallah, en Cisjordanie, le 20 décembre 2026. (ISSAM RIMAWI / ANADOLU / AFP)"
+        "url": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1280/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg",
+        "alt": "L'USS Hershel « Woody » Williams en mer, au large des côtes cubaines, le 24 décembre 2026, d'après une capture d'écran extraite d'une vidéo",
+        "credit": "Scott Sanfilippo, Reuters",
+        "caption": "L'USS Hershel \"Woody\" Williams en mer, au large des côtes cubaines, le 24 décembre 2026, d'après une capture d'écran extraite d'une vidéo."
       }
     },
     {
       "category": "france",
-      "title": "Plusieurs départements interdisent l'utilisation de feux d'artifice pour les fêtes de fin d’année",
-      "description": "Plusieurs départements interdisent l'utilisation de feux d'artifice pour les fêtes de fin d’année Orange Actualités",
-      "source": "Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPblRlNjdyMGhiYVFoX2xRS2FJMDZJUm1oWkk5SDBEWVNULVkyX1lsRGhoT0Vzb21SaERUTF9WaGZ1cEJfdm5WMUlnUWs1Sk45aDZYOVBYODNOOWJvRlZHMTY5MFl0a3ZHaE9fV0dLZXlaUGgtSHpfLS1xeFR2bVA2aF8zaGp6bnFJV19CTW1Walk3d25KZ2JpU0w5ZDAyOXZkQ0tkY29QY1lydU9DZmprY0tVTXdqQU5HX1RwRE9mZGMwY1YxLW1SSXl2VlhyU1ctc1ZLV1BIWTNDdFRHNTBJZHRxNFNlR1l0Y28yWWxWTU1oUFdka3E4QWl2VFRuZw?oc=5",
-      "published": "2026-12-25T21:47:26+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "La ville la plus cambriolée de France",
-      "description": "La ville la plus cambriolée de France TF1 Info",
-      "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzdQTFJzelk4S2tlRHlfajlyU0hjQloxbUlFWm1ickFORncxeW9yRG1pa1diZHNveDF5cXYySmNSRUgwYjlWVXVCM05ucHJPRWRORHlzNkdSRE82YW9rRmNDVHJXcGNXNDNGVmxsUWNYUS16UEF5cXR3MXNLbjJZOHFTdzhjSVJnbjU1MmRTX3pYZjJqZWkyT0RPMEoyQkRzSEE?oc=5",
-      "published": "2026-12-25T21:15:17+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
-      "description": "L'une des jumelles, âgées d'à peine 3 mois, est morte. L'autre se trouve toujours en réanimation avec un pronostic vital engagé. Le suspect nie les faits \"en dépit des témoignages convergents le mettant formellement en cause\", selon le procureur.",
+      "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+      "description": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
       "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-25T21:11:26+00:00",
+      "url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-26T11:03:05+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Un enfant de 6 ans et sa mère en urgence absolue après avoir été percutés par deux trains à Bernay : ce que l'on sait",
-      "description": "Deux personnes, un enfant et une femme, ont été heurtées par deux trains, vendredi 25 décembre 2026, sur une voie ferroviaire à Bernay, dans l'Eure, provoquant l’interruption du trafic SNCF entre Bernay et Lisieux. Les deux victimes sont en urgence absolue",
-      "source": "franceinfo — Titres",
-      "url": "https://france3-regions.franceinfo.fr/normandie/eure/un-enfant-de-6-ans-et-une-femme-percutes-par-des-trains-la-circulation-sncf-interrompue-entre-bernay-et-lisieux-3471647.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-25T21:06:07+00:00",
+      "title": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+      "description": "Des milliers de partisans de Sheikh Hasina, certains armés de machettes, ont violemment manifesté samedi au Bangladesh à deux jours de l'hypothétique retour au pays, après deux ans d'exil en Inde, de l'ex-Première ministre renversée.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
+      "published": "2026-12-26T10:53:35+00:00",
       "image": {
-        "url": "https://france3-regions.franceinfo.fr/image/IPlDI-A-ugUsYfQ8yHyMx2lLbhE/930x620/regions/2026/12/25/6b2eaf02b85fb411833725.jpg",
-        "alt": "Une femme et son fils de six ans ont été percutés par deux trains successifs à Bernay dans l'Eure, vendredi 25 décembre 2026.",
-        "credit": "France télévisions A Bernay dans l'Eure, la voie de chemin de fer au niveau du viaduc de la Planquette.",
-        "caption": "Une femme et son fils de six ans ont été percutés par deux trains successifs à Bernay dans l'Eure, vendredi 25 décembre 2026. • •"
+        "url": "https://s.france24.com/media/display/296d44ae-0118-11f2-b37a-216aed18483f/w:1280/p:16x9/FR-20261226-110338-110515-CS.jpg",
+        "alt": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+        "credit": "France 24",
+        "caption": "Image de couverture :"
+      }
+    },
+    {
+      "category": "france",
+      "title": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
+      "description": "Hier, partout en France, de nombreux records de température ont été enregistrés.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
+      "published": "2026-12-26T10:36:46+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/b1f254b6-0110-11f2-9c57-93f4f5b28d02/w:1280/p:16x9/FR-20261226-091311-091419-CS.jpg",
+        "alt": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
+        "credit": "France 24",
+        "caption": "Image de couverture :"
+      }
+    },
+    {
+      "category": "france",
+      "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
+      "description": "Sa trottinette électrique et sa cigarette électronique ont été retrouvées dans un canal situé à proximité, a annoncé la sous-préfète, Hélène Geronimi, samedi matin lors d'un point-presse.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-26T10:29:32+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+      "description": "Heavy rains force the suspension of operations at the country's largest refinery, while Peru and Paraguay also suffer severe, widespread flooding.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+      "published": "2026-12-26T11:16:16+00:00",
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/04/53/37/1200x675_cmsv2_6f89d13f-d842-5456-b056-f38bf34fc73d-10045337.jpg",
+        "alt": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
+        "caption": ""
       }
     },
     {
       "category": "international",
-      "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
-      "description": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
-      "published": "2026-12-26T05:01:44+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798261251.jpg?resize=1920%2C1080&quality=80",
-        "alt": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": ""
-      }
-    },
-    {
-      "category": "international",
-      "title": "Labour MPs fear ministers running out of time to ban trail hunting",
-      "description": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing Day hunt. Animal rights groups have claimed that trail hunting is often used as cover for traditional foxhunting with dogs, which was banned by the Labour government in 2005. Continue reading...",
+      "title": "Water infrastructure upgrade delays holding up 67,000 new homes in England, survey finds",
+      "description": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members had experienced problems with water connections over the past three years. Continue reading...",
       "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
-      "published": "2026-12-26T05:00:13+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+      "published": "2026-12-26T11:15:38+00:00",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8631e17a70403f7fa53de6f2a9fc0c09",
-        "alt": "Riders and the Master of the Hunt stand with foxhounds during a trail hunt event",
-        "credit": "Annabel Lee-Ellis/PA Riders with foxhounds during a trail hunt event to mark National Trail Hunting Day at South Charlton Farm near Alnwick. Photograph: Annabel Lee-Ellis/PA",
-        "caption": "Riders with foxhounds during a trail hunt event to mark National Trail Hunting Day at South Charlton Farm near Alnwick."
+        "url": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=cde3d13114867cd6254594b970d2e087",
+        "alt": "A worker in a hi-vis vest and hard hat stands on scaffolding at a Maidenhead building site",
+        "credit": "Maureen McLean/Shutterstock The Home Builders Federation said some councils were delaying or refusing planning permission due to existing delays with upgrading water infrastructure",
+        "caption": "The Home Builders Federation said some councils were delaying or refusing planning permission due to existing delays with upgrading water infrastructure."
       }
     },
     {
       "category": "international",
-      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
-      "description": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
-      "source": "BBC News — Monde",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-26T04:59:12+00:00",
+      "title": "Kazakhstan builds a new road link to strengthen China-Europe trade",
+      "description": "The project intends to improve trade links between China and Europe and reduce freight transit distances to the Caspian Sea ports.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade",
+      "published": "2026-12-26T11:03:03+00:00",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-        "alt": "A woman and a young child shelter inside a tent at the Maidan Nezalezhnosti metro station in central Kyiv, Ukraine, during a Russian ballistic missile attack. Photo: 26 December 2026",
-        "credit": "26 December 2026\"/>",
-        "caption": "Image caption, Many residents of Kyiv have been sheltering overnight in the capital's underground metro stations Image caption, The truce was the first of three which are meant to take effect over the next two weeks"
+        "url": "https://images.euronews.com/articles/stories/10/04/80/22/1200x675_cmsv2_14e477b6-6216-5288-a578-16ab8ee414cb-10048022.jpg",
+        "alt": "Kazakhstan builds a new road link to strengthen China-Europe trade",
+        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
+        "caption": "The construction of Beineu-Saksaulsk highway underway Akorda, Kazakhstan"
       }
     },
     {
       "category": "international",
-      "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
-      "description": "An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest.",
+      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "description": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals. Continue reading...",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "published": "2026-12-26T11:00:21+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dda2f58623b7517cf3c72abfa2f6f46d",
+        "alt": "people walk past a sculpture of a fist painted in the Cuban flag holding a chain",
+        "credit": "Chandan Khanna/AFP/Getty Images The Little Havana neighborhood in Miami. Photograph: Chandan Khanna/AFP/Getty Images Rubio listens to Trump at the G20 summit in Miami earlier this ",
+        "caption": "The Little Havana neighborhood in Miami."
+      }
+    },
+    {
+      "category": "international",
+      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+      "description": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its effects will spread across the rest of the US in 2027, which could help reignite the country’s dormant political interest in the mounting climate crisis, experts say. California has already borne the brunt of the peaking El Niño, a periodic clim",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+      "published": "2026-12-26T11:00:21+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/bac062193ee849371b05aa92c2e2cf6d0dc7ff69/504_0_5040_4032/master/5040.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9b3c04e79c28e94b96870e3bff2b5388",
+        "alt": "In Pacifica, California, a massive muddy wave explodes skyward as people flee a breakwater",
+        "credit": "Noah Berger/AP A wave crashes over a breakwater as high surf and tides affect Pacifica, California, in November. Photograph: Noah Berger/AP Pacific Ocean waves wash into a seawall ",
+        "caption": "A wave crashes over a breakwater as high surf and tides affect Pacifica, California, in November."
+      }
+    },
+    {
+      "category": "international",
+      "title": "Latest news bulletin | December 26th, 2026 – Midday",
+      "description": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday",
+      "published": "2026-12-26T11:00:15+00:00",
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/04/87/91/1200x675_cmsv2_15397b2c-7654-56e6-ad65-cb4c4c50e4a4-10048791.jpg",
+        "alt": "Latest news bulletin | December 26th, 2026 – Midday",
+        "credit": "euronews 2026",
+        "caption": ""
+      }
+    },
+    {
+      "category": "international",
+      "title": "Far right in power: How Europe's parties compare to AfD",
+      "description": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-26T04:56:00+00:00",
+      "url": "https://www.dw.com/en/far-right-in-power-how-europes-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-26T10:58:00+00:00",
       "image": {
-        "url": "https://static.dw.com/image/80296659_6.jpg",
-        "alt": "Search and rescue operation underway after an explosion in an illegal coal mining in Meghalaya's east Jaintia Hills district",
-        "credit": "2026 Deutsche Welle",
-        "caption": "Mining accidents are common in India, where poor safety standards and hazardous working conditions have long put workers at risk [FILE: Feb 6, 2026] Image: Hafiz Ahmed/Anadolu/picture alliance"
+        "url": "https://static.dw.com/image/80248429_6.jpg",
+        "alt": "Marine Le Pen, Alice Weidel, Giorgia Meloni, Santiago Abascal, Tino Chrupalla, Herbert Kickl",
+        "credit": "showing German Chancellor Friedrich Merz and India's Prime Minister Narendra Modi, both looking glum. Behind Modi are images of people in India protesting waving India's flag. Behi",
+        "caption": "In many European countries, parties far to the right are on the rise or already in power Image: Kenzo TRIBOUILLARD/AFP/picture alliance/Milan Kammermayer/AFP/picture alliance/Avalon/APA-Images"
       }
     },
     {
       "category": "international",
-      "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
-      "description": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
-      "published": "2026-12-26T04:53:51+00:00",
+      "title": "Congo: Ebola outbreak death toll tops 7,000",
+      "description": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7000/a-80297642?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-26T10:48:00+00:00",
       "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f3b44672c-1798257476.jpg?resize=1920%2C1440",
-        "alt": "Eisenkot to restore regular briefings for opposition head Netanyahu",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": "Israel's Prime Minister Gadi Eisenkot attends a cabinet meeting at his office in Jerusalem on December 20, 2026 [File: Ilia Yefimovich/Pool via EPA]"
-      }
-    },
-    {
-      "category": "international",
-      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-      "description": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-      "published": "2026-12-26T04:19:01+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-05-15T224437Z_99663994_RC2AZ0APH2X0_RTRMADP_3_NEW-ZEALAND-FIRE-HOSTEL-1798255984.jpg?resize=1920%2C1440",
-        "alt": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": "Firefighters and helicopter crews are deployed to contain a wildfire in West Melton, a town in New Zealand, on Friday [Lucy Craymer/Reuters]"
-      }
-    },
-    {
-      "category": "international",
-      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-      "description": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season. A cyclone watch is in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bu",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-      "published": "2026-12-26T04:12:09+00:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/5b77542ee61951d14115073721c719e4a894d9b2/251_0_3781_3024/master/3781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=254e81af4cf1aca07e3b2b488dc65b98",
-        "alt": "An SES worker surveys a large fallen tree crushing a house roof after a storm",
-        "credit": "NSW SES The NSW SES responded to more than 1,700 incidents, including storm damage and flash flooding, across the state on Christmas Day. Photograph: NSW SES Map issued by the Bure",
-        "caption": "The NSW SES responded to more than 1,700 incidents, including storm damage and flash flooding, across the state on Christmas Day."
-      }
-    },
-    {
-      "category": "international",
-      "title": "MahamaCares: After US aid cuts, Ghana looks within",
-      "description": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
-      "published": "2026-12-26T03:54:11+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2050-1798116182.jpg?resize=1920%2C1440",
-        "alt": "Ghana looks to domestic funding after US healthcare aid cuts",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": "John Azumah poses at the Motherly Love Foundation on the outskirts of Accra. It is the only one catering to children living with HIV [Al Jazeera] Azumah talks to the children at the Motherly Love Foundation for kids living with HIV [Al Jazeera] Ghana’s President Dramani Mahama addresses the 81st United Nations General "
+        "url": "https://static.dw.com/image/80159145_6.jpg",
+        "alt": "An ambulance drives past an Ebola treatment centre in Bunia, Congo, Monday, July 20, 2026",
+        "credit": "/picture alliance Throughout December, Congo has reported an average of 60 new cases per day Image: Al-Hadji Kudra Maliro/AP Photo/dpa/picture alliance",
+        "caption": "Congo is struggling with its worst ever Ebola outbreak Image: Prosper Heri Ngorora/AP"
       }
     }
   ]
