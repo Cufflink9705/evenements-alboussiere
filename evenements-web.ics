@@ -1129,4 +1129,30 @@ LAST-MODIFIED:2026-12-26 11:30:02+00:00
 LOCATION:Domaine de Pécoulas\, Ardèche\, France (commune exacte non précisée par la source)
 URL:https://www.aubenas-vals.com/agenda-ardeche/saveurs-de-truffes-et-vins-dardeche/
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Soirée jeux de société
+DTSTART;TZID=Europe/Paris:20270108T180000
+DTEND;TZID=Europe/Paris:20270108T210000
+DTSTAMP:2026-12-26 11:30:02+00:00
+UID:soiree-jeux-alboussiere-20270108@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Soirée jeux de société ouverte aux débutants comme aux joueurs expérimentés\, animée en partenariat avec La Tribu. Gratuit. De 18 h à 21 h. Distance depuis Alboussière : 0 km.
+LAST-MODIFIED:2026-12-26 11:30:02+00:00
+LOCATION:La Tribu\, 145 rue de la Mairie\, 07440 Alboussière\, France
+STATUS:CONFIRMED
+URL:https://www.ardeche.com/alboussiere/soiree-jeux-549895.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Soirée jeux de société
+DTSTART;TZID=Europe/Paris:20270205T180000
+DTEND;TZID=Europe/Paris:20270205T210000
+DTSTAMP:2026-12-26 11:30:02+00:00
+UID:soiree-jeux-alboussiere-20270205@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Soirée jeux de société ouverte aux débutants comme aux joueurs expérimentés\, animée en partenariat avec La Tribu. Gratuit. De 18 h à 21 h. Distance depuis Alboussière : 0 km.
+LAST-MODIFIED:2026-12-26 11:30:02+00:00
+LOCATION:La Tribu\, 145 rue de la Mairie\, 07440 Alboussière\, France
+STATUS:CONFIRMED
+URL:https://www.ardeche.com/alboussiere/soiree-jeux-549895.html
+END:VEVENT
 END:VCALENDAR
