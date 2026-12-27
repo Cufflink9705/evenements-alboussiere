@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "scan_at": "2026-12-27T06:03:39+01:00",
+  "scan_at": "2026-12-27T12:38:08+01:00",
   "timezone": "Europe/Paris",
   "schedule": "06:00 local Europe/Paris",
   "window_days": 60,
@@ -11,7 +11,7 @@
   "rss_total": 6,
   "detail_pages_visited": 90,
   "structured_event_candidates": 40,
-  "new_events_added": 3,
+  "new_events_added": 0,
   "expired_or_out_of_window_removed": 0,
   "active_events_published": 99,
   "vtt_events_published": 1,
@@ -87,7 +87,7 @@
     {
       "name": "Google Actualités : agenda événement Ardèche Drôme décembre 2026 janvier 2027",
       "status": "ok",
-      "items": 55,
+      "items": 57,
       "selected": 5
     },
     {
@@ -121,30 +121,5 @@
       "selected": 0
     }
   ],
-  "new_events": [
-    {
-      "title": "Exposition photographies de Najib Kheirbeck",
-      "date": "27/11/2026",
-      "location": "26120 La Baume-Cornillane, Drôme, France",
-      "category": "Culture et loisir",
-      "description": "\"Jour de tonte à Vaunaveys-la-Rochette\" - Photographies de Najib Kheir",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-cornillane-3011197/exposition-photographies-de-najib-kheirbeck-8064724/"
-    },
-    {
-      "title": "Mission de Noël au Zoo d'Upie",
-      "date": "23/12/2026",
-      "location": "26120 Upie, Drôme, France",
-      "category": "Culture et loisir",
-      "description": "Découvrez le parc avec une petite mission supplémentaire ! Au fil de votre visite et de la découverte de nos petits pensionnaires, partez à la recherche de 8 énigmes",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/upie-2971372/mission-de-noel-au-zoo-d-upie-8082214/"
-    },
-    {
-      "title": "Exposition : peinture, sculpture et dessins",
-      "date": "27/12/2026",
-      "location": "26750 Génissieux, Drôme, France",
-      "category": "Culture et loisir",
-      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
-      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
-    }
-  ]
+  "new_events": []
 }

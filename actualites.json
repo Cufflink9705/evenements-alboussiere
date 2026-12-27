@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:05:23.894236+00:00",
+  "generated_at": "2026-12-27T11:39:55.543072+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -21,10 +21,10 @@
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 15,
-    "images_not_retrieved": 5,
-    "local_articles_geolocated": 2,
-    "local_articles_location_unverified": 4
+    "images_with_verified_source_and_credit": 13,
+    "images_not_retrieved": 7,
+    "local_articles_geolocated": 0,
+    "local_articles_location_unverified": 3
   },
   "sources": [
     {
@@ -35,12 +35,12 @@
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 11
+      "articles_added": 9
     },
     {
       "name": "Le Dauphiné Libéré — Département Ardèche",
       "ok": true,
-      "articles_added": 12
+      "articles_added": 13
     },
     {
       "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
@@ -50,12 +50,12 @@
     {
       "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
       "ok": true,
-      "articles_added": 9
+      "articles_added": 8
     },
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
       "ok": true,
-      "articles_added": 6
+      "articles_added": 7
     },
     {
       "name": "France 3 — Ardèche",
@@ -105,32 +105,32 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 24
+      "articles_added": 26
     },
     {
       "name": "France 24 — Français",
       "ok": true,
-      "articles_added": 20
+      "articles_added": 24
     },
     {
       "name": "BBC News — Monde",
       "ok": true,
-      "articles_added": 25
+      "articles_added": 22
     },
     {
       "name": "The Guardian — Monde",
       "ok": true,
-      "articles_added": 29
+      "articles_added": 32
     },
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 27
+      "articles_added": 43
     },
     {
       "name": "Al Jazeera — Monde",
       "ok": true,
-      "articles_added": 23
+      "articles_added": 21
     },
     {
       "name": "Deutsche Welle",
@@ -140,17 +140,17 @@
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 47
+      "articles_added": 53
     },
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 46
+      "articles_added": 44
     },
     {
       "name": "Google News — Valence Drôme",
       "ok": true,
-      "articles_added": 11
+      "articles_added": 8
     },
     {
       "name": "Google News — Privas Ardèche",
@@ -180,7 +180,7 @@
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 5
+      "articles_added": 4
     },
     {
       "name": "Google News — site:reuters.com/world",
@@ -219,26 +219,77 @@
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "5 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "7 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "Rugby - Nationale 2. « Il n’y a pas de pression particulière » : le RC Tricastin en quête de confiance",
-      "description": "Après une première partie de championnat compliquée, les Tricastins (11es ) ont retrouvé le chemin du succès (22-15) à domicile face à Valence-d’Agen et ont pu aborder la trêve hivernale avec plus de sérénité. Avec seulement deux victoires au compteur, le bilan reste insuffisant et la deuxième partie de saison devra permettre au groupe de retrouver davantage de régularité.",
+      "title": "La folle histoire du pintadeau drômois",
+      "description": "Nos régions ont toutes une spécialité culinaire liée aux fêtes de fin d’année. Découvrez leurs secrets avec l’historien Loïc Bienassis. Aujourd’hui, le pintadeau de la Drôme, avec la recette de Jérémy Vigne, chef de la Ferme Chapouton.",
       "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/sport/2026/12/26/le-rc-tricastin-en-quete-de-confiance",
-      "published": "2026-12-26T19:53:00+00:00",
+      "url": "https://www.ledauphine.com/magazine-cuisine-et-vins/2026/12/27/la-folle-histoire-du-pintadeau-dromois",
+      "published": "2026-12-27T11:39:01+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/FC51D157-A8C8-4DF0-B762-18A00482EBF3/NW_listB/il-n-y-a-pas-de-pression-particuliere-le-rc-tricastin-en-quete-de-confiance-1798315957.jpg",
-        "alt": "Rugby - Nationale 2. « Il n’y a pas de pression particulière » : le RC Tricastin en quête de confiance",
-        "credit": "« Il n’y a pas de pression particulière » : le RC Tricastin en quête de confiance",
+        "url": "https://cdn-s-www.ledauphine.com/images/CC4E1545-FE5A-494A-8547-67939B45EFF1/NW_listB/la-folle-histoire-du-pintadeau-dromois-1798371542.jpg",
+        "alt": "La folle histoire du pintadeau drômois",
+        "credit": "La folle histoire du pintadeau drômois",
         "caption": ""
       },
       "department": "26",
       "department_name": "Drôme",
       "location_status": "not_verified",
       "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Travaux Ardèche – Le chantier du centre-bourg de Saint-Fortunat-sur-Eyrieux va démarrer",
+      "description": "Travaux Ardèche – Le chantier du centre-bourg de Saint-Fortunat-sur-Eyrieux va démarrer Hebdo de l'Ardèche",
+      "source": "Hebdo de l'Ardèche",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHloNk5QSWd5eXYwSS1uaUFXRncxS0ZISmRySmoxeDhzZDZkNTdyX1Q3WHNmWXpuQ2wwb0EzR3cxSWVUMmVWWEJCNmNzLWoxOTFpaHJKVFJkbVI5ZDJHRHNHc2pnUTVyeDNUR0tBZWxPZGlrUGZHUUFyUGJEeWp2VFZOdWFTUS1jRUFLRU55R0hEaUFIX0dVU2FYLWZ6bnVIb3IwWmhtRHhDZw?oc=5",
+      "published": "2026-12-27T11:00:00+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "local",
+      "title": "Le dramaturge Eric-Emmanuel Schmitt replonge dans ses souvenirs : \"il y a un endroit qui me fascine, c'est Dieulefit\"",
+      "description": "Pour ces fêtes de fin d'année, ICI Drôme Ardèche a demandé à des personnalités de raconter leur lien particulier avec la Drôme ou l'Ardèche. Dramaturge, essayiste, Éric-Emmanuel Schmitt, aussi président du Festival de la Correspondance de Grignan, ne passe pas un été sans venir dans la Drôme.",
+      "source": "ICI — Drôme-Ardèche — À la une",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/le-dramaturge-eric-emmanuel-schmitt-replonge-dans-ses-souvenirs-il-y-a-un-endroit-qui-me-fascine-c-est-dieulefit-7678595?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-27T10:07:11+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
+    },
+    {
+      "category": "local",
+      "title": "Drôme | Ardèche. Affaire Jacques Delfosse : ce Drômois demande au pape de renoncer à nommer cardinal l’archevêque de Paris",
+      "description": "Jacques Delfosse, ancien prêtre âgé de 89 ans, aurait sexuellement agressé des enfants lors de camps de vacances en Ardèche et en Isère pendant plusieurs décennies. Un collectif de victimes s’oppose aujourd’hui à la nomination comme cardinal de l’ancien archevêque de Lille, Mgr Laurent Ulrich, qui aurait maintenu le pédocriminel au sein de l’Église.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/27/affaire-jacques-delfosse-ce-dromois-demande-au-pape-de-renoncer-a-nommer-cardinal-l-archeveque-de-paris",
+      "published": "2026-12-27T09:51:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/331CA2A6-E676-49C8-8CA0-C782A1DCA930/NW_listB/affaire-jacques-delfosse-ce-dromois-demande-au-pape-de-renoncer-a-nommer-cardinal-l-archeveque-de-paris-1798364869.jpg",
+        "alt": "Drôme | Ardèche. Affaire Jacques Delfosse : ce Drômois demande au pape de renoncer à nommer cardinal l’archevêque de Paris",
+        "credit": "Affaire Jacques Delfosse : ce Drômois demande au pape de renoncer à nommer cardinal l’archevêque de Paris",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Saint-Uze : Un logement touché par des tirs d'arme automatique",
+      "description": "Plusieurs coups de feu ont résonné dans la commune de 2000 habitants dans la nuit de vendredi 25 à samedi 26 décembre, touchant la façade d'une habitation. Une voiture a aussi été retrouvée brûlée.",
+      "source": "ICI — Drôme-Ardèche — À la une",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/saint-uze/saint-uze-un-logement-touche-par-des-tirs-d-arme-automatique-9299886?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-27T09:50:07+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
     },
     {
       "category": "local",
@@ -259,252 +310,179 @@
       "location_precision": null
     },
     {
-      "category": "local",
-      "title": "Montélimar. « Deux produits de fête qui se marient très bien » : le nougat de Montélimar IGP, star des papillotes Révillon",
-      "description": "Derrière les papillotes de Noël vendues partout en France au moment des fêtes de fin d’année, on retrouve un savoir-faire montilien. Depuis plusieurs années, la nougaterie Chabert & Guillot fournit Révillon en nougat de Montélimar IGP, qui représente 56 % du cœur de ces gourmandises chocolatées.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/economie/2026/12/26/deux-produits-de-fete-qui-se-marient-tres-bien-le-nougat-de-montelimar-igp-star-des-papillotes-revillon",
-      "published": "2026-12-26T19:15:00+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/CC4AA4EA-BEE7-477C-90CE-A0D917196220/NW_listB/deux-produits-de-fete-qui-se-marient-tres-bien-le-nougat-de-montelimar-igp-star-des-papillotes-revillon-1798312947.jpg",
-        "alt": "Montélimar. « Deux produits de fête qui se marient très bien » : le nougat de Montélimar IGP, star des papillotes Révillon",
-        "credit": "« Deux produits de fête qui se marient très bien » : le nougat de Montélimar IGP, star des papillotes Révillon",
-        "caption": ""
-      },
-      "department": "26",
-      "department_name": "Drôme",
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
-      "title": "Rugby - Nationale 2. « Les comportements sont sérieux » : leader de sa poule, le RCAV veut garder les pieds sur terre",
-      "description": "Leader de la poule 2 de Nationale 2 à la trêve hivernale, le RC Aubenas-Vals a réussi sa première partie de saison et pourrait être tenté de revoir ses ambitions à la hausse. Mais le coach Yoann Cuscusa sait qu’il reste encore du chemin à parcourir.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/sport/2026/12/26/le-rcav-veut-garder-les-pieds-sur-terre",
-      "published": "2026-12-27T05:05:00+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/810416C0-B125-4273-94AC-D18110FF8269/NW_listB/les-comportements-sont-serieux-leader-de-sa-poule-le-rcav-veut-garder-les-pieds-sur-terre-1798315956.jpg",
-        "alt": "Rugby - Nationale 2. « Les comportements sont sérieux » : leader de sa poule, le RCAV veut garder les pieds sur terre",
-        "credit": "« Les comportements sont sérieux » : leader de sa poule, le RCAV veut garder les pieds sur terre",
-        "caption": ""
-      },
-      "department": "07",
-      "department_name": "Ardèche",
-      "latitude": 44.6205476,
-      "longitude": 4.3902399,
-      "location_name": "Aubenas",
-      "location_precision": "commune",
-      "location_status": "approximate"
-    },
-    {
-      "category": "local",
-      "title": "Bourg-lès-Valence. Henri Lavie est « un judoka exemplaire »",
-      "description": "Henri Lavie, 43 ans, est licencié au Judo-club de Bourg-lès-Valence depuis de sept ans. En 2023, il a pris le poste de secrétaire du club. Portrait.",
-      "source": "Le Dauphiné Libéré — Valence Rhône-Crussol",
-      "url": "https://www.ledauphine.com/sport/2026/12/26/henri-lavie-est-un-judoka-exemplaire",
-      "published": "2026-12-26T18:22:49+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/1ED99024-2F0D-4A89-AC50-4185F37EA8E7/NW_listB/henri-lavie-est-un-judoka-exemplaire-1798309385.jpg",
-        "alt": "Bourg-lès-Valence. Henri Lavie est « un judoka exemplaire »",
-        "credit": "Henri Lavie est « un judoka exemplaire »",
-        "caption": ""
-      },
-      "department": "26",
-      "department_name": "Drôme",
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
-      "title": "Privas. Carole Archs, Solenn Boissier, Enzo Gangi-Garcia : les sportifs à suivre en 2027",
-      "description": "Cette année, de nombreux jeunes sportifs privadois se sont illustrés dans leur discipline respective lors de compétitions nationales ou internationales. Âgés de 14 à 21 ans, ils portent haut les couleurs de leur club et aspirent à passer de nouveaux caps en 2027. Présentation.",
-      "source": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
-      "url": "https://www.ledauphine.com/sport/2026/12/26/carole-archs-solenn-boissier-enzo-gangi-garcia-les-sportifs-a-suivre-en-2027",
-      "published": "2026-12-26T20:05:00+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/C33C4B0C-13D4-429A-9DD7-41D710A8EB5E/NW_listB/carole-archs-solenn-boissier-enzo-gangi-garcia-les-sportifs-a-suivre-en-2027-1798309425.jpg",
-        "alt": "Privas. Carole Archs, Solenn Boissier, Enzo Gangi-Garcia : les sportifs à suivre en 2027",
-        "credit": "Carole Archs, Solenn Boissier, Enzo Gangi-Garcia : les sportifs à suivre en 2027",
-        "caption": ""
-      },
-      "department": "07",
-      "department_name": "Ardèche",
-      "latitude": 44.7352708,
-      "longitude": 4.5986733,
-      "location_name": "Privas",
-      "location_precision": "commune",
-      "location_status": "approximate"
-    },
-    {
       "category": "france",
-      "title": "Météo aujourd'hui : une perturbation traverse la France ce dimanche",
-      "description": "Météo aujourd'hui : une perturbation traverse la France ce dimanche METEO CONSULT",
-      "source": "METEO CONSULT",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNlZBdElKNXlkb0huZEFPelRJQzNJLVc2WDVmSmpuS1A0aGJ1aldrR2puNC13ZktNRmtuTS1jOE5MQkF0MmFhNVRBY2RFTUNYME5KeTloR1ZtSTZDeEJhdWxpZElMbVpDcGlWM1p4WERNTDlXNHZCZUkwNlRIWHlHUW5OV1ZFdzhlQUNNRHNXU2FrSzdnYnZEQTl5NGJXdk5EWUxUSkZTbGlYZEhFS0JKSHZoZGVFRjluS2pHWTlqYl9SUDNwU0E?oc=5",
-      "published": "2026-12-26T23:00:00+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Pérou, Équateur, Paraguay : les ravages d'El Niño en Amérique du Sud",
-      "description": "L'Amérique du Sud est durement frappée par le phénomène climatique El Niño, particulièrement violent en cette fin d'année 2026. Après la coulée de boue qui a fait 73 morts au Pérou, un glissement de terrain a tué au moins 17 personnes en Équateur, tandis qu'au Paraguay, une ville de 7 500 habitants a dû être évacuée.",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/perou-equateur-paraguay-les-ravages-d-el-nino-en-amerique-du-sud_8345465.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-26T22:28:44+00:00",
+      "title": "Découvrez le festival de sculptures sur glace et de neige de Harbin",
+      "description": "En Chine, le festival de sculptures sur glace et de neige de Harbin vient d'ouvrir ses portes.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-d%C3%A9couvrez-le-festival-de-sculptures-sur-glace-et-de-neige-de-harbin",
+      "published": "2026-12-27T11:38:56+00:00",
       "image": {
-        "url": "https://www.franceinfo.fr/pictures/rMPrNGuHQP0i7OWzck14JMJ4Lwg/0x0:1920x1080/1500x843/2026/12/26/6b30175f645a1983089685.jpg",
-        "alt": "Pérou, Équateur, Paraguay : les ravages d'El Niño en Amérique du Sud",
-        "credit": "d'illustration. (LUIS ACOSTA / AFP)\" width=\"100\" height=\"100\" data-sizes=\"auto\"",
-        "caption": ""
+        "url": "https://s.france24.com/media/display/b240a11e-01e9-11f2-8c68-216aed18483f/w:1280/p:16x9/capture-95c05686.jpg",
+        "alt": "chine",
+        "credit": "france24",
+        "caption": "Image de couverture : chine"
       }
     },
     {
       "category": "france",
-      "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
-      "description": "L'ancien Premier ministre israélien proteste contre la coalition conduite par son successeur Gadi Eisenkot et soutenu par des députés arabes israéliens.",
+      "title": "Cameroun : au moins neuf morts dans une bousculade avant un concert",
+      "description": "Marcel Amoko, notre correspondant au Cameroun, est notre invité.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
+      "published": "2026-12-27T11:32:26+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/f4ec70ca-01e8-11f2-bc5f-dda51d11c6f2/w:1280/p:16x9/capture-9a2a4518.jpg",
+        "alt": "cameroun",
+        "credit": "france24",
+        "caption": "Image de couverture : cameroun"
+      }
+    },
+    {
+      "category": "france",
+      "title": "\"On sait que ce n'est pas une fugue\", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle",
+      "description": "\"Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition\", a affirmé le père de la jeune fille dimanche auprès de BFMTV, alors que, pour des raisons encore inconnues, elle avait quitté la maison familiale à Bauzemont jeudi à 2h50.",
       "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-26T22:07:30+00:00",
+      "url": "https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-27T11:31:17+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "\"Ce n'est plus le même ski qu'avant\" : pourquoi le risque d'avalanche augmente en France ?",
-      "description": "\"Ce n'est plus le même ski qu'avant\" : pourquoi le risque d'avalanche augmente en France ? TF1 Info",
-      "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVpNTDJ1d0tqbDFMdG1NNlhkdGI0Y1V1Z2ZVWV9KMU9ZaG5PajY5ZnF2cjBvcDAtblNvLWtuVkJRcUo3R3hFYlJ0UTJWSmtQUUlaZE1WaXAzSFJWWnAwdGNaWWZGaGNVRGFHZDZhT0RkaTF3MU1tVmhYRWIxQ3pyVEplVm9kUEl3WXlTYjY1S29XSEg2eDhmbVRZSy1pOHRrRlhxNkRfczhsRlFpVUVPeUpuZlBQN0g4MGtxc0ZvRnBzWlZlS3g2bGFYeWc?oc=5",
-      "published": "2026-12-26T21:27:29+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "title": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme",
+      "description": "Un jeune homme de 17 ans est décédé lors d'une partie de chasse, ce samedi 26 décembre, au cours de la matinée. Le drame s'est produit à Cannessières, près d'Oisement, dans la Somme. Prévenus, les pompiers n'ont pu réanimer la victime. Une enquête est en cours.",
+      "source": "franceinfo — Titres",
+      "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-27T11:18:13+00:00",
+      "image": {
+        "url": "https://france3-regions.franceinfo.fr/image/jZYVgEcss_3jGvPu0_n94iEmjso/930x620/regions/2026/12/26/6b2ff2abb407e729568048.jpg",
+        "alt": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme.",
+        "credit": "Nicolas Parent / MAXPPP",
+        "caption": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme. •"
+      }
     },
     {
       "category": "france",
-      "title": "Il nage dans une eau à -0,7 degré à 3250m d'altitude",
-      "description": "Il nage dans une eau à -0,7 degré à 3250m d'altitude franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLW5UM1FNZEZzMU84VHFVeVZOVm8xbFlCT19YTTdscmRrbF9QNTZfd2NJZXdEUlMxNUk4OEJHVEJFNFlFbm1RMnM4cnMxaG5vQVN4bFB5Z1ViaDlSVmZRVFpySkVtUFhCc3JVaDc1YjNmQzFiNXJtSEY5bE1jRWd1MXFRODdCNVhHSGU3NDFZWjdmZ3BzWDFvcjl6UXdmUQ?oc=5",
-      "published": "2026-12-26T21:00:02+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Sécheresse : 2000 communes supplémentaires reconnues en catastrophe naturelle en 2026",
-      "description": "Sécheresse : 2000 communes supplémentaires reconnues en catastrophe naturelle en 2026 Orange Actualités",
+      "title": "La maison du général de Gaulle à Colombey classée monument historique",
+      "description": "La maison du général de Gaulle à Colombey classée monument historique Orange Actualités",
       "source": "Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcko4NGJWSERwNzVPMFZNcVJjZzNiU1UtS1VucGJIc3BOcWxJdS05UWp4WEFLWmNVZDVzWEg5dFVCWVpXY0I3R2xXVlJOSjNMV3lQUjh1SENwdlQ0aEx3OS0zcWI5b3RWOWI4c1RaUGh2Wnd5SGVFNzctY2ZuRmQzWFdralF1SDJRdFZ2REhnRk9WUU0yQ3EyY2d0Q1ZOTmd0U0NZdEUySFBGRG9CNzJLbFFRNmhEeTlqU0VaMDhpV3o2T2JZQWtPdDhGTXpMam1hYlhSSUhieU5ZNXh0M3FqcmwtcnpDckVKY1dz?oc=5",
-      "published": "2026-12-26T20:26:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdlVrUl9tam1LVzNDMkZGc2VaUFVja2c1WHV0cDdRbi1FdzNZQzlLQXhuWjhmUGlkRk4wTUJJMW9FOF8yQWo1Z2Zza3ZvNm9jMDBDTnV4RkthY0ZVcl8xcDhkZUdSNndVcXQyUGVvYUt0V0ZReHBhUmhsOGxuYTA1SjMxYXNpSkg1d0RaRUNNLWpSOUtMT3Q1TUkxdkdFNXNmMkQzWmFVYmZhRjhmcXpZenQzNWNocTZXMXpJ?oc=5",
+      "published": "2026-12-27T11:13:56+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "\"Ces animaux qui ont changé le monde\" : comment le poulet est parti à la conquête de la planète",
+      "description": "Plus de 30 milliards de poulets vivent actuellement sur notre planète, soit quatre fois plus que le nombre d'êtres humains. Mais comment cet animal est-il passé d'un oiseau rare caché dans la jungle au vertébré terrestre le plus abondant du monde ?",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/sciences/l-epopee-du-poulet_8343029.html#xtor=CS2-765-%5Bcopy%5D-%23xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-27T11:12:18+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
-      "description": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance giant Electrolux revealed credit card details of about 18,000 customers could have been compromised. Electrolux discovered a “potential breach” and shut down its e-commerce operations on Christmas Day, tel",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-      "published": "2026-12-27T04:26:39+00:00",
+      "title": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
+      "description": "A \"military\" residence for Ded Moroz, the Belarusian version of Santa Claus, has opened near Minsk. Ded Moroz arrived there on a Soviet tank. Visitors can speak to him in person only after completing the festive drills.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex",
+      "published": "2026-12-27T11:36:20+00:00",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/3dde6dcea72f3c45119df8c189674e819d73d9c5/250_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bbbe9ed3be58b8ae690bc1d70b78b44e",
-        "alt": "A general view of a Bunnings Warehouse store in Sydney",
-        "credit": "Sarah Wilson/AAP Bunnings has warned all its online customers their information may have been accessed in a cyber-attack. Photograph: Sarah Wilson/AAP",
-        "caption": "Bunnings has warned all its online customers their information may have been accessed in a cyber-attack."
-      }
-    },
-    {
-      "category": "international",
-      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-      "description": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
-      "source": "BBC News — Monde",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T04:12:33+00:00",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-        "alt": "Concert goers look at personal belongings scattered on the ground at the entrance to a military stadium in YaoundÃ©, Cameroon. Photo: 26 December 2026.",
-        "credit": ", officials say.\"/>",
+        "url": "https://images.euronews.com/articles/stories/10/04/94/87/1200x675_cmsv2_e90fcdcb-ce75-5a0e-9708-f01395457497-10049487.jpg",
+        "alt": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
+        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
         "caption": ""
       }
     },
     {
       "category": "international",
-      "title": "Israel releases footage of deadly airstrike in southern Syria",
-      "description": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-      "published": "2026-12-27T04:11:01+00:00",
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "description": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used,",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "published": "2026-12-27T11:27:19+00:00",
       "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798344651.jpg?resize=1920%2C1080&quality=80",
-        "alt": "Israel releases footage of deadly airstrike in southern Syria",
+        "url": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a53afdf5245b2603b7140741fe26a4d6",
+        "alt": "A man uses his phone as a torch to illuminate a diesel generator during a power outage",
+        "credit": "Benson Ibeabuchi/Bloomberg/Getty Images A Lagos resident uses his phone as a torch to turn on his diesel generator during a power outage in 2023. Photograph: Benson Ibeabuchi/Bloom",
+        "caption": "A Lagos resident uses his phone as a torch to turn on his diesel generator during a power outage in 2023."
+      }
+    },
+    {
+      "category": "international",
+      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+      "description": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+      "published": "2026-12-27T11:16:44+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798370157.jpg?resize=1200%2C675",
+        "alt": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
         "credit": "2026 Al Jazeera Media Network",
         "caption": ""
       }
     },
     {
       "category": "international",
-      "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
-      "description": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam. Three nuns sit quietly at work, embroidering flowers on to collars and arranging racks of red gingham dresses for sale. For Sister Ranit and her fellow nuns, this small clothing enterprise is not simpl",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
-      "published": "2026-12-27T04:00:40+00:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/ef23bb384b1ed8d757085944f98dc5897cdb096b/628_0_3614_2892/master/3614.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=45dd8079c162084b86bc62b08902119c",
-        "alt": "Sister Ranit, in a brown nun's habit wearing glasses and a cross, smiles outdoors in front of green foliage",
-        "credit": "Sivaram Venkitasubramanian/The Guardian Sister Ranit at the St Francis Mission Home in Kottayam in the southern Indian state of Kerala. Photograph: Sivaram Venkitasubramanian/The G",
-        "caption": "Sister Ranit at the St Francis Mission Home in Kottayam in the southern Indian state of Kerala."
-      }
-    },
-    {
-      "category": "international",
-      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-      "description": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
+      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+      "description": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
       "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
-      "published": "2026-12-27T03:55:34+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+      "published": "2026-12-27T11:11:06+00:00",
       "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3087bd6a2b-1798342589.jpg?resize=1920%2C1440",
-        "alt": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-        "credit": "shows election campaign billboards of presidential candidate Radomir Saicic (L) reading 'We Know Who' and presidential candidate Ivica Dacic (R) reading ‘No surrender’, in Belgrade",
-        "caption": "Election campaign billboards of presidential candidate Radomir Saicic, left, and presidential candidate Ivica Dacic, right, are seen in Belgrade, Serbia, on December 24, 2026 [AFP]"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
-      "description": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
-      "published": "2026-12-27T03:44:05+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798343006.jpg?resize=1920%2C1080&quality=80",
-        "alt": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2256821155-1798369077.jpg?resize=1920%2C1440",
+        "alt": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
         "credit": "2026 Al Jazeera Media Network",
+        "caption": "Protests that began at Tehran's Grand Bazaar over the sharp depreciation of Iran's local currency against foreign currencies and economic problems spread to many cities across the country on December 28, 2025 [Fatemeh Bahrami/Anadolu/Getty Images]"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+      "description": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+      "published": "2026-12-27T11:09:07+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2025/10/Screenshot-2025-10-29-at-12.43.30-PM-1-1761731504.jpg?resize=1920%2C1440",
+        "alt": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": "Dr Hussam Abu Safia before his detention by Israel two years ago [Screengrab/Al Jazeera] Palestinians seen at a warehouse storing medical fluids and supplies after an Israeli attack at Nasser Hospital in Khan Younis, southern Gaza [File: Abed Rahim Khatib/Anadolu Agency]"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Vidéo. L’info du jour | 27 décembre 2026 - Mi-journée",
+      "description": "Vidéo. L’info du jour | 27 décembre 2026 - Mi-journée Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZmxxbzA0MXo5S0JVenlqMUNFb3lJdUR2azM3OGJrZlFYeHdKNDIwOXA2bUNfdi1DNFlNSUdSZ3pVQnZibTllRi1CMmRvbDNNTmRmVWQyZVFLTWEybjlmRk4xTjJydkhVT2ZjNGsxT2FDQ1Iyc0toUVZXTTRjaThHdUFjaEQtejhnMUE?oc=5",
+      "published": "2026-12-27T11:00:53+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "Latest news bulletin | December 27th, 2026 – Midday",
+      "description": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
+      "published": "2026-12-27T11:00:15+00:00",
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/04/92/47/1200x675_cmsv2_f94bcd42-0988-599f-962d-5b93d41e8e23-10049247.jpg",
+        "alt": "Latest news bulletin | December 27th, 2026 – Midday",
+        "credit": "euronews 2026",
         "caption": ""
       }
     },
     {
       "category": "international",
-      "title": "Cuba's president vows 'no surrender' as US tensions rise",
-      "description": "Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation.",
+      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "description": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/cubas-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-27T03:43:00+00:00",
+      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-27T10:53:00+00:00",
       "image": {
-        "url": "https://static.dw.com/image/77536249_6.jpg",
-        "alt": "Cuban President Miguel Diaz-Canel",
-        "credit": "2026 Deutsche Welle",
-        "caption": "Cuban President Miguel Diaz-Canel has warned the US against launching a military attack on his island nation [FILE: Jun. 27, 2025] Image: Sergei Bobylev/TASS/ZUMA/picture alliance A US navy warship, Hershel 'Woody' Williams, was also spotted over the ​Christmas holiday off the Cuban coast Image: Scott Sanfilippo/Scotts"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-      "description": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-      "published": "2026-12-27T03:21:40+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798341678.jpg?resize=1920%2C1080&quality=80",
-        "alt": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": ""
+        "url": "https://static.dw.com/image/77072079_6.jpg",
+        "alt": "Israel said it carried out attacks on targets in Lebanon's Bekaa Valley [File: April 2026]",
+        "credit": "showing a building marked in red.\\nLebanon's state-run National News Agency later said: \\\"Israeli warplanes launched a strike on Nabi Chit, targeting the building it had identified",
+        "caption": "Israel said it carried out attacks on targets in Lebanon's Bekaa Valley (FILE: April 2026) Image: AFP"
       }
     }
   ]
