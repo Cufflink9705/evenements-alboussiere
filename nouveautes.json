@@ -1,6 +1,31 @@
 {
-  "generatedAt": "2026-12-27T06:02:30+01:00",
-  "publishedAt": "2026-12-27T06:02:30+01:00",
-  "expiresAt": "2026-12-28T06:02:30+01:00",
-  "items": []
+  "generatedAt": "2026-12-27T06:03:39+01:00",
+  "publishedAt": "2026-12-27T06:03:39+01:00",
+  "expiresAt": "2026-12-28T06:03:39+01:00",
+  "items": [
+    {
+      "title": "Exposition photographies de Najib Kheirbeck",
+      "date": "27/11/2026",
+      "location": "26120 La Baume-Cornillane, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "\"Jour de tonte à Vaunaveys-la-Rochette\" - Photographies de Najib Kheir",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-cornillane-3011197/exposition-photographies-de-najib-kheirbeck-8064724/"
+    },
+    {
+      "title": "Mission de Noël au Zoo d'Upie",
+      "date": "23/12/2026",
+      "location": "26120 Upie, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Découvrez le parc avec une petite mission supplémentaire ! Au fil de votre visite et de la découverte de nos petits pensionnaires, partez à la recherche de 8 énigmes",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/upie-2971372/mission-de-noel-au-zoo-d-upie-8082214/"
+    },
+    {
+      "title": "Exposition : peinture, sculpture et dessins",
+      "date": "27/12/2026",
+      "location": "26750 Génissieux, Drôme, France",
+      "category": "Culture et loisir",
+      "description": "Venez découvrir les oeuvres de Sophie Bofis (Peintre plasticienne), Philippe Robin (Dessin), Peggy Lisch (Sculpteuse). Vernissage vendredi 4 Décembre à partir de 19",
+      "url": "https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-peinture-sculpture-et-dessins-8070229/"
+    }
+  ]
 }
