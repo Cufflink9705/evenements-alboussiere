@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-23T06:02:44+01:00",
+  "updated_at": "2026-12-27T05:59:14+01:00",
   "results": [
     {
       "title": "Banquet Drômois – Le Canon Français",
-      "date": "6 au 9 mai 2027 : jeudi 6 mai 12h–17h disponible ; vendredi 7 mai 19h–23h55 disponible ; samedi 8 mai 12h–17h et dimanche 9 mai 12h–17h complets (liste d’attente)",
+      "date": "6 au 9 mai 2027 : jeudi 6 mai 12h–17h disponible ; vendredi 7 mai 19h–23h55 complet ; samedi 8 mai 12h–17h complet ; dimanche 9 mai 12h–17h disponible",
       "location": "Palais des Congrès de Montélimar – Charles Aznavour, avenue du 14 Juillet 1789, 26200 Montélimar, Drôme, France",
       "price": "79,99 €",
       "url": "https://lecanonfrancais.fr/banquets/montelimar/",
-      "source": "Site officiel consulté le 23 décembre 2026",
-      "checked_at": "2026-12-23T06:02:44+01:00",
-      "description": "Changement confirmé : la date du vendredi 7 mai est désormais disponible ; les 8 et 9 mai restent complets."
+      "source": "Site officiel Le Canon Français consulté le 27 décembre 2026",
+      "checked_at": "2026-12-27T05:59:14+01:00",
+      "description": "État confirmé : 7 mai complet (liste d’attente), 8 mai complet, 6 et 9 mai disponibles. Tarif 79,99 €."
     },
     {
       "title": "Banquet Roannais – Le Canon Français",
@@ -23,12 +23,12 @@
     },
     {
       "title": "Rammstein – aucune nouvelle date française officielle confirmée",
-      "date": "Vérification du 23 décembre 2026",
+      "date": "Vérification du 27 décembre 2026",
       "location": "France",
       "url": "https://www.rammstein.de/en/news/",
-      "source": "Actualités officielles Rammstein et calendrier public Rammstein World",
-      "checked_at": "2026-12-23T06:02:44+01:00",
-      "description": "Aucune nouveauté confirmée. Le calendrier public indique qu’aucune date n’est prévue pour le moment."
+      "source": "Site officiel Rammstein et calendrier Rammstein World",
+      "checked_at": "2026-12-27T05:59:14+01:00",
+      "description": "Aucune nouvelle date française officielle confirmée. Rammstein World indique aucune date prévue pour le moment."
     }
   ],
   "agenda_checked_at": "2026-12-26T12:30:02+01:00",
