@@ -1,23 +1,6 @@
 {
-  "generatedAt": "2026-12-27T05:59:14+01:00",
-  "publishedAt": "2026-12-27T05:59:14+01:00",
-  "expiresAt": "2026-12-28T05:59:14+01:00",
-  "items": [
-    {
-      "title": "Soirée jeux",
-      "date": "8 janvier 2027, 18h–21h",
-      "location": "145 rue de la Mairie, Alboussière",
-      "category": "Culture et loisir",
-      "url": "https://www.vivop.fr/ville/alboussiere-07007/evenement/soiree-jeux/apidae-7637364",
-      "source": "Rhône Crussol Tourisme / Vivop"
-    },
-    {
-      "title": "Soirée jeux",
-      "date": "5 février 2027, 18h–21h",
-      "location": "145 rue de la Mairie, Alboussière",
-      "category": "Culture et loisir",
-      "url": "https://www.vivop.fr/ville/alboussiere-07007/evenement/soiree-jeux/apidae-7637364",
-      "source": "Rhône Crussol Tourisme / Vivop"
-    }
-  ]
+  "generatedAt": "2026-12-27T06:02:30+01:00",
+  "publishedAt": "2026-12-27T06:02:30+01:00",
+  "expiresAt": "2026-12-28T06:02:30+01:00",
+  "items": []
 }
