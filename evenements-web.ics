@@ -490,19 +490,6 @@ LOCATION:Place André Malraux\, 07000\, Privas\, FR
 URL:https://www.theatredeprivas.com/saison/26-27/raphael
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Soirée jeux de société
-DTSTART;TZID=Europe/Paris:20270108T180000
-DTEND;TZID=Europe/Paris:20270108T210000
-DTSTAMP:2026-12-26 11:30:02+00:00
-UID:soiree-jeux-alboussiere-20270108@evenements-alboussiere
-CATEGORIES:Famille et nature
-DESCRIPTION:Soirée jeux de société ouverte aux débutants comme aux joueurs expérimentés\, animée en partenariat avec La Tribu. Gratuit. De 18 h à 21 h. Distance depuis Alboussière : 0 km.
-LAST-MODIFIED:2026-12-26 11:30:02+00:00
-LOCATION:La Tribu\, 145 rue de la Mairie\, 07440 Alboussière\, France
-STATUS:CONFIRMED
-URL:https://www.ardeche.com/alboussiere/soiree-jeux-549895.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Théâtre – Raphaël\, karaoké
 DTSTART:20270108T200000
 DTEND:20270108T213000
@@ -1074,19 +1061,6 @@ LOCATION:34 Avenue de l'Europe\, 07100\, Annonay\, Ardèche Grand Air\, FR
 URL:https://www.ardeche-guide.com/fete-manifestation/festival-international-du-premier-film-559826/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Soirée jeux de société
-DTSTART;TZID=Europe/Paris:20270205T180000
-DTEND;TZID=Europe/Paris:20270205T210000
-DTSTAMP:2026-12-26 11:30:02+00:00
-UID:soiree-jeux-alboussiere-20270205@evenements-alboussiere
-CATEGORIES:Famille et nature
-DESCRIPTION:Soirée jeux de société ouverte aux débutants comme aux joueurs expérimentés\, animée en partenariat avec La Tribu. Gratuit. De 18 h à 21 h. Distance depuis Alboussière : 0 km.
-LAST-MODIFIED:2026-12-26 11:30:02+00:00
-LOCATION:La Tribu\, 145 rue de la Mairie\, 07440 Alboussière\, France
-STATUS:CONFIRMED
-URL:https://www.ardeche.com/alboussiere/soiree-jeux-549895.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cabaret Chansons Primeur #11 Dans le cadre des Envolées du Théâtre de Privas /
 DTSTART;TZID=Europe/Paris:20270206T200000
 DTSTAMP:2026-12-26 11:30:02+00:00
@@ -1154,29 +1128,5 @@ DESCRIPTION:Matinée découverte du cavage\, du vin et dégustation. 9 h–13 h 
 LAST-MODIFIED:2026-12-26 11:30:02+00:00
 LOCATION:Domaine de Pécoulas\, Ardèche\, France (commune exacte non précisée par la source)
 URL:https://www.aubenas-vals.com/agenda-ardeche/saveurs-de-truffes-et-vins-dardeche/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Soirée jeux
-DTSTART:20270108T180000
-DTEND:20270108T210000
-DTSTAMP:20261227T045914Z
-UID:soiree-jeux-alboussiere-20270108@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Soirée jeux de société ouverte aux experts et débutants, tous âges. Gratuit. Organisée par l’association La Tribu. Source : Rhône Crussol Tourisme, fiche reprise par Vivop, mise à jour le 15/12/2026.\nAdresse : 145 rue de la Mairie, 07440 Alboussière.\nContact : 04 75 58 23 23.
-LOCATION:145 rue de la Mairie\, 07440 Alboussière\, France
-STATUS:CONFIRMED
-URL:https://www.vivop.fr/ville/alboussiere-07007/evenement/soiree-jeux/apidae-7637364
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Soirée jeux
-DTSTART:20270205T180000
-DTEND:20270205T210000
-DTSTAMP:20261227T045914Z
-UID:soiree-jeux-alboussiere-20270205@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Soirée jeux de société ouverte aux experts et débutants, tous âges. Gratuit. Organisée par l’association La Tribu. Source : Rhône Crussol Tourisme, fiche reprise par Vivop, mise à jour le 15/12/2026.\nAdresse : 145 rue de la Mairie, 07440 Alboussière.\nContact : 04 75 58 23 23.
-LOCATION:145 rue de la Mairie\, 07440 Alboussière\, France
-STATUS:CONFIRMED
-URL:https://www.vivop.fr/ville/alboussiere-07007/evenement/soiree-jeux/apidae-7637364
 END:VEVENT
 END:VCALENDAR
