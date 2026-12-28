@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:59:14+01:00",
+  "updated_at": "2026-12-28T05:55:27+01:00",
   "results": [
     {
       "title": "Banquet Drômois – Le Canon Français",
@@ -7,9 +7,9 @@
       "location": "Palais des Congrès de Montélimar – Charles Aznavour, avenue du 14 Juillet 1789, 26200 Montélimar, Drôme, France",
       "price": "79,99 €",
       "url": "https://lecanonfrancais.fr/banquets/montelimar/",
-      "source": "Site officiel Le Canon Français consulté le 27 décembre 2026",
-      "checked_at": "2026-12-27T05:59:14+01:00",
-      "description": "État confirmé : 7 mai complet (liste d’attente), 8 mai complet, 6 et 9 mai disponibles. Tarif 79,99 €."
+      "source": "Page officielle Le Canon Français consultée le 28 décembre 2026",
+      "checked_at": "2026-12-28T05:55:27+01:00",
+      "description": "Disponibilités confirmées sur la page officielle : 6 et 9 mai disponibles ; 7 et 8 mai complets avec liste d'attente. Tarif 79,99 €."
     },
     {
       "title": "Banquet Roannais – Le Canon Français",
@@ -23,12 +23,12 @@
     },
     {
       "title": "Rammstein – aucune nouvelle date française officielle confirmée",
-      "date": "Vérification du 27 décembre 2026",
+      "date": "Vérification du 28 décembre 2026",
       "location": "France",
       "url": "https://www.rammstein.de/en/news/",
-      "source": "Site officiel Rammstein et calendrier Rammstein World",
-      "checked_at": "2026-12-27T05:59:14+01:00",
-      "description": "Aucune nouvelle date française officielle confirmée. Rammstein World indique aucune date prévue pour le moment."
+      "source": "Live Nation France, Eventim France et Rammstein World consultés le 28 décembre 2026",
+      "checked_at": "2026-12-28T05:55:27+01:00",
+      "description": "Aucune date française officielle annoncée : Live Nation France ne présente aucun événement, Eventim ne liste aucun événement disponible et Rammstein World indique qu'aucune date n'est prévue."
     }
   ],
   "agenda_checked_at": "2026-12-27T12:38:08+01:00",
