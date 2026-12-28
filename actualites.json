@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:39:55.543072+00:00",
+  "generated_at": "2026-12-28T04:58:51.888122+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -21,10 +21,10 @@
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 13,
-    "images_not_retrieved": 7,
-    "local_articles_geolocated": 0,
-    "local_articles_location_unverified": 3
+    "images_with_verified_source_and_credit": 16,
+    "images_not_retrieved": 4,
+    "local_articles_geolocated": 3,
+    "local_articles_location_unverified": 1
   },
   "sources": [
     {
@@ -35,27 +35,27 @@
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 9
+      "articles_added": 16
     },
     {
       "name": "Le Dauphiné Libéré — Département Ardèche",
       "ok": true,
-      "articles_added": 13
+      "articles_added": 8
     },
     {
       "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
       "ok": true,
-      "articles_added": 7
+      "articles_added": 8
     },
     {
       "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 6
     },
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
       "ok": true,
-      "articles_added": 7
+      "articles_added": 5
     },
     {
       "name": "France 3 — Ardèche",
@@ -65,12 +65,12 @@
     {
       "name": "France 3 — Drôme",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 4
     },
     {
       "name": "ICI — Drôme-Ardèche — À la une",
       "ok": true,
-      "articles_added": 33
+      "articles_added": 32
     },
     {
       "name": "ICI — Drôme-Ardèche — Infos",
@@ -105,52 +105,52 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 26
+      "articles_added": 27
     },
     {
       "name": "France 24 — Français",
       "ok": true,
-      "articles_added": 24
+      "articles_added": 20
     },
     {
       "name": "BBC News — Monde",
       "ok": true,
-      "articles_added": 22
+      "articles_added": 21
     },
     {
       "name": "The Guardian — Monde",
       "ok": true,
-      "articles_added": 32
+      "articles_added": 29
     },
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 43
+      "articles_added": 33
     },
     {
       "name": "Al Jazeera — Monde",
       "ok": true,
-      "articles_added": 21
+      "articles_added": 25
     },
     {
       "name": "Deutsche Welle",
       "ok": true,
-      "articles_added": 19
+      "articles_added": 18
     },
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 53
+      "articles_added": 41
     },
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 44
+      "articles_added": 37
     },
     {
       "name": "Google News — Valence Drôme",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 7
     },
     {
       "name": "Google News — Privas Ardèche",
@@ -165,7 +165,7 @@
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 39
+      "articles_added": 48
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -175,12 +175,12 @@
     {
       "name": "Google News — site:publicsenat.fr/actualites",
       "ok": true,
-      "articles_added": 1
+      "articles_added": 0
     },
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 3
     },
     {
       "name": "Google News — site:reuters.com/world",
@@ -210,7 +210,7 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 26
+      "articles_added": 27
     }
   ],
   "source_errors": [],
@@ -219,20 +219,52 @@
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "7 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "4 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "La folle histoire du pintadeau drômois",
-      "description": "Nos régions ont toutes une spécialité culinaire liée aux fêtes de fin d’année. Découvrez leurs secrets avec l’historien Loïc Bienassis. Aujourd’hui, le pintadeau de la Drôme, avec la recette de Jérémy Vigne, chef de la Ferme Chapouton.",
+      "title": "Un homme d'une cinquantaine d'années tué par balles à Valence, trois hommes placés en garde à vue",
+      "description": "Un homme d'une cinquantaine d'années tué par balles à Valence, trois hommes placés en garde à vue franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORnpMREszUzhyNnlVYldQX3lfTVktd0VUTGRFZVMySm83b1Rqa3llVlBPSFVZaVFsblJyV0trcjMtRE5OWl9EWlZxN2RYaVhhbmtlU1Q0QlN4eUtHLTEwbmdxM2N3Vm5wX3p2U3hZY1RBdXFzVEZ0a1RFcl93Sl9mUUk5WTlzdWhRamxPN0tvM2FTWWdBT3pzbmYwVDdxWC1va0cxdHgwOVRFS3NZYlREa0FPRVZNdm9TVUFTVEhiRU12TnQ2VThJNHVSYmFSbnB5WnJPX0V6UHBSV21oQkhCaGJR?oc=5",
+      "published": "2026-12-27T21:44:12+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "local",
+      "title": "Aubenas. Changement de programme au Château pour ce jeudi",
+      "description": "Initialement prévu ce jeudi 31 décembre à 16 heures, l’atelier famille en forme de “Jeux d’ombre” est annulé au Château, centre d’art contemporain et du patrimoine d’Aubenas.",
+      "source": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/27/changement-de-programme-au-chateau-pour-ce-jeudi",
+      "published": "2026-12-27T20:05:25+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/EBF0DD5F-4BA2-4DF2-9B94-84EF89B70B11/NW_listB/changement-de-programme-au-chateau-pour-ce-jeudi-1798401937.jpg",
+        "alt": "Aubenas. Changement de programme au Château pour ce jeudi",
+        "credit": "Changement de programme au Château pour ce jeudi",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "latitude": 44.6205476,
+      "longitude": 4.3902399,
+      "location_name": "Aubenas",
+      "location_precision": "commune",
+      "location_status": "approximate"
+    },
+    {
+      "category": "local",
+      "title": "Valence. Un homme tué par balles en pleine rue : trois personnes interpellées",
+      "description": "Un homme a été touché par plusieurs balles au quartier de Fontbarlettes, à Valence, vers 18h30 dimanche 27 décembre. Il n’a pas survécu à ses blessures. Trois personnes ont rapidement été interpellées à Chabeuil, à proximité d’un véhicule incendié qui pourrait avoir été aperçu dans le quartier au moment des tirs.",
       "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/magazine-cuisine-et-vins/2026/12/27/la-folle-histoire-du-pintadeau-dromois",
-      "published": "2026-12-27T11:39:01+00:00",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/27/un-homme-tue-par-balles-en-pleine-rue-trois-personnes-interpellees",
+      "published": "2026-12-27T20:27:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/CC4E1545-FE5A-494A-8547-67939B45EFF1/NW_listB/la-folle-histoire-du-pintadeau-dromois-1798371542.jpg",
-        "alt": "La folle histoire du pintadeau drômois",
-        "credit": "La folle histoire du pintadeau drômois",
+        "url": "https://cdn-s-www.ledauphine.com/images/BF826201-B909-4B62-B732-CA3D520E657E/NW_listB/un-homme-tue-par-balles-en-pleine-rue-trois-personnes-interpellees-1798408674.jpg",
+        "alt": "Valence. Un homme tué par balles en pleine rue : trois personnes interpellées",
+        "credit": "Un homme tué par balles en pleine rue : trois personnes interpellées",
         "caption": ""
       },
       "department": "26",
@@ -242,247 +274,241 @@
     },
     {
       "category": "local",
-      "title": "Travaux Ardèche – Le chantier du centre-bourg de Saint-Fortunat-sur-Eyrieux va démarrer",
-      "description": "Travaux Ardèche – Le chantier du centre-bourg de Saint-Fortunat-sur-Eyrieux va démarrer Hebdo de l'Ardèche",
-      "source": "Hebdo de l'Ardèche",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWHloNk5QSWd5eXYwSS1uaUFXRncxS0ZISmRySmoxeDhzZDZkNTdyX1Q3WHNmWXpuQ2wwb0EzR3cxSWVUMmVWWEJCNmNzLWoxOTFpaHJKVFJkbVI5ZDJHRHNHc2pnUTVyeDNUR0tBZWxPZGlrUGZHUUFyUGJEeWp2VFZOdWFTUS1jRUFLRU55R0hEaUFIX0dVU2FYLWZ6bnVIb3IwWmhtRHhDZw?oc=5",
-      "published": "2026-12-27T11:00:00+00:00",
+      "title": "Annonay. Trente minutes pour percer le mystère du trésor perdu",
+      "description": "À Annonay, les Hivernales invitent les amateurs d’énigmes à relever un nouveau défi les mardis 29 et mercredi 30 décembre, à partir de 10 h, place des Cordeliers.",
+      "source": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/27/trente-minutes-pour-percer-le-mystere-du-tresor-perdu",
+      "published": "2026-12-27T19:26:35+00:00",
       "department": "07",
       "department_name": "Ardèche",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "image": {
+        "url": "http://cdn-files.prsmedia.fr/files/LDL/fr/images/LDL_placeholder.png",
+        "alt": "Le Dauphiné Libéré Le Dauphiné Libéré",
+        "credit": "_g1' ,",
+        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré"
+      },
+      "latitude": 45.2399639,
+      "longitude": 4.6675475,
+      "location_name": "Annonay",
+      "location_precision": "commune",
+      "location_status": "approximate"
     },
     {
       "category": "local",
-      "title": "Le dramaturge Eric-Emmanuel Schmitt replonge dans ses souvenirs : \"il y a un endroit qui me fascine, c'est Dieulefit\"",
-      "description": "Pour ces fêtes de fin d'année, ICI Drôme Ardèche a demandé à des personnalités de raconter leur lien particulier avec la Drôme ou l'Ardèche. Dramaturge, essayiste, Éric-Emmanuel Schmitt, aussi président du Festival de la Correspondance de Grignan, ne passe pas un été sans venir dans la Drôme.",
+      "title": "Valence : un quinquagénaire tué par balles à Fontbarlettes, trois hommes en garde à vue",
+      "description": "Un quinquagénaire a été tué par balles quartier Fontbarlettes à Valence ce dimanche 27 décembre. Une voiture qui correspond à celle du ou des tireurs a été retrouvée brûlée près de Chabeuil, et trois hommes qui se trouvaient à proximité sont placés en garde à vue.",
       "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/le-dramaturge-eric-emmanuel-schmitt-replonge-dans-ses-souvenirs-il-y-a-un-endroit-qui-me-fascine-c-est-dieulefit-7678595?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-27T10:07:11+00:00",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/valence-un-quinquagenaire-tue-par-balles-a-fontbarlettes-trois-hommes-en-garde-a-vue-1322114?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-27T19:30:34+00:00",
       "department": "26",
       "department_name": "Drôme",
       "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
     },
     {
       "category": "local",
-      "title": "Drôme | Ardèche. Affaire Jacques Delfosse : ce Drômois demande au pape de renoncer à nommer cardinal l’archevêque de Paris",
-      "description": "Jacques Delfosse, ancien prêtre âgé de 89 ans, aurait sexuellement agressé des enfants lors de camps de vacances en Ardèche et en Isère pendant plusieurs décennies. Un collectif de victimes s’oppose aujourd’hui à la nomination comme cardinal de l’ancien archevêque de Lille, Mgr Laurent Ulrich, qui aurait maintenu le pédocriminel au sein de l’Église.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/27/affaire-jacques-delfosse-ce-dromois-demande-au-pape-de-renoncer-a-nommer-cardinal-l-archeveque-de-paris",
-      "published": "2026-12-27T09:51:00+00:00",
+      "title": "Le Cheylard. Football : retour sur la première partie de saison du FCC",
+      "description": "La trève hivernale a sonné dans le monde du ballon rond. Il est donc l’heure de tirer le bilan de cette première partie de saison pour l’ensemble des équipes du FC Cheylarois.",
+      "source": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
+      "url": "https://www.ledauphine.com/sport/2026/12/27/football-retour-sur-la-premiere-partie-de-saison-du-fcc",
+      "published": "2026-12-27T19:22:46+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/331CA2A6-E676-49C8-8CA0-C782A1DCA930/NW_listB/affaire-jacques-delfosse-ce-dromois-demande-au-pape-de-renoncer-a-nommer-cardinal-l-archeveque-de-paris-1798364869.jpg",
-        "alt": "Drôme | Ardèche. Affaire Jacques Delfosse : ce Drômois demande au pape de renoncer à nommer cardinal l’archevêque de Paris",
-        "credit": "Affaire Jacques Delfosse : ce Drômois demande au pape de renoncer à nommer cardinal l’archevêque de Paris",
+        "url": "https://cdn-s-www.ledauphine.com/images/E229E45A-7476-4CEF-B79D-F1257A40F078/NW_listB/football-retour-sur-la-premiere-partie-de-saison-du-fcc-1798399380.jpg",
+        "alt": "Le Cheylard. Football : retour sur la première partie de saison du FCC",
+        "credit": "Football : retour sur la première partie de saison du FCC",
         "caption": ""
       },
       "department": "07",
       "department_name": "Ardèche",
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
-      "title": "Saint-Uze : Un logement touché par des tirs d'arme automatique",
-      "description": "Plusieurs coups de feu ont résonné dans la commune de 2000 habitants dans la nuit de vendredi 25 à samedi 26 décembre, touchant la façade d'une habitation. Une voiture a aussi été retrouvée brûlée.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/saint-uze/saint-uze-un-logement-touche-par-des-tirs-d-arme-automatique-9299886?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-27T09:50:07+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
-    },
-    {
-      "category": "local",
-      "title": "En images. Vive les mariés ! Ils se sont dit “oui” dans la Drôme et l'Ardèche",
-      "description": "Retrouvez les derniers mariages célébrés entre la fin du mois de novembre et le début du mois de décembre 2026 dans la Drôme et en Ardèche.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/societe/2026/12/27/vive-les-maries-ils-se-sont-dit-oui-dans-la-drome-et-l-ardeche",
-      "published": "2026-12-27T05:05:00+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/6F52E40B-1D47-4077-813B-61878CCC355F/NW_listB/vive-les-maries-les-derniers-mariages-des-mois-de-novembre-et-decembre-1795888226.jpg",
-        "alt": "En images. Vive les mariés ! Ils se sont dit “oui” dans la Drôme et l'Ardèche",
-        "credit": "Vive les mariés ! Les derniers mariages des mois de novembre et décembre",
-        "caption": ""
-      },
-      "department": "07",
-      "department_name": "Ardèche",
-      "location_status": "not_verified",
-      "location_precision": null
+      "latitude": 44.9093,
+      "longitude": 4.42245,
+      "location_name": "Le Cheylard",
+      "location_precision": "commune",
+      "location_status": "approximate"
     },
     {
       "category": "france",
-      "title": "Découvrez le festival de sculptures sur glace et de neige de Harbin",
-      "description": "En Chine, le festival de sculptures sur glace et de neige de Harbin vient d'ouvrir ses portes.",
+      "title": "La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images",
+      "description": "La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images franceinfo",
+      "source": "franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNc0hsVXE0NThrX0pZa2sxWmRMOWJVX2lBem1BUU9hOE9OMUlPZ1NrUVQzTWVyNE1tWHNWVUFFdGYyRTRySC1VS3dsel9wc3h4UjN4S0tiT3RISVp5UXJKRlNkVDVFTFl0OWZycUtmcERTN2dhY0h3aFZQaFBlNzFwX1dJWlJyYTAtTjhuX2FJVkY0cE0yUFNULW0wVkdqSzNFSkV0WmxfRGFNVEUyS1lOak5HZ05jc3BMODd0SXFNWk1paXZURnJJbUVJN3NGekNNY2k5R240bWRoMlBJdHB2c21QTlhpYUFTVHc2azcxeGduWUppZTFwWE1MQlpUVHU2MjNjUW9TRm9udGxsZGl4X0VVSmhxWGxreUt4ZXo5VXRNZmcxLUpxNQ?oc=5",
+      "published": "2026-12-28T04:54:48+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "En direct : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
+      "description": "Trois puissantes explosions ont secoué tôt lundi matin la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, qui a invoqué un accident industriel après avoir de nouveau bloqué d'importantes routes de la capitale. Suivez notre direct.",
       "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-d%C3%A9couvrez-le-festival-de-sculptures-sur-glace-et-de-neige-de-harbin",
-      "published": "2026-12-27T11:38:56+00:00",
+      "url": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel",
+      "published": "2026-12-28T03:39:22+00:00",
       "image": {
-        "url": "https://s.france24.com/media/display/b240a11e-01e9-11f2-8c68-216aed18483f/w:1280/p:16x9/capture-95c05686.jpg",
-        "alt": "chine",
-        "credit": "france24",
-        "caption": "Image de couverture : chine"
+        "url": "https://s.france24.com/media/display/2537554c-0270-11f2-ab99-93f4f5b28d02/w:1280/p:16x9/AP26362080189255.jpg",
+        "alt": "Les secours sur le site d'une explosion au sud de Beyrouth le 28 décembre 2026.",
+        "credit": "Hassan Ammar, AP",
+        "caption": "Les secours sur le site d'une explosion au sud de Beyrouth, le 28 décembre 2026."
       }
     },
     {
       "category": "france",
-      "title": "Cameroun : au moins neuf morts dans une bousculade avant un concert",
-      "description": "Marcel Amoko, notre correspondant au Cameroun, est notre invité.",
+      "title": "Aux États-Unis, des élus mettent en garde contre une offensive militaire à Cuba",
+      "description": "De nombreux élus américains s'opposent à une intervention militaire à Cuba, alors que le renforcement des troupes en Floride et les déclarations de Donald Trump, dimanche, sur une \"chance de libérer\" l'île font craindre une attaque imminente. La Havane a vivement réagi en réaffirmant son droit à se défendre.",
       "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
-      "published": "2026-12-27T11:32:26+00:00",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-aux-%C3%A9tats-unis-des-%C3%A9lus-mettent-en-garde-contre-une-offensive-militaire-%C3%A0-cuba",
+      "published": "2026-12-28T01:55:55+00:00",
       "image": {
-        "url": "https://s.france24.com/media/display/f4ec70ca-01e8-11f2-bc5f-dda51d11c6f2/w:1280/p:16x9/capture-9a2a4518.jpg",
-        "alt": "cameroun",
-        "credit": "france24",
-        "caption": "Image de couverture : cameroun"
+        "url": "https://s.france24.com/media/display/d146d8d0-0261-11f2-ab13-93f4f5b28d02/w:1280/p:16x9/88d73a8224506b20b8b24f3d6f0435255577918d.jpg",
+        "alt": "Les présidents américain Donald Trump et Miguel Diaz-Canel photographiés respectivement en décembre et en mai 2026.",
+        "credit": "iés respectivement en décembre et en mai 2026. © Saul Loeb, Adalberto Roque, AFP Un vendeur de tournesols dans une rue de Guantanamo, à Cuba, le 23 décembre 2026. © AFP",
+        "caption": "Les présidents américain Donald Trump et Miguel Diaz-Canel,"
       }
     },
     {
       "category": "france",
-      "title": "\"On sait que ce n'est pas une fugue\", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle",
-      "description": "\"Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition\", a affirmé le père de la jeune fille dimanche auprès de BFMTV, alors que, pour des raisons encore inconnues, elle avait quitté la maison familiale à Bauzemont jeudi à 2h50.",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-27T11:31:17+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme",
-      "description": "Un jeune homme de 17 ans est décédé lors d'une partie de chasse, ce samedi 26 décembre, au cours de la matinée. Le drame s'est produit à Cannessières, près d'Oisement, dans la Somme. Prévenus, les pompiers n'ont pu réanimer la victime. Une enquête est en cours.",
-      "source": "franceinfo — Titres",
-      "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-27T11:18:13+00:00",
+      "title": "En Haïti, deux ex-présidents et la veuve de Jovenel Moïse écartés de la course présidentielle",
+      "description": "Le conseil électoral provisoire d'Haïti a validé dimanche 19 des 31 candidatures à la présidentielle de juillet 2027. Parmi les candidatures rejetées, celles des ex-présidents Michel Martelly et Jocelerme Privert ainsi que celle de Martine Moïse, veuve de l'ex-président assassiné Jovenel Moïse, l'ont été pour des raisons de résidence ou de certificat de police \"positif\".",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle",
+      "published": "2026-12-28T01:00:34+00:00",
       "image": {
-        "url": "https://france3-regions.franceinfo.fr/image/jZYVgEcss_3jGvPu0_n94iEmjso/930x620/regions/2026/12/26/6b2ff2abb407e729568048.jpg",
-        "alt": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme.",
-        "credit": "Nicolas Parent / MAXPPP",
-        "caption": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme. •"
+        "url": "https://s.france24.com/media/display/54c70666-0259-11f2-84dd-b345180e84f4/w:1280/p:16x9/AP26296748175681.jpg",
+        "alt": "L'ex-président haïtien Michel Martelly à Port-au-Prince le 23 octobre 2026.",
+        "credit": "Odelyn Joseph, AP",
+        "caption": "L'ex-président haïtien Michel Martelly à Port-au-Prince, le 23 octobre 2026."
       }
     },
     {
       "category": "france",
-      "title": "La maison du général de Gaulle à Colombey classée monument historique",
-      "description": "La maison du général de Gaulle à Colombey classée monument historique Orange Actualités",
-      "source": "Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdlVrUl9tam1LVzNDMkZGc2VaUFVja2c1WHV0cDdRbi1FdzNZQzlLQXhuWjhmUGlkRk4wTUJJMW9FOF8yQWo1Z2Zza3ZvNm9jMDBDTnV4RkthY0ZVcl8xcDhkZUdSNndVcXQyUGVvYUt0V0ZReHBhUmhsOGxuYTA1SjMxYXNpSkg1d0RaRUNNLWpSOUtMT3Q1TUkxdkdFNXNmMkQzWmFVYmZhRjhmcXpZenQzNWNocTZXMXpJ?oc=5",
-      "published": "2026-12-27T11:13:56+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "title": "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
+      "description": "Donald Trump a annoncé dimanche qu'il ne signerait pas le projet de loi, voté à la quasi-unanimité par le Congrès, qui durcit les restrictions sur les exportations de puces destinées à l'intelligence artificielle, mais qu'il le laisserait entrer en vigueur sans y opposer son veto. Le président américain juge le texte \"extrêmement néfaste et dangereux\" pour la sécurité nationale et affirme qu'il porterait \"gravement atteinte\" aux relations avec Pékin.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+      "published": "2026-12-27T23:16:02+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/51b8dcc8-024b-11f2-837e-93f4f5b28d02/w:1280/p:16x9/AP26358862978609.jpg",
+        "alt": "Donald Trump à Mar-a-Lago le 24 décembre 2026.",
+        "credit": "Jacquelyn Martin, AP",
+        "caption": "Donald Trump à Mar-a-Lago, le 24 décembre 2026."
+      }
     },
     {
       "category": "france",
-      "title": "\"Ces animaux qui ont changé le monde\" : comment le poulet est parti à la conquête de la planète",
-      "description": "Plus de 30 milliards de poulets vivent actuellement sur notre planète, soit quatre fois plus que le nombre d'êtres humains. Mais comment cet animal est-il passé d'un oiseau rare caché dans la jungle au vertébré terrestre le plus abondant du monde ?",
+      "title": "Disparition de Joy, 15 ans : le canal de Bauzemont partiellement vidé pour retrouver l’adolescente",
+      "description": "Qu’est-il arrivé à JoyValentin ? L’adolescente de 15 ans a disparu la veille de Noël en Meurthe-et-Moselle. Un important dispositif de recherche a été mis en place. Une opération de vidange du canal, dans lequel ont été retrouvés sa trottinette et son téléphone, a été lancée.",
       "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/sciences/l-epopee-du-poulet_8343029.html#xtor=CS2-765-%5Bcopy%5D-%23xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-27T11:12:18+00:00",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-27T22:33:35+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
-      "description": "A \"military\" residence for Ded Moroz, the Belarusian version of Santa Claus, has opened near Minsk. Ded Moroz arrived there on a Soviet tank. Visitors can speak to him in person only after completing the festive drills.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex",
-      "published": "2026-12-27T11:36:20+00:00",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T04:52:41+00:00",
       "image": {
-        "url": "https://images.euronews.com/articles/stories/10/04/94/87/1200x675_cmsv2_e90fcdcb-ce75-5a0e-9708-f01395457497-10049487.jpg",
-        "alt": "Belarusian Santa Claus takes a tank ride at the Stalin Line military complex",
-        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+        "alt": "US President Donald Trump talks to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach",
+        "credit": "2026 BBC. The BBC is not responsible for the content of external sites.",
         "caption": ""
       }
     },
     {
       "category": "international",
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "description": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only three days to Christmas and Sunday, who asked that only his first name be used,",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "published": "2026-12-27T11:27:19+00:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/b59acf677fc0f7e02a1449c4653401aaf3b9d18f/688_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a53afdf5245b2603b7140741fe26a4d6",
-        "alt": "A man uses his phone as a torch to illuminate a diesel generator during a power outage",
-        "credit": "Benson Ibeabuchi/Bloomberg/Getty Images A Lagos resident uses his phone as a torch to turn on his diesel generator during a power outage in 2023. Photograph: Benson Ibeabuchi/Bloom",
-        "caption": "A Lagos resident uses his phone as a torch to turn on his diesel generator during a power outage in 2023."
-      }
-    },
-    {
-      "category": "international",
-      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-      "description": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-      "published": "2026-12-27T11:16:44+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798370157.jpg?resize=1200%2C675",
-        "alt": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": ""
-      }
-    },
-    {
-      "category": "international",
-      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-      "description": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-      "published": "2026-12-27T11:11:06+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2256821155-1798369077.jpg?resize=1920%2C1440",
-        "alt": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": "Protests that began at Tehran's Grand Bazaar over the sharp depreciation of Iran's local currency against foreign currencies and economic problems spread to many cities across the country on December 28, 2025 [Fatemeh Bahrami/Anadolu/Getty Images]"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-      "description": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
-      "published": "2026-12-27T11:09:07+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2025/10/Screenshot-2025-10-29-at-12.43.30-PM-1-1761731504.jpg?resize=1920%2C1440",
-        "alt": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": "Dr Hussam Abu Safia before his detention by Israel two years ago [Screengrab/Al Jazeera] Palestinians seen at a warehouse storing medical fluids and supplies after an Israeli attack at Nasser Hospital in Khan Younis, southern Gaza [File: Abed Rahim Khatib/Anadolu Agency]"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Vidéo. L’info du jour | 27 décembre 2026 - Mi-journée",
-      "description": "Vidéo. L’info du jour | 27 décembre 2026 - Mi-journée Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZmxxbzA0MXo5S0JVenlqMUNFb3lJdUR2azM3OGJrZlFYeHdKNDIwOXA2bUNfdi1DNFlNSUdSZ3pVQnZibTllRi1CMmRvbDNNTmRmVWQyZVFLTWEybjlmRk4xTjJydkhVT2ZjNGsxT2FDQ1Iyc0toUVZXTTRjaThHdUFjaEQtejhnMUE?oc=5",
-      "published": "2026-12-27T11:00:53+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "Latest news bulletin | December 27th, 2026 – Midday",
-      "description": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday",
-      "published": "2026-12-27T11:00:15+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/04/92/47/1200x675_cmsv2_f94bcd42-0988-599f-962d-5b93d41e8e23-10049247.jpg",
-        "alt": "Latest news bulletin | December 27th, 2026 – Midday",
-        "credit": "euronews 2026",
-        "caption": ""
-      }
-    },
-    {
-      "category": "international",
-      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-      "description": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+      "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+      "description": "Trump said the new legislation aimed at restricting China's access to advanced microchips was \"bad and dangerous\" for the US and its national security.",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-27T10:53:00+00:00",
+      "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-28T04:52:00+00:00",
       "image": {
-        "url": "https://static.dw.com/image/77072079_6.jpg",
-        "alt": "Israel said it carried out attacks on targets in Lebanon's Bekaa Valley [File: April 2026]",
-        "credit": "showing a building marked in red.\\nLebanon's state-run National News Agency later said: \\\"Israeli warplanes launched a strike on Nabi Chit, targeting the building it had identified",
-        "caption": "Israel said it carried out attacks on targets in Lebanon's Bekaa Valley (FILE: April 2026) Image: AFP"
+        "url": "https://static.dw.com/image/80293765_6.jpg",
+        "alt": "Donald Trump speaks to reports at his Mar-a-Lago estate in Florida on Dec 24, 2026",
+        "credit": "/picture alliance",
+        "caption": "Trump alleged that the bill would inadvertently hurt the US agricultural sector Image: Jacquelyn Martin/AP"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all",
+      "description": "Official preliminary results give the chemistry professor almost 85 percent of the vote",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
+      "published": "2026-12-28T04:51:20+00:00",
+      "image": {
+        "url": "https://images.euronews.com/articles/stories/10/05/00/30/1200x675_cmsv2_e60e862f-1ffa-5ba9-972e-d92f1ed42861-10050030.jpg",
+        "alt": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
+        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
+        "caption": "Serbia's Students' List presidential candidate Radomir Saicic celebrates after claiming victory at his headquarters after the presidential election in Belgrade, Serbia. AP Photo"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "description": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. It comes as Beyond the Valley, a major music festival in Victoria, made the “difficult decision” not to proceed with the first two days of th",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "published": "2026-12-28T04:38:04+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/cb27ea99842e27ef6f0a5d8df3b59ae697482156/444_0_4438_3550/master/4438.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1c419b44bfd6d5e0b9eb977ac8497fc1",
+        "alt": "Man shielding himself from the sun with a big fan",
+        "credit": "Michael Currie/AAP The BoM says SA will heat up on Monday, with Tuesday hottest for Victoria, Tasmania and parts of NSW. Photograph: Michael Currie/AAP",
+        "caption": "The BoM says SA will heat up on Monday, with Tuesday hottest for Victoria, Tasmania and parts of NSW."
+      }
+    },
+    {
+      "category": "international",
+      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+      "description": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "published": "2026-12-28T03:55:21+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26096607026275-1798418324_f37681-1798420574.jpg?resize=1200%2C630&quality=80",
+        "alt": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": "Trump has dramatically ramped up pressure on the central bank since his return to the White House in January 2025, raising concerns about the Fed's continuing independence [File: Andrew Harnik/AP]"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Japan executes two death-row inmates, local media report",
+      "description": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+      "published": "2026-12-28T03:41:31+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2016-07-26T120000Z_653325680_S1AETRWSMAAA_RTRMADP_3_JAPAN-ATTACK-1798425101.jpg?resize=1920%2C1424",
+        "alt": "Japan executes two death-row inmates, local media report",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": "Satoshi Uematsu is seen inside a police car as he is taken to prosecutors at Tsukui police station in Sagamihara, Kanagawa prefecture, Japan, on July 27, 2016 [Kyodo/Reuters]"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T03:37:58+00:00",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+        "alt": "The logo of data center company Megaspeed International is pictured at its office in the Ocean Financial Centre in Singapore on November 10, 2026.",
+        "credit": "2026 BBC. The BBC is not responsible for the content of external sites.",
+        "caption": "Image caption, Megaspeed was a little known firm based in Singapore Image caption, Megaspeed's Alice Huang and Nvidia boss Jensen Huang"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+      "description": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip smuggling scandal.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+      "published": "2026-12-28T03:36:30+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261224__E3CD7ZQ__v1__MidRes__FilesSingaporeUsNvidiaProbeEspionage-1798427770_d7a9e5-1798427875.jpg?resize=1200%2C630&quality=80",
+        "alt": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": "The logo of data center company Megaspeed International is pictured at its office in the Ocean Financial Centre in Singapore on November 10, 2026 [Taryn NG/AFP]"
       }
     }
   ]
