@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:58:51.888122+00:00",
+  "generated_at": "2026-12-28T13:59:15.786753+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -21,26 +21,26 @@
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 16,
-    "images_not_retrieved": 4,
-    "local_articles_geolocated": 3,
-    "local_articles_location_unverified": 1
+    "images_with_verified_source_and_credit": 13,
+    "images_not_retrieved": 7,
+    "local_articles_geolocated": 1,
+    "local_articles_location_unverified": 2
   },
   "sources": [
     {
       "name": "Le Dauphiné Libéré — Ardèche",
       "ok": true,
-      "articles_added": 18
+      "articles_added": 20
     },
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 16
+      "articles_added": 18
     },
     {
       "name": "Le Dauphiné Libéré — Département Ardèche",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 7
     },
     {
       "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
@@ -50,12 +50,12 @@
     {
       "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
       "ok": true,
-      "articles_added": 6
+      "articles_added": 5
     },
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
       "ok": true,
-      "articles_added": 5
+      "articles_added": 3
     },
     {
       "name": "France 3 — Ardèche",
@@ -65,12 +65,12 @@
     {
       "name": "France 3 — Drôme",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 5
     },
     {
       "name": "ICI — Drôme-Ardèche — À la une",
       "ok": true,
-      "articles_added": 32
+      "articles_added": 33
     },
     {
       "name": "ICI — Drôme-Ardèche — Infos",
@@ -105,32 +105,32 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 27
+      "articles_added": 29
     },
     {
       "name": "France 24 — Français",
       "ok": true,
-      "articles_added": 20
+      "articles_added": 22
     },
     {
       "name": "BBC News — Monde",
       "ok": true,
-      "articles_added": 21
+      "articles_added": 17
     },
     {
       "name": "The Guardian — Monde",
       "ok": true,
-      "articles_added": 29
+      "articles_added": 39
     },
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 33
+      "articles_added": 48
     },
     {
       "name": "Al Jazeera — Monde",
       "ok": true,
-      "articles_added": 25
+      "articles_added": 23
     },
     {
       "name": "Deutsche Welle",
@@ -140,17 +140,17 @@
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 41
+      "articles_added": 42
     },
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 37
+      "articles_added": 41
     },
     {
       "name": "Google News — Valence Drôme",
       "ok": true,
-      "articles_added": 7
+      "articles_added": 10
     },
     {
       "name": "Google News — Privas Ardèche",
@@ -160,12 +160,12 @@
     {
       "name": "Google News — Annonay Ardèche",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 3
     },
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 48
+      "articles_added": 70
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -175,7 +175,7 @@
     {
       "name": "Google News — site:publicsenat.fr/actualites",
       "ok": true,
-      "articles_added": 0
+      "articles_added": 2
     },
     {
       "name": "Google News — actualité internationale",
@@ -210,7 +210,7 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 27
+      "articles_added": 49
     }
   ],
   "source_errors": [],
@@ -219,16 +219,74 @@
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "4 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "7 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "Un homme d'une cinquantaine d'années tué par balles à Valence, trois hommes placés en garde à vue",
-      "description": "Un homme d'une cinquantaine d'années tué par balles à Valence, trois hommes placés en garde à vue franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORnpMREszUzhyNnlVYldQX3lfTVktd0VUTGRFZVMySm83b1Rqa3llVlBPSFVZaVFsblJyV0trcjMtRE5OWl9EWlZxN2RYaVhhbmtlU1Q0QlN4eUtHLTEwbmdxM2N3Vm5wX3p2U3hZY1RBdXFzVEZ0a1RFcl93Sl9mUUk5WTlzdWhRamxPN0tvM2FTWWdBT3pzbmYwVDdxWC1va0cxdHgwOVRFS3NZYlREa0FPRVZNdm9TVUFTVEhiRU12TnQ2VThJNHVSYmFSbnB5WnJPX0V6UHBSV21oQkhCaGJR?oc=5",
-      "published": "2026-12-27T21:44:12+00:00",
+      "title": "Montélimar : la fête foraine du Jardin public joue les prolongations jusqu'au 3 janvier",
+      "description": "Montélimar : la fête foraine du Jardin public joue les prolongations jusqu'au 3 janvier Actu.fr",
+      "source": "Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeFgwVzA4MUloN2JUNjA0Y3ViS3d1QktGUGoyMWhiS2JSVnduYk9KNHFCTGQweUNuVUJhOHRWR0pwMTVxTmxsZDJPMVVJblhoaEY5LTZ6eFBBeGlieUtydVlRcEdjUER6X0c2Zi1PNmJ1SlFHdTNpQUp2eWgzeEJtQWhlLUdMWmRYeTRwckxoVG05S2hUM2RQdFZDcXZseVNsMkxGbHBwWDRidG5pN2Jrb2dVci0zYVhYVEVRUWVDVnRidG5nR3R3UDVSSjN2ZTlTYU9rWGxzUEJtcjNxSlRzNlVoeDJ5NTVJ?oc=5",
+      "published": "2026-12-28T13:07:53+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "local",
+      "title": "Politique – Centre Ardèche – Les finances de la Capca, une usine à gaz",
+      "description": "Politique – Centre Ardèche – Les finances de la Capca, une usine à gaz Hebdo de l'Ardèche",
+      "source": "Hebdo de l'Ardèche",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wRVV3VVRzN2oxQWhxN3c3SV9vejRTMzRQNTByZW5YdU9KX1c4Wlc4bWlQSHl1c1ZiR1hfNl9mNk9VQUh1Ymg4V0tPRGxQTWlya1MzeGlyM1lLN3QxWEdMbU5JalpVcmM?oc=5",
+      "published": "2026-12-28T05:45:00+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "local",
+      "title": "On en fait tout un plat. Prisée dès la Renaissance et méconnue, la truffe de nos régions, « diamant de la cuisine », inonde le marché",
+      "description": "Nos régions ont toutes une spécialité culinaire liée aux fêtes de fin d’année. Découvrez aujourd’hui les secrets de la truffe avec l’historien Loïc Bienassis et la recette de César Crouzet, chef du restaurant Vervinia, à Chanos-Curson.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/magazine-cuisine-et-vins/2026/12/28/la-truffe-a-table-une-histoire-ancienne",
+      "published": "2026-12-28T12:59:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/EB3ADA8C-DE87-4532-8380-39BD7FBBE3E3/NW_listB/prisee-des-la-renaissance-et-meconnue-la-truffe-de-nos-regions-diamant-de-la-cuisine-inonde-le-marche-1798460176.jpg",
+        "alt": "On en fait tout un plat. Prisée dès la Renaissance et méconnue, la truffe de nos régions, « diamant de la cuisine », inonde le marché",
+        "credit": "Prisée dès la Renaissance et méconnue, la truffe de nos régions, « diamant de la cuisine », inonde le marché",
+        "caption": ""
+      },
+      "department": "26",
+      "department_name": "Drôme",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Vidéo. $content.TitleNoTags",
+      "description": "À Ruoms, en Sud-Ardèche, Mathilde Tournelle et Sylvain Nougaret, les deux créateurs de l’atelier Sygma, nous font découvrir l’univers du soufflage de verre. Comment devient-on souffleur de verre ? D’où vient cette passion pour la matière en fusion ? À travers leur parcours et leur expérience, ils racontent un métier exigeant où la maîtrise technique, la patience et la précision du geste sont essentielles pour donner vie à des créations uniques.",
+      "source": "Le Dauphiné Libéré — Ardèche",
+      "url": "https://www.ledauphine.com/videos/ardeche-dans-les-coulisses-de-l-atelier-de-soufflage-de-verre-sygma-3flll8z",
+      "published": "2026-12-28T05:05:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/26EA3E84-0BD5-41E7-8D1F-BE4D17A07952/NW_listB/ardeche-dans-les-coulisses-de-l-atelier-de-soufflage-de-verre-sygma-1798388072.jpg",
+        "alt": "Vidéo. $content.TitleNoTags",
+        "credit": "Ardèche : dans les coulisses de l'atelier de soufflage de verre Sygma",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Valence : trois hommes arrêtés près d’une voiture brûlée après des tirs mortels",
+      "description": "Valence : trois hommes arrêtés près d’une voiture brûlée après des tirs mortels Stéphane Larue News",
+      "source": "Stéphane Larue News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPblJrQ1dmM1B1eGlwOF8zRDkyTk5BZlFibGxBSUtDWExqeGhwbDlGLWtaUjQtZnVTcDB3cE5BNl9XUVFUYmpKWFl3ZGYzbWx2eU4yejFMeEZuYnVtWTRvaXMxdUdESjVraU01ME9jZ0cwTXB2YTJXaU1XT0ZpYlU4SC03UEFaekJBY3NJM185S0JkRHZSSnhobU9XeFlDRnZOVlAzc0lnUQ?oc=5",
+      "published": "2026-12-28T11:23:24+00:00",
       "department": "26",
       "department_name": "Drôme",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
@@ -255,260 +313,179 @@
       "location_status": "approximate"
     },
     {
-      "category": "local",
-      "title": "Valence. Un homme tué par balles en pleine rue : trois personnes interpellées",
-      "description": "Un homme a été touché par plusieurs balles au quartier de Fontbarlettes, à Valence, vers 18h30 dimanche 27 décembre. Il n’a pas survécu à ses blessures. Trois personnes ont rapidement été interpellées à Chabeuil, à proximité d’un véhicule incendié qui pourrait avoir été aperçu dans le quartier au moment des tirs.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/27/un-homme-tue-par-balles-en-pleine-rue-trois-personnes-interpellees",
-      "published": "2026-12-27T20:27:00+00:00",
+      "category": "france",
+      "title": "Cuba : \"le droit international vole en éclats\"",
+      "description": "Les frappes américaines menées ce 28 décembre dans le port de La Havane ont fait un blessé, selon le président cubain. Pour Patrice Paoli, ancien ambassadeur de France à Cuba, cette attaque s'inscrit dans une longue politique de Washington visant à écarter toute influence jugée hostile à ses portes. Il estime que Donald Trump cherche aussi à isoler économiquement l'île pour la placer sous tutelle américaine. Il déplore enfin que la France et l'Union européenne n'aient jamais suffisamment dénoncé",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-le-droit-international-vole-en-%C3%A9clats",
+      "published": "2026-12-28T13:56:36+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/BF826201-B909-4B62-B732-CA3D520E657E/NW_listB/un-homme-tue-par-balles-en-pleine-rue-trois-personnes-interpellees-1798408674.jpg",
-        "alt": "Valence. Un homme tué par balles en pleine rue : trois personnes interpellées",
-        "credit": "Un homme tué par balles en pleine rue : trois personnes interpellées",
-        "caption": ""
-      },
-      "department": "26",
-      "department_name": "Drôme",
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
-      "title": "Annonay. Trente minutes pour percer le mystère du trésor perdu",
-      "description": "À Annonay, les Hivernales invitent les amateurs d’énigmes à relever un nouveau défi les mardis 29 et mercredi 30 décembre, à partir de 10 h, place des Cordeliers.",
-      "source": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
-      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/27/trente-minutes-pour-percer-le-mystere-du-tresor-perdu",
-      "published": "2026-12-27T19:26:35+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image": {
-        "url": "http://cdn-files.prsmedia.fr/files/LDL/fr/images/LDL_placeholder.png",
-        "alt": "Le Dauphiné Libéré Le Dauphiné Libéré",
-        "credit": "_g1' ,",
-        "caption": "Le Dauphiné Libéré Le Dauphiné Libéré"
-      },
-      "latitude": 45.2399639,
-      "longitude": 4.6675475,
-      "location_name": "Annonay",
-      "location_precision": "commune",
-      "location_status": "approximate"
-    },
-    {
-      "category": "local",
-      "title": "Valence : un quinquagénaire tué par balles à Fontbarlettes, trois hommes en garde à vue",
-      "description": "Un quinquagénaire a été tué par balles quartier Fontbarlettes à Valence ce dimanche 27 décembre. Une voiture qui correspond à celle du ou des tireurs a été retrouvée brûlée près de Chabeuil, et trois hommes qui se trouvaient à proximité sont placés en garde à vue.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/valence-un-quinquagenaire-tue-par-balles-a-fontbarlettes-trois-hommes-en-garde-a-vue-1322114?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-27T19:30:34+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
-    },
-    {
-      "category": "local",
-      "title": "Le Cheylard. Football : retour sur la première partie de saison du FCC",
-      "description": "La trève hivernale a sonné dans le monde du ballon rond. Il est donc l’heure de tirer le bilan de cette première partie de saison pour l’ensemble des équipes du FC Cheylarois.",
-      "source": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
-      "url": "https://www.ledauphine.com/sport/2026/12/27/football-retour-sur-la-premiere-partie-de-saison-du-fcc",
-      "published": "2026-12-27T19:22:46+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/E229E45A-7476-4CEF-B79D-F1257A40F078/NW_listB/football-retour-sur-la-premiere-partie-de-saison-du-fcc-1798399380.jpg",
-        "alt": "Le Cheylard. Football : retour sur la première partie de saison du FCC",
-        "credit": "Football : retour sur la première partie de saison du FCC",
-        "caption": ""
-      },
-      "department": "07",
-      "department_name": "Ardèche",
-      "latitude": 44.9093,
-      "longitude": 4.42245,
-      "location_name": "Le Cheylard",
-      "location_precision": "commune",
-      "location_status": "approximate"
+        "url": "https://s.france24.com/media/display/bfcc43ea-02c2-11f2-bb77-216aed18483f/w:1280/p:16x9/FR-20261228-131426-132439-CS.jpg",
+        "alt": "Cuba : \"le droit international vole en éclats\"",
+        "credit": "France 24",
+        "caption": "Image de couverture :"
+      }
     },
     {
       "category": "france",
-      "title": "La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images",
-      "description": "La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images franceinfo",
-      "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNc0hsVXE0NThrX0pZa2sxWmRMOWJVX2lBem1BUU9hOE9OMUlPZ1NrUVQzTWVyNE1tWHNWVUFFdGYyRTRySC1VS3dsel9wc3h4UjN4S0tiT3RISVp5UXJKRlNkVDVFTFl0OWZycUtmcERTN2dhY0h3aFZQaFBlNzFwX1dJWlJyYTAtTjhuX2FJVkY0cE0yUFNULW0wVkdqSzNFSkV0WmxfRGFNVEUyS1lOak5HZ05jc3BMODd0SXFNWk1paXZURnJJbUVJN3NGekNNY2k5R240bWRoMlBJdHB2c21QTlhpYUFTVHc2azcxeGduWUppZTFwWE1MQlpUVHU2MjNjUW9TRm9udGxsZGl4X0VVSmhxWGxreUt4ZXo5VXRNZmcxLUpxNQ?oc=5",
-      "published": "2026-12-28T04:54:48+00:00",
+      "title": "Cuba : les États-Unis frappent des cibles militaires sur l'île communiste",
+      "description": "Les États-Unis ont mené des frappes dans le port de La Havane ce 28 décembre, visant des entrepôts où seraient stockés des drones. L'attaque a fait au moins un blessé selon le président cubain et provoqué une vive réaction de La Havane, qui dénonce une agression contre sa souveraineté.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-sur-l-%C3%AEle-communiste",
+      "published": "2026-12-28T13:55:04+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/73b74d66-02bc-11f2-ad5e-216aed18483f/w:1280/p:16x9/AP26362455428134.jpg",
+        "alt": "Military personnel inspect the damage at a shipyard hit by US strikes in Havana, Cuba, December 28, 2026",
+        "credit": "/Ramon Espinosa - Ramon Espinosa",
+        "caption": "Image de couverture : El humo se eleva desde un almacén de una base naval cubana en La Habana el 28 de diciembre de 2026, después de que el secretario de Defensa de EE. UU., Pete Hegseth, afirmara que aviones furtivos F-35 estadounidenses habían llevado a cabo ataques contra Cuba. AP"
+      }
+    },
+    {
+      "category": "france",
+      "title": "Êtes-vous incollable sur l’actualité sportive en Bretagne en 2026 ? Prouvez le en répondant à notre quiz",
+      "description": "Êtes-vous incollable sur l’actualité sportive en Bretagne en 2026 ? Prouvez le en répondant à notre quiz Ouest-France",
+      "source": "Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYlByRTdZQ2dkOHF4eVFhZ0V4UGNaV2JvREk2UGxxQ2hMc0JXTndtSm94dTVqWjV5azdyb1BTUFZBQVBQNVFYaHpqRDdKV3V3bWtOemtvSmZ6UGRyaHBPLVhPWGllQXdEcTVqNWVYZkxieEliUEpVVXd6dVB4SzJ4SE56VXlrU1BNcVd6WW9XeXZLUkxKY25KbUpKZzNTbDZaZUJkWXJFNUdrOThKRG9vZUxMSDNXTUhmQVVObmhyS1Nxd0RXdEhCQ21yeWRnaFN2cmRWSWJEY2hfY2wtYUdsT29yMEZkZjV3cVhKSGNpU0N3bFhjX1dYVFcycTI4VnRyRXc?oc=5",
+      "published": "2026-12-28T13:43:04+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "En direct : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel",
-      "description": "Trois puissantes explosions ont secoué tôt lundi matin la banlieue sud de Beyrouth, fief du mouvement pro-iranien Hezbollah, qui a invoqué un accident industriel après avoir de nouveau bloqué d'importantes routes de la capitale. Suivez notre direct.",
-      "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/moyen-orient/20261228-en-direct-moyen-orient-liban-explosions-beyrouth-hezbollah-israel",
-      "published": "2026-12-28T03:39:22+00:00",
-      "image": {
-        "url": "https://s.france24.com/media/display/2537554c-0270-11f2-ab99-93f4f5b28d02/w:1280/p:16x9/AP26362080189255.jpg",
-        "alt": "Les secours sur le site d'une explosion au sud de Beyrouth le 28 décembre 2026.",
-        "credit": "Hassan Ammar, AP",
-        "caption": "Les secours sur le site d'une explosion au sud de Beyrouth, le 28 décembre 2026."
-      }
-    },
-    {
-      "category": "france",
-      "title": "Aux États-Unis, des élus mettent en garde contre une offensive militaire à Cuba",
-      "description": "De nombreux élus américains s'opposent à une intervention militaire à Cuba, alors que le renforcement des troupes en Floride et les déclarations de Donald Trump, dimanche, sur une \"chance de libérer\" l'île font craindre une attaque imminente. La Havane a vivement réagi en réaffirmant son droit à se défendre.",
-      "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-aux-%C3%A9tats-unis-des-%C3%A9lus-mettent-en-garde-contre-une-offensive-militaire-%C3%A0-cuba",
-      "published": "2026-12-28T01:55:55+00:00",
-      "image": {
-        "url": "https://s.france24.com/media/display/d146d8d0-0261-11f2-ab13-93f4f5b28d02/w:1280/p:16x9/88d73a8224506b20b8b24f3d6f0435255577918d.jpg",
-        "alt": "Les présidents américain Donald Trump et Miguel Diaz-Canel photographiés respectivement en décembre et en mai 2026.",
-        "credit": "iés respectivement en décembre et en mai 2026. © Saul Loeb, Adalberto Roque, AFP Un vendeur de tournesols dans une rue de Guantanamo, à Cuba, le 23 décembre 2026. © AFP",
-        "caption": "Les présidents américain Donald Trump et Miguel Diaz-Canel,"
-      }
-    },
-    {
-      "category": "france",
-      "title": "En Haïti, deux ex-présidents et la veuve de Jovenel Moïse écartés de la course présidentielle",
-      "description": "Le conseil électoral provisoire d'Haïti a validé dimanche 19 des 31 candidatures à la présidentielle de juillet 2027. Parmi les candidatures rejetées, celles des ex-présidents Michel Martelly et Jocelerme Privert ainsi que celle de Martine Moïse, veuve de l'ex-président assassiné Jovenel Moïse, l'ont été pour des raisons de résidence ou de certificat de police \"positif\".",
-      "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-haiti-candidats-michel-matelly-jocelerme-privert-martine-moise-ecartes-course-presidentielle",
-      "published": "2026-12-28T01:00:34+00:00",
-      "image": {
-        "url": "https://s.france24.com/media/display/54c70666-0259-11f2-84dd-b345180e84f4/w:1280/p:16x9/AP26296748175681.jpg",
-        "alt": "L'ex-président haïtien Michel Martelly à Port-au-Prince le 23 octobre 2026.",
-        "credit": "Odelyn Joseph, AP",
-        "caption": "L'ex-président haïtien Michel Martelly à Port-au-Prince, le 23 octobre 2026."
-      }
-    },
-    {
-      "category": "france",
-      "title": "Restriction à l'exportation de puces : Trump ne signera pas la loi mais la laissera entrer en vigueur",
-      "description": "Donald Trump a annoncé dimanche qu'il ne signerait pas le projet de loi, voté à la quasi-unanimité par le Congrès, qui durcit les restrictions sur les exportations de puces destinées à l'intelligence artificielle, mais qu'il le laisserait entrer en vigueur sans y opposer son veto. Le président américain juge le texte \"extrêmement néfaste et dangereux\" pour la sécurité nationale et affirme qu'il porterait \"gravement atteinte\" aux relations avec Pékin.",
-      "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
-      "published": "2026-12-27T23:16:02+00:00",
-      "image": {
-        "url": "https://s.france24.com/media/display/51b8dcc8-024b-11f2-837e-93f4f5b28d02/w:1280/p:16x9/AP26358862978609.jpg",
-        "alt": "Donald Trump à Mar-a-Lago le 24 décembre 2026.",
-        "credit": "Jacquelyn Martin, AP",
-        "caption": "Donald Trump à Mar-a-Lago, le 24 décembre 2026."
-      }
-    },
-    {
-      "category": "france",
-      "title": "Disparition de Joy, 15 ans : le canal de Bauzemont partiellement vidé pour retrouver l’adolescente",
-      "description": "Qu’est-il arrivé à JoyValentin ? L’adolescente de 15 ans a disparu la veille de Noël en Meurthe-et-Moselle. Un important dispositif de recherche a été mis en place. Une opération de vidange du canal, dans lequel ont été retrouvés sa trottinette et son téléphone, a été lancée.",
+      "title": "Frappes américaines sur La Havane : l'ambassade américaine à Cuba demande à tous ses ressortissants de se \"mettre à l'abri\"",
+      "description": "Alors que les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique, les autorités cubaines ont appelé à manifester devant l'ambassade des Etats-Unis à La Havane.",
       "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-27T22:33:35+00:00",
+      "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-28T13:42:15+00:00",
+      "image": {
+        "url": "https://www.franceinfo.fr/pictures/RvUcY4YzUSh3zkY3C9CfgBzJduQ/0x312:3000x2000/1500x843/2026/12/28/6b3264f9a0458851634154.jpg",
+        "alt": "L'ambassade des Etats-Unis à La Havane (Cuba), le 14 août 2015.",
+        "credit": "e de l'AFP. Ce sont les premières images documentant les conséquences des frappes de la nuit.(YAMIL LAGE / AFP)\"",
+        "caption": "L'ambassade des Etats-Unis à La Havane (Cuba), le 14 août 2015. (SAMUEL CORUM / ANADOLU AGENCY / AFP)"
+      }
+    },
+    {
+      "category": "france",
+      "title": "Cuba : un blessé dans les frappes \"de précision\" menées par les États-Unis dans le port de La Havane",
+      "description": "Les frappes américaines menées ce 28 décembre dans le port de La Havane ont fait un blessé, selon le président cubain. Des avions F-35 auraient visé des entrepôts où seraient stockés des drones, que Washington aurait considérés comme une menace. Une justification avancée par Donald Trump, mais qui suscite déjà des critiques jusque dans les rangs républicains et démocrates. Analyse avec Sylvain Rousseau et James André, journalistes reporters à France 24.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-un-bless%C3%A9-dans-les-frappes-de-pr%C3%A9cision-men%C3%A9es-par-les-%C3%A9tats-unis-dans-le-port-de-la-havane",
+      "published": "2026-12-28T13:41:09+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/b468e768-02bf-11f2-a1b9-dda51d11c6f2/w:1280/p:16x9/FR-20261228-130314-131236-CS.jpg",
+        "alt": "Cuba : un blessé dans les frappes \"de précision\" menées par les États-Unis dans le port de La Havane",
+        "credit": "France 24",
+        "caption": "Image de couverture :"
+      }
+    },
+    {
+      "category": "france",
+      "title": "EN DIRECT - Frappes américaines à Cuba : Macron dénonce une \"violation du droit international\"",
+      "description": "EN DIRECT - Frappes américaines à Cuba : Macron dénonce une \"violation du droit international\" TF1 Info",
+      "source": "TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYXhQVk1JRnVKSFVxZTZqYnVMVVNQdktGZmFuOFJya2piLXZQaE1RcEFSS1YwZElPTkNWdXJmY1FlY1U4VUc0cVpRbFM1aUxFX1hTWWVKS01JcEJoQXRZaHE4Uld3eWFMaDRyclVKNG5IRE1QYUJSTEdGYklaSFRrWHNLOUx3QzQ5dnIzd1ZDVXR0djFzVHo5am1mbFpvNVdxWDRDV3lXRE13M09xbTRyZmZkaFYwLVk1SnNPbmxFN3JyeTV2SzFvNnhpSFdSTXUwYm9VUjJYRjZ1MTVVYjVFcnl5eXU?oc=5",
+      "published": "2026-12-28T13:34:17+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "source": "BBC News — Monde",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T04:52:41+00:00",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-        "alt": "US President Donald Trump talks to members of the US Military via a virtual call on Christmas Eve at Mar-a-Lago in Palm Beach",
-        "credit": "2026 BBC. The BBC is not responsible for the content of external sites.",
-        "caption": ""
-      }
-    },
-    {
-      "category": "international",
-      "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
-      "description": "Trump said the new legislation aimed at restricting China's access to advanced microchips was \"bad and dangerous\" for the US and its national security.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-28T04:52:00+00:00",
-      "image": {
-        "url": "https://static.dw.com/image/80293765_6.jpg",
-        "alt": "Donald Trump speaks to reports at his Mar-a-Lago estate in Florida on Dec 24, 2026",
-        "credit": "/picture alliance",
-        "caption": "Trump alleged that the bill would inadvertently hurt the US agricultural sector Image: Jacquelyn Martin/AP"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all",
-      "description": "Official preliminary results give the chemistry professor almost 85 percent of the vote",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
-      "published": "2026-12-28T04:51:20+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/05/00/30/1200x675_cmsv2_e60e862f-1ffa-5ba9-972e-d92f1ed42861-10050030.jpg",
-        "alt": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
-        "caption": "Serbia's Students' List presidential candidate Radomir Saicic celebrates after claiming victory at his headquarters after the presidential election in Belgrade, Serbia. AP Photo"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "description": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. It comes as Beyond the Valley, a major music festival in Victoria, made the “difficult decision” not to proceed with the first two days of th",
+      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+      "description": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was concerned about increasing cyber attacks. Jones, who was chief secretary to the prime minister under Keir Starmer, said he built the app within a few hours using an AI tool to help people build shopping lists and complete tasks to help prepar",
       "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "published": "2026-12-28T04:38:04+00:00",
+      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+      "published": "2026-12-28T13:41:11+00:00",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/cb27ea99842e27ef6f0a5d8df3b59ae697482156/444_0_4438_3550/master/4438.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1c419b44bfd6d5e0b9eb977ac8497fc1",
-        "alt": "Man shielding himself from the sun with a big fan",
-        "credit": "Michael Currie/AAP The BoM says SA will heat up on Monday, with Tuesday hottest for Victoria, Tasmania and parts of NSW. Photograph: Michael Currie/AAP",
-        "caption": "The BoM says SA will heat up on Monday, with Tuesday hottest for Victoria, Tasmania and parts of NSW."
+        "url": "https://i.guim.co.uk/img/media/c84a9dbf79be2c6eb6c9862be7de75e668d851cc/0_0_4860_3888/master/4860.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4192a74cc890a9d963b72d46e1789d73",
+        "alt": "Rows of bottled water fill the open boot of a car, stockpiled amid a shortage",
+        "credit": "Doug Blane/Peak District Pictures/Alamy Stock Photo/Alamy Live News After a user puts in some details, the app suggests how much drinking water and tinned food they need. Photograp",
+        "caption": "After a user puts in some details, the app suggests how much drinking water and tinned food they need."
       }
     },
     {
       "category": "international",
-      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-      "description": "The US president resumes attacks on the central bank, demanding lower interest rates.",
+      "title": "Why South Korea's students have lost faith in another leader",
+      "description": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/why-south-koreas-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-28T13:34:00+00:00",
+      "image": {
+        "url": "https://static.dw.com/image/80304529_6.jpg",
+        "alt": "Middle and high school students join a rally in front of the National Assembly to protest the impeachment of Supreme Court Chief Justice Jo Hee-de in Seoul, South Korea, on December 27, 2026",
+        "credit": "/picture alliance Students from 24 universities joined Wednesday's rally, according to organizers, who said more than 5,000 people attended Image: Yuto Sugiki/AP Photo/picture alli",
+        "caption": "Students chanted slogans reminiscent of at times bloody uprisings that helped to bring in direct democratic elections in the 1980s Image: Hwawon Lee/Anadolu/picture alliance President Lee Jae Myung has been the target of intensifying criticism in recent months Image: Daniel Gnap/Nur"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Des avions de chasse américains larguent 32 bombes sur Cuba, affirme Trump",
+      "description": "Des avions de chasse américains larguent 32 bombes sur Cuba, affirme Trump Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaE9nTWVxNzhhYzlMMkFLb2R0UW9qUjVwNkoyRWFpek5JV3JDTnB2bWxEbWllSmE2NEFZMFg5ejB5d1FzMmNNaTA3NmRCVkFfbWRCVkJCYjdQdUd0UERjcm4wdnlDb0lLZlhnN1RGdHd4S0ZoM0FHbzlSUE1QTHFfS1dQbl9LbURIRDF2ODdmdGlQcXNLT25YNjhHLTdpY3BhU0ZkalBZVWhPZ09VVVN3SHhMNE9MYVE?oc=5",
+      "published": "2026-12-28T13:33:49+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
+      "description": "The ​24-team Africa Cup of Nations is scheduled ⁠⁠to kick off in June, with fixtures in Kenya, Tanzania and Uganda.",
       "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-      "published": "2026-12-28T03:55:21+00:00",
+      "url": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
+      "published": "2026-12-28T13:33:10+00:00",
       "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26096607026275-1798418324_f37681-1798420574.jpg?resize=1200%2C630&quality=80",
-        "alt": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T192156Z_231950491_UP1EMC21HSJDG_RTRMADP_3_SOCCER-AFRICA-AWARDS-1798462627.jpg?resize=1920%2C1440",
+        "alt": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
         "credit": "2026 Al Jazeera Media Network",
-        "caption": "Trump has dramatically ramped up pressure on the central bank since his return to the White House in January 2025, raising concerns about the Fed's continuing independence [File: Andrew Harnik/AP]"
+        "caption": "CAF president Patrice Motsepe on stage during the organisation's annual awards ceremony in Lagos [Sodiq Adelakun/Reuters] Harry Kane’s Bayern Munich team are due to play Ajax at the Raila Odinga International Stadium in Nairobi, Kenya in January [Heiko Becker/Reuters]"
       }
     },
     {
       "category": "international",
-      "title": "Japan executes two death-row inmates, local media report",
-      "description": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
-      "published": "2026-12-28T03:41:31+00:00",
+      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+      "description": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”. The statement stopped short of condemning the US actions or accusing Donald Trump of violating international law, as France’s Emmanuel Macron has done. MPs from across the political spectrum ha",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+      "published": "2026-12-28T13:32:24+00:00",
       "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2016-07-26T120000Z_653325680_S1AETRWSMAAA_RTRMADP_3_JAPAN-ATTACK-1798425101.jpg?resize=1920%2C1424",
-        "alt": "Japan executes two death-row inmates, local media report",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": "Satoshi Uematsu is seen inside a police car as he is taken to prosecutors at Tsukui police station in Sagamihara, Kanagawa prefecture, Japan, on July 27, 2016 [Kyodo/Reuters]"
+        "url": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=715e6379c878bd4c349135aa1dcb2e1f",
+        "alt": "People look on as an emergency vehicle passes along a road at night",
+        "credit": "Ramón Espinosa/AP People watch as emergency vehicles head towards a naval shipyard after a US strike in Havana, Cuba. Photograph: Ramón Espinosa/AP Buildings at a naval shipyard in",
+        "caption": "People watch as emergency vehicles head towards a naval shipyard after a US strike in Havana, Cuba."
       }
     },
     {
       "category": "international",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "source": "BBC News — Monde",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-28T03:37:58+00:00",
+      "title": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
+      "description": "Bratislava relies on Russian energy and is challenging in court an EU decision to end Russian gas imports by late 2027.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
+      "published": "2026-12-28T13:31:22+00:00",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-        "alt": "The logo of data center company Megaspeed International is pictured at its office in the Ocean Financial Centre in Singapore on November 10, 2026.",
-        "credit": "2026 BBC. The BBC is not responsible for the content of external sites.",
-        "caption": "Image caption, Megaspeed was a little known firm based in Singapore Image caption, Megaspeed's Alice Huang and Nvidia boss Jensen Huang"
+        "url": "https://images.euronews.com/articles/stories/10/05/05/24/1200x675_cmsv2_f0a080ab-5205-5b0b-b28c-8480e3fb174c-10050524.jpg",
+        "alt": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
+        "credit": "Russian president Vladimir Putin (right) and Slovak prime minister Robert Fico talk in the Kremlin in Moscow on Monday 28 December 2026. AP Photo",
+        "caption": "Russian president Vladimir Putin (right) and Slovak prime minister Robert Fico shake hands in the Kremlin in Moscow, Monday 28 December 2026. AP"
       }
     },
     {
       "category": "international",
-      "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-      "description": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip smuggling scandal.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-      "published": "2026-12-28T03:36:30+00:00",
+      "title": "La Fed, \"pire ennemi\" des États-Unis, selon Donald Trump",
+      "description": "La Fed, \"pire ennemi\" des États-Unis, selon Donald Trump Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTkxULVlPdm5FU0p2TUQ1VE9hb0VOTTZMOG9ZTVNFMDQzTnVhY2RYMjNBNUlsSHJFbDJVbUIxa2x2dmlFcmh2c3lMN0dfTnRMbzB5MnpqU1FpaUo5Z21DZ3AzUnNaajI2ekFPbUdDUEdYS0laTjM3eTVUWEJ1QzdvMXBmaVA4NXpvVW9sZTNHRXRkUGRURkdDanZabm1GWnBSN1lUMVpfWnlrWkZnS2NMekJuTHljcEszcHpab0pvMXF1NzQ?oc=5",
+      "published": "2026-12-28T13:28:31+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "international",
+      "title": "London has had biggest exodus of residents among big global capitals, says OECD",
+      "description": "Economist calls for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as th",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "published": "2026-12-28T13:14:12+00:00",
       "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261224__E3CD7ZQ__v1__MidRes__FilesSingaporeUsNvidiaProbeEspionage-1798427770_d7a9e5-1798427875.jpg?resize=1200%2C630&quality=80",
-        "alt": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": "The logo of data center company Megaspeed International is pictured at its office in the Ocean Financial Centre in Singapore on November 10, 2026 [Taryn NG/AFP]"
+        "url": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=373fcac9e73dc22ad0b7f121d20a8c47",
+        "alt": "Two Bishop's Move removal lorries are parked outside suburban London houses, skyscrapers rising behind",
+        "credit": "Richard Baker/In Pictures/Getty Images Disposable incomes in London have increased by 28%, but housing costs increased by 52% in the past two decades. Photograph: Richard Baker/In ",
+        "caption": "Disposable incomes in London have increased by 28%, but housing costs increased by 52% in the past two decades."
       }
     }
   ]
