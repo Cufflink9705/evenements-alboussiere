@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:59:15.786753+00:00",
+  "generated_at": "2026-12-29T05:37:47.246259+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -12,7 +12,7 @@
     "international": 8
   },
   "source_summary": {
-    "local_feeds_successful": 15,
+    "local_feeds_successful": 14,
     "local_feeds_total": 15,
     "direct_feeds_successful": 7,
     "direct_feeds_total": 7,
@@ -21,41 +21,41 @@
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 13,
-    "images_not_retrieved": 7,
-    "local_articles_geolocated": 1,
-    "local_articles_location_unverified": 2
+    "images_with_verified_source_and_credit": 12,
+    "images_not_retrieved": 8,
+    "local_articles_geolocated": 0,
+    "local_articles_location_unverified": 3
   },
   "sources": [
     {
       "name": "Le Dauphiné Libéré — Ardèche",
-      "ok": true,
-      "articles_added": 20
+      "ok": false,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 18
+      "articles_added": 19
     },
     {
       "name": "Le Dauphiné Libéré — Département Ardèche",
       "ok": true,
-      "articles_added": 7
+      "articles_added": 20
     },
     {
       "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 10
     },
     {
       "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
       "ok": true,
-      "articles_added": 5
+      "articles_added": 9
     },
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 8
     },
     {
       "name": "France 3 — Ardèche",
@@ -70,7 +70,7 @@
     {
       "name": "ICI — Drôme-Ardèche — À la une",
       "ok": true,
-      "articles_added": 33
+      "articles_added": 31
     },
     {
       "name": "ICI — Drôme-Ardèche — Infos",
@@ -85,7 +85,7 @@
     {
       "name": "ICI — Drôme-Ardèche — Vie quotidienne",
       "ok": true,
-      "articles_added": 1
+      "articles_added": 0
     },
     {
       "name": "ICI — Drôme-Ardèche — Émissions",
@@ -105,12 +105,12 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 29
+      "articles_added": 28
     },
     {
       "name": "France 24 — Français",
       "ok": true,
-      "articles_added": 22
+      "articles_added": 21
     },
     {
       "name": "BBC News — Monde",
@@ -120,17 +120,17 @@
     {
       "name": "The Guardian — Monde",
       "ok": true,
-      "articles_added": 39
+      "articles_added": 30
     },
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 48
+      "articles_added": 49
     },
     {
       "name": "Al Jazeera — Monde",
       "ok": true,
-      "articles_added": 23
+      "articles_added": 24
     },
     {
       "name": "Deutsche Welle",
@@ -140,17 +140,17 @@
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 42
+      "articles_added": 30
     },
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 41
+      "articles_added": 35
     },
     {
       "name": "Google News — Valence Drôme",
       "ok": true,
-      "articles_added": 10
+      "articles_added": 16
     },
     {
       "name": "Google News — Privas Ardèche",
@@ -160,12 +160,12 @@
     {
       "name": "Google News — Annonay Ardèche",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 6
     },
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 70
+      "articles_added": 69
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -180,7 +180,7 @@
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 8
     },
     {
       "name": "Google News — site:reuters.com/world",
@@ -210,51 +210,31 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 49
+      "articles_added": 45
     }
   ],
-  "source_errors": [],
+  "source_errors": [
+    "Le Dauphiné Libéré — Ardèche: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  ],
   "image_errors": [],
   "notes": [
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "7 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "8 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "Montélimar : la fête foraine du Jardin public joue les prolongations jusqu'au 3 janvier",
-      "description": "Montélimar : la fête foraine du Jardin public joue les prolongations jusqu'au 3 janvier Actu.fr",
-      "source": "Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeFgwVzA4MUloN2JUNjA0Y3ViS3d1QktGUGoyMWhiS2JSVnduYk9KNHFCTGQweUNuVUJhOHRWR0pwMTVxTmxsZDJPMVVJblhoaEY5LTZ6eFBBeGlieUtydVlRcEdjUER6X0c2Zi1PNmJ1SlFHdTNpQUp2eWgzeEJtQWhlLUdMWmRYeTRwckxoVG05S2hUM2RQdFZDcXZseVNsMkxGbHBwWDRidG5pN2Jrb2dVci0zYVhYVEVRUWVDVnRidG5nR3R3UDVSSjN2ZTlTYU9rWGxzUEJtcjNxSlRzNlVoeDJ5NTVJ?oc=5",
-      "published": "2026-12-28T13:07:53+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Politique – Centre Ardèche – Les finances de la Capca, une usine à gaz",
-      "description": "Politique – Centre Ardèche – Les finances de la Capca, une usine à gaz Hebdo de l'Ardèche",
-      "source": "Hebdo de l'Ardèche",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wRVV3VVRzN2oxQWhxN3c3SV9vejRTMzRQNTByZW5YdU9KX1c4Wlc4bWlQSHl1c1ZiR1hfNl9mNk9VQUh1Ymg4V0tPRGxQTWlya1MzeGlyM1lLN3QxWEdMbU5JalpVcmM?oc=5",
-      "published": "2026-12-28T05:45:00+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "On en fait tout un plat. Prisée dès la Renaissance et méconnue, la truffe de nos régions, « diamant de la cuisine », inonde le marché",
-      "description": "Nos régions ont toutes une spécialité culinaire liée aux fêtes de fin d’année. Découvrez aujourd’hui les secrets de la truffe avec l’historien Loïc Bienassis et la recette de César Crouzet, chef du restaurant Vervinia, à Chanos-Curson.",
+      "title": "Drôme - Série “Le jour où”. « On n’a pas beaucoup dormi cette semaine-là » : retour sur le défi logistique des Jeux de l’avenir handisport à Valence",
+      "description": "Cette année, Valence a connu plusieurs événements forts dont Le Dauphiné libéré s’est fait l’écho. Mais comment les ont vécus ceux qui étaient aux premières loges ? À l’occasion des vacances de fin d’année, ces Valentinois ont accepté de partager leurs souvenirs. Aujourd’hui, retour sur les Jeux nationaux de l’avenir handisport avec deux des organisateurs.",
       "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/magazine-cuisine-et-vins/2026/12/28/la-truffe-a-table-une-histoire-ancienne",
-      "published": "2026-12-28T12:59:00+00:00",
+      "url": "https://www.ledauphine.com/sport/2026/12/28/retour-sur-le-defi-logistique-des-jeux-de-l-avenir-handisport",
+      "published": "2026-12-29T05:05:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/EB3ADA8C-DE87-4532-8380-39BD7FBBE3E3/NW_listB/prisee-des-la-renaissance-et-meconnue-la-truffe-de-nos-regions-diamant-de-la-cuisine-inonde-le-marche-1798460176.jpg",
-        "alt": "On en fait tout un plat. Prisée dès la Renaissance et méconnue, la truffe de nos régions, « diamant de la cuisine », inonde le marché",
-        "credit": "Prisée dès la Renaissance et méconnue, la truffe de nos régions, « diamant de la cuisine », inonde le marché",
+        "url": "https://cdn-s-www.ledauphine.com/images/D0A57A2C-DD45-49E4-A14A-87BEE75EC71C/NW_listB/on-n-a-pas-beaucoup-dormi-cette-semaine-la-retour-sur-le-defi-logistique-des-jeux-de-l-avenir-handisport-a-valence-1798486883.jpg",
+        "alt": "Drôme - Série “Le jour où”. « On n’a pas beaucoup dormi cette semaine-là » : retour sur le défi logistique des Jeux de l’avenir handisport à Valence",
+        "credit": "« On n’a pas beaucoup dormi cette semaine-là » : retour sur le défi logistique des Jeux de l’avenir handisport à Valence",
         "caption": ""
       },
       "department": "26",
@@ -264,189 +244,242 @@
     },
     {
       "category": "local",
-      "title": "Valence : trois hommes arrêtés près d’une voiture brûlée après des tirs mortels",
-      "description": "Valence : trois hommes arrêtés près d’une voiture brûlée après des tirs mortels Stéphane Larue News",
-      "source": "Stéphane Larue News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPblJrQ1dmM1B1eGlwOF8zRDkyTk5BZlFibGxBSUtDWExqeGhwbDlGLWtaUjQtZnVTcDB3cE5BNl9XUVFUYmpKWFl3ZGYzbWx2eU4yejFMeEZuYnVtWTRvaXMxdUdESjVraU01ME9jZ0cwTXB2YTJXaU1XT0ZpYlU4SC03UEFaekJBY3NJM185S0JkRHZSSnhobU9XeFlDRnZOVlAzc0lnUQ?oc=5",
-      "published": "2026-12-28T11:23:24+00:00",
+      "title": "Rétro 2026 : \"de très gros dégâts\" après l'épisode de grêle du 15 juillet 2026 à Aubenas",
+      "description": "ICI Drôme Ardèche revient sur les évènements qui ont marqué nos départements en 2026. Le 15 juillet, un orage de grêle s'abattait sur la région d'Aubenas. Les dégâts étaient importants et depuis, tout n'est toujours pas rentré dans l'ordre.",
+      "source": "ICI — Drôme-Ardèche — À la une",
+      "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-drome-ardeche/retro-2026-de-tres-gros-degats-apres-l-episode-de-grele-du-15-juillet-2026-a-aubenas-1202010?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-29T05:32:30+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
+    },
+    {
+      "category": "local",
+      "title": "« On n’a pas beaucoup dormi cette semaine-là » : retour sur le défi logistique des Jeux de l’avenir handisport à Valence",
+      "description": "« On n’a pas beaucoup dormi cette semaine-là » : retour sur le défi logistique des Jeux de l’avenir handisport à Valence Le Dauphiné Libéré",
+      "source": "Le Dauphiné Libéré",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUnJkbV9EcEprYUJpMENXVzEtNkt3LXFiR2UxZ090QXlybFNNekFmMUVzbk43SGRPeVhXUWRLeldhWGdzekZ5T3cyRElYWmpMdkNOWlp0Z3Brd193N3NCcWREMzJvTktFMkRUTzR0VnRMVDBWaC1acTBLNGxxaUZJMFhCWXpaZWs4cEZyWnBndmxpemVNbE5WWnRyRms0LXNOOC11bzhRaEI?oc=5",
+      "published": "2026-12-29T05:03:45+00:00",
       "department": "26",
       "department_name": "Drôme",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
-      "category": "france",
-      "title": "Cuba : \"le droit international vole en éclats\"",
-      "description": "Les frappes américaines menées ce 28 décembre dans le port de La Havane ont fait un blessé, selon le président cubain. Pour Patrice Paoli, ancien ambassadeur de France à Cuba, cette attaque s'inscrit dans une longue politique de Washington visant à écarter toute influence jugée hostile à ses portes. Il estime que Donald Trump cherche aussi à isoler économiquement l'île pour la placer sous tutelle américaine. Il déplore enfin que la France et l'Union européenne n'aient jamais suffisamment dénoncé",
-      "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-le-droit-international-vole-en-%C3%A9clats",
-      "published": "2026-12-28T13:56:36+00:00",
+      "category": "local",
+      "title": "Bassin annonéen. Musique française, jazz, electro, dub, rap... En 2027, Pîle démarre l’année avec une programmation éclectique",
+      "description": "En ce début d’année 2027, Pîle (Scène de musique actuelle de l’Ardèche) concocte une programmation hétéroclite à la Presqu’île, au conservatoire C.Cance et à l’espace Montgolfier à Davézieux. Tour d’horizon des concerts qui vous attendent.",
+      "source": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/29/musique-francaise-jazz-electro-dub-rap-en-2027-pile-demarre-l-annee-avec-une-programmation-eclectique",
+      "published": "2026-12-29T05:04:00+00:00",
       "image": {
-        "url": "https://s.france24.com/media/display/bfcc43ea-02c2-11f2-bb77-216aed18483f/w:1280/p:16x9/FR-20261228-131426-132439-CS.jpg",
-        "alt": "Cuba : \"le droit international vole en éclats\"",
-        "credit": "France 24",
-        "caption": "Image de couverture :"
-      }
+        "url": "https://cdn-s-www.ledauphine.com/images/448A2866-561A-4C19-9BBA-C03CF0FF3DC1/NW_listB/musique-francaise-jazz-electro-dub-rap-en-2027-pile-demarre-l-annee-avec-une-programmation-eclectique-1798485374.jpg",
+        "alt": "Bassin annonéen. Musique française, jazz, electro, dub, rap... En 2027, Pîle démarre l’année avec une programmation éclectique",
+        "credit": "Musique française, jazz, electro, dub, rap... En 2027, Pîle démarre l’année avec une programmation éclectique",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
+      "description": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville Le Monde.fr",
+      "source": "Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORU1XZG9QM0JjYVZKaDZBTzlvS0F2b2dmNkFyVzFTNlBqRmotMW5vLWM5Z2RhRnBzekhYUzhXcEtqX0FycERqZDhiVFlPWmIwd1R4QUt1RGxwSXgwam9yNkJRM050MkJwLWpuMS1BXzlvVjZjNVBQYm1yamd4b0tDOG5CaGl3Q0tfMkpxS0JkM3JTbFgtdTU4NkJHM3ZjOFZ2dHVHVTBwZlNNOENSUVpIVW1wVUJXaW5KODJjeDJXTnYzYlpQbXktY1F1SVNpS0tER1pKOGJwb0hyMzI3ekVORHRBdGxXWkR5UTFCLVNTNmo?oc=5",
+      "published": "2026-12-29T05:00:19+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "local",
+      "title": "Ardèche. Vendeur chez Décathlon puis étudiant à l'école 42, il invente une application traduisant la langue des signes",
+      "description": "Il y a quatre ans, vendeur chez Décathlon en parallèle de ses études, Mehdi Desmartin fait une rencontre déterminante. Un client lui demande une paire de tongs en langue des signes, ce que Mehdi Desmartin ne comprend pas. Pendant ses études à l’école 42 à Paris, il décide de créer une application gratuite, SignBridge.",
+      "source": "Le Dauphiné Libéré — Département Ardèche",
+      "url": "https://www.ledauphine.com/economie/2026/12/29/vendeur-chez-decathlon-puis-etudiant-a-l-ecole-42-il-invente-une-application-traduisant-la-langue-des-signes",
+      "published": "2026-12-29T05:03:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/A9950089-E014-4413-B6DC-03EAFF5955BC/NW_listB/vendeur-chez-decathlon-puis-etudiant-a-l-ecole-42-il-invente-une-application-traduisant-la-langue-des-signes-1798480533.jpg",
+        "alt": "Ardèche. Vendeur chez Décathlon puis étudiant à l'école 42, il invente une application traduisant la langue des signes",
+        "credit": "Vendeur chez Décathlon puis étudiant à l'école 42, il invente une application traduisant la langue des signes",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "location_status": "not_verified",
+      "location_precision": null
     },
     {
       "category": "france",
-      "title": "Cuba : les États-Unis frappent des cibles militaires sur l'île communiste",
-      "description": "Les États-Unis ont mené des frappes dans le port de La Havane ce 28 décembre, visant des entrepôts où seraient stockés des drones. L'attaque a fait au moins un blessé selon le président cubain et provoqué une vive réaction de La Havane, qui dénonce une agression contre sa souveraineté.",
-      "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-les-%C3%A9tats-unis-frappent-des-cibles-militaires-sur-l-%C3%AEle-communiste",
-      "published": "2026-12-28T13:55:04+00:00",
-      "image": {
-        "url": "https://s.france24.com/media/display/73b74d66-02bc-11f2-ad5e-216aed18483f/w:1280/p:16x9/AP26362455428134.jpg",
-        "alt": "Military personnel inspect the damage at a shipyard hit by US strikes in Havana, Cuba, December 28, 2026",
-        "credit": "/Ramon Espinosa - Ramon Espinosa",
-        "caption": "Image de couverture : El humo se eleva desde un almacén de una base naval cubana en La Habana el 28 de diciembre de 2026, después de que el secretario de Defensa de EE. UU., Pete Hegseth, afirmara que aviones furtivos F-35 estadounidenses habían llevado a cabo ataques contra Cuba. AP"
-      }
-    },
-    {
-      "category": "france",
-      "title": "Êtes-vous incollable sur l’actualité sportive en Bretagne en 2026 ? Prouvez le en répondant à notre quiz",
-      "description": "Êtes-vous incollable sur l’actualité sportive en Bretagne en 2026 ? Prouvez le en répondant à notre quiz Ouest-France",
-      "source": "Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYlByRTdZQ2dkOHF4eVFhZ0V4UGNaV2JvREk2UGxxQ2hMc0JXTndtSm94dTVqWjV5azdyb1BTUFZBQVBQNVFYaHpqRDdKV3V3bWtOemtvSmZ6UGRyaHBPLVhPWGllQXdEcTVqNWVYZkxieEliUEpVVXd6dVB4SzJ4SE56VXlrU1BNcVd6WW9XeXZLUkxKY25KbUpKZzNTbDZaZUJkWXJFNUdrOThKRG9vZUxMSDNXTUhmQVVObmhyS1Nxd0RXdEhCQ21yeWRnaFN2cmRWSWJEY2hfY2wtYUdsT29yMEZkZjV3cVhKSGNpU0N3bFhjX1dYVFcycTI4VnRyRXc?oc=5",
-      "published": "2026-12-28T13:43:04+00:00",
+      "title": "Où sont fabriqués les médicaments en France ? Notre carte interactive",
+      "description": "Où sont fabriqués les médicaments en France ? Notre carte interactive 20 Minutes",
+      "source": "20 Minutes",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSEZRVTZ2WXRzbklTbXpRNncyUjBsdFN3NlBXSjJpQTBDLXhVcnhxVzFZOUI2eS1YYmJrZHNLVEY5UW5zQ0ZwUzNJRl9KLXlZLUVFLUFUeUFwUXNJSVVwVlBUa3pfdXg5aERzMFR0X2k1OEtzblBGYjdfLV9maVFzbmtzUDBzRlkxaUM3dW1BekhOU2hVMlZ3eDB6bjVPdllLU2xwRQ?oc=5",
+      "published": "2026-12-29T05:32:00+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Frappes américaines sur La Havane : l'ambassade américaine à Cuba demande à tous ses ressortissants de se \"mettre à l'abri\"",
-      "description": "Alors que les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique, les autorités cubaines ont appelé à manifester devant l'ambassade des Etats-Unis à La Havane.",
+      "title": "Qui est Miguel Diaz-Canel, le discret président cubain désormais en première ligne face à Donald Trump ?",
+      "description": "Les Etats-Unis ont mené des frappes contre Cuba dans la nuit de dimanche à lundi pour \"éliminer son programme offensif de missiles et de drones\", selon le président américain.",
       "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-28T13:42:15+00:00",
+      "url": "https://www.franceinfo.fr/monde/cuba/qui-est-miguel-diaz-canel-le-discret-president-cubain-desormais-en-premiere-ligne-face-a-donald-trump_8346854.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-29T05:21:28+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027",
+      "description": "Cette mesure concerne les foyers où les parents gagnent au moins 30 000 euros de revenu par part, et représenterait environ 60 millions d'euros d'économie selon le gouvernement.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-29T05:15:50+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "La station de La Clusaz porte plainte après la diffusion d'une fausse vidéo annonçant un accident mortel sur une attraction du domaine skiable",
+      "description": "La vidéo, contenant une fausse information, a été diffusée le jour de Noël sur les réseaux sociaux par un compte se présentant comme un média social, Swatter TV Info.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/faits-divers/la-station-de-la-clusaz-porte-plainte-apres-la-diffusion-d-une-fausse-video-annoncant-un-accident-mortel-sur-une-attraction-du-domaine-skiable_8347637.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-29T05:15:18+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Les catastrophes climatiques ont coûté plus de 125 milliards d'euros de dégâts partout dans le monde en 2026",
+      "description": "Rien qu'en Europe, la facture des inondations et des tempêtes a atteint plus de 25 milliards d'euros en 2026.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/environnement/catastrophes-naturelles/les-catastrophes-climatiques-ont-coute-plus-de-125-milliards-d-euros-de-degats-partout-dans-le-monde-en-2026_8347271.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-29T05:14:35+00:00",
       "image": {
-        "url": "https://www.franceinfo.fr/pictures/RvUcY4YzUSh3zkY3C9CfgBzJduQ/0x312:3000x2000/1500x843/2026/12/28/6b3264f9a0458851634154.jpg",
-        "alt": "L'ambassade des Etats-Unis à La Havane (Cuba), le 14 août 2015.",
-        "credit": "e de l'AFP. Ce sont les premières images documentant les conséquences des frappes de la nuit.(YAMIL LAGE / AFP)\"",
-        "caption": "L'ambassade des Etats-Unis à La Havane (Cuba), le 14 août 2015. (SAMUEL CORUM / ANADOLU AGENCY / AFP)"
+        "url": "https://www.franceinfo.fr/pictures/cOIk-3UzJJd_XjztcOWA_0dS2bA/0x350:6720x4130/1500x843/2026/12/28/6b328514f1a95040873132.jpg",
+        "alt": "Les pompiers combattent un incendie de forêt près de la commune de Mirabel-et-Blacons, dans le sud-est de la France, le 28 juillet 2026.",
+        "credit": "d'illustration. (MATHIEU HERDUIN / MAXPPP)\" width=\"100\" height=\"100\" data-sizes=\"auto\"",
+        "caption": "Les pompiers combattent un incendie de forêt près de la commune de Mirabel-et-Blacons, dans le sud-est de la France, le 28 juillet 2026. (MOHAMAD SALAHELDIN ABDELGHANI AL / ANADOLU)"
       }
     },
     {
       "category": "france",
-      "title": "Cuba : un blessé dans les frappes \"de précision\" menées par les États-Unis dans le port de La Havane",
-      "description": "Les frappes américaines menées ce 28 décembre dans le port de La Havane ont fait un blessé, selon le président cubain. Des avions F-35 auraient visé des entrepôts où seraient stockés des drones, que Washington aurait considérés comme une menace. Une justification avancée par Donald Trump, mais qui suscite déjà des critiques jusque dans les rangs républicains et démocrates. Analyse avec Sylvain Rousseau et James André, journalistes reporters à France 24.",
-      "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-un-bless%C3%A9-dans-les-frappes-de-pr%C3%A9cision-men%C3%A9es-par-les-%C3%A9tats-unis-dans-le-port-de-la-havane",
-      "published": "2026-12-28T13:41:09+00:00",
+      "title": "Pauline van Baarle, Victor Wembanyama, Félix Lebrun... Les 10 sportifs français les plus attendus en 2027",
+      "description": "Qui marquera l'année 2027 de son empreinte ? Il y a de grandes chances que la réponse se trouve dans la liste déroulée dans cet article.",
+      "source": "franceinfo — Titres",
+      "url": "https://www.franceinfo.fr/sports/pauline-van-baarle-victor-wembanyama-felix-lebrun-les-10-sportifs-francais-les-plus-attendus-en-2027_8334894.html#xtor=RSS-3-%5Blestitres%5D",
+      "published": "2026-12-29T05:00:03+00:00",
       "image": {
-        "url": "https://s.france24.com/media/display/b468e768-02bf-11f2-a1b9-dda51d11c6f2/w:1280/p:16x9/FR-20261228-130314-131236-CS.jpg",
-        "alt": "Cuba : un blessé dans les frappes \"de précision\" menées par les États-Unis dans le port de La Havane",
-        "credit": "France 24",
-        "caption": "Image de couverture :"
+        "url": "https://www.franceinfo.fr/pictures/yFMSaf1ZSQLwzoX85EKA4ukW8-Q/0x0:1920x1080/1500x843/2026/12/19/6b2660bd8a59e468368794.jpg",
+        "alt": "Pauline van Baarle (ex-Ferrand Prévot), Victor Wembanyama et Félix Lebrun ont de grands projets pour l'année 2027.",
+        "credit": "images FFhandball).\" data-author-date=\"franceinfo: sport - 23/12\" data-content-url=\" >",
+        "caption": "Pauline van Baarle (ex-Ferrand Prévot), Victor Wembanyama et Félix Lebrun ont de grands projets pour l'année 2027. (SIPA)"
       }
     },
     {
-      "category": "france",
-      "title": "EN DIRECT - Frappes américaines à Cuba : Macron dénonce une \"violation du droit international\"",
-      "description": "EN DIRECT - Frappes américaines à Cuba : Macron dénonce une \"violation du droit international\" TF1 Info",
-      "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYXhQVk1JRnVKSFVxZTZqYnVMVVNQdktGZmFuOFJya2piLXZQaE1RcEFSS1YwZElPTkNWdXJmY1FlY1U4VUc0cVpRbFM1aUxFX1hTWWVKS01JcEJoQXRZaHE4Uld3eWFMaDRyclVKNG5IRE1QYUJSTEdGYklaSFRrWHNLOUx3QzQ5dnIzd1ZDVXR0djFzVHo5am1mbFpvNVdxWDRDV3lXRE13M09xbTRyZmZkaFYwLVk1SnNPbmxFN3JyeTV2SzFvNnhpSFdSTXUwYm9VUjJYRjZ1MTVVYjVFcnl5eXU?oc=5",
-      "published": "2026-12-28T13:34:17+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
       "category": "international",
-      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-      "description": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was concerned about increasing cyber attacks. Jones, who was chief secretary to the prime minister under Keir Starmer, said he built the app within a few hours using an AI tool to help people build shopping lists and complete tasks to help prepar",
+      "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+      "description": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government. The UN security council was to hold an emergency meeting at the request of Russia and China as they and much of the world condemned the first direct US military action ",
       "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-      "published": "2026-12-28T13:41:11+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+      "published": "2026-12-29T05:34:15+00:00",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/c84a9dbf79be2c6eb6c9862be7de75e668d851cc/0_0_4860_3888/master/4860.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4192a74cc890a9d963b72d46e1789d73",
-        "alt": "Rows of bottled water fill the open boot of a car, stockpiled amid a shortage",
-        "credit": "Doug Blane/Peak District Pictures/Alamy Stock Photo/Alamy Live News After a user puts in some details, the app suggests how much drinking water and tinned food they need. Photograp",
-        "caption": "After a user puts in some details, the app suggests how much drinking water and tinned food they need."
+        "url": "https://i.guim.co.uk/img/media/7423bf7599e741454ececadb104bc2fb63049b3f/573_0_2232_1786/master/2232.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=89c4b502bdfb69a813567f0cac5b124e",
+        "alt": "Cuban president Miguel Diaz-Canel takes part in a protest march in Havana after the US strike.",
+        "credit": "Ernesto Mastrascusa/EPA Cuban president Miguel Díaz-Canel takes part in a protest march in Havana after the US strike. Photograph: Ernesto Mastrascusa/EPA Demonstrators participate",
+        "caption": "Cuban president Miguel Díaz-Canel takes part in a protest march in Havana after the US strike."
       }
     },
     {
       "category": "international",
-      "title": "Why South Korea's students have lost faith in another leader",
-      "description": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/why-south-koreas-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-28T13:34:00+00:00",
-      "image": {
-        "url": "https://static.dw.com/image/80304529_6.jpg",
-        "alt": "Middle and high school students join a rally in front of the National Assembly to protest the impeachment of Supreme Court Chief Justice Jo Hee-de in Seoul, South Korea, on December 27, 2026",
-        "credit": "/picture alliance Students from 24 universities joined Wednesday's rally, according to organizers, who said more than 5,000 people attended Image: Yuto Sugiki/AP Photo/picture alli",
-        "caption": "Students chanted slogans reminiscent of at times bloody uprisings that helped to bring in direct democratic elections in the 1980s Image: Hwawon Lee/Anadolu/picture alliance President Lee Jae Myung has been the target of intensifying criticism in recent months Image: Daniel Gnap/Nur"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Des avions de chasse américains larguent 32 bombes sur Cuba, affirme Trump",
-      "description": "Des avions de chasse américains larguent 32 bombes sur Cuba, affirme Trump Euronews.com",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaE9nTWVxNzhhYzlMMkFLb2R0UW9qUjVwNkoyRWFpek5JV3JDTnB2bWxEbWllSmE2NEFZMFg5ejB5d1FzMmNNaTA3NmRCVkFfbWRCVkJCYjdQdUd0UERjcm4wdnlDb0lLZlhnN1RGdHd4S0ZoM0FHbzlSUE1QTHFfS1dQbl9LbURIRDF2ODdmdGlQcXNLT25YNjhHLTdpY3BhU0ZkalBZVWhPZ09VVVN3SHhMNE9MYVE?oc=5",
-      "published": "2026-12-28T13:33:49+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "international",
-      "title": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
-      "description": "The ​24-team Africa Cup of Nations is scheduled ⁠⁠to kick off in June, with fixtures in Kenya, Tanzania and Uganda.",
-      "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
-      "published": "2026-12-28T13:33:10+00:00",
-      "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T192156Z_231950491_UP1EMC21HSJDG_RTRMADP_3_SOCCER-AFRICA-AWARDS-1798462627.jpg?resize=1920%2C1440",
-        "alt": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
-        "credit": "2026 Al Jazeera Media Network",
-        "caption": "CAF president Patrice Motsepe on stage during the organisation's annual awards ceremony in Lagos [Sodiq Adelakun/Reuters] Harry Kane’s Bayern Munich team are due to play Ajax at the Raila Odinga International Stadium in Nairobi, Kenya in January [Heiko Becker/Reuters]"
-      }
-    },
-    {
-      "category": "international",
-      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-      "description": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”. The statement stopped short of condemning the US actions or accusing Donald Trump of violating international law, as France’s Emmanuel Macron has done. MPs from across the political spectrum ha",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-      "published": "2026-12-28T13:32:24+00:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=715e6379c878bd4c349135aa1dcb2e1f",
-        "alt": "People look on as an emergency vehicle passes along a road at night",
-        "credit": "Ramón Espinosa/AP People watch as emergency vehicles head towards a naval shipyard after a US strike in Havana, Cuba. Photograph: Ramón Espinosa/AP Buildings at a naval shipyard in",
-        "caption": "People watch as emergency vehicles head towards a naval shipyard after a US strike in Havana, Cuba."
-      }
-    },
-    {
-      "category": "international",
-      "title": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
-      "description": "Bratislava relies on Russian energy and is challenging in court an EU decision to end Russian gas imports by late 2027.",
+      "title": "Real wages in 2027: Where in Europe will workers be better or worse off?",
+      "description": "Workers across Europe can expect higher pay in 2027, but the latest European Commission forecasts show that rising prices will eat into most of these gains, with big differences from one country to another.",
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
-      "published": "2026-12-28T13:31:22+00:00",
+      "url": "https://www.euronews.com/2026/12/29/real-wages-in-2027-where-in-europe-will-workers-be-better-or-worse-off",
+      "published": "2026-12-29T05:32:07+00:00",
       "image": {
-        "url": "https://images.euronews.com/articles/stories/10/05/05/24/1200x675_cmsv2_f0a080ab-5205-5b0b-b28c-8480e3fb174c-10050524.jpg",
-        "alt": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
-        "credit": "Russian president Vladimir Putin (right) and Slovak prime minister Robert Fico talk in the Kremlin in Moscow on Monday 28 December 2026. AP Photo",
-        "caption": "Russian president Vladimir Putin (right) and Slovak prime minister Robert Fico shake hands in the Kremlin in Moscow, Monday 28 December 2026. AP"
+        "url": "https://images.euronews.com/articles/stories/10/03/13/20/1200x675_cmsv2_ba189c93-cf6c-588f-8c76-069f8260e077-10031320.jpg",
+        "alt": "Real wages in 2027: Where in Europe will workers be better or worse off?",
+        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
+        "caption": ""
       }
     },
     {
       "category": "international",
-      "title": "La Fed, \"pire ennemi\" des États-Unis, selon Donald Trump",
-      "description": "La Fed, \"pire ennemi\" des États-Unis, selon Donald Trump Euronews.com",
+      "title": "Les salaires réels en Europe en 2027, entre hausses en CEE et baisse en Italie",
+      "description": "Les salaires réels en Europe en 2027, entre hausses en CEE et baisse en Italie Euronews.com",
       "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTkxULVlPdm5FU0p2TUQ1VE9hb0VOTTZMOG9ZTVNFMDQzTnVhY2RYMjNBNUlsSHJFbDJVbUIxa2x2dmlFcmh2c3lMN0dfTnRMbzB5MnpqU1FpaUo5Z21DZ3AzUnNaajI2ekFPbUdDUEdYS0laTjM3eTVUWEJ1QzdvMXBmaVA4NXpvVW9sZTNHRXRkUGRURkdDanZabm1GWnBSN1lUMVpfWnlrWkZnS2NMekJuTHljcEszcHpab0pvMXF1NzQ?oc=5",
-      "published": "2026-12-28T13:28:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONTRxTUUwTHBKTENIWlF3RjdhT2tEMnVPeTltc3paRWJJM2ttTlBaLUhabjdXVzJ4UkVKTFB2NmlrcTdEdVRJcWxaUm1TQ2o5dVpCemQ1ZXBWdzYtRjl3NTJxVV9SNmxCRmNYMXB1TFZEeFhTVTZJb1pSaUN5aFkyUXN4MUhVaUpDTHdsVWxTVGRkcFpjaDkwYTF2QWxsa2RCZ0tybldFdHRTTG1LT1oydVdB?oc=5",
+      "published": "2026-12-29T05:32:07+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "international",
-      "title": "London has had biggest exodus of residents among big global capitals, says OECD",
-      "description": "Economist calls for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as th",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-      "published": "2026-12-28T13:14:12+00:00",
+      "title": "Thousands march in Havana to condemn US military strikes",
+      "description": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+      "published": "2026-12-29T05:22:18+00:00",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=373fcac9e73dc22ad0b7f121d20a8c47",
-        "alt": "Two Bishop's Move removal lorries are parked outside suburban London houses, skyscrapers rising behind",
-        "credit": "Richard Baker/In Pictures/Getty Images Disposable incomes in London have increased by 28%, but housing costs increased by 52% in the past two decades. Photograph: Richard Baker/In ",
-        "caption": "Disposable incomes in London have increased by 28%, but housing costs increased by 52% in the past two decades."
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798521679.jpg?resize=1620%2C1080&quality=80",
+        "alt": "Thousands march in Havana to condemn US military strikes",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": ""
+      }
+    },
+    {
+      "category": "international",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T05:18:53+00:00",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+        "alt": "A group of men search through the rubble at the military-industrial complex (EMI) known as Havana's Shipyard following a US strike.",
+        "credit": "s nor when they had been taken.",
+        "caption": "Figure caption, Bombs and severed ties: What's next after US strikes on Cuba? Image caption, An image shared by President Trump as he said the US had launched a \"completely successful\" strike on Cuba Figure caption, People search through rubble at damaged shipyard in Havana Image caption, An early image from Havana sho"
+      }
+    },
+    {
+      "category": "international",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "description": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T05:11:42+00:00",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg",
+        "alt": "Sudanese refugee women walk at a refugee camp in Sudan",
+        "credit": "2026 BBC. The BBC is not responsible for the content of external sites.",
+        "caption": ""
+      }
+    },
+    {
+      "category": "international",
+      "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
+      "description": "People in England hit by ‘double whammy’ of ‘shrinking social worlds’, particularly in deprived areas, say experts Andy Burnham’s pledge to reverse the “social vandalism” of austerity should ensure that 99% of people live within a mile of a library, youth club or green space, a leading thinktank has said. The prime minister promised as part of his 10-year plan that England’s most deprived areas would have access to all three facilities by 2030, with every community getting them by 2036. Continue",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
+      "published": "2026-12-29T05:00:42+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/b81ee230bc510db32a0f1e55664bc2ac31a0cce0/560_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6b5c5f5974ffe844aeba75f82f33c374",
+        "alt": "Bare winter trees frame brick buildings across Peel Park's green lawn in Salford",
+        "credit": "Mark Waugh/Alamy Peel park in Salford, Greater Manchester. Photograph: Mark Waugh/Alamy",
+        "caption": "Peel park in Salford, Greater Manchester."
+      }
+    },
+    {
+      "category": "international",
+      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "description": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming over the internet through broadband. Continue reading...",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+      "published": "2026-12-29T05:00:40+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b2e4d60c7f087fd95a1e3134573629f6",
+        "alt": "Someone one using a television remote control",
+        "credit": "Stanca Sanda/Alamy The BBC’s recent white paper laid out plans for ‘Switchover 2’ and the need for households to be encouraged toward IPTV-enabled devices. Photograph: Stanca Sanda",
+        "caption": "The BBC’s recent white paper laid out plans for ‘Switchover 2’ and the need for households to be encouraged toward IPTV-enabled devices."
       }
     }
   ]
