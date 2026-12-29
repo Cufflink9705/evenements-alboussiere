@@ -264,24 +264,6 @@
     },
     {
       "category": "local",
-      "title": "Vidéo. $content.TitleNoTags",
-      "description": "À Ruoms, en Sud-Ardèche, Mathilde Tournelle et Sylvain Nougaret, les deux créateurs de l’atelier Sygma, nous font découvrir l’univers du soufflage de verre. Comment devient-on souffleur de verre ? D’où vient cette passion pour la matière en fusion ? À travers leur parcours et leur expérience, ils racontent un métier exigeant où la maîtrise technique, la patience et la précision du geste sont essentielles pour donner vie à des créations uniques.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/videos/ardeche-dans-les-coulisses-de-l-atelier-de-soufflage-de-verre-sygma-3flll8z",
-      "published": "2026-12-28T05:05:00+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/26EA3E84-0BD5-41E7-8D1F-BE4D17A07952/NW_listB/ardeche-dans-les-coulisses-de-l-atelier-de-soufflage-de-verre-sygma-1798388072.jpg",
-        "alt": "Vidéo. $content.TitleNoTags",
-        "credit": "Ardèche : dans les coulisses de l'atelier de soufflage de verre Sygma",
-        "caption": ""
-      },
-      "department": "07",
-      "department_name": "Ardèche",
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
       "title": "Valence : trois hommes arrêtés près d’une voiture brûlée après des tirs mortels",
       "description": "Valence : trois hommes arrêtés près d’une voiture brûlée après des tirs mortels Stéphane Larue News",
       "source": "Stéphane Larue News",
@@ -290,27 +272,6 @@
       "department": "26",
       "department_name": "Drôme",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Aubenas. Changement de programme au Château pour ce jeudi",
-      "description": "Initialement prévu ce jeudi 31 décembre à 16 heures, l’atelier famille en forme de “Jeux d’ombre” est annulé au Château, centre d’art contemporain et du patrimoine d’Aubenas.",
-      "source": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
-      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/27/changement-de-programme-au-chateau-pour-ce-jeudi",
-      "published": "2026-12-27T20:05:25+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/EBF0DD5F-4BA2-4DF2-9B94-84EF89B70B11/NW_listB/changement-de-programme-au-chateau-pour-ce-jeudi-1798401937.jpg",
-        "alt": "Aubenas. Changement de programme au Château pour ce jeudi",
-        "credit": "Changement de programme au Château pour ce jeudi",
-        "caption": ""
-      },
-      "department": "07",
-      "department_name": "Ardèche",
-      "latitude": 44.6205476,
-      "longitude": 4.3902399,
-      "location_name": "Aubenas",
-      "location_precision": "commune",
-      "location_status": "approximate"
     },
     {
       "category": "france",
