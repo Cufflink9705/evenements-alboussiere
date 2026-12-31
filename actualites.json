@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:39:06.808756+00:00",
+  "generated_at": "2026-12-31T05:02:22.251455+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -21,41 +21,41 @@
     "articles_selected": 20,
     "local_drome": 3,
     "local_ardeche": 3,
-    "images_with_verified_source_and_credit": 12,
-    "images_not_retrieved": 8,
-    "local_articles_geolocated": 0,
-    "local_articles_location_unverified": 3
+    "images_with_verified_source_and_credit": 18,
+    "images_not_retrieved": 2,
+    "local_articles_geolocated": 2,
+    "local_articles_location_unverified": 2
   },
   "sources": [
     {
       "name": "Le Dauphiné Libéré — Ardèche",
       "ok": true,
-      "articles_added": 18
+      "articles_added": 19
     },
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 14
+      "articles_added": 18
     },
     {
       "name": "Le Dauphiné Libéré — Département Ardèche",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 14
     },
     {
       "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
       "ok": true,
-      "articles_added": 9
+      "articles_added": 13
     },
     {
       "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 12
     },
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
       "ok": true,
-      "articles_added": 4
+      "articles_added": 9
     },
     {
       "name": "France 3 — Ardèche",
@@ -70,7 +70,7 @@
     {
       "name": "ICI — Drôme-Ardèche — À la une",
       "ok": true,
-      "articles_added": 30
+      "articles_added": 27
     },
     {
       "name": "ICI — Drôme-Ardèche — Infos",
@@ -105,47 +105,47 @@
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 30
+      "articles_added": 28
     },
     {
       "name": "France 24 — Français",
       "ok": true,
-      "articles_added": 21
+      "articles_added": 22
     },
     {
       "name": "BBC News — Monde",
       "ok": true,
-      "articles_added": 26
+      "articles_added": 27
     },
     {
       "name": "The Guardian — Monde",
       "ok": true,
-      "articles_added": 27
+      "articles_added": 30
     },
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 49
+      "articles_added": 48
     },
     {
       "name": "Al Jazeera — Monde",
       "ok": true,
-      "articles_added": 25
+      "articles_added": 23
     },
     {
       "name": "Deutsche Welle",
       "ok": true,
-      "articles_added": 21
+      "articles_added": 23
     },
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 30
+      "articles_added": 28
     },
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 47
+      "articles_added": 48
     },
     {
       "name": "Google News — Valence Drôme",
@@ -165,7 +165,7 @@
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 64
+      "articles_added": 62
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -180,7 +180,7 @@
     {
       "name": "Google News — actualité internationale",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 2
     },
     {
       "name": "Google News — site:reuters.com/world",
@@ -210,7 +210,7 @@
     {
       "name": "Google News — site:euronews.com",
       "ok": true,
-      "articles_added": 68
+      "articles_added": 54
     }
   ],
   "source_errors": [],
@@ -219,20 +219,20 @@
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "8 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "2 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "Drôme. Deux ans après le début des travaux, l’extension de l’usine Georges-Besse II a pris forme chez Orano",
-      "description": "Après l’achèvement du génie civil, la mise sous tension de la moitié de l’extension en cours d’aménagement est effective depuis quelques semaines, sur le site de l’usine d’enrichissement d’uranium Georges-Besse II à Orano Tricastin (Drôme/Vaucluse).",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/economie/2026/12/30/deux-ans-apres-le-debut-des-travaux-l-extension-de-l-usine-georges-besse-ii-a-pris-forme-chez-orano",
-      "published": "2026-12-30T10:48:00+00:00",
+      "title": "Bourg-lès-Valence. Des policiers municipaux remerciés pour « leur acte civique »",
+      "description": "En cette fin d’année, des agents de la police municipale de Bourg-lès-Valence ont été mis à l’honneur par la municipalité, après des interventions ayant dépassé le cadre de leurs fonctions. L’occasion aussi de revenir sur la brigade de soirée en train d’être créée.",
+      "source": "Le Dauphiné Libéré — Valence Rhône-Crussol",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/30/des-policiers-municipaux-remercies-pour-leur-acte-civique",
+      "published": "2026-12-30T19:01:52+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/CCECDE1B-525D-41DB-AB36-B8D338863B21/NW_listB/deux-ans-apres-le-debut-des-travaux-l-extension-de-l-usine-georges-besse-ii-a-pris-forme-chez-orano-1798627992.jpg",
-        "alt": "Drôme. Deux ans après le début des travaux, l’extension de l’usine Georges-Besse II a pris forme chez Orano",
-        "credit": "Deux ans après le début des travaux, l’extension de l’usine Georges-Besse II a pris forme chez Orano",
+        "url": "https://cdn-s-www.ledauphine.com/images/AFC176B4-E2E4-471C-82E0-E1C0F36B364A/NW_listB/des-policiers-municipaux-remercies-pour-leur-acte-civique-1798657405.jpg",
+        "alt": "Bourg-lès-Valence. Des policiers municipaux remerciés pour « leur acte civique »",
+        "credit": "Des policiers municipaux remerciés pour « leur acte civique »",
         "caption": ""
       },
       "department": "26",
@@ -242,242 +242,280 @@
     },
     {
       "category": "local",
-      "title": "En images. Le BCTM promu en élite, Chambéry retrouve l'Europe... Revivez l'année du basket-ball, du handball et du volley-ball",
-      "description": "Entre la saison exceptionnelle du Basket club La Tronche/Meylan, champion de France de Ligue féminine 2 et premier club isérois à découvrir l’élite, le retour difficile de Chambéry en Coupe d’Europe, le VDHB qui continue d’écrire son histoire en Proligue et en Coupe de France et la quête difficile de Clémence Vieira, revivez l’année 2026 du basket-ball, du handball et du volley-ball dans nos départements.",
+      "title": "Alcool, stupéfiants, excès de vitesse… des contrôles routiers renforcés pour le Nouvel An en Ardèche",
+      "description": "À l'approche du réveillon du 31 décembre, les forces de l'ordre multiplient les contrôles sur les routes ardéchoises. En ce soir de fête, les risques sont accrus, autant concernant l'alcoolémie que l'usage de stupéfiants, ou autres comportements dangereux au volant.",
+      "source": "ICI — Drôme-Ardèche — À la une",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/davezieux/alcool-stupefiants-exces-de-vitesse-en-ardeche-des-controles-routiers-renforces-pour-le-nouvel-an-4100218?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-31T05:00:03+00:00",
+      "department": "07",
+      "department_name": "Ardèche",
+      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
+    },
+    {
+      "category": "local",
+      "title": "Tirs mortels à Valence : les suspects disent avoir été recrutés par messagerie",
+      "description": "Tirs mortels à Valence : les suspects disent avoir été recrutés par messagerie Stéphane Larue News",
+      "source": "Stéphane Larue News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEstT1d2c2dSRlI0bDRDVFFjTXJhemQzOW55UzdDem5abmNVMFpycDFSWVJnam5JVDNJOGF0MXBBVUF1ZmRhb1BmeXJYOHUxTnR0SERyOWtSb1dkZkI4TWtCMjhaQVNrbWdNcTk2dkdtZ3VUT1NXMFhBX3pkaXlKeFBya2FwWjZ1d0FxbVZfR2lkTGduYlBvaS1QaVltNGJYcmdBWDdB?oc=5",
+      "published": "2026-12-30T18:54:20+00:00",
+      "department": "26",
+      "department_name": "Drôme",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "local",
+      "title": "Privas. Les projets qui marqueront votre année 2027",
+      "description": "Entre chantiers de la résidence Lancelot ou encore du réseau de chaleur, travaux au lycée du Sacré-Cœur, plusieurs dossiers devraient rythmer le quotidien des Privadois en 2027. Tour d’horizon.",
+      "source": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
+      "url": "https://www.ledauphine.com/economie/2026/12/30/les-projets-qui-marqueront-votre-annee-2027",
+      "published": "2026-12-30T20:06:38+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/B21D37B2-9261-4CFA-A5DD-AC2CFE9D933D/NW_listB/les-projets-qui-marqueront-votre-annee-2027-1798661223.jpg",
+        "alt": "Privas. Les projets qui marqueront votre année 2027",
+        "credit": "Les projets qui marqueront votre année 2027",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "latitude": 44.7352708,
+      "longitude": 4.5986733,
+      "location_name": "Privas",
+      "location_precision": "commune",
+      "location_status": "approximate"
+    },
+    {
+      "category": "local",
+      "title": "Drôme. Des caillettes retirées des colis de Noël des aînés à Espeluche après un signalement sanitaire",
+      "description": "À Espeluche, la distribution des colis de Noël aux seniors a pris une tournure inattendue. Parmi les produits offerts figurait une caillette fraîche à la châtaigne, dont le conditionnement sous vide ne comportait aucune information permettant d’en assurer la traçabilité. Un signalement a conduit la DDPP à lancer des analyses et à demander le retrait des produits distribués.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/30/des-caillettes-retirees-des-colis-de-noel-des-aines-apres-un-signalement-sanitaire",
+      "published": "2026-12-30T18:54:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/AFE32614-9FFD-477F-950B-BBCEDB7759D1/NW_listB/des-caillettes-retirees-des-colis-de-noel-des-aines-apres-un-signalement-sanitaire-1798661441.jpg",
+        "alt": "Drôme. Des caillettes retirées des colis de Noël des aînés à Espeluche après un signalement sanitaire",
+        "credit": "Des caillettes retirées des colis de Noël des aînés après un signalement sanitaire",
+        "caption": ""
+      },
+      "department": "26",
+      "department_name": "Drôme",
+      "location_status": "not_verified",
+      "location_precision": null
+    },
+    {
+      "category": "local",
+      "title": "Privas. “Petit data-center”, réseau de chaleur… : le cap du maire pour 2027",
+      "description": "Face au recul des dotations de l’État, Michel Valla (DVD), le maire de Privas, le sait, des arbitrages seront nécessaires.",
       "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/sport/2026/12/30/le-bctm-promu-en-elite-chambery-retrouve-l-europe-revivez-l-annee-du-basket-ball-du-handball-et-du-volley-ball",
-      "published": "2026-12-30T11:05:00+00:00",
+      "url": "https://www.ledauphine.com/politique/2026/12/30/petit-data-center-reseau-de-chaleur-le-cap-du-maire-pour-2027",
+      "published": "2026-12-30T20:06:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/37924C62-D0A8-4C93-B94F-E38A4362A3B5/NW_listB/le-bctm-promu-en-elite-chambery-retrouve-l-europe-revivez-l-annee-du-basket-ball-du-handball-et-du-volley-ball-1798470976.jpg",
-        "alt": "En images. Le BCTM promu en élite, Chambéry retrouve l'Europe... Revivez l'année du basket-ball, du handball et du volley-ball",
-        "credit": "Le BCTM promu en élite, Chambéry retrouve l'Europe... Revivez l'année du basket-ball, du handball et du volley-ball",
+        "url": "https://cdn-s-www.ledauphine.com/images/6E5019C1-C2F0-4C8B-81F4-84F849D8AAFF/NW_listB/petit-data-center-reseau-de-chaleur-le-cap-du-maire-pour-2027-1798661224.jpg",
+        "alt": "Privas. “Petit data-center”, réseau de chaleur… : le cap du maire pour 2027",
+        "credit": "“Petit data-center”, réseau de chaleur… : le cap du maire pour 2027",
         "caption": ""
       },
       "department": "07",
       "department_name": "Ardèche",
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
-      "title": "Hautes-Alpes. 18 mois sans train sur la ligne des Alpes : la CGT dénonce “l’abandon des usagers”",
-      "description": "La CGT Ligne des Alpes appelle les élus à agir.",
-      "source": "Le Dauphiné Libéré — Drôme",
-      "url": "https://www.ledauphine.com/social/2026/12/30/18-mois-sans-train-sur-la-ligne-des-alpes-la-cgt-denonce-l-abandon-des-usagers",
-      "published": "2026-12-30T10:36:00+00:00",
-      "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/352CAC30-1BF8-432D-ACE2-008B937A2379/NW_listB/18-mois-sans-train-sur-la-ligne-des-alpes-la-cgt-denonce-l-abandon-des-usagers-1798627134.jpg",
-        "alt": "Hautes-Alpes. 18 mois sans train sur la ligne des Alpes : la CGT dénonce “l’abandon des usagers”",
-        "credit": "18 mois sans train sur la ligne des Alpes : la CGT dénonce “l’abandon des usagers”",
-        "caption": ""
-      },
-      "department": "26",
-      "department_name": "Drôme",
-      "location_status": "not_verified",
-      "location_precision": null
-    },
-    {
-      "category": "local",
-      "title": "Sapin de Noël des enfants détérioré, vitre cassée, meubles renversés, le maire d'Alissas porte plainte pour dégradations",
-      "description": "La mairie d'Alissas explique avoir porté plainte après des dégradations commises sur les décorations de Noël de la commune, ainsi que sur la salle des fêtes et la bibliothèque. Les faits ont eu lieu dans la nuit du 28 au 29 décembre.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/sapin-de-noel-des-enfants-deteriore-vitre-cassee-meubles-renverses-le-maire-d-alissas-porte-plainte-pour-degradations-6801847?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-30T10:49:22+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
-    },
-    {
-      "category": "local",
-      "title": "Meurtre de Thierry à Valence : le père de famille était venu rendre visite à sa mère",
-      "description": "Meurtre de Thierry à Valence : le père de famille était venu rendre visite à sa mère Le Nouveau Détective",
-      "source": "Le Nouveau Détective",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbTNRYzItRmxXRXpBZW5xNnJ1UmRwb3EzWDIwQm1TcVpPUVRYb1NiUHYwb3dTcE81cU1hQk5KRFpDdjZjZzRKY3lnMnhFcXdaTGw1dk5jbXNnRHlKNGt1djJITmV5R1o4R1JuOE91a3AydmpPcS1INnNyU3k1NFVYN0NCMTFhbHVNX3NwdEJOdm03SHJQeDRJd3N4RVZWVzlQU2M4eGNiNnFQckk1YXFKNWxXZmJFT05ma3NESEtpMTBEZTE4?oc=5",
-      "published": "2026-12-30T10:24:00+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "L'année 2026, \"une bouffée d'oxygène\" pour les cinémas de la région, selon le directeur du Navire à Aubenas",
-      "description": "L'année 2026 a été faste pour les cinémas de la région, quelle que soit leur taille, confirme ce mercredi Christophe Maffi, gérant de la SCOP Le Navire (cinémas à Aubenas et Crest) et président du Syndicat lyonnais des cinémas, 200 adhérents dans l'est et le sud-est.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-drome-ardeche/l-annee-2026-une-bouffee-d-oxygene-pour-les-cinemas-de-la-region-selon-le-directeur-du-navire-a-aubenas-4475710?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-30T06:47:00+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
+      "latitude": 44.7352708,
+      "longitude": 4.5986733,
+      "location_name": "Privas",
+      "location_precision": "commune",
+      "location_status": "approximate"
     },
     {
       "category": "france",
-      "title": "Face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'Etat\"",
-      "description": "Le Premier ministre a reconnu mercredi que \"l'intelligence artificielle permet désormais une industrialisation des attaques qui met à rude épreuve nos capacités de cyberdéfense, comme celles de nos partenaires étrangers\".",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-30T12:35:08+00:00",
+      "title": "Nouvelle frappe au Liban, \"une continuité de la politique de Benjamin Netanyahu\"",
+      "description": "Un car a été frappé mercredi dans le nord du Liban par Israël, qui a affirmé qu'il transportait des armes pour le Hezbollah. \"Ça faisait longtemps qu'Israël n'avait pas frappé aussi profondément dans le Liban\", fait remarquer Stéphane Amar, correspondant pour France 24 à Jérusalem. \"Il y a une continuité de la politique de Benjamin Netanyahu (...) Gadi Eisenkot veut montrer qu'il sait défendre les intérêts stratégiques d'Israël.\"",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-nouvelle-frappe-au-liban-une-continuit%C3%A9-de-la-politique-de-benjamin-netanyahu",
+      "published": "2026-12-31T03:18:23+00:00",
       "image": {
-        "url": "https://www.franceinfo.fr/pictures/8F836LXBOTcE7F9CB5tNqj2DbsU/0x53:1024x629/1500x843/2026/12/30/6b34f6ad652dc262873320.jpg",
-        "alt": "Le Premier ministre, Sébastien Lecornu, le 18 décembre 2026 à l'Assemblée nationale.",
-        "credit": "d'illustration). (Siegfried Layda / The Image Bank RF)\" width=\"100\" height=\"100\" data-sizes=\"auto\"",
-        "caption": "Le Premier ministre, Sébastien Lecornu, le 18 décembre 2026 à l'Assemblée nationale. (XOSE BOUZAS / HANS LUCAS / AFP)"
+        "url": "https://s.france24.com/media/display/f5c382fc-0488-11f2-af7b-59ec80bf33d0/w:1280/p:16x9/NW330871-O-01-20261230-01.jpg",
+        "alt": "Nouvelle frappe au Liban, \"une continuité de la politique de Benjamin Netanyahu\"",
+        "credit": "France 24",
+        "caption": "Image de couverture :"
       }
     },
     {
       "category": "france",
-      "title": "Cyberattaque : les sites de l'Assemblée nationale et des élections législatives victimes d'un piratage, une enquête ouverte",
-      "description": "Cyberattaque : les sites de l'Assemblée nationale et des élections législatives victimes d'un piratage, une enquête ouverte TF1 Info",
-      "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ0FjekZsQTlmSDBDdWFxcTVBOFJFbGU1WmFxWFoxLWtkSW5wamgtNVQtcFk3NlZxeEh5UGI0azh0ajJUUU13a3FTellBblltMVRKZnJmb0pDNk9yY003Mk9maVp5Z1hpM1VJZU9YR2dkMmNRT3VBMThveTNRcXQwRWlJN0R5dkZuMUI3YWRZb2lpUjVHNFd2NnA1Yk9jaGludWJmbXdMOGI3RnF2NWUyd0FxT1dKY3h1QzhtSV8wMExtX0JSLWJyQzU3eHJ4ajlCeGFmZEs3ZlpsZ1RHeG9YbXR1d2dBX2lRSndzQi1R?oc=5",
-      "published": "2026-12-30T12:23:37+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Intercepter des missiles russes dans le ciel ukrainien, une étape bientôt franchie par la France et l'Otan",
-      "description": "Intercepter des missiles russes dans le ciel ukrainien, une étape bientôt franchie par la France et l'Otan TF1 Info",
-      "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZ2VMb1RIRTRWbXhDLXNsMDJObldkaVFOdlpoM0FqdEVzQUQ2aDAxR1NRdW51NS1nWUFIbkw3WGx4dEpNallhQW1jT1VNV2VxMDNJakxTQ1hJOFZrODg5WkUwMWFNODdoYkp4V25VVkpvVG1SMG42VW1PM0VTUC1GWllZNW1PemlhajRGbWxhTk1hX2FxWmxhZVBmaFZoTmx3Wm4tWG9TX3JkaGZ3UkEtdXFNNVFLczBCbkJPLXRaM3pIOTM5SjZ6Xzc1UmcwdEdVVjgtdjJWR0dtcDJRdTZEbS1oNXI0MEpfNldzNXA4X1VKblNic3VsQ3ZnYlhHd3JjTnU3UVNCVEgzTjFUb1BfbA?oc=5",
-      "published": "2026-12-30T12:10:00+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "\"Un exercice de plus en plus personnalisé du pouvoir\" : pourquoi les élus RN de la majorité municipale d'Houdain demandent la démission du maire",
-      "description": "\"Un exercice de plus en plus personnalisé du pouvoir\" : pourquoi les élus RN de la majorité municipale d'Houdain demandent la démission du maire France 3 Régions",
-      "source": "France 3 Régions",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPeTVSRHZMX185bTFkN2JkSGplMWQxd3IzY1VPS0lWMWh4d3dud095Z0JSRzZXQXVnS0kwT21sUEFUdmkxdXhaSFZOcEJ5QTQwdkpTV3JIMFdoRC1ib1VReHVSS29pZGM0ZER5cHpVUGFQbUZ5UDNYUDh6RTI5YU1Rbk9kVmhQeEVkSVVNXzlYZ0VOaVdQRUVyODRaMlFZMHNaVFBiT09hQklEa1M3NVEzQU84SDA3cU9SSkxnMHY3UmhzcnpzWTJFS1d0YnZEdmp4SWh3UDhCc3FLTkc1SXZQTlNpQTdINFd0UnRvQks5bHozanNfVVdNTTNDc2lDZlVUMVZvRVZfZEdSeWhNTHNiTmdQNWpTZW1Jdm8zT09YbkUyYk5JYWhKNnA0M05PbHlqWTFkdHZxZ2dKZ2t4WHZBMTJWbVBtQ1JzMEE?oc=5",
-      "published": "2026-12-30T12:06:36+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Leboncoin, Vinted... Pourquoi l'Urssaf peut désormais obtenir plus de données sur les vendeurs",
-      "description": "Un nouveau décret doit permettre d'aider les autorités à identifier des vendeurs \"professionnels\", à les contacter et à vérifier s'ils exercent bien une activité professionnelle déclarée.",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/economie/impots/leboncoin-vinted-pourquoi-l-urssaf-peut-desormais-obtenir-plus-de-donnees-sur-les-vendeurs_8349923.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-30T12:06:32+00:00",
+      "title": "Coupures de courant et frappes avant le début de la trêve du Nouvel An",
+      "description": "La trêve entre Kiev et Moscou, censée durer 48 heures, arrive à un \"moment critique pour les Ukrainiens\", relève Emmanuelle Chaze, la correspondante de France 24 en direct de Kharkiv. Elle fait part de coupures de courant, de problèmes d'approvisionnement en eau et en chauffage, des transports qui ne fonctionnent plus normalement.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-coupures-de-courant-et-frappes-avant-le-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an",
+      "published": "2026-12-31T03:03:15+00:00",
       "image": {
-        "url": "https://www.franceinfo.fr/pictures/PrCNZeuPjZltqNgkH9jHakY0T8o/0x205:3936x2419/1500x843/2026/12/24/6b2d0f3f2973d678904273.jpg",
-        "alt": "Le logo de la plateforme Vinted.",
-        "credit": "d'illustration). (Siegfried Layda / The Image Bank RF)\" width=\"100\" height=\"100\" data-sizes=\"auto\"",
-        "caption": "Le logo de la plateforme Vinted. (ALEKSEY ZOTOV / AVALON / MAXPPP)"
+        "url": "https://s.france24.com/media/display/3e2c6504-0498-11f2-85e9-b345180e84f4/w:1280/p:16x9/NW330902-O-01-20261230.jpg",
+        "alt": "Coupures de courant et frappes avant le début de la trêve du Nouvel An",
+        "credit": "France 24",
+        "caption": "Image de couverture :"
       }
     },
     {
       "category": "france",
-      "title": "Hisense C3 Pro : meilleur prix, fiche technique et actualité — Vidéoprojecteurs — Frandroid",
-      "description": "Hisense C3 Pro : meilleur prix, fiche technique et actualité — Vidéoprojecteurs — Frandroid Head Topics",
-      "source": "Head Topics",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQzVXdUxTblFOeGJjZmYwYjI0ZkI1bDkzNk5RUFRtTnU0V1QtMnRLZ20zczBFYlhHVVNpM1VBcXhFY094TGdYdi0yeGxWV3o3bDQzbDlOTmc2bmQyWDB5TlZ6THNOWFJ6ZVh4VF92VURaS1NFUEhpeDY2R0dsemNtOG5vWlZGdEpCVktPZzJhTS0?oc=5",
-      "published": "2026-12-30T12:06:00+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "title": "Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter",
+      "description": "La trêve de 48 heures entre la Russie et l'Ukraine a débuté mercredi à 21 h 01 (GMT). Le ministère russe de la Défense a dit, tôt jeudi, que ce deuxième cessez-le-feu était respecté par ses forces. Dans un message publié à minuit sur Telegram, le ministère a indiqué que les forces russes répondraient \"de manière appropriée\" en cas de violation de la trêve par l'Ukraine. Suivez la situation en direct.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
+      "published": "2026-12-31T02:46:44+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/4c380e8e-0496-11f2-8246-c96e65c7c051/w:1280/p:16x9/2026-12-30T125040Z-2113727354-RC29IPAF5ZQ7-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+        "alt": "A resident walks near a crater in front of an apartment building damaged by a Russian missile strike, amid Russia's attack on Ukraine, in Kyiv, Ukraine, December 30, 2026.",
+        "credit": "Stringer, Reuters",
+        "caption": "Un habitant marche près d’un cratère devant un immeuble endommagé par une frappe de missile russe à Kiev, en Ukraine, mercredi 30 décembre 2026."
+      }
+    },
+    {
+      "category": "france",
+      "title": "Soudan : une attaque de drones vise Gedaref, un caméraman d'Al Jazeera tué",
+      "description": "Un hôtel de Gedaref, dans l'est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones, jeudi. La chaîne Al Jazeera rapporte qu'un de ses caméramans, Al-Tayeb Hassan, a été tué dans l'attaque.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
+      "published": "2026-12-31T01:28:07+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/08626748-81c2-11f0-91b2-005056a97e36/w:1280/p:16x9/000-72DU89J.jpg",
+        "alt": "A journalist holds the blood-covered camera belonging to Palestinian photojournalist Mariam Dagga, a journalist killed in an Israeli strike on Nasser hospital in Khan Yunis in the southern Gaza Strip.",
+        "credit": "de la défunte photojournaliste palestinienne Mariam Dagga — tuée lors d’une frappe israélienne sur l’hôpital Nasser, à Khan Younès, dans le sud de la bande de Gaza —, le 25 août 20",
+        "caption": "L’appareil"
+      }
+    },
+    {
+      "category": "france",
+      "title": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
+      "description": "\"Beaucoup d'incertitudes persistent pour les personnes qui veulent se rendre à Cuba\", constate Pierrick Leurent, correspondant pour France 24 à Miami. Il constate des signes annonciateurs d'une amélioration de la situation aérienne : une reprise des vols charter et les premiers vols américains qui ont survolé la partie ouest de l'espace aérien cubain. \"Mais des milliers de personnes restent coincées à Cuba.\"",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
+      "published": "2026-12-31T00:29:31+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/1173cdca-049a-11f2-8939-59ec80bf33d0/w:1280/p:16x9/NW330905-O-01-20261230-01.jpg",
+        "alt": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
+        "credit": "France 24",
+        "caption": "Image de couverture :"
+      }
+    },
+    {
+      "category": "france",
+      "title": "Avant son départ de l'ONU, Antonio Guterres salue le travail de la Finul",
+      "description": "Le secrétaire général de l'ONU Antonio Guterres a salué, mercredi, le travail de la Force intérimaire des Nations unies au Liban (Finul), dont le mandat s'achève jeudi. Avant son départ de l'institution, il a aussi exhorté les Houthis à libérer les employés des Nations unies détenus au Yémen.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
+      "published": "2026-12-30T23:38:21+00:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/bc779e40-04a9-11f2-aea7-595a5dbdf734/w:1280/p:16x9/2026-12-29T153227Z-475364196-RC2RHPAUCB2X-RTRMADP-3-CUBA-CRISIS-USA-UN.jpg",
+        "alt": "Le secrétaire général des Nations unies, Antonio Guterres, au siège des Nations unies à New York, mardi 29 décembre 2026.",
+        "credit": "Eduardo Munoz, Reuters",
+        "caption": "Le secrétaire général des Nations unies, Antonio Guterres, au siège des Nations unies à New York, mardi 29 décembre 2026."
+      }
     },
     {
       "category": "international",
-      "title": "Les hôtesses et stewards portugais d'EasyJet en grève jusqu'au 3 janvier, 280 vols annulés",
-      "description": "Les hôtesses et stewards portugais d'EasyJet en grève jusqu'au 3 janvier, 280 vols annulés Euronews",
-      "source": "Euronews",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNZk51TjNMSGx3ZE5PZDFzWHZiR3Z2WWRFQkIwMnplMnhKM1NYQjc5ZkRld3loZkFkZmFTUDNsN01BOFhiUTFtYk5CMkNITmRsbk9fNUlsM1M5Nm1sWk01U3VkOG9nTURFUV9Mb3dRUlE0RUl0ZzZvRnlIZC01N05YaFMzenhrcHVjU213Z1NWeFYzc0VCbUZhUUQzMXp3aEc1bjkxZjdUekU0YW9WSGtYVDRxSGJGc2xSRUpDOHdpRWNSbmpzWlpEN1o4ZFNrMEMtbGxaVDRJYlk0MFpWQ2FCTkZwV2FWcm9mT3pydmRzaHFiY3lXWFlwWHdtM2RFamJsbW9CZlI2RzNYM0U5cVI4dnV4WllwRDhM?oc=5",
-      "published": "2026-12-30T12:23:37+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "title": "Cuban president vows never to surrender as US urges Americans to leave island",
+      "description": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island nation. The country’s president said on Wednesday that Cuba would never surrender and the bombing of a naval shipyard was “totally ridiculous”",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "published": "2026-12-31T04:49:39+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8d551a35c7e07135d9f415309f160897",
+        "alt": "A police officer patrols the area around the Capitol building in Havana while motorcycles pass in front of him",
+        "credit": "Ramón Espinosa/AP A Cuban police officer patrols the area around the Capitol building in Havana on Wednesday. Photograph: Ramón Espinosa/AP Activists hold a Cuban flag featuring Ch",
+        "caption": "A Cuban police officer patrols the area around the Capitol building in Havana on Wednesday."
+      }
     },
     {
       "category": "international",
-      "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-      "description": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
+      "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+      "description": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen's escalating conflict.",
       "source": "Al Jazeera — Monde",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-      "published": "2026-12-30T12:18:53+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
+      "published": "2026-12-31T04:28:35+00:00",
       "image": {
-        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798633098.jpg?resize=1920%2C1080&quality=80",
-        "alt": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/A-fruit-and-vegetable-market-in-Mukalla-where-some-internally-displaced-Yemenis-buy-produce-to-sell-at-their-own-stalls-across-the-city-as-they-seek-to-rebuild-their-livelihoods.-Saeed-Al-BatatiAl-Jazeera1-1798648770.jpeg?resize=1920%2C1440",
+        "alt": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": "A fruit and vegetable market in Mukalla, where some internally displaced Yemenis buy produce to sell at their own stalls across the city as they seek to rebuild their livelihoods [Saeed Al Batati/Al Jazeera] Abdo Mohsen stands beside his fruit and vegetable stall on the eastern outskirts of Mukalla. After fleeing his h"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T04:03:45+00:00",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+        "alt": "Members of the Sudan Shield Forces, which fight alongside the Sudanese army, arrive in gun-mounted pickups as part of reinforcements sent to Gedaref on December 19, 2026, three days after paramilitary drones targeted the Sudanese city near ",
+        "credit": "2026 BBC. The BBC is not responsible for the content of external sites.",
+        "caption": "Image caption, Members of the Sudan Shield Forces, which fight alongside the Sudanese army, arrive in Gedaref earlier this month"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "description": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta, with police alleging ‘there was premeditation’ Get our breaking news email , free app or daily news podcast A driver of a ute who allegedly fled the scene after hitting a motorcyclist in the New South Wales Hunter Valley has been charged with murder by police. Emergency services were called to High Street in Greta at about 11pm on Wednesday after a 28-year-old man was critically injured. The motorcycl",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+      "published": "2026-12-31T03:56:28+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/0dd8d500bb82d23f4f62b813daf1d506d5751ec9/335_0_2155_1724/master/2155.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=738796b418ffb9cf822345fefe2ce69a",
+        "alt": "A ute driver who allegedly fled the scene after hitting a motorcyclist in Greta has been charged with murder.",
+        "credit": "Ronnie Amini/AAP A ute driver who allegedly fled the scene after hitting a motorcyclist in Greta has been charged with murder. Photograph: Ronnie Amini/AAP",
+        "caption": "A ute driver who allegedly fled the scene after hitting a motorcyclist in Greta has been charged with murder."
+      }
+    },
+    {
+      "category": "international",
+      "title": "'Wallace & Gromit' creator Nick Park knighted by King Charles",
+      "description": "Oscar-winning animator Nick Park is famous for the stop-motion shorts and feature films about cheese-obsessed inventor Wallace and his loyal dog Gromit.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/wallace-gromit-creator-nick-park-knighted-by-king-charles/a-80323555?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-31T03:40:00+00:00",
+      "image": {
+        "url": "https://static.dw.com/image/80323549_6.jpg",
+        "alt": "British filmmaker, animator and co-creator of Wallace & Gromit Nick Park poses during a photo session in Paris on November 29, 2024",
+        "credit": "session in Paris on November 29, 2024\" property=\"og:image:alt\"/>",
+        "caption": "Park has won 3 Oscars for Wallace & Gromit Image: Joel Saget/AFP"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Israeli president condemns racist attacks against Arab minority",
+      "description": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "published": "2026-12-31T03:05:58+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798686335.jpg?resize=1200%2C675",
+        "alt": "Israeli president condemns racist attacks against Arab minority",
         "credit": "2026 Al Jazeera Media Network",
         "caption": ""
       }
     },
     {
       "category": "international",
-      "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
-      "description": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has awarded herself £276m in pay and dividends, taking her lifetime earnings from her global online gambling empire beyond £3bn. Bet365, which Coates started in a portable building in Stoke-on-Trent , reported record revenue of just above £4bn in the year to the end of March 2026. Continue reading...",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
-      "published": "2026-12-30T12:18:25+00:00",
+      "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+      "description": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+      "published": "2026-12-31T03:03:33+00:00",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/0f22f8d4a9fe1bf2427889753ad338156f3b557f/460_1076_1876_1499/master/1876.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fe50202a9f8b47edef3a82eb0d8225da",
-        "alt": "The Bet365 boss Denise Coates wearing a jacket, blouse and necklace",
-        "credit": "Alex Severn/Bet365/PA Denise Coates is famed for her generous pay and dividend packages but she is also among the UK’s largest taxpayers. Photograph: Alex Severn/Bet365/PA",
-        "caption": "Denise Coates is famed for her generous pay and dividend packages but she is also among the UK’s largest taxpayers."
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3410f1-1798574321.jpg?resize=1920%2C1440",
+        "alt": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": "Armoured vehicles of UNIFIL, during a patrol in Shebaa, southern Lebanon, December 16, 2026 [Mohamed Azakir/Reuters]"
       }
     },
     {
       "category": "international",
-      "title": "Picture perfect: Getty Images picks the celebrity photos that defined 2026",
-      "description": "Lisa Marie Rae, Senior Director of Entertainment at Getty Images, looks back at the top photographic trends and moments from 2026 and selects some of the shots which defined the year in fashion and celebrity culture.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/30/picture-perfect-getty-images-picks-the-celebrity-photos-that-defined-2026",
-      "published": "2026-12-30T12:15:43+00:00",
+      "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+      "description": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+      "published": "2026-12-31T02:33:12+00:00",
       "image": {
-        "url": "https://images.euronews.com/articles/stories/10/03/35/93/1200x675_cmsv2_24adc490-e82f-531a-a3ca-cf4edb84cb5d-10033593.jpg",
-        "alt": "Picture perfect: Getty Images picks the celebrity photos that defined 2026",
-        "credit": "call for The Odyssey, 7 July 2026. Pierre Mouton/Getty Images Entertainment Zendaya attends a photocall for Christopher Nolan's film The Odyssey at the IET Building, Savoy Place, i",
-        "caption": "Zendaya wears an archival Givenchy Haute Couture look by Alexander McQueen, at the Paris"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-      "description": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar, long notorious for its history of anti-Arab abuse, and Bnei Sakhnin, the most succes",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-      "published": "2026-12-30T12:13:37+00:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/76a87486eb4ee4f8574b3f24dc11716a10f465f5/768_0_5663_4529/master/5663.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=822e92c010a9536594072c0c7e5275a9",
-        "alt": "Beitar Jerusalem fans, some draped in Israeli flags and others holding a large black and yellow Beitar flag, watch a training session",
-        "credit": "Emmanuel Dunand/AFP/Getty Images Beitar Jerusalem fans watch a training session in 2020. Photograph: Emmanuel Dunand/AFP/Getty Images",
-        "caption": "Beitar Jerusalem fans watch a training session in 2020."
-      }
-    },
-    {
-      "category": "international",
-      "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
-      "description": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day ",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published": "2026-12-30T12:12:27+00:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=1c2104266e419040fe752e9afa04098a",
-        "alt": "Donald Trump frowns while standing before blurred flags at a meeting",
-        "credit": "Mandel Ngan/AFP/Getty Images Donald Trump during a meeting with leaders of the Shield of the Americas at Mar-a-Lago, Florida. The US president addressed the US strikes on Cuba at t",
-        "caption": "Donald Trump during a meeting with leaders of the Shield of the Americas at Mar-a-Lago, Florida. The US president addressed the US strikes on Cuba at the dinner with Latin America leaders. Follow live news and updates on our blog."
-      }
-    },
-    {
-      "category": "international",
-      "title": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
-      "description": "The scheme \"will be funded through the payment-by-results UK-France agreement, ensuring investment is directed towards activity delivering the greatest impact,\" the Home Office said.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/30/french-police-launch-new-unit-to-target-migrant-taxi-boats-in-channel-uk-says",
-      "published": "2026-12-30T12:04:36+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/05/28/64/1200x675_cmsv2_15408298-66f6-5a5b-964a-817dccbe1eb3-10052864.jpg",
-        "alt": "French police launch new unit to target migrant 'taxi boats' in Channel, UK says",
-        "credit": "An unexploded tear gas grenade lays on the beach next to an inflatable boat punctured by French police in Gravelines, 22 December, 2025 AP Photo",
-        "caption": "French police officers watch migrants returning to the beach after a failed attempt to reach Britain in Gravelines, 6 November, 2025 AP"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-      "description": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-      "source": "BBC News — Monde",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-30T12:01:59+00:00",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-        "alt": "Floodwaters inundate streets, forcing drivers to abandon their vehicles in Paterson, New Jersey, United States.",
-        "credit": "e",
-        "caption": "Figure caption, Watch: Powerful storms slam US from coast to coast Image caption, Flooding in Paterson, New Jersey Image caption, A flooded car park in California before Christmas"
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26335326427116-1798683446.jpg?resize=1920%2C1440",
+        "alt": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": "A protester whose face is painted in the colours of the banned separatist Morning Star flag shouts slogans during a rally calling for independence for the remote region of West Papua in Jakarta, Indonesia, December 1, 2026 [Tatan Syuflana/ AP]"
       }
     }
   ]
