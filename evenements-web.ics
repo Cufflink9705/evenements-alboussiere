@@ -261,24 +261,7 @@ LOCATION:Quartier Tine Rodet n°8\, 07340\, Champagne\, Sur les bords du R
  hône\, FR
 URL:https://www.ardeche-guide.com/fete-manifestation/exposition-8090315/
 END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Exposition : "Un Noël presque parfait"
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T045841Z
-UID:expositionunnolpresqueparfait2026120126120chabeuildrmefrance@evenement
- s-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Elisabeth Beaumont et son Comptoir du zèbre proposent "Un No
- ël presque parfait&qu\n\nSource vérifiée : https://www.valence-romans-t
- ourisme.com/fr/catalogue/detail/chabeuil-3027705/exposition-un-noel-presqu
- e-parfait-8091086/ | Découverte : 2026-12-16T01:57:03+01:00 | Distance ap
- proximative depuis Alboussière : 29.2 km
-LAST-MODIFIED:20261231T045841Z
-LOCATION:26120 Chabeuil\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/chabeuil-3
- 027705/exposition-un-noel-presque-parfait-8091086/
-END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Crèche des Balmes - Noël à Romans
 DTSTART;VALUE=DATE:20261204
@@ -490,83 +473,11 @@ URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/saint-paul
  -les-romans-2977645/exposition-de-creches-et-peintures-de-michel-cornu-807
  8791/
 END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mission de Noël au Zoo d'Upie
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T045841Z
-UID:missiondenolauzoodupie2026122326120upiedrmefrance@evenements-alboussie
- re
-CATEGORIES:Culture et loisir
-DESCRIPTION:Découvrez le parc avec une petite mission supplémentaire ! A
- u fil de votre visite et de la découverte de nos petits pensionnaires\, p
- artez à la recherche de 8 énigmes\n\nSource vérifiée : https://www.val
- ence-romans-tourisme.com/fr/catalogue/detail/upie-2971372/mission-de-noel-
- au-zoo-d-upie-8082214/ | Découverte : 2026-12-27T06:03:39+01:00 | Distanc
- e approximative depuis Alboussière : 31.7 km
-LAST-MODIFIED:20261231T045841Z
-LOCATION:26120 Upie\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/upie-29713
- 72/mission-de-noel-au-zoo-d-upie-8082214/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Stage d'échecs pour enfants
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T045841Z
-UID:stagedchecspourenfants2026122826100romanssurisredrmefrance@evenements-
- alboussiere
-CATEGORIES:Famille et nature
-DESCRIPTION:Trois matinées placées sous le signe des échecs\, du jeu et
-  de la convivialité ! Le stage est ouvert à tous les enfants dès 4 ans\
- , licenciés ou non\n\nSource vérifiée : https://www.valence-romans-tour
- isme.com/fr/catalogue/detail/romans-sur-isere-2983011/stage-d-echecs-pour-
- enfants-8080786/ | Découverte : 2026-12-28T05:57:12+01:00 | Distance appr
- oximative depuis Alboussière : 25.6 km
-LAST-MODIFIED:20261231T045841Z
-LOCATION:26100 Romans-Sur-Isère\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur
- -isere-2983011/stage-d-echecs-pour-enfants-8080786/
-END:VEVENT
 
-BEGIN:VEVENT
-SUMMARY:Exposition : peinture\, sculpture et dessins
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T045841Z
-UID:expositionpeinturesculptureetdessins2026123026750gnissieuxdrmefrance@e
- venements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Venez découvrir les oeuvres de Sophie Bofis (Peintre plastici
- enne)\, Philippe Robin (Dessin)\, Peggy Lisch (Sculpteuse). Vernissage ven
- dredi 4 Décembre à partir de 19\n\nSource vérifiée : https://www.valen
- ce-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-p
- einture-sculpture-et-dessins-8070229/ | Découverte : 2026-12-30T06:05:42+
- 01:00 | Distance approximative depuis Alboussière : 31.1 km
-LAST-MODIFIED:20261231T045841Z
-LOCATION:26750 Génissieux\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux
- -3016333/exposition-peinture-sculpture-et-dessins-8070229/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite de la ferme Intégrale
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-DTSTAMP:20261231T045841Z
-UID:visitedelafermeintgrale2026123026730labaumedhostundrmefrance@evenement
- s-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Rangez vos bottes de cheval\, à la Ferme Intégrale on ne par
- le pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remi
- s au goût du jour cette méthode\n\nSource vérifiée : https://www.valen
- ce-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite
- -de-la-ferme-integrale-6395122/ | Découverte : 2026-12-30T06:05:42+01:00 
- | Distance approximative depuis Alboussière : 39.0 km
-LAST-MODIFIED:20261231T045841Z
-LOCATION:26730 La Baume-D’Hostun\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-d
- hostun-3011195/visite-de-la-ferme-integrale-6395122/
-END:VEVENT
+
+
+
+
 BEGIN:VEVENT
 SUMMARY:Balade apéro du pré-réveillon
 DTSTART:20261231T170000
