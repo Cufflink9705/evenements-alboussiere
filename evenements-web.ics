@@ -8,6 +8,528 @@ X-WR-CALDESC:Événements publics autour d’Alboussière ; horizon 60 jours ; c
 X-WR-CALNAME:Agenda événements autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
 BEGIN:VEVENT
+SUMMARY:Exposition « Un début à tout – Les premières fois qui ont fa
+ it l’Ardèche »
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261231T045841Z
+UID:un-debut-a-tout-privas-20260318@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Documents d’archives autour des premières innovations ardé
+ choises et des transformations du territoire. Du 18 mars au 31 décembre 2
+ 026. Ouvert lundi 10h–12h et 13h30–17h \; mardi–jeudi 8h30–12h et 
+ 13h30–17h. Fermé vendredi et week-end. Gratuit. Source : Ardèche Guide
+  / Archives départementales de l’Ardèche.
+LAST-MODIFIED:20261231T045841Z
+LOCATION:Archives départementales de l’Ardèche\, 14 place André Malra
+ ux\, 07000 Privas\, France
+STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/exposition-un-debut-a
+ -tout-les-premieres-fois-qui-ont-fait-lardeche-7723486/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition photos de Sabine Fischer
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20270105
+DTSTAMP:20261231T045841Z
+UID:sabine-fischer-cheylard-20261114@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Exposition photos de Sabine Fischer. Du 9 septembre 2026 au 4 
+ janvier 2027. Ouvert du lundi au vendredi de 9h à 12h et de 13h à 16h. E
+ ntrée libre. Source : Office de tourisme Ardèche Hautes Vallées.
+LAST-MODIFIED:20261231T045841Z
+LOCATION:RDB – Radio des Boutières\, 20 rue de la République\, 07160 L
+ e Cheylard\, France
+STATUS:CONFIRMED
+URL:https://www.ardeche-hautes-vallees.fr/agenda/exposition-photos-de-sabi
+ ne-fischer/occ/137/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition « Là où elle pose\, quand l’intime s’habille ave
+ c style »
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270213
+DTSTAMP:20261231T045841Z
+UID:la-ou-elle-pose-privas-20261003@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Photographies\, danse et films autour de la poésie du quotidi
+ en. Du 3 octobre 2026 au 12 février 2027. Ouvert mercredi 9h30–12h30 et
+  13h30–17h\, jeudi et vendredi 13h30–17h\, jours de spectacle à parti
+ r de 13h30 \; ouvert les samedis 21 novembre et 5 décembre\, et dimanche 
+ 13 décembre. Fermeture annuelle du 20 décembre au 3 janvier. Gratuit. So
+ urce : Théâtre de Privas.
+LAST-MODIFIED:20261231T045841Z
+LOCATION:Théâtre de Privas\, place André Malraux\, 07000 Privas\, Franc
+ e
+STATUS:CONFIRMED
+URL:https://www.theatredeprivas.com/saison/26-27/ou-elle-pose
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition d'Alice Grun
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20270109
+DTSTAMP:20261231T045841Z
+UID:expositiondalicegrun20261026140chemindechampvert07140lesvanscomcompays
+ desvansencvennesfr@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Découvrez l'exposition d'Alice Grun\, illustratrice et graphi
+ ste\, à l'Atelier Pluriel. Un vernissage est prévu le jeudi 29 octobre 
+ à 18h.\n\nSource vérifiée : https://www.ardeche-guide.com/fete-manifest
+ ation/exposition-dalice-grun-8044547/ | Découverte : 2026-12-11T05:58:19+
+ 01:00 | Distance approximative depuis Alboussière : 84.1 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:140 chemin de Champvert\, 07140\, Les Vans\, Com-com Pays des Van
+ s en Cévennes\, FR
+URL:https://www.ardeche-guide.com/fete-manifestation/exposition-dalice-gru
+ n-8044547/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition Carrefour des Arts – Olivier Muhlhoff
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261231T045841Z
+UID:carrefour-arts-lalouvesc-20261114@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Photographies « Arborescence » autour du végétal et du pay
+ sage. Accès libre\, jusqu’au 31 décembre. Distance estimée : ≈28 km
+ .
+LAST-MODIFIED:20261231T045841Z
+LOCATION:Autour de la Basilique\, 07520 Lalouvesc\, France
+STATUS:CONFIRMED
+URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-se
+ maine/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition « POUET POUET\, Images de cirque »
+DTSTART:20261114
+DTEND:20270130
+DTSTAMP:20261231T045841Z
+UID:expo-pouet-pouet@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Œuvres de 14 artistes : gravures\, sérigraphies\, risographi
+ es\, textiles et micro-édition. Du 14 novembre au 29 janvier. Accès libr
+ e. Environ 65 km à vol d’oiseau.
+LAST-MODIFIED:20261231T045841Z
+LOCATION:La Cascade\, Pôle National Cirque\, 9 avenue Marc-Pradelle\, 077
+ 00 Bourg-Saint-Andéol
+STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/exposition-pouet-poue
+ t-images-de-cirque-7976966/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d'Hiver : Grande roue
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261231T045841Z
+UID:friesdhivergranderoue2026111426000valencedrmefrance@evenements-albouss
+ iere
+CATEGORIES:Autre
+DESCRIPTION:Prenez de la hauteur et laissez-vous émerveiller ! À 35 mèt
+ res au-dessus du sol\, profitez d’une vue imprenable sur la ville depuis
+  la grande roue de Valence. Une expérience\n\nSource vérifiée : https:/
+ /www.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/feeri
+ es-d-hiver-grande-roue-8050563/ | Découverte : 2026-12-08T15:39:09+01:00 
+ | Distance approximative depuis Alboussière : 17.3 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26000 Valence\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/feeries-d-hiver-grande-roue-8050563/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition Paper Art : Le papier raconte... Une histoire de soie
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270103
+DTSTAMP:20261231T045841Z
+UID:expositionpaperartlepapierraconteunehistoiredesoie2026112626000valence
+ drmefrance@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Une vision atypique et unique de ce tissu précieux\, exprimé
+ e artistiquement en pap\n\nSource vérifiée : https://www.valence-romans-
+ tourisme.com/fr/catalogue/detail/valence-2971053/exposition-paper-art-le-p
+ apier-raconte-une-histoire-de-soie-7814399/ | Découverte : 2026-12-12T05:
+ 57:57+01:00 | Distance approximative depuis Alboussière : 17.3 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26000 Valence\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/exposition-paper-art-le-papier-raconte-une-histoire-de-soie-7814399/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition : Pourquoi pas
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270213
+DTSTAMP:20261231T045841Z
+UID:expositionpourquoipas2026112726000valencedrmefrance@evenements-albouss
+ iere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Pourquoi pas\, une exposition collective avec Joël Ducorroy\,
+  Philippe Chitarrini et Clément San\n\nSource vérifiée : https://www.va
+ lence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/exposition-p
+ ourquoi-pas-8057154/ | Découverte : 2026-12-26T06:04:26+01:00 | Distance 
+ approximative depuis Alboussière : 17.3 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26000 Valence\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/exposition-pourquoi-pas-8057154/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition de photographies\, objets\, films : Gilbert Garcin
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270203
+DTSTAMP:20261231T045841Z
+UID:expositiondephotographiesobjetsfilmsgilbertgarcin2026112726000valenced
+ rmefrance@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Un parcours dans l’œuvre de Gilbert Garcin\, dont l’unive
+ rs poétique et surréaliste continue de fasciner. Il explore avec humour 
+ les paradoxes de l’existence et offre une vision tendre et dérisoi\n\nS
+ ource vérifiée : https://www.valence-romans-tourisme.com/fr/catalogue/de
+ tail/valence-2971053/exposition-de-photographies-objets-films-gilbert-garc
+ in-7906118/ | Découverte : 2026-12-08T15:39:09+01:00 | Distance approxima
+ tive depuis Alboussière : 17.3 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26000 Valence\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/exposition-de-photographies-objets-films-gilbert-garcin-7906118/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition photographies de Najib Kheirbeck
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270125
+DTSTAMP:20261231T045841Z
+UID:expositionphotographiesdenajibkheirbeck2026112726120labaumecornillaned
+ rmefrance@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:"Jour de tonte à Vaunaveys-la-Rochette" - Photographies de Na
+ jib Kheir\n\nSource vérifiée : https://www.valence-romans-tourisme.com/f
+ r/catalogue/detail/la-baume-cornillane-3011197/exposition-photographies-de
+ -najib-kheirbeck-8064724/ | Découverte : 2026-12-27T06:03:39+01:00 | Dist
+ ance approximative depuis Alboussière : 34.1 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26120 La Baume-Cornillane\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-c
+ ornillane-3011197/exposition-photographies-de-najib-kheirbeck-8064724/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fééries d'Hiver : Illuminations
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261231T045841Z
+UID:friesdhiverilluminations2026112726000valencedrmefrance@evenements-albo
+ ussiere
+CATEGORIES:Autre
+DESCRIPTION:Valence se transforme en un véritable écrin de lumière et d
+ e magie à lʼoccasion des Féeries dʼHi\n\nSource vérifiée : https://w
+ ww.valence-romans-tourisme.com/fr/catalogue/detail/valence-2971053/feeries
+ -d-hiver-illuminations-8050569/ | Découverte : 2026-12-08T15:39:09+01:00 
+ | Distance approximative depuis Alboussière : 17.3 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26000 Valence\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/feeries-d-hiver-illuminations-8050569/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition « Traditions des fêtes de fin d’année »
+DTSTART:20261128
+DTEND:20270201
+DTSTAMP:20261231T045841Z
+UID:expo-traditions-herbasse@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Exposition sur les coutumes familiales de Noël et du Nouvel A
+ n. Du 28 novembre au 31 janvier\, week-ends 10h-12h. Gratuit. Environ 22 k
+ m à vol d’oiseau.
+LAST-MODIFIED:20261231T045841Z
+LOCATION:Patrimoine du Pays de l’Herbasse\, 27 rue Pasteur\, 26260 Saint
+ -Donat-sur-l’Herbasse
+STATUS:CONFIRMED
+URL:https://www.drome-cestmanature.com/fiches/exposition-traditions-des-fe
+ tes-de-fin-dannee-patrimoine-herbasse/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261231T045841Z
+UID:exposition20261201quartiertinerodetn807340champagnesurlesbordsdurhnefr
+ @evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Plonger dans l'histoire de la viticulture ardéchoise grâce 
+ à cette exposition.\n\nSource vérifiée : https://www.ardeche-guide.com/
+ fete-manifestation/exposition-8090315/ | Découverte : 2026-12-11T05:58:19
+ +01:00 | Distance approximative depuis Alboussière : 27.9 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:Quartier Tine Rodet n°8\, 07340\, Champagne\, Sur les bords du R
+ hône\, FR
+URL:https://www.ardeche-guide.com/fete-manifestation/exposition-8090315/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition : "Un Noël presque parfait"
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261231T045841Z
+UID:expositionunnolpresqueparfait2026120126120chabeuildrmefrance@evenement
+ s-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Elisabeth Beaumont et son Comptoir du zèbre proposent "Un No
+ ël presque parfait&qu\n\nSource vérifiée : https://www.valence-romans-t
+ ourisme.com/fr/catalogue/detail/chabeuil-3027705/exposition-un-noel-presqu
+ e-parfait-8091086/ | Découverte : 2026-12-16T01:57:03+01:00 | Distance ap
+ proximative depuis Alboussière : 29.2 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26120 Chabeuil\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/chabeuil-3
+ 027705/exposition-un-noel-presque-parfait-8091086/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crèche des Balmes - Noël à Romans
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261231T045841Z
+UID:crchedesbalmesnolromans2026120426100romanssurisredrmefrance@evenements
+ -alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Organisé par l’association Les Amis des Balmes. Environ 300
+  grands santons mis en scène dans un immense décor provençal et local d
+ e 30 mètres de l\n\nSource vérifiée : https://www.valence-romans-touris
+ me.com/fr/catalogue/detail/romans-sur-isere-2983011/creche-des-balmes-noel
+ -a-romans-8067136/ | Découverte : 2026-12-08T15:39:09+01:00 | Distance ap
+ proximative depuis Alboussière : 25.0 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26100 Romans-Sur-Isère\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur
+ -isere-2983011/creche-des-balmes-noel-a-romans-8067136/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le Mystère de la 13e heure - Noël à Romans
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261231T045841Z
+UID:lemystredela13eheurenolromans2026120426100romanssurisredrmefrance@even
+ ements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Cette année\, Noël est un grand jeu de piste : 60 Minutes se
+  sont cachées dans Romans\, à vous de les retrouv\n\nSource vérifiée :
+  https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-is
+ ere-2983011/le-mystere-de-la-13e-heure-noel-a-romans-8067053/ | Découvert
+ e : 2026-12-08T15:39:09+01:00 | Distance approximative depuis Alboussière
+  : 25.0 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26100 Romans-Sur-Isère\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur
+ -isere-2983011/le-mystere-de-la-13e-heure-noel-a-romans-8067053/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Parcours des illuminations - Noël à Romans
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261231T045841Z
+UID:parcoursdesilluminationsnolromans2026120426100romanssurisredrmefrance@
+ evenements-alboussiere
+CATEGORIES:Vie locale
+DESCRIPTION:Plongez dans la magie des fêtes et venez admirer les grands s
+ apins\, le chalet du Père Noël et plus d'une dizaine de structures lumin
+ euses. Immortalisez ce moment en vous prena\n\nSource vérifiée : https:/
+ /www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur-isere-2983
+ 011/parcours-des-illuminations-noel-a-romans-8067009/ | Découverte : 2026
+ -12-08T15:39:09+01:00 | Distance approximative depuis Alboussière : 25.0 
+ km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26100 Romans-Sur-Isère\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur
+ -isere-2983011/parcours-des-illuminations-noel-a-romans-8067009/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La magie des crèches au Mas Girodier – Colombier-le-Jeune
+DTSTART:20261205
+DTEND:20270111
+DTSTAMP:20261231T045841Z
+UID:magie-creches-colombier-jeune@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Grande crèche et parcours de crèches dans le village jusqu
+ ’à l’église. Dates : 5-6\, 12-13\, 19-20 décembre \; 21-24 décembr
+ e 14h-17h \; 26 décembre-3 janvier 14h-17h \; 9-10 janvier 14h-17h. Accè
+ s libre. Environ 7 km à vol d’oiseau.
+LAST-MODIFIED:20261231T045841Z
+LOCATION:Le Mas Girodier\, 910 route de Lamastre\, 07270 Colombier-le-Jeun
+ e
+STATUS:CONFIRMED
+URL:https://www.ardeche-guide.com/fete-manifestation/la-magie-des-creches-
+ au-mas-girodier-colombier-le-jeune-8047543/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition : "Hors des tiroirs vers les murs"
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270116
+DTSTAMP:20261231T045841Z
+UID:expositionhorsdestiroirsverslesmurs2026120926000valencedrmefrance@even
+ ements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:L’ÉSAD Valence présente Hors des tiroirs\, vers les murs\,
+  une exposition consacrée à son fonds d’estampes constitué depuis 197
+ 8\, ces œuvres témoignent d’une longue tradition de l’image imprimé
+ e à l’ÉSA\n\nSource vérifiée : https://www.valence-romans-tourisme.c
+ om/fr/catalogue/detail/valence-2971053/exposition-hors-des-tiroirs-vers-le
+ s-murs-8076434/ | Découverte : 2026-12-11T22:45:07+01:00 | Distance appro
+ ximative depuis Alboussière : 17.3 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26000 Valence\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/exposition-hors-des-tiroirs-vers-les-murs-8076434/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition Domaine des Arcandres - Chanos-Curson
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261231T045841Z
+UID:expositiondomainedesarcandreschanoscurson20261211905routedetain26600ch
+ anoscursonpaysdelher@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Venez découvrir l'exposition de Marie Martine\, Sandrine Anno
+ \, et Daniel Gerussi autour de peintures\, dessins\, céramiques\, raku et
+  sculptures.\n\nSource vérifiée : https://www.ardeche-guide.com/fete-man
+ ifestation/exposition-domaine-des-arcandres-chanos-curson-8054280/ | Déco
+ uverte : 2026-12-11T05:58:19+01:00 | Distance approximative depuis Albouss
+ ière : 15.3 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:905 route de Tain\, 26600\, Chanos-Curson\, Pays de l'Hermitage\,
+  FR
+URL:https://www.ardeche-guide.com/fete-manifestation/exposition-domaine-de
+ s-arcandres-chanos-curson-8054280/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spectacle son et lumières à la cathédrale - La Région des Lumi
+ ères
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261231T045841Z
+UID:spectaclesonetlumireslacathdralelargiondeslumires2026121126000valenced
+ rmefrance@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:Le festival la Région des Lumières est de retour à Valence 
+ ! Tous les soirs à la tombée de la nuit\, venez profitez du spectacle ! 
+ Inauguration le 12 décem\n\nSource vérifiée : https://www.valence-roman
+ s-tourisme.com/fr/catalogue/detail/valence-2971053/spectacle-son-et-lumier
+ es-a-la-cathedrale-la-region-des-lumieres-8050555/ | Découverte : 2026-12
+ -13T06:02:30+01:00 | Distance approximative depuis Alboussière : 17.3 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26000 Valence\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
+ 71053/spectacle-son-et-lumieres-a-la-cathedrale-la-region-des-lumieres-805
+ 0555/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crèche
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261231T045841Z
+UID:crche2026121226120ourchesdrmefrance@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Retrouvez la grande crèche de Noël à l'église composée de
+  santons et de décors réalisés par des bénévol\n\nSource vérifiée :
+  https://www.valence-romans-tourisme.com/fr/catalogue/detail/ourches-29889
+ 89/creche-8079643/ | Découverte : 2026-12-22T13:28:08+01:00 | Distance ap
+ proximative depuis Alboussière : 32.0 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26120 Ourches\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/ourches-29
+ 88989/creche-8079643/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Les Soirées de Chauvet – parcours lumineux et sonore
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261231T045841Z
+UID:soirees-chauvet-20261219@evenements-alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Du 19 décembre 2026 au 3 janvier 2027. Parcours lumineux et s
+ onore à la tombée de la nuit\, durée environ 1h30. Horaires variables s
+ elon les jours \; gratuit pour les moins de 10 ans\, autres tarifs selon b
+ illetterie. Source : Office de tourisme Cévennes d’Ardèche.
+LAST-MODIFIED:20261231T045841Z
+LOCATION:Grotte Chauvet 2 – Ardèche\, 4941 route de Bourg-Saint-Andéol
+ \, 07150 Vallon-Pont-d’Arc\, Ardèche\, France
+STATUS:CONFIRMED
+URL:https://www.cevennes-ardeche.com/evenement/les-soirees-de-chauvet-pend
+ ant-les-vacances-de-noel-6935090/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Les évènements sportifs en Ardèche
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270110
+DTSTAMP:20261231T045841Z
+UID:lesvnementssportifsenardche2026121907000privasardchefrance@evenements-
+ alboussiere
+CATEGORIES:Sport
+DESCRIPTION:Se dépasser dans un cadre naturel et préservé Avec ses mont
+ agnes\, ses forêts et ses canyons\, l'Ardèche offre un terrain propice 
+ à la pratique des sports\n\nSource vérifiée : https://www.ardeche-guide
+ .com/agenda/agenda-thematique/agenda-sportifs/ | Découverte : 2026-12-11T
+ 05:58:19+01:00 | Distance approximative depuis Alboussière : 35.1 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:07000 Privas\, Ardèche\, France
+URL:https://www.ardeche-guide.com/agenda/agenda-thematique/agenda-sportifs
+ /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exposition de crèches et peintures de Michel Cornu
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261231T045841Z
+UID:expositiondecrchesetpeinturesdemichelcornu2026122126750saintpaullsroma
+ nsdrmefrance@evenements-alboussiere
+CATEGORIES:Culture et loisir
+DESCRIPTION:La Paroisse St Jacques en Pays de Romans vous invite à décou
+ vrir son exposition de crèches au cœur de l'église de Saint Paul les Ro
+ mans à l'occasion des fêtes\n\nSource vérifiée : https://www.valence-r
+ omans-tourisme.com/fr/catalogue/detail/saint-paul-les-romans-2977645/expos
+ ition-de-creches-et-peintures-de-michel-cornu-8078791/ | Découverte : 202
+ 6-12-21T13:43:09+01:00 | Distance approximative depuis Alboussière : 31.4
+  km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26750 Saint-Paul-Lès-Romans\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/saint-paul
+ -les-romans-2977645/exposition-de-creches-et-peintures-de-michel-cornu-807
+ 8791/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mission de Noël au Zoo d'Upie
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261231T045841Z
+UID:missiondenolauzoodupie2026122326120upiedrmefrance@evenements-alboussie
+ re
+CATEGORIES:Culture et loisir
+DESCRIPTION:Découvrez le parc avec une petite mission supplémentaire ! A
+ u fil de votre visite et de la découverte de nos petits pensionnaires\, p
+ artez à la recherche de 8 énigmes\n\nSource vérifiée : https://www.val
+ ence-romans-tourisme.com/fr/catalogue/detail/upie-2971372/mission-de-noel-
+ au-zoo-d-upie-8082214/ | Découverte : 2026-12-27T06:03:39+01:00 | Distanc
+ e approximative depuis Alboussière : 31.7 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26120 Upie\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/upie-29713
+ 72/mission-de-noel-au-zoo-d-upie-8082214/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stage d'échecs pour enfants
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261231T045841Z
+UID:stagedchecspourenfants2026122826100romanssurisredrmefrance@evenements-
+ alboussiere
+CATEGORIES:Famille et nature
+DESCRIPTION:Trois matinées placées sous le signe des échecs\, du jeu et
+  de la convivialité ! Le stage est ouvert à tous les enfants dès 4 ans\
+ , licenciés ou non\n\nSource vérifiée : https://www.valence-romans-tour
+ isme.com/fr/catalogue/detail/romans-sur-isere-2983011/stage-d-echecs-pour-
+ enfants-8080786/ | Découverte : 2026-12-28T05:57:12+01:00 | Distance appr
+ oximative depuis Alboussière : 25.6 km
+LAST-MODIFIED:20261231T045841Z
+LOCATION:26100 Romans-Sur-Isère\, Drôme\, France
+URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur
+ -isere-2983011/stage-d-echecs-pour-enfants-8080786/
+END:VEVENT
+
+BEGIN:VEVENT
 SUMMARY:Exposition : peinture\, sculpture et dessins
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
