@@ -4,29 +4,9 @@ PRODID:-//Cufflink9705//Agenda Alboussiere//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALDESC:Événements publics autour d’Alboussière \; horizon 60 jo
- urs \; calendrier actualisé le 31/12/2026 à 13:54 (Europe/Paris).
+ urs \; calendrier actualisé le 01/01/2027 à 06:00 (Europe/Paris).
 X-WR-CALNAME:Agenda événements autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
-BEGIN:VEVENT
-SUMMARY:Exposition « Un début à tout – Les premières fois qui ont fa
- it l’Ardèche »
-DTSTART;VALUE=DATE:20260318
-DTEND;VALUE=DATE:20270101
-DTSTAMP:2026-12-31 12:54:45+00:00
-UID:un-debut-a-tout-privas-20260318@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Documents d’archives autour des premières innovations ardé
- choises et des transformations du territoire. Du 18 mars au 31 décembre 2
- 026. Ouvert lundi 10h–12h et 13h30–17h \; mardi–jeudi 8h30–12h et 
- 13h30–17h. Fermé vendredi et week-end. Gratuit. Source : Ardèche Guide
-  / Archives départementales de l’Ardèche.
-LAST-MODIFIED:2026-12-31 12:54:45+00:00
-LOCATION:Archives départementales de l’Ardèche\, 14 place André Malra
- ux\, 07000 Privas\, France
-STATUS:CONFIRMED
-URL:https://www.ardeche-guide.com/fete-manifestation/exposition-un-debut-a
- -tout-les-premieres-fois-qui-ont-fait-lardeche-7723486/
-END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Exposition photos de Sabine Fischer
 DTSTART;VALUE=DATE:20260909
@@ -82,22 +62,6 @@ LOCATION:140 chemin de Champvert\, 07140\, Les Vans\, Com-com Pays des Van
  s en Cévennes\, FR
 URL:https://www.ardeche-guide.com/fete-manifestation/exposition-dalice-gru
  n-8044547/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Exposition Carrefour des Arts – Olivier Muhlhoff
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20270101
-DTSTAMP:2026-12-31 12:54:45+00:00
-UID:carrefour-arts-lalouvesc-20261114@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Photographies « Arborescence » autour du végétal et du pay
- sage. Accès libre\, jusqu’au 31 décembre. Distance estimée : ≈28 km
- .
-LAST-MODIFIED:2026-12-31 12:54:45+00:00
-LOCATION:Autour de la Basilique\, 07520 Lalouvesc\, France
-STATUS:CONFIRMED
-URL:https://www.ardechegrandair.com/professionnels-ardeche/agenda-de-la-se
- maine/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Exposition « POUET POUET\, Images de cirque »
@@ -245,23 +209,6 @@ URL:https://www.drome-cestmanature.com/fiches/exposition-traditions-des-fe
  tes-de-fin-dannee-patrimoine-herbasse/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Exposition
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20270101
-DTSTAMP:2026-12-31 12:54:45+00:00
-UID:exposition20261201quartiertinerodetn807340champagnesurlesbordsdurhnefr
- @evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Plonger dans l'histoire de la viticulture ardéchoise grâce 
- à cette exposition.\n\nSource vérifiée : https://www.ardeche-guide.com/
- fete-manifestation/exposition-8090315/ | Découverte : 2026-12-11T05:58:19
- +01:00 | Distance approximative depuis Alboussière : 27.9 km
-LAST-MODIFIED:2026-12-31 12:54:45+00:00
-LOCATION:Quartier Tine Rodet n°8\, 07340\, Champagne\, Sur les bords du R
- hône\, FR
-URL:https://www.ardeche-guide.com/fete-manifestation/exposition-8090315/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Crèche des Balmes - Noël à Romans
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20270104
@@ -358,26 +305,6 @@ URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/valence-29
  71053/exposition-hors-des-tiroirs-vers-les-murs-8076434/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Exposition Domaine des Arcandres - Chanos-Curson
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20270101
-DTSTAMP:2026-12-31 12:54:45+00:00
-UID:expositiondomainedesarcandreschanoscurson20261211905routedetain26600ch
- anoscursonpaysdelher@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Venez découvrir l'exposition de Marie Martine\, Sandrine Anno
- \, et Daniel Gerussi autour de peintures\, dessins\, céramiques\, raku et
-  sculptures.\n\nSource vérifiée : https://www.ardeche-guide.com/fete-man
- ifestation/exposition-domaine-des-arcandres-chanos-curson-8054280/ | Déco
- uverte : 2026-12-11T05:58:19+01:00 | Distance approximative depuis Albouss
- ière : 15.3 km
-LAST-MODIFIED:2026-12-31 12:54:45+00:00
-LOCATION:905 route de Tain\, 26600\, Chanos-Curson\, Pays de l'Hermitage\,
-  FR
-URL:https://www.ardeche-guide.com/fete-manifestation/exposition-domaine-de
- s-arcandres-chanos-curson-8054280/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Spectacle son et lumières à la cathédrale - La Région des Lumi
  ères
 DTSTART;VALUE=DATE:20261211
@@ -471,76 +398,6 @@ LOCATION:26750 Saint-Paul-Lès-Romans\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/saint-paul
  -les-romans-2977645/exposition-de-creches-et-peintures-de-michel-cornu-807
  8791/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Balade apéro du pré-réveillon
-DTSTART:20261231T170000
-DTSTAMP:2026-12-31 12:54:45+00:00
-UID:aperitif-31@evenements-alboussiere
-CATEGORIES:Famille et nature
-DESCRIPTION:Sortie nature jeudi 31 décembre à 17h. Tarif annoncé : 33 
- €. Réservation et météo à vérifier.
-LAST-MODIFIED:2026-12-31 12:54:45+00:00
-LOCATION:Les Estables\, 43150
-STATUS:CONFIRMED
-URL:https://www.lesestables.fr/agenda/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Exposition : peinture\, sculpture et dessins
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:2026-12-31 12:54:45+00:00
-UID:expositionpeinturesculptureetdessins2026123126750gnissieuxdrmefrance@e
- venements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Venez découvrir les oeuvres de Sophie Bofis (Peintre plastici
- enne)\, Philippe Robin (Dessin)\, Peggy Lisch (Sculpteuse). Vernissage ven
- dredi 4 Décembre à partir de 19\n\nSource vérifiée : https://www.valen
- ce-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-p
- einture-sculpture-et-dessins-8070229/ | Découverte : 2026-12-31T06:00:46+
- 01:00 | Distance approximative depuis Alboussière : 31.1 km
-LAST-MODIFIED:2026-12-31 12:54:45+00:00
-LOCATION:26750 Génissieux\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux
- -3016333/exposition-peinture-sculpture-et-dessins-8070229/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Marché bio\, local & solidaire - Graine de Cocagne
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:2026-12-31 12:54:45+00:00
-UID:marchbiolocalsolidairegrainedecocagne2026123126380peyrinsdrmefrance@ev
- enements-alboussiere
-CATEGORIES:Vie locale
-DESCRIPTION:Légumes de la Ferme et quelques produits de producteurs parte
- naires (pain\, œufs\, fruits\, tisanes\, miels\, produits andalous\,.\n\n
- Source vérifiée : https://www.valence-romans-tourisme.com/fr/catalogue/d
- etail/peyrins-2987484/marche-bio-local-solidaire-graine-de-cocagne-6583254
- / | Découverte : 2026-12-31T06:00:46+01:00 | Distance approximative depui
- s Alboussière : 26.0 km
-LAST-MODIFIED:2026-12-31 12:54:45+00:00
-LOCATION:26380 Peyrins\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/peyrins-29
- 87484/marche-bio-local-solidaire-graine-de-cocagne-6583254/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite de la ferme Intégrale
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:2026-12-31 12:54:45+00:00
-UID:visitedelafermeintgrale2026123126730labaumedhostundrmefrance@evenement
- s-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Rangez vos bottes de cheval\, à la Ferme Intégrale on ne par
- le pas d'aquaponey mais bien d'aquaponie. La jeune pousse drômoise a remi
- s au goût du jour cette méthode\n\nSource vérifiée : https://www.valen
- ce-romans-tourisme.com/fr/catalogue/detail/la-baume-dhostun-3011195/visite
- -de-la-ferme-integrale-6395122/ | Découverte : 2026-12-31T06:00:46+01:00 
- | Distance approximative depuis Alboussière : 39.0 km
-LAST-MODIFIED:2026-12-31 12:54:45+00:00
-LOCATION:26730 La Baume-D’Hostun\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/la-baume-d
- hostun-3011195/visite-de-la-ferme-integrale-6395122/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Un brin de lecture
