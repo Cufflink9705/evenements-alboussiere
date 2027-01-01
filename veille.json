@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "scan_at": "2027-01-01T06:04:37+01:00",
+  "scan_at": "2027-01-01T14:27:18+01:00",
   "timezone": "Europe/Paris",
   "schedule": "06:00 local Europe/Paris",
   "window_days": 60,
@@ -87,7 +87,7 @@
     {
       "name": "Google Actualités : agenda événement Ardèche Drôme décembre 2026 janvier 2027",
       "status": "ok",
-      "items": 54,
+      "items": 61,
       "selected": 5
     },
     {
