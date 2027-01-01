@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:56:35.618912+00:00",
+  "generated_at": "2027-01-01T05:00:07+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -7,7 +7,7 @@
     "international": 24
   },
   "counts": {
-    "local": 6,
+    "local": 5,
     "france": 6,
     "international": 8
   },
@@ -18,9 +18,9 @@
     "direct_feeds_total": 7,
     "google_queries_successful": 14,
     "google_queries_total": 15,
-    "articles_selected": 20,
+    "articles_selected": 19,
     "local_drome": 3,
-    "local_ardeche": 3,
+    "local_ardeche": 2,
     "images_with_verified_source_and_credit": 13,
     "images_not_retrieved": 7,
     "local_articles_geolocated": 0,
@@ -221,7 +221,8 @@
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "7 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
+    "7 article(s) sans image intégrée, faute de visuel et de crédit vérifiables.",
+    "Édition du 1er janvier 2027 : les sujets sans horodatage dans les dernières 24 heures ont été exclus. Les quotas ne sont pas complétés faute de nouvelle source locale publiable avec métadonnées et crédit image vérifiables."
   ],
   "items": [
     {
@@ -285,17 +286,6 @@
       "department": "26",
       "department_name": "Drôme",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Alcool, stupéfiants, excès de vitesse… des contrôles routiers renforcés pour le Nouvel An en Ardèche",
-      "description": "À l'approche du réveillon du 31 décembre, les forces de l'ordre multiplient les contrôles sur les routes ardéchoises. En ce soir de fête, les risques sont accrus, autant concernant l'alcoolémie que l'usage de stupéfiants, ou autres comportements dangereux au volant.",
-      "source": "ICI — Drôme-Ardèche — À la une",
-      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/davezieux/alcool-stupefiants-exces-de-vitesse-en-ardeche-des-controles-routiers-renforces-pour-le-nouvel-an-4100218?at_medium=lien_RSS&at_locale=24",
-      "published": "2026-12-31T05:00:03+00:00",
-      "department": "07",
-      "department_name": "Ardèche",
-      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
     },
     {
       "category": "france",
