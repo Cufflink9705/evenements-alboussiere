@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:00:07+00:00",
+  "generated_at": "2027-01-01T05:03:33.899612+00:00",
   "timezone": "Europe/Paris",
   "window_hours": {
     "local": 24,
@@ -7,45 +7,45 @@
     "international": 24
   },
   "counts": {
-    "local": 5,
+    "local": 6,
     "france": 6,
     "international": 8
   },
   "source_summary": {
-    "local_feeds_successful": 15,
+    "local_feeds_successful": 14,
     "local_feeds_total": 15,
     "direct_feeds_successful": 7,
     "direct_feeds_total": 7,
-    "google_queries_successful": 14,
+    "google_queries_successful": 15,
     "google_queries_total": 15,
-    "articles_selected": 19,
+    "articles_selected": 20,
     "local_drome": 3,
-    "local_ardeche": 2,
+    "local_ardeche": 3,
     "images_with_verified_source_and_credit": 13,
     "images_not_retrieved": 7,
-    "local_articles_geolocated": 0,
+    "local_articles_geolocated": 2,
     "local_articles_location_unverified": 1
   },
   "sources": [
     {
       "name": "Le Dauphiné Libéré — Ardèche",
-      "ok": true,
-      "articles_added": 19
+      "ok": false,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "name": "Le Dauphiné Libéré — Drôme",
       "ok": true,
-      "articles_added": 15
+      "articles_added": 20
     },
     {
       "name": "Le Dauphiné Libéré — Département Ardèche",
       "ok": true,
-      "articles_added": 15
+      "articles_added": 19
     },
     {
       "name": "Le Dauphiné Libéré — Valence Rhône-Crussol",
       "ok": true,
-      "articles_added": 10
+      "articles_added": 12
     },
     {
       "name": "Le Dauphiné Libéré — Annonay Nord-Ardèche",
@@ -55,7 +55,7 @@
     {
       "name": "Le Dauphiné Libéré — Aubenas Privas Vallée du Rhône",
       "ok": true,
-      "articles_added": 8
+      "articles_added": 7
     },
     {
       "name": "France 3 — Ardèche",
@@ -65,12 +65,12 @@
     {
       "name": "France 3 — Drôme",
       "ok": true,
-      "articles_added": 5
+      "articles_added": 4
     },
     {
       "name": "ICI — Drôme-Ardèche — À la une",
       "ok": true,
-      "articles_added": 27
+      "articles_added": 30
     },
     {
       "name": "ICI — Drôme-Ardèche — Infos",
@@ -100,22 +100,22 @@
     {
       "name": "Porte de DrômArdèche",
       "ok": true,
-      "articles_added": 0
+      "articles_added": 1
     },
     {
       "name": "franceinfo — Titres",
       "ok": true,
-      "articles_added": 32
+      "articles_added": 29
     },
     {
       "name": "France 24 — Français",
       "ok": true,
-      "articles_added": 20
+      "articles_added": 21
     },
     {
       "name": "BBC News — Monde",
       "ok": true,
-      "articles_added": 32
+      "articles_added": 27
     },
     {
       "name": "The Guardian — Monde",
@@ -125,32 +125,32 @@
     {
       "name": "Euronews",
       "ok": true,
-      "articles_added": 50
+      "articles_added": 46
     },
     {
       "name": "Al Jazeera — Monde",
       "ok": true,
-      "articles_added": 23
+      "articles_added": 25
     },
     {
       "name": "Deutsche Welle",
       "ok": true,
-      "articles_added": 22
+      "articles_added": 21
     },
     {
       "name": "Google News — Ardèche",
       "ok": true,
-      "articles_added": 34
+      "articles_added": 37
     },
     {
       "name": "Google News — Drôme",
       "ok": true,
-      "articles_added": 53
+      "articles_added": 44
     },
     {
       "name": "Google News — Valence Drôme",
       "ok": true,
-      "articles_added": 24
+      "articles_added": 31
     },
     {
       "name": "Google News — Privas Ardèche",
@@ -160,12 +160,12 @@
     {
       "name": "Google News — Annonay Ardèche",
       "ok": true,
-      "articles_added": 3
+      "articles_added": 1
     },
     {
       "name": "Google News — actualité France",
       "ok": true,
-      "articles_added": 76
+      "articles_added": 62
     },
     {
       "name": "Google News — site:lemonde.fr/france",
@@ -209,268 +209,288 @@
     },
     {
       "name": "Google News — site:euronews.com",
-      "ok": false,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aeuronews.com&hl=fr&gl=FR&ceid=FR%3Afr"
+      "ok": true,
+      "articles_added": 53
     }
   ],
   "source_errors": [
-    "Google News — site:euronews.com: HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aeuronews.com&hl=fr&gl=FR&ceid=FR%3Afr"
+    "Le Dauphiné Libéré — Ardèche: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   ],
   "image_errors": [],
   "notes": [
     "Les articles affichés sont limités aux dernières 24 heures en heure de Paris.",
     "Les dates sans heure source ne sont retenues que si elles correspondent à la date locale du jour.",
     "Les images sans crédit photographique explicite ne sont pas intégrées.",
-    "7 article(s) sans image intégrée, faute de visuel et de crédit vérifiables.",
-    "Édition du 1er janvier 2027 : les sujets sans horodatage dans les dernières 24 heures ont été exclus. Les quotas ne sont pas complétés faute de nouvelle source locale publiable avec métadonnées et crédit image vérifiables."
+    "7 article(s) sans image intégrée, faute de visuel et de crédit vérifiables."
   ],
   "items": [
     {
       "category": "local",
-      "title": "Drôme : opération de contrôle des policiers aux abords des gares de Montélimar",
-      "description": "Drôme : opération de contrôle des policiers aux abords des gares de Montélimar Actu.fr",
-      "source": "Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRmZjdDQ1UW8xcGtzOFVHcjN3MmxkbE9oOXpFUjg1SDlKMHdacjJ3UmFQQi11MW9xQWhRZGVONE41MXVxai1qcWdrckJycUJWQ1BzeVd1bmJoMWE1SWk4WTFYS1UydjZBb0k2SVV4eEl5MGwwX2xuUnMxbmFaT3pCMkIwRHBGVzZ2dUk2OW5ZQ3ZuYXJwN2lrQzZjX3NpUVZOOE9STFZBdGQ5amZlcHlKeURqejNUU0RlRC1KZS11aXhoRGFiYVpxamJlbnRwT0VzR1p2Nld3VkdHN2RV?oc=5",
-      "published": "2026-12-31T12:36:17+00:00",
+      "title": "Valence: Thierry, père de famille, tué au hasard par un commando recruté pour \"intimider la population\"",
+      "description": "Valence: Thierry, père de famille, tué au hasard par un commando recruté pour \"intimider la population\" BFM",
+      "source": "BFM",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbzhlUEZqSU01cjNjd2xaVnBsSUZiOFJnRU5iQ1E1eXZ6eFFHYXhDTk9sbEctaW1UZTA4QjNpdFM5ZXBBb2tNT2hqZHhWQkMyRWdWQlFsQTdnZ19UaU1RX3Rzb0JvQlRHd0ZXQjAtaHRJcHotUnl3b0tfZWtyTk1QTVNZQ3lTNzdrSHBndlVSMW5xRFFpWGl2M25vbm40RnRSTFhMSW9VcXM3MllLN05YUFl2eDJ6T3VWOHhveVg2MThHNXVxSHB4SGhvaXdEMG5yeGYtSnZpNHk4d0hyNFlYMlE0d2dXV0YzcTc1LQ?oc=5",
+      "published": "2026-12-31T21:41:23+00:00",
       "department": "26",
       "department_name": "Drôme",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "local",
-      "title": "Culture Ardèche – La compagnie La Baraka recherche 200 danseurs",
-      "description": "Culture Ardèche – La compagnie La Baraka recherche 200 danseurs Hebdo de l'Ardèche",
-      "source": "Hebdo de l'Ardèche",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV1ItOUtXOUNrUFR6Wmp6YnVOdWpLYndNOHVCQVV4V3EtX25xcFY1emZubGMwcjBiLXBqUk5DbHVfOHlRUERMQUhHc3VpUUNYcUNOXy1fbkptSE5QcUFYMmNKTWxGUlZRY1hYMGF5RERBZVNGMzRpMkdTSGxZb2p1eWxGY2JRTm82MHRuVlRSS2hBcWRGSkE?oc=5",
-      "published": "2026-12-31T05:45:00+00:00",
+      "title": "Un habitant de Soyons condamné à six mois de prison ferme pour avoir blessé son voisin avec une arme de type flash-ball",
+      "description": "Une rixe entre quatre hommes a éclaté ce mercredi 30 décembre au matin à Soyons, en Ardèche. L'un d'eux a fait usage d'une arme de défense, blessant l'un de ses voisins. Le tireur a été condamné à 24 mois de prison, dont six sous bracelet électronique.",
+      "source": "ICI — Drôme-Ardèche — À la une",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/ardeche-07/privas/un-habitant-de-soyons-condamne-a-deux-ans-de-prison-pour-avoir-blesse-son-voisin-avec-un-pistolet-de-type-flash-ball-2292284?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-31T17:29:08+00:00",
       "department": "07",
       "department_name": "Ardèche",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
     },
     {
       "category": "local",
-      "title": "Un père de famille d’origine réunionnaise tué dans une \"opération d’intimidation\" à Valence",
-      "description": "Un père de famille d’origine réunionnaise tué dans une \"opération d’intimidation\" à Valence Clicanoo",
-      "source": "Clicanoo",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPanEyd3pOMktyUnZpckowenRsbjhUb3lSS0JoMkx6c0RzZlhYUEJPdHRrcTN1M1J5RDdfX3QwUFVjX2ZaX190QW1Tc0stc0FkbHdaSFlqczluNUNOOVZKUVNRd1N3UDl2Uk13d29sY3E2d1UtdGdGTkJJQ002VEhOX3dNcFNteGpNUTA2WnVQZjZMWnBhWVM4d0F6NUJ4SGFUOFh5OE9XaE5MeWJYUWctOTlRZGR0ZjlHa3dGOWJiNTItRFYyRThUS1piMU5QeVFERzlEV2pDU1ZHaVk?oc=5",
-      "published": "2026-12-31T12:36:00+00:00",
-      "department": "26",
-      "department_name": "Drôme",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "local",
-      "title": "Calendrier. Quels sont les gros événements dans la Drôme et en Ardèche pour 2027 ?",
-      "description": "Mois par mois, nous avons répertorié les principaux événements attendus en 2027, dans la Drôme et en Ardèche.",
-      "source": "Le Dauphiné Libéré — Ardèche",
-      "url": "https://www.ledauphine.com/culture-loisirs/2026/12/30/les-dates-a-cocher-pour-2027",
-      "published": "2026-12-31T05:02:00+00:00",
+      "title": "En images. Policiers, gendarmes, sapeurs-pompiers veillent sur vous pour le réveillon de la Saint-Sylvestre dans la Drôme",
+      "description": "Ils sont gendarmes, policiers ou sapeurs-pompiers. La nuit de la Saint-Sylvestre, alors que leurs concitoyens, leurs proches et leurs amis font la fête, ils ne sont pas auprès d’eux. Ces femmes et ces hommes veillent sur la sécurité de tous afin que l’entrée dans l’année 2027 se passe de la plus belle des manières. Portés par leur expérience et leur bienveillance.",
+      "source": "Le Dauphiné Libéré — Drôme",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/31/policiers-gendarmes-sapeurs-pompiers-veillent-sur-vous-pour-le-reveillon-de-la-saint-sylvestre-dans-la-drome",
+      "published": "2026-12-31T20:11:00+00:00",
       "image": {
-        "url": "https://cdn-s-www.ledauphine.com/images/8AE6E179-91A8-4BC2-A394-D1ADCDE41213/NW_listB/quels-sont-les-gros-evenements-dans-la-drome-et-en-ardeche-pour-2027-1798657167.jpg",
-        "alt": "Calendrier. Quels sont les gros événements dans la Drôme et en Ardèche pour 2027 ?",
-        "credit": "Quels sont les gros événements dans la Drôme et en Ardèche pour 2027 ?",
+        "url": "https://cdn-s-www.ledauphine.com/images/3FE8FF8F-DF85-480A-95F4-B253AE710542/NW_listB/policiers-gendarmes-sapeurs-pompiers-veillent-sur-vous-pour-le-reveillon-de-la-saint-sylvestre-dans-la-drome-1798747864.jpg",
+        "alt": "En images. Policiers, gendarmes, sapeurs-pompiers veillent sur vous pour le réveillon de la Saint-Sylvestre dans la Drôme",
+        "credit": "Policiers, gendarmes, sapeurs-pompiers veillent sur vous pour le réveillon de la Saint-Sylvestre dans la Drôme",
         "caption": ""
       },
-      "department": "07",
-      "department_name": "Ardèche",
+      "department": "26",
+      "department_name": "Drôme",
       "location_status": "not_verified",
       "location_precision": null
     },
     {
       "category": "local",
-      "title": "Valence : Thierry, père de famille, tué au hasard par un commando chargé d’intimider les habitants",
-      "description": "Valence : Thierry, père de famille, tué au hasard par un commando chargé d’intimider les habitants Le Nouveau Détective",
-      "source": "Le Nouveau Détective",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaTFwOTFxSUdBV2F4VjQ4c3ZLN2xGeV9jMnJTbXl4VGZPZXFJTHhwTXhpeDdGZzJrYzVkZzk1a203Y2RLczJNaUNOZjZQWVFYaDFPSjNNYW9nbVZYdzhBRTJxeDc4SndCTExoVkFUNmtpQUJ4RzBWdGw1ZVJpOUp4SXdyaWJPYlg5a0NOWFdla1ZhbmRkSWsybHItODhuMXZzUEpUdTNrM1ZNNGhadGoxQzh5bXRjOW1oeU16eU9tVmJRSFJRTEVoeTBvTFdwTlBNYjJJ?oc=5",
-      "published": "2026-12-31T11:37:02+00:00",
+      "title": "En images. Ils veillent sur vous la nuit du Nouvel An en Ardèche",
+      "description": "Policiers, gendarmes, pompiers... De nombreuses personnes veillent sur vous pour cette soirée du 31 décembre, en Ardèche, que ce soit à Aubenas, Privas, ou encore Annonay.",
+      "source": "Le Dauphiné Libéré — Département Ardèche",
+      "url": "https://www.ledauphine.com/societe/2026/12/31/ils-veillent-sur-vous-la-nuit-du-nouvel-an-en-ardeche",
+      "published": "2026-12-31T16:01:00+00:00",
+      "image": {
+        "url": "https://cdn-s-www.ledauphine.com/images/9847B035-34E5-49D0-A766-083B58D4F35B/NW_listB/ils-veillent-sur-vous-la-nuit-du-nouvel-an-en-ardeche-1798743685.jpg",
+        "alt": "En images. Ils veillent sur vous la nuit du Nouvel An en Ardèche",
+        "credit": "Ils veillent sur vous la nuit du Nouvel An en Ardèche",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "latitude": 44.6205476,
+      "longitude": 4.3902399,
+      "location_name": "Aubenas",
+      "location_precision": "commune",
+      "location_status": "approximate"
+    },
+    {
+      "category": "local",
+      "title": "Pro D2 : le pilier gauche Anthony Aleo prolongé jusqu'en 2028 au VRDR",
+      "description": "Le pilier gauche Anthony Aleo signe pour une saison supplémentaire au VRDR. Le club de rugby de Pro D2 annonce ce jeudi 31 décembre la prolongation de son contrat jusqu'en 2028.",
+      "source": "ICI — Drôme-Ardèche — À la une",
+      "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/pro-d2-le-pilier-gauche-anthony-aleo-prolonge-jusqu-en-2028-au-vrdr-7136919?at_medium=lien_RSS&at_locale=24",
+      "published": "2026-12-31T18:11:14+00:00",
       "department": "26",
       "department_name": "Drôme",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+      "image_note": "Métadonnées RSS uniquement : page éditeur non parcourue."
     },
     {
-      "category": "france",
-      "title": "Cyberattaques : le site officiel des impôts indisponible jusqu'au 4 janvier \"par précaution\"",
-      "description": "Cyberattaques : le site officiel des impôts indisponible jusqu'au 4 janvier \"par précaution\" TF1 Info",
-      "source": "TF1 Info",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUlRKRzl0YmxlNWRXUWZ4TFBVek9xSWFlWklzdzNSU2lmb09FX2IzVndpV0ZDcjBBNGRWNE1BMjZOTVR1SVY5ZW45ekFxYmtzNjhFUzlxQkZfZlNnNnRSTWtra0RkR0g1WEpCWEVQMGpHdDYzcUpoTWZxV0xPWmxLaVMwdkhUTGJSbGNwek1KRDd1ZUdPVEVmUHk5aXlIbUxtV2xqMDQwZnFnSkhLeFZ3NmpSbmJGak5uT1NGYmhtWWlKN3ZfRFlwWmVQQXllNkhPMDg1OFgtWHZ1TXFCWUE?oc=5",
-      "published": "2026-12-31T12:54:30+00:00",
-      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
-    },
-    {
-      "category": "france",
-      "title": "Nouvel An : Wallis-et-Futuna est le premier territoire français à basculer en 2027",
-      "description": "Les îles Kiribati ont été le premier pays à passer à la nouvelle année. Elles ont été suivies par la Nouvelle-Zélande et les Fidji.",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-31T12:47:58+00:00",
+      "category": "local",
+      "title": "Ardèche. Il piratait des lignes téléphoniques par ennui : un homme condamné à un an de prison ferme",
+      "description": "Jeudi 31 décembre, un homme de 30 ans comparaissait devant le tribunal correctionnel de Privas pour avoir saturé les standards de services de santé, piraté un foyer d’hébergement et proféré des menaces. Il a été condamné à deux ans de prison, dont un an avec sursis probatoire renforcé.",
+      "source": "Le Dauphiné Libéré — Département Ardèche",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/31/il-piratait-des-lignes-telephoniques-par-ennui-un-vogueen-condamne-a-un-an-de-prison-ferme",
+      "published": "2026-12-31T14:59:00+00:00",
       "image": {
-        "url": "https://www.franceinfo.fr/pictures/Lei1LsGa1O9_4r5aVEqqTVB9Ods/0x0:5845x3287/1500x843/2026/12/31/6b364cb736dfc838257361.jpg",
-        "alt": "Un feu d'artifice à Auckland, en Nouvelle-Zélande, le 1er janvier 2027.",
-        "credit": "\" id=\"carousel-:Rv5d5im:-0\" class=\"sc-5e4e6b4a-4 dCCFLR\">",
-        "caption": "Un feu d'artifice à Auckland, en Nouvelle-Zélande, le 1er janvier 2027. (DAVE ROWLAND / GETTY IMAGES ASIAPAC / AFP)"
-      }
+        "url": "https://cdn-s-www.ledauphine.com/images/7B575DB7-1B7E-43B2-AD28-82F8D124F0F5/NW_listB/il-piratait-des-lignes-telephoniques-par-ennui-un-homme-condamne-a-un-an-de-prison-ferme-1783023480.jpg",
+        "alt": "Ardèche. Il piratait des lignes téléphoniques par ennui : un homme condamné à un an de prison ferme",
+        "credit": "Il piratait des lignes téléphoniques par ennui : un homme condamné à un an de prison ferme",
+        "caption": ""
+      },
+      "department": "07",
+      "department_name": "Ardèche",
+      "latitude": 44.7352708,
+      "longitude": 4.5986733,
+      "location_name": "Privas",
+      "location_precision": "commune",
+      "location_status": "approximate"
     },
     {
       "category": "france",
-      "title": "\"Virus du chameau\" : attention à ces intox sur un \"coronavirus mortel\" en Chine",
-      "description": "Un mystérieux \"virus du chameau\" se propagerait en Chine, selon des publications vues des millions de fois. En réalité, trois cas de Mers, un virus connu depuis 2012, ont été confirmés, dont un mortel. Plusieurs vidéos censées illustrer cette \"épidémie\" datent par ailleurs de 2020 et de 2022.",
-      "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
-      "published": "2026-12-31T12:47:26+00:00",
-      "image": {
-        "url": "https://s.france24.com/media/display/d31956d2-0514-11f2-bc45-59ec80bf33d0/w:1280/p:16x9/photo-de-Matthew-Metro-sur-son-profil-Facebook-31.jpg",
-        "alt": "Capture d’écran de publications postées sur X le 22 décembre par le compte GlobalExplainer et le 23 décembre par le compte US military updates.",
-        "credit": "X Capture d’écran de la publication de Vijay Barhat partagée sur X le 24 décembre 2026. © X À gauche : capture d’écran de la vidéo partagée sur X le 22 décembre 2026 par Mavi Turk.",
-        "caption": "Capture d’écran de publications postées sur X le 22 décembre par le compte GlobalExplainer et le 23 décembre par le compte US military updates."
-      }
-    },
-    {
-      "category": "france",
-      "title": "Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux",
-      "description": "Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux franceinfo",
+      "title": "Météo France 2 du Vendredi 01 janvier 2027 à 04h50",
+      "description": "Météo France 2 du Vendredi 01 janvier 2027 à 04h50 franceinfo",
       "source": "franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOaTQwblJYTUMtYkJ1VEpwbWlFVjhPN2l4bDFKYV96MER3RW9keDQ4ZDA5NFJNMXdqUVJLaUZsRklOc1pMeUVFNmdFRHdfQjU5cVY0dXFfTzc2S1M2ZnlyX3NDdWVRaUpoZVZTY2NGVHNXT2lBbjFfRFlCUkVsQ0xJQnRlYkZiLUtlcFUtWVU4REotdGVodzBGZVZjQlhyU2lMY1o4SzJYZDVMLU05M3Vra1hCcThqS1pYeVJUZVZUdEQ5Q0wwRDVtWFVaelo5eVJ1WFFtSDRuR1hadEs3VlZSMmEyU0ticXB5YzVEMHg5ZW5EamtxN2V0TXQ1ODVZZk1iTnNxbjMyQndGMVQxdFR3ODk4eVd4Ukhvc1o0M2cyMklRaHJndEVpX2R3?oc=5",
-      "published": "2026-12-31T12:45:48+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNDJVemh5WFpuVi1CRC05QzNudnIwS0RCNjh6eThkeDhaSDBpNmp3N2pTMjAySzlkOWEwVE9jRDlvQXV5X2lNS3FhRlBjMy1ycFo0QmptRmhKSGVkNExxWGNlV1VFMHJlT2tZOFJiVmFpQ3VhUnRnZmFjckVCT0VSM0pEdWpNUnlDUmlmekNuZFhTZ3FncVpCUmIyWnBsSTRrSjQwczRydjJKR19pWDc5ejRBdUtCZ1JEeWVsSHBzU0lQOWxBNG1FRGk0cmZLcElkOEhoSU1sQQ?oc=5",
+      "published": "2027-01-01T04:06:16+00:00",
       "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
     },
     {
       "category": "france",
-      "title": "Qui pour être la nouvelle reine du circuit ? Alexander Zverev numéro un en sursis ? La saison 2027 de tennis en quatre questions",
-      "description": "A l'aube de la nouvelle année, les joueuses et joueurs se préparent à entamer le millésime 2027, dès vendredi, avec pas mal d'interrogations sur ce que va donner cette nouvelle saison.",
-      "source": "franceinfo — Titres",
-      "url": "https://www.franceinfo.fr/sports/tennis/qui-pour-etre-la-nouvelle-reine-du-circuit-alexander-zverev-numero-un-en-sursis-la-saison-2027-de-tennis-en-quatre-questions_8351093.html#xtor=RSS-3-%5Blestitres%5D",
-      "published": "2026-12-31T12:45:44+00:00",
+      "title": "Macron concède n'avoir pas \"tout réussi\" mais proclame sa \"fidélité\" à la France",
+      "description": "Macron concède n'avoir pas \"tout réussi\" mais proclame sa \"fidélité\" à la France Orange Actualités",
+      "source": "Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRmVnb21CNFZEVXRRRTk2U3FXaDFfdXFFN1lPNFB4M0pVX3B0VG42ZE01WWhUOWVjWENwY0hoX2NfWUFUaU05SDg2NnZxX0EzcUFEMVZiTTZRMHh6QURBR2M2RS1BVzJpNGJrRnFxNmVvOGRZa0tIYTl1bHZ0d1FKV09tRzFrSkJqMFh0T00zTmFZck5Cdl9ibVR6X3l1Y2lpUXFXUUZQem41NnN2WEtfd2RYcWxDbU1ZRmh1ODRfR3BtQXZ3dGh1NDdUOS0zc3g2bGJzOGFwa3RidUFSa18w?oc=5",
+      "published": "2026-12-31T23:01:24+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "EN DIRECT - Intempéries : la tempête Éric traverse la France ce 1ᵉʳ janvier, plus de 60 départements en orange",
+      "description": "EN DIRECT - Intempéries : la tempête Éric traverse la France ce 1ᵉʳ janvier, plus de 60 départements en orange TF1 Info Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier franceinfo La tempête Éric déferle sur la France le jour de l'An : découvrez, heure par heure, où le vent va souffler le plus fort Actu.fr",
+      "source": "TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZHlxN2dLcDR4aktFZERFSWpxY3J5djlfRnBrVGlzRHFvYi03cVpNdlR6cW03aGJWUkJvX0Vjb0c3M1N1MmozMVc2ekVGYkRFWDhQcEg4dC16Tjl6dVRrZE1rQzFJV0luZk5LODZ6Szlqb1U0bHVTVHpQME9PVGMwd2tXcHoxMk9sZWlUQTl2LW5kb0lPN3BkMGRnTVc3ZWpLZzF1NDFnSzE2aERmbFd3MmR2R3p6bVZvUkc2cTR5c3hFZHFTUU85Y1lZRjUzZUlZ?oc=5",
+      "published": "2026-12-31T22:59:19+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+      "description": "Un nouvel échange de 350 prisonniers de guerre de chaque camp a eu lieu entre l'Ukraine et la Russie jeudi, la dernière étape d'un échange de grande ampleur portant sur 3 404 personnes au total et annoncé en novembre.",
+      "source": "France 24 — Français",
+      "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+      "published": "2026-12-31T22:05:03+00:00",
       "image": {
-        "url": "https://www.franceinfo.fr/pictures/qhNUqBIJsNECT6dBnYBHjgFxa-E/28x46:1963x1135/1500x843/2026/12/31/6b3636acc2233418233514.png",
-        "alt": "Elena Rybakina, Alexander Zverev et Arthur Fils feront partie des joueurs et joueuses à surveiller lors de cette saison 2027 de tennis.",
-        "credit": "images FFhandball).\" data-author-date=\"franceinfo: sport - 23/12\" data-content-url=\" >",
-        "caption": "Elena Rybakina, Alexander Zverev et Arthur Fils feront partie des joueurs et joueuses à surveiller lors de cette saison 2027 de tennis. (AFP) Mirra Andreeva et Elena Rybakina lors du Porsche Tennis Grand Prix, le 18 avril 2026. (ADAM PRETTY / GETTY IMAGES EUROPE) Premier match en tant que n°1 mondial, première défaite "
+        "url": "https://s.france24.com/media/display/8136a7d0-0563-11f2-a8f6-59ec80bf33d0/w:1280/p:16x9/AFP-20261231-E3PY2ZQ-v1-HighRes-UkraineRussiaConflictWarPow.jpg",
+        "alt": "Des prisonniers de guerre ukrainiens libérés réagissent après un échange survenu dans un lieu tenu secret, dans le contexte de l'invasion russe de l'Ukraine",
+        "credit": "2026 Copyright France 24 - Tous droits réservés. France 24 n'est pas responsable des contenus provenant de sites Internet externes. Fréquentation certifiée par l'ACPM.",
+        "caption": "Des prisonniers de guerre ukrainiens libérés réagissent après un échange survenu dans un lieu tenu secret, dans le contexte de l'invasion russe de l'Ukraine. AFP"
       }
     },
     {
       "category": "france",
-      "title": "Les célébrations du Nouvel An 2027 à travers le monde",
-      "description": "Le Pacifique ouvre le bal des célébrations du Nouvel An, avant que la planète ne bascule progressivement en 2027 aux sons et lumières des feux d'artifice. Retrouvez en images, au fil des fuseaux horaires, le passage à la nouvelle année aux quatre coins du monde.",
+      "title": "La population carcérale continue : 2026 se conclut sur un nouveau record de surpopulation dans les prisons françaises",
+      "description": "La population carcérale continue : 2026 se conclut sur un nouveau record de surpopulation dans les prisons françaises TF1 Info",
+      "source": "TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR3hXNDV0N0xwSHdHU28yUW9YNmFmNTN2YnlCMlpNRG1rZ0RLYl9LV3pVbV9OQXA0NkhOaG9kMjVWbDg2MEFRV0JLQkZveU1wR1k0UUhULWh4Y0RyZS1OUU5hU2dVRWdtaWRsOC1OZjJBTWExM3hVRmVlTHVkaHNTcmlSOXREYXdBR2VMelpoOHpvV1VkSzlNdDZxVjlhc0hXSm9MMnlnYzZWODI5TnJfZTBaczlhaDlnNGNVbm9oam80M1gweXlkYzdJeFdadWV2aXhicDQ0cHFqQU92Q0tfRW9rc1NCY201U09UTngyX2JTVTZkZmZyeE9XQm13b1BQ?oc=5",
+      "published": "2026-12-31T21:47:52+00:00",
+      "image_note": "Aucun visuel avec crédit photographique explicite récupéré à la source."
+    },
+    {
+      "category": "france",
+      "title": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
+      "description": "A l'occasion du dernier journal de l'Afrique de l'année, nos correspondants nous racontent l'évènement qui les a marqués en 2026. De la visite historique du Pape Léon XIV au Cameroun en passant par la nouvelle épidémie Ebola déclarée en RD Congo sans oublier les Jeux Olympiques de la jeunesse à Dakar, les premiers sur le continent africain.",
       "source": "France 24 — Français",
-      "url": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
-      "published": "2026-12-31T12:25:37+00:00",
+      "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
+      "published": "2026-12-31T21:46:37+00:00",
       "image": {
-        "url": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1280/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg",
-        "alt": "Des feux d'artifice illuminent le ciel au-dessus de l'Opéra de Sydney et du Harbour Bridge lors d'un premier spectacle pyrotechnique organisé à l'occasion du réveillon du Nouvel An, à Sydney.",
-        "credit": "Izhar Khan, Reuters Des feux d’artifice jaillissent de la Sky Tower, lors des célébrations du Nouvel An à Auckland, en Nouvelle-Zélande, le 1er janvier 2027. © Dave Rowland, Getty ",
-        "caption": "Des feux d'artifice illuminent le ciel au-dessus de l'opéra de Sydney et du Harbour Bridge lors d'un premier spectacle pyrotechnique organisé à l'occasion du réveillon du Nouvel An, à Sydney, en Australie, le 31 décembre 2026."
+        "url": "https://s.france24.com/media/display/2ecf5cea-0562-11f2-a8bc-c96e65c7c051/w:1280/p:16x9/capture-1e80242f-1.jpg",
+        "alt": "jta",
+        "credit": "france 24",
+        "caption": "Image de couverture : retro"
       }
     },
     {
       "category": "international",
-      "title": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
-      "description": "From luxury hotels and supermarkets to banks and money transfers, Cuba's military-run conglomerate GAESA controls much of the island's economy. But how much money does it make, where does it go and why is Washington targeting it?",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-      "published": "2026-12-31T12:45:44+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/05/29/52/1200x675_cmsv2_8f1533e8-f22d-50b4-875e-0e0e862ba29e-10052952.jpg",
-        "alt": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
-        "credit": "gallery u-margin-top-0\" id=\"gallery-fullscreen-container\">",
-        "caption": ""
-      }
-    },
-    {
-      "category": "international",
-      "title": "Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing",
-      "description": "The Roma are Hungary's largest minority, making up around 7% of the 9.5 million population, and face discrimination and higher unemployment and poverty rates.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing",
-      "published": "2026-12-31T12:45:23+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/05/36/52/1200x675_cmsv2_68f8cfc8-03e5-5b78-bdf5-398f373d3d82-10053652.jpg",
-        "alt": "Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing",
-        "credit": "Hungarian Roma gather to take water from the Virgin Mary shrine during the annual religious pilgrimage near the village of Csatka, 12 September, 2026 AP Photo",
-        "caption": "Prime Minister Péter Magyar lays flowers in Zalaszentbalázs, 31 December, 2026 AP"
-      }
-    },
-    {
-      "category": "international",
-      "title": "Dutch bank suspends new account applications amid cybercrime threat",
-      "description": "ASN Bank has temporarily stopped accepting new customers as a precaution against cybercrime, amid growing cybersecurity concerns across Europe's financial sector.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat",
-      "published": "2026-12-31T12:40:20+00:00",
-      "image": {
-        "url": "https://images.euronews.com/articles/stories/10/05/37/65/1200x675_cmsv2_2de116ab-0524-56d3-bd1c-e6e9905205e8-10053765.jpg",
-        "alt": "Dutch bank suspends new account applications amid cybercrime threat",
-        "credit": "\\/Kin Cheung)\",",
-        "caption": ""
-      }
-    },
-    {
-      "category": "international",
-      "title": "Cold-health alert across England as Storm Eric is set to bring snow and high winds to UK",
-      "description": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland Snow and gales of more than 80mph are forecast to sweep across parts of the UK on New Year’s Day as authorities warn of extra pressure on health services in the cold weather across England. Storm Eric is set to bring windy conditions across southern England and Wales, with snow possible at higher elevations, according to the Met Office. Continue reading...",
+      "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+      "description": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near homes in a pitch to voters ahead of the March state election. Mike Newman said the party would not support datacentres “on prime agricultural land, near residential areas, or where they would consume large volumes of gro",
       "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-      "published": "2026-12-31T12:38:47+00:00",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+      "published": "2027-01-01T04:49:47+00:00",
       "image": {
-        "url": "https://i.guim.co.uk/img/media/bdc48326f3818dbbb9f206bae5cdb3eef870f155/149_0_3464_2772/master/3464.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f46420189390a86659e0e7ead40602a1",
-        "alt": "A snow plough leads cars along the A9 in the Scottish Highlands during heavy snowfall",
-        "credit": "Katielee Arrowsmith/SWNS A snow plough on the A9 in the Scottish Highlands. A warning for snow and ice is in place for nearly all of Scotland. Photograph: Katielee Arrowsmith/SWNS",
-        "caption": "A snow plough on the A9 in the Scottish Highlands. A warning for snow and ice is in place for nearly all of Scotland."
+        "url": "https://i.guim.co.uk/img/media/1948b761e60b765ed1518f17dd168ebe964fbb55/688_0_6880_5504/master/6880.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ca2f283a3e816f3626e0f09c5b55275d",
+        "alt": "Mike Newman, in an orange polo shirt and cap, sits outdoors looking off to the side",
+        "credit": "Dan Himbrechts/AAP NSW One Nation leader Mike Newman in Cessnock in September. He is taking aim at datacentres. Photograph: Dan Himbrechts/AAP",
+        "caption": "NSW One Nation leader Mike Newman in Cessnock in September. He is taking aim at datacentres."
       }
     },
     {
       "category": "international",
-      "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
-      "description": "Early display paying tribute to First Nations history lights up city while 500,000 are expected in Melbourne Crowds have gathered around Sydney Harbour to see the early New Year’s Eve fireworks display ahead of the main event at midnight. A dazzling display lit up the Harbour Bridge as other towns and cities across Australia counted down to their own celebrations. Continue reading...",
-      "source": "The Guardian — Monde",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "published": "2026-12-31T12:37:22+00:00",
-      "image": {
-        "url": "https://i.guim.co.uk/img/media/473f09d56aa1ab976f0f0cc0d206bc7b2d3abc79/192_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fd8797350f23ee00cf5908c4b4441b66",
-        "alt": "fire",
-        "credit": "George Chan/Getty Images Crowds brave the rain at the 9pm fireworks in Sydney. Photograph: George Chan/Getty Images The Calling Country fireworks, also known as the “family friendl",
-        "caption": "Crowds brave the rain at the 9pm fireworks in Sydney."
-      }
-    },
-    {
-      "category": "international",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "source": "BBC News — Monde",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T12:33:17+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T04:10:27+00:00",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
-        "alt": "Iranian Foreign Minister Abbas Araghchi speaks at the site of a US air strike on a school in Minab on the first day of the US-Israeli war with Iran, in Minab, southern Iran, 31 December 2026",
-        "credit": "2026 BBC. The BBC is not responsible for the content of external sites.",
-        "caption": "Image caption, Iran's foreign minister held a news conference at a school in Minab where local authorities say at least 156 people were killed in a US missile strike in February"
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+        "alt": "Donald Trump and Canada's Mark Carney speak",
+        "credit": "s\" loading=\"lazy\" src=\" srcSet=\" 1x\" width=\"385\" height=\"216\" class=\"ssrcss-egie1y-Image edrdn950\"/>",
+        "caption": "Image caption, Canadian Prime Minister Mark Carney called the tariffs approved by President Trump \"entirely unjustified\"."
       }
     },
     {
       "category": "international",
-      "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
-      "description": "Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
-      "published": "2026-12-31T12:27:00+00:00",
+      "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+      "description": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly assaulted a ride-share driver in Los Angeles almost a year ago . On Wednesday, the LA city attorney charged the 60-year-old actor with one misdemeanor count each of criminal threats, battery and assault likely to produce great bodily injury",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+      "published": "2027-01-01T03:16:35+00:00",
       "image": {
-        "url": "https://static.dw.com/image/80324937_6.jpg",
-        "alt": "This handout photograph, released on December 31, 2026, on the official Telegram channel of the President of Ukraine, Volodymyr Zelenskyy, shows Ukrainian prisoners of war (POWs), reacting following an exchange of prisoners at an undisclose",
-        "credit": ", released on December 31, 2026, on the official Telegram channel of the President of Ukraine, Volodymyr Zelenskyy, shows Ukrainian prisoners of war (POWs), reacting following an e",
-        "caption": "Most of the released personnel had been defending Ukraine in the Donetsk and Kharkiv regions, Zelenskyy said Image: Telegram/@V_Zelensky_Official/AFP"
+        "url": "https://i.guim.co.uk/img/media/fa25ebb10986dbe45c0061ad716e9f8b45c6ad89/0_122_3194_2556/master/3194.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1ca78900b5e6612ba6965f0b7b647050",
+        "alt": "Kiefer Sutherland, smiling and bearded in a black shirt, poses at a photocall",
+        "credit": "David Fisher/Shutterstock Kiefer Sutherland, pictured at the Venice International film festival in September 2026. The actor has been charged with three misdemeanors after he alleg",
+        "caption": "Kiefer Sutherland, pictured at the Venice International film festival in September 2026. The actor has been charged with three misdemeanors after he allegedly assaulted a ride-share driver in Los Angeles."
       }
     },
     {
       "category": "international",
-      "title": "Rest in Peace: Our tribute to the biggest stars and cultural figures we lost in 2026",
-      "description": "Euronews Culture pays tribute to some of the world's most loved entertainers and cultural icons whose work, performances and character shaped the lives of millions.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/31/rest-in-peace-our-tribute-to-the-biggest-stars-and-cultural-figures-we-lost-in-2026",
-      "published": "2026-12-31T12:13:43+00:00",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T02:52:11+00:00",
       "image": {
-        "url": "https://images.euronews.com/articles/stories/10/03/05/18/1200x675_cmsv2_86612ec0-1f20-5dea-9031-b83a2806c537-10030518.jpg",
-        "alt": "Rest in Peace: Our tribute to the biggest stars and cultural figures we lost in 2026",
-        "credit": "call to present the documentary film \"Valentino: The Last Emperor\" in 2009. Credit: AP Photo Catherine O'Hara poses for a portrait on 20 March 2025 Credit: AP Photo James Van Der B",
-        "caption": "Fashion designer Valentino Garavani during a"
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+        "alt": "A man and woman hug in front a caravan destroyed after a tornado in Altadena, California",
+        "credit": "s\" loading=\"lazy\" src=\" srcSet=\" 1x\" width=\"385\" height=\"216\" class=\"ssrcss-egie1y-Image edrdn950\"/>",
+        "caption": "Image caption, A caravan was destroyed after the tornado hit Altadena"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "description": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "published": "2027-01-01T02:47:11+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-14T215053Z_1018645171_RC2L4KA3QO75_RTRMADP_3_NORTHKOREA-MISSILES-1797849416.jpg?resize=1920%2C1440",
+        "alt": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+        "credit": "2027 Al Jazeera Media Network",
+        "caption": "North Korean leader Kim Jong Un directs a test of a large-calibre multiple-rocket launch system, in an unknown location, North Korea, January 27, 2026 [KCNA via Reuters]"
+      }
+    },
+    {
+      "category": "international",
+      "title": "Gaza families live in dire conditions as world ushers in New Year",
+      "description": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+      "source": "Al Jazeera — Monde",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "published": "2027-01-01T02:45:44+00:00",
+      "image": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798771535.jpg?resize=1920%2C1080&quality=80",
+        "alt": "Gaza families live in dire conditions as world ushers in New Year",
+        "credit": "2026 Al Jazeera Media Network",
+        "caption": ""
+      }
+    },
+    {
+      "category": "international",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "source": "BBC News — Monde",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T02:43:08+00:00",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+        "alt": "A search and rescue team deploys on December 29, 2026 in Kentfield, California.",
+        "credit": "s\" loading=\"lazy\" src=\" srcSet=\" 1x\" width=\"385\" height=\"216\" class=\"ssrcss-egie1y-Image edrdn950\"/>",
+        "caption": "Figure caption, Powerful storm hits California, flooding streets and submerging vehicles Figure caption, Watch: Rose Parade volunteers react to historic postponement due to weather Image caption, Search and rescue teams deployed overnight in Kentfield, near San Francisco Image caption, Tourists faced rain at the Santa "
+      }
+    },
+    {
+      "category": "international",
+      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+      "description": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident on the Murray River after Christmas. The investigation will examine the circumstances leading up to his death, a police spokesperson said on Friday. Continue reading...",
+      "source": "The Guardian — Monde",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+      "published": "2027-01-01T02:26:31+00:00",
+      "image": {
+        "url": "https://i.guim.co.uk/img/media/0321b3f44d951e27eb37d1247ae96eab4fe52e3f/731_0_4192_3353/master/4192.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e2ecf38f9e0d49c1d0408ca3d46a3927",
+        "alt": "A stock photo of the Murray River near Echuca. Victoria police will lead the investigation into the boating incident that killed Hawthorn star Jarman Impey.",
+        "credit": "of the Murray River near Echuca. Victoria police will lead the investigation into the boating incident that killed Hawthorn star Jarman Impey. Photograph: Chris Ison/Alamy A stock ",
+        "caption": "A stock"
       }
     }
   ]
