@@ -7,6 +7,7 @@ X-WR-CALDESC:Événements publics autour d’Alboussière \; horizon 60 jo
  urs \; calendrier actualisé le 01/01/2027 à 14:27 (Europe/Paris).
 X-WR-CALNAME:Agenda événements autour d’Alboussière
 X-WR-TIMEZONE:Europe/Paris
+END:VCALENDAR
 BEGIN:VEVENT
 SUMMARY:Exposition photos de Sabine Fischer
 DTSTART;VALUE=DATE:20260909
@@ -398,57 +399,6 @@ LOCATION:26750 Saint-Paul-Lès-Romans\, Drôme\, France
 URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/saint-paul
  -les-romans-2977645/exposition-de-creches-et-peintures-de-michel-cornu-807
  8791/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le Grand Réveillon Soirée casino
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270102
-DTSTAMP:2027-01-01 13:27:18+00:00
-UID:legrandrveillonsoirecasino2026123126100romanssurisredrmefrance@eveneme
- nts-alboussiere
-CATEGORIES:Autre
-DESCRIPTION:Soirée Casino : Roulette\, Blackjack\, Poker Tentez voter cha
- nce\, misez sur la bonne année ! Dès 20h : accueil 21h à minuit : Table
- s de jeux et cocktails minuit\n\nSource vérifiée : https://www.valence-r
- omans-tourisme.com/fr/catalogue/detail/romans-sur-isere-2983011/le-grand-r
- eveillon-soiree-casino-8071389/ | Découverte : 2027-01-01T06:01:44+01:00 
- | Distance approximative depuis Alboussière : 25.6 km
-LAST-MODIFIED:2027-01-01 13:27:18+00:00
-LOCATION:26100 Romans-Sur-Isère\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/romans-sur
- -isere-2983011/le-grand-reveillon-soiree-casino-8071389/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Exposition : peinture\, sculpture et dessins
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-DTSTAMP:2027-01-01 13:27:18+00:00
-UID:expositionpeinturesculptureetdessins2027010126750gnissieuxdrmefrance@e
- venements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Venez découvrir les oeuvres de Sophie Bofis (Peintre plastici
- enne)\, Philippe Robin (Dessin)\, Peggy Lisch (Sculpteuse). Vernissage ven
- dredi 4 Décembre à partir de 19\n\nSource vérifiée : https://www.valen
- ce-romans-tourisme.com/fr/catalogue/detail/genissieux-3016333/exposition-p
- einture-sculpture-et-dessins-8070229/ | Découverte : 2027-01-01T06:01:44+
- 01:00 | Distance approximative depuis Alboussière : 31.1 km
-LAST-MODIFIED:2027-01-01 13:27:18+00:00
-LOCATION:26750 Génissieux\, Drôme\, France
-URL:https://www.valence-romans-tourisme.com/fr/catalogue/detail/genissieux
- -3016333/exposition-peinture-sculpture-et-dessins-8070229/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Un brin de lecture
-DTSTART;VALUE=DATE:20270102
-DTSTAMP:2027-01-01 13:27:18+00:00
-UID:un-brin-lecture-20270102@evenements-alboussiere
-CATEGORIES:Culture et loisir
-DESCRIPTION:Événement annoncé le 2 janvier 2027 \; horaire et lieu pré
- cis non publiés.
-LAST-MODIFIED:2027-01-01 13:27:18+00:00
-LOCATION:Saint-Sylvestre\, Ardèche\, France
-URL:https://www.rhone-crussol-tourisme.com/fr/a-voir-a-faire-agenda/agenda
- /
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Michal Novak Sophie Chalencon Musique de chambre / Concert-sandwic
